@@ -1,48 +1,112 @@
 <!doctype html>
 <html lang="ru">
 <head>
-  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#efeee7">
-  <title>m0ves — дизайн, код, инженерия</title>
-  <meta name="description" content="Евгений Молдованов. Шесть направлений: веб, инженерная автоматизация, Telegram, AI, робототехника и техническое медиа. Исследуйте работающие демо и концепты.">
-  <meta property="og:title" content="m0ves — дизайн × код × инженерия"><meta property="og:description" content="Разные направления. Самостоятельные сцены. Кейсы и интерактивные концепты."><meta property="og:image" content="https://m0ves.github.io/portfolio/assets/tall-studio.webp">
-  <link rel="icon" href="assets/mark.svg" type="image/svg+xml"><link rel="stylesheet" href="shared/common.css"><link rel="stylesheet" href="site.css">
-  <script src="shared/common.js" defer></script><script src="site.js" defer></script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fcfcfc">
+  <meta name="description" content="Евгений Молдованов: дизайн и разработка сайтов, 3D-модели и рендеры, параметрические CAD-инструменты, автоматизация. Посмотрите работы и расскажите о своей задаче.">
+  <meta property="og:title" content="Евгений Молдованов — сайты, 3D и инструменты">
+  <meta property="og:description" content="Дизайн, код и инженерные инструменты под вашу задачу. Реальные примеры, открытые исходники и прямой контакт с автором.">
+  <meta property="og:image" content="https://m0ves.github.io/portfolio/assets/camera-studio.webp">
+  <title>Евгений Молдованов — сайты, 3D и инструменты</title>
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="preload" href="shared/fonts/onest.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="shared/common.css">
+  <link rel="stylesheet" href="site.css">
+  <script src="shared/common.js" defer></script>
+  <script src="site.js" defer></script>
 </head>
-<body class="hub" data-category="home">
-<header id="global-nav"></header>
-<main class="hub-main" id="main">
-  <div class="masthead"><h1 aria-label="m0ves">m0ves<span>.</span></h1><div class="masthead-note"><span>Дизайн × код × инженерия</span><p>Работы, эксперименты<br>и то, что будет дальше.</p></div><div class="masthead-index">Выберите направление<span aria-hidden="true">＋</span></div></div>
-  <div class="worlds" aria-label="Направления портфолио">
-    <section class="world world-web is-active" data-world="web">
-      <button class="world-trigger" type="button" aria-expanded="true" aria-controls="detail-web"><span class="world-no">01</span><span class="world-title">Веб</span><span class="world-kind">Дизайн / разработка</span><span class="world-symbol" aria-hidden="true">＋</span></button>
-      <div class="world-detail" id="detail-web"><div class="world-copy"><p>Пять разных интерфейсов.<br>Выберите сайт и откройте его вживую.</p><a class="world-enter" href="web/">Открыть галерею <span aria-hidden="true">↗</span></a><span class="world-status">Веб-демо · исходники доступны</span></div>
-        <div class="world-scene web-scene" aria-hidden="true"><div class="web-window window-back"><div class="window-bar"><i></i><i></i><i></i></div><span class="mini-eyebrow">СТЕНОГРАФИЯ</span><strong>ГОРОД —<br>ХОЛСТ.</strong><div class="web-stroke"></div><small>Искусство за пределами галереи</small></div><div class="web-window window-front"><div class="window-bar"><i></i><i></i><i></i></div><span class="mini-eyebrow">СТАЛЬНОЙ ЛИС</span><strong>ХАРАКТЕР.<br>В ДВИЖЕНИИ.</strong><span class="mini-pill">Клуб единоборств</span><span class="window-cross">×</span></div></div>
+<body class="home-page" data-category="home">
+  <a class="home-skip" href="#services">Перейти к выбору задачи</a>
+  <header class="home-header">
+    <a class="home-wordmark" href="./" aria-label="m0ves — главная">m0ves<span>.</span></a>
+    <span class="home-author">Евгений Молдованов<span>Дизайн, код и инженерные инструменты</span></span>
+    <nav class="home-navigation" aria-label="Основная навигация"><a href="#services">Чем помогу</a><a href="#works">Работы</a><a class="header-contact" href="#contact">Обсудить проект <span aria-hidden="true">↗</span></a></nav>
+    <button class="home-mobile-menu" id="global-menu-open" type="button" aria-haspopup="dialog">Направления <span aria-hidden="true">＋</span></button>
+  </header>
+
+  <main>
+    <section class="cover" aria-labelledby="cover-title">
+      <div class="cover-topline"><p>Независимая практика</p><a href="#works">Смотреть работы <span aria-hidden="true">↓</span></a></div>
+      <h1 id="cover-title">Сайты, 3D и инструменты<br><span>под вашу задачу.</span></h1>
+      <div class="cover-bottomline"><p>Я Евгений Молдованов. Делаю сайты, создаю модели и собираю инструменты, которые помогают в работе.</p><div class="cover-actions"><a class="primary-link" href="#contact">Обсудить проект <span aria-hidden="true">↗</span></a><a class="quiet-link" href="#services">Выбрать направление <span aria-hidden="true">↓</span></a></div></div>
+      <div class="proof-navigation"><span>Из моей практики</span><div><button id="proof-previous" type="button" aria-label="Предыдущая работа">←</button><button id="proof-next" type="button" aria-label="Следующая работа">→</button></div></div>
+      <div class="proof-strip" id="proof-strip" tabindex="0" role="region" aria-label="Примеры работ; ленту можно прокрутить">
+        <a class="proof-piece proof-web" href="web/?project=steelfox"><div class="proof-image"><img src="steel-fox/desktop-1.png" alt="Скриншот демонстрационного сайта «Стальной Лис»" width="1872" height="4093" fetchpriority="high"><span class="proof-open" aria-hidden="true">↗</span></div><div class="proof-caption"><strong>Стальной Лис</strong><span>Веб-демо</span></div></a>
+        <a class="proof-piece proof-cad" href="engineering/"><div class="proof-image"><img src="assets/tall-light.webp" alt="Светлый рендер бака из параметрического генератора" width="1600" height="1000"><span class="proof-open" aria-hidden="true">↗</span></div><div class="proof-caption"><strong>Генератор баков</strong><span>Python → STEP</span></div></a>
+        <a class="proof-piece proof-visual" href="visual/"><div class="proof-image"><img src="assets/camera-studio.webp" alt="FORM 01, авторский предметный 3D-этюд кинокамеры" width="2400" height="1700"><span class="proof-open" aria-hidden="true">↗</span></div><div class="proof-caption"><strong>FORM 01</strong><span>Авторский 3D-этюд</span></div></a>
       </div>
     </section>
-    <section class="world world-engineering" data-world="engineering">
-      <button class="world-trigger" type="button" aria-expanded="false" aria-controls="detail-engineering"><span class="world-no">02</span><span class="world-title">Инженерия</span><span class="world-kind">CAD / Python / STEP</span><span class="world-symbol" aria-hidden="true">＋</span></button>
-      <div class="world-detail" id="detail-engineering" inert><div class="world-copy"><p>Один скрипт. Два разных бака.<br>Геометрия, которую можно проверить.</p><a class="world-enter" href="engineering/">Исследовать сборку <span aria-hidden="true">↗</span></a><span class="world-status">Проверенный кейс · 3D и STEP</span></div><div class="world-scene cad-scene"><img src="assets/tall-studio.webp" alt="Рендер параметрической CAD-сборки высокого бака" width="1600" height="1000"><span class="cad-dimension" aria-hidden="true">740 × 345 × 470</span></div></div>
+
+    <section class="services section-width" id="services" aria-labelledby="services-title">
+      <header class="section-heading"><div><p class="eyebrow">Начнём с вашей задачи</p><h2 id="services-title">Что нужно сделать?</h2></div><p>Выберите направление.<br> Покажу, что могу предложить.</p></header>
+      <div class="service-tabs" role="tablist" aria-label="Выбрать задачу">
+        <button id="tab-web" type="button" role="tab" data-service="web" aria-selected="true" aria-controls="service-panel" tabindex="0"><span>Нужен сайт</span><span class="tab-arrow" aria-hidden="true">↗</span></button>
+        <button id="tab-visual" type="button" role="tab" data-service="visual" aria-selected="false" aria-controls="service-panel" tabindex="-1"><span>3D-модель / рендер</span><span class="tab-arrow" aria-hidden="true">↗</span></button>
+        <button id="tab-engineering" type="button" role="tab" data-service="engineering" aria-selected="false" aria-controls="service-panel" tabindex="-1"><span>CAD-инструмент</span><span class="tab-arrow" aria-hidden="true">↗</span></button>
+        <button id="tab-automation" type="button" role="tab" data-service="automation" aria-selected="false" aria-controls="service-panel" tabindex="-1"><span>Автоматизация</span><span class="tab-arrow" aria-hidden="true">↗</span></button>
+      </div>
+      <div class="service-panel" id="service-panel" role="tabpanel" aria-labelledby="tab-web" tabindex="0">
+        <div class="service-demonstration">
+          <div class="service-media" id="service-media" data-kind="web">
+            <div class="work-browser" id="work-browser"><span>ВЕБ-ДЕМО</span><span>steel-fox/</span><span aria-hidden="true">↗</span></div>
+            <div class="service-image-window"><img id="service-image" src="steel-fox/desktop-1.png" alt="Демонстрационный сайт клуба «Стальной Лис»" width="1872" height="4093" loading="lazy"></div>
+            <div class="cad-variants" id="cad-variants" role="group" aria-label="Вариант бака" hidden><button type="button" data-cad-variant="tall" aria-pressed="true">Высокий</button><button type="button" data-cad-variant="wide" aria-pressed="false">Широкий</button></div>
+            <div class="automation-example" id="automation-example" hidden>
+              <div class="flow-heading"><p>От запроса<br>к понятной задаче.</p><span>Пример маршрута</span></div>
+              <label class="flow-input" for="flow-task">Приходит сообщение<select id="flow-task"><option value="web">«Нужен сайт»</option><option value="document">«Нужно разобрать документ»</option><option value="cad">«Нужна параметрическая модель»</option></select></label>
+              <div class="flow-route" aria-label="Шаги обработки"><span>Вход</span><i aria-hidden="true">→</i><span>Вопросы</span><i aria-hidden="true">→</i><span>Карточка</span></div>
+              <div class="flow-result" aria-live="polite"><span>Следующий шаг</span><strong id="flow-result-title">Собрать структуру сайта</strong><p id="flow-result-copy">Назначение, страницы, материалы и примеры.</p></div>
+              <button type="button" id="flow-download">Скачать пример JSON <span aria-hidden="true">↓</span></button>
+            </div>
+          </div>
+          <div class="service-work-caption"><div><strong id="service-work-title">Стальной Лис</strong><span id="service-work-status">Демонстрационный сайт</span></div><a id="service-work-link" href="web/?project=steelfox">Открыть работу <span aria-hidden="true">↗</span></a></div>
+          <p class="service-proof" id="service-proof">В галерее — пять веб-демо и три авторские версии портфолио.</p>
+        </div>
+        <div class="service-description">
+          <p class="service-overline" id="service-overline">Дизайн + разработка</p>
+          <h3 id="service-title">Сайт, который удобно
+показать клиенту.</h3>
+          <p class="service-lead" id="service-description">Лендинг, портфолио или сайт с несколькими разделами. Начнём со структуры и визуального решения, затем соберём адаптивные страницы.</p>
+          <dl class="service-delivery"><div><dt>Что получите</dt><dd id="service-result">Дизайн, работающие страницы и исходный код.</dd></div><div><dt>С чего начать</dt><dd id="service-input">Расскажите о задаче, покажите материалы и пару сайтов, которые вам нравятся.</dd></div></dl>
+          <a class="service-section-link" id="service-section-link" href="web/">Смотреть веб-портфолио <span aria-hidden="true">↗</span></a>
+          <div class="service-actions"><a class="primary-link" id="service-contact" href="#contact">Обсудить сайт <span aria-hidden="true">↗</span></a><button type="button" class="text-button" id="service-brief" data-brief="Веб-дизайн">Составить короткий бриф</button></div>
+        </div>
+      </div>
+      <p class="home-announcement" id="service-announcement" aria-live="polite"></p>
     </section>
-    <section class="world world-automation" data-world="automation">
-      <button class="world-trigger" type="button" aria-expanded="false" aria-controls="detail-automation"><span class="world-no">03</span><span class="world-title">Автоматизация</span><span class="world-kind">Telegram / сценарии</span><span class="world-symbol" aria-hidden="true">＋</span></button>
-      <div class="world-detail" id="detail-automation" inert><div class="world-copy"><p>От первого сообщения<br>до понятной задачи и следующего шага.</p><a class="world-enter" href="automation/">Пройти сценарий <span aria-hidden="true">↗</span></a><span class="world-status">Интерактивная концепция</span></div><div class="world-scene automation-scene" aria-hidden="true"><div class="message incoming">Привет! Нужен сайт.</div><div class="message outgoing">Расскажите о задаче.</div><div class="flow-thread"></div><div class="flow-result"><span class="flow-tick">✓</span><div><strong>Заявка собрана</strong><small>Сценарий → структура → результат</small></div></div></div></div>
+
+    <section class="selected-work section-width" id="works" aria-labelledby="works-title">
+      <header class="section-heading"><div><p class="eyebrow">Работы и веб-эксперименты</p><h2 id="works-title">Можно открыть.<br>И попробовать.</h2></div><a class="quiet-link" href="web/">Вся веб-галерея <span aria-hidden="true">↗</span></a></header>
+      <div class="work-editorial">
+        <div class="web-index"><div class="index-label"><span>ВЕБ</span><span>5 демо / 3 эксперимента</span></div><div class="web-index-links">
+          <a href="web/?project=steelfox"><strong>Стальной Лис</strong><span>Спорт / клуб</span><i aria-hidden="true">↗</i></a>
+          <a href="web/?project=graffiti"><strong>Стенография</strong><span>Культура / фестиваль</span><i aria-hidden="true">↗</i></a>
+          <a href="web/?project=pretzel"><strong>Крендель</strong><span>Еда / пекарня</span><i aria-hidden="true">↗</i></a>
+          <a href="web/?project=chelphoto"><strong>Chelphoto</strong><span>Фотография / портфолио</span><i aria-hidden="true">↗</i></a>
+          <a href="web/?project=nutrifit"><strong>NutriFit</strong><span>Приложение / лендинг</span><i aria-hidden="true">↗</i></a>
+          <a href="web/experiments/studio-atlas/" class="archive-work"><strong>Studio / Atlas</strong><span>Авторский эксперимент</span><i aria-hidden="true">↗</i></a>
+          <a href="web/experiments/multiverse/" class="archive-work"><strong>Multiverse</strong><span>Авторский эксперимент</span><i aria-hidden="true">↗</i></a>
+          <a href="web/experiments/orbital/" class="archive-work"><strong>Orbital</strong><span>Авторский эксперимент</span><i aria-hidden="true">↗</i></a>
+        </div></div>
+        <div class="case-notes">
+          <article class="case-note case-note-cad"><a class="case-note-image" href="engineering/"><img src="assets/wide-light.webp" alt="Широкий бак: второй вариант, построенный тем же Python-скриптом" width="1600" height="1000" loading="lazy"></a><div class="case-note-copy"><p class="case-kind">CAD / ПРОВЕРЯЕМЫЙ КЕЙС</p><h3><a href="engineering/">Один скрипт.<br>Два разных бака. <span aria-hidden="true">↗</span></a></h3><p>Два JSON → два STEP. Изменяются габариты, стенка и положение фланца.</p><p class="case-evidence">Геометрия проверена во FreeCAD. Импорт STEP в КОМПАС‑3D проверен автором.</p></div></article>
+          <article class="case-note case-note-visual"><a class="case-note-image" href="visual/"><img src="assets/camera-studio.webp" alt="Кинокамера FORM 01 в авторской студийной 3D-сцене" width="2400" height="1700" loading="lazy"></a><div class="case-note-copy"><p class="case-kind">3D / АВТОРСКИЙ ЭТЮД</p><h3><a href="visual/">FORM 01 <span aria-hidden="true">↗</span></a></h3><p>Предметная модель, материалы и студийный свет. Можно рассмотреть рендер и повращать модель.</p></div></article>
+        </div>
+      </div>
     </section>
-    <section class="world world-ai" data-world="ai">
-      <button class="world-trigger" type="button" aria-expanded="false" aria-controls="detail-ai"><span class="world-no">04</span><span class="world-title">AI / агенты</span><span class="world-kind">Инструменты / архитектура</span><span class="world-symbol" aria-hidden="true">＋</span></button>
-      <div class="world-detail" id="detail-ai" inert><div class="world-copy"><p>У задачи есть маршрут.<br>У каждого инструмента — своя роль.</p><a class="world-enter" href="ai/">Открыть Navigator <span aria-hidden="true">↗</span></a><span class="world-status">Интерактивная концепция</span></div><div class="world-scene ai-scene" aria-hidden="true"><svg viewBox="0 0 640 290"><path d="M80 145H235M300 145L420 60H555M300 145L420 230H555M300 145H555" fill="none" stroke="#bdb1df" stroke-width="1.5"/><g fill="#221b34" stroke="#9d81df"><rect x="16" y="114" width="130" height="62" rx="8"/><rect x="230" y="104" width="146" height="82" rx="41"/><rect x="465" y="31" width="145" height="58" rx="8"/><rect x="465" y="116" width="145" height="58" rx="8"/><rect x="465" y="201" width="145" height="58" rx="8"/></g><g fill="#eee5ff" text-anchor="middle" font-family="Onest,Arial" font-size="18"><text x="80" y="152">Задача</text><text x="303" y="152">Navigator</text><text x="537" y="67">Документ</text><text x="537" y="152">CAD</text><text x="537" y="237">Проверка</text></g><circle class="signal-dot" cx="197" cy="145" r="5" fill="#d5ff65"/></svg></div></div>
+
+    <section class="working-method section-width" id="process" aria-labelledby="process-title">
+      <div class="method-heading"><p class="eyebrow">Работаем напрямую</p><h2 id="process-title">От первого сообщения<br>до готовых файлов.</h2></div>
+      <div class="method-steps"><article><span>Начинаем с задачи</span><p>Что хотите получить, для кого и где это будет использоваться. Готовое техническое задание необязательно.</p></article><article><span>Договариваемся об объёме</span><p>Обсуждаем результат, формат и этапы. Срок и стоимость — после оценки задачи и материалов.</p></article><article><span>Делаем и проверяем</span><p>Показываю промежуточный вариант, обсуждаем детали. В конце передаю согласованные файлы и исходники.</p></article></div>
     </section>
-    <section class="world world-robotics" data-world="robotics">
-      <button class="world-trigger" type="button" aria-expanded="false" aria-controls="detail-robotics"><span class="world-no">05</span><span class="world-title">Робототехника</span><span class="world-kind">Кинематика / управление</span><span class="world-symbol" aria-hidden="true">＋</span></button>
-      <div class="world-detail" id="detail-robotics" inert><div class="world-copy"><p>Задайте точку.<br>Посмотрите, как меняется движение.</p><a class="world-enter" href="robotics/">К управлению <span aria-hidden="true">↗</span></a><span class="world-status">Кинематическая демонстрация · концепт</span></div><div class="world-scene robot-scene" aria-hidden="true"><svg viewBox="0 0 640 300"><defs><pattern id="hub-grid" width="30" height="30" patternUnits="userSpaceOnUse"><path d="M30 0H0V30" stroke="#bbafa0" stroke-width=".6" fill="none"/></pattern></defs><rect width="640" height="300" fill="url(#hub-grid)"/><circle cx="235" cy="235" r="210" fill="none" stroke="#b1a699" stroke-dasharray="4 5"/><path d="M235 235L315 65L510 130" fill="none" stroke="#ea562d" stroke-width="24" stroke-linecap="round"/><g fill="#f1eee8" stroke="#171717" stroke-width="4"><circle cx="235" cy="235" r="24"/><circle cx="315" cy="65" r="19"/><circle cx="510" cy="130" r="12"/></g><path d="M455 130H565M510 80V180" stroke="#171717" stroke-width="1"/><path d="M445 180C500 220 570 220 590 160" stroke="#ea562d" fill="none" stroke-dasharray="4 5"/><text x="538" y="112" fill="#171717" font-family="Onest,Arial" font-size="17">X / Y</text></svg></div></div>
+
+    <section class="contact-section" id="contact" aria-labelledby="contact-title">
+      <div class="contact-inner"><div class="contact-copy"><p class="eyebrow">Обсудим ваш проект</p><h2 id="contact-title">Расскажите,<br>что хотите сделать.</h2><p>Можно без готового ТЗ: достаточно пары предложений и примера. Помогу уточнить задачу и понять следующий шаг.</p><div class="contact-selection"><span id="contact-direction">Направление: сайт</span><a href="#services">Изменить ↗</a></div></div><div class="contact-actions"><a id="contact-primary" class="contact-primary" href="https://t.me/EugenePB" target="_blank" rel="noopener"><span id="contact-primary-label">Написать в Telegram</span><span aria-hidden="true">↗</span></a><a id="contact-secondary" class="contact-secondary" href="https://t.me/EugenePB" target="_blank" rel="noopener">@EugenePB</a><button type="button" id="contact-brief" data-brief="Веб-дизайн">Составить короткий бриф <span aria-hidden="true">↗</span></button><p>Бриф поможет собрать мысли перед разговором. Его можно скопировать или скачать.</p></div></div>
     </section>
-    <section class="world world-media" data-world="media">
-      <button class="world-trigger" type="button" aria-expanded="false" aria-controls="detail-media"><span class="world-no">06</span><span class="world-title">Медиа</span><span class="world-kind">Видео / визуализация</span><span class="world-symbol" aria-hidden="true">＋</span></button>
-      <div class="world-detail" id="detail-media" inert><div class="world-copy"><p>История складывается из кадров.<br>Управляйте сценой на монтажной шкале.</p><a class="world-enter" href="media/">За монтажный стол <span aria-hidden="true">↗</span></a><span class="world-status">Штурман / Adaptive Editor · концепт</span></div><div class="world-scene media-scene" aria-hidden="true"><div class="mini-cinema"><span>ШТУРМАН</span><div class="planet"></div><i class="orbit orbit-a"></i><i class="orbit orbit-b"></i><strong>Движение.<br>В перспективе.</strong></div><div class="mini-timeline"><i></i><i></i><i></i><i></i><i></i><b></b></div></div></div>
-    </section>
-  </div>
-</main>
-<footer class="hub-foot"><span>Евгений Молдованов <span class="foot-divider">/</span> Независимое портфолио</span><span>Готовые работы и будущие проекты — с честными статусами.</span><button type="button" data-brief="Веб-дизайн">Начать с задачи <span aria-hidden="true">＋</span></button></footer>
-<noscript><div class="no-js-note">Направления: <a href="web/">Веб</a> · <a href="engineering/">Инженерия</a> · <a href="automation/">Автоматизация</a> · <a href="ai/">AI</a> · <a href="robotics/">Робототехника</a> · <a href="media/">Медиа</a>.</div></noscript>
+
+    <section class="research-index section-width" aria-label="Авторские исследования"><details><summary><span>Есть и другие интересы.</span><span>Исследования и прототипы <i aria-hidden="true">＋</i></span></summary><div class="research-content"><p>Здесь пробую идеи и способы их показать. У каждого примера — собственная интерактивная страница.</p><nav aria-label="Исследования"><a href="engineering/cubesat/"><strong>CubeSat</strong><span>Концепт компоновки ↗</span></a><a href="robotics/"><strong>Кинематика</strong><span>Демонстрация движения ↗</span></a><a href="media/"><strong>Motion Study</strong><span>Монтажный прототип ↗</span></a></nav></div></details></section>
+  </main>
+  <footer class="home-footer section-width"><span>Евгений Молдованов</span><a href="https://github.com/m0ves/portfolio" target="_blank" rel="noopener">Исходники портфолио ↗</a><a href="#cover-title">К началу ↑</a></footer>
 </body>
 </html>

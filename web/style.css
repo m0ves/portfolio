@@ -8,5 +8,8 @@
 .web-page .device-picker button,.web-page .fullscreen-button,.web-page .project-actions a{font-size:14px}
 .web-page .project-heading p,.web-page .project-actions p{font-size:16px}
 .web-page .project-title-group{display:flex;align-items:center;gap:12px;flex-wrap:wrap}.web-page .demo-badge{font-size:14px;white-space:nowrap;border:1px solid #11150f65;padding:4px 8px;line-height:1.2}
+.web-page .project-title-group{min-width:0}.web-page .project-title-group h2{max-width:100%;overflow-wrap:anywhere}
 @media(max-width:760px){.web-page .browser-window[data-device=desktop] iframe{height:var(--preview-height,1514px)}.web-page .device-picker button{font-size:14px}.web-page .project-heading p{font-size:15px}.web-page .project-actions p{font-size:14px}.web-page .browser-toolbar{gap:7px}.web-page .project-address{font-size:12px}.web-page .window-word{display:none}}
 @media(max-width:700px){.web-page .web-masthead{grid-template-columns:1fr;gap:14px}.web-page .masthead-copy{grid-column:1;grid-row:2;justify-content:flex-start}.web-page .masthead-copy p{font-size:18px;line-height:1.2}.web-page .web-brief{grid-column:1;grid-row:3;justify-self:start}}
+.web-page .project-actions p .project-kind{font-size:inherit;color:inherit}.web-page .experiment-picker strong{font-style:italic}.web-page .project-picker button[data-project=studioatlas]{margin-top:14px;border-top:1px solid #11150f80}.web-page .rail-label{line-height:1.5}.web-page .project-actions>p{max-width:390px}
+@media(max-width:760px){.web-page .project-picker button[data-project=studioatlas]{margin-top:0;border-top:0;border-left:1px solid #11150f55;padding-left:23px}.web-page .project-picker button[data-project=studioatlas][aria-pressed=true]:before{left:23px}.web-page .project-actions>p{max-width:none}}

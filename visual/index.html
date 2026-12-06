@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090b0e">
+  <meta name="description" content="FORM 01 / Optical study. Авторский 3D-этюд Евгения Молдованова: предметное моделирование, материалы и студийный свет. Рендер, интерактивная модель и исходная сцена.">
+  <title>FORM 01 · 3D-графика — Молдованов</title>
+  <link rel="icon" href="../assets/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../shared/common.css">
+  <link rel="stylesheet" href="style.css">
+  <script src="../shared/common.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body class="visual-page" data-category="visual">
+  <header id="global-nav"></header>
+  <main>
+    <section class="optical-study" aria-labelledby="study-title">
+      <div class="study-heading"><div><p class="study-label">АВТОРСКИЙ 3D-ЭТЮД</p><h1 id="study-title">FORM<span>01</span></h1></div><p class="study-descriptor">Optical study<span>Предметное моделирование.<br>Материалы. Студийный свет.</span></p></div>
+      <div class="study-stage" id="study-stage" data-mode="render">
+        <img class="study-render" id="study-render" src="../assets/camera-studio.webp" alt="FORM 01: студийный рендер авторской модели кинокамеры" width="2400" height="1700" fetchpriority="high">
+        <model-viewer id="camera-model" hidden alt="Интерактивная 3D-модель FORM 01. Перетаскивайте для вращения, используйте колесо или жест для приближения." camera-controls touch-action="pan-y" interaction-prompt="none" camera-orbit="35deg 70deg 110%" field-of-view="28deg" min-camera-orbit="auto 5deg 30%" max-camera-orbit="auto 175deg 250%" shadow-intensity="1" exposure="1" environment-image="neutral"></model-viewer>
+        <div class="scene-loading" id="scene-loading" role="status" hidden><span></span>Загружаем 3D-сцену</div>
+        <div class="scene-caption"><span class="scene-marker"></span><span id="scene-caption">Студийный рендер</span></div>
+        <button class="stage-fullscreen" id="stage-fullscreen" type="button" aria-label="Открыть сцену на весь экран">На весь экран <span aria-hidden="true">↗</span></button>
+      </div>
+      <div class="study-controls">
+        <div class="mode-switch" role="group" aria-label="Режим просмотра"><button type="button" data-mode="render" aria-pressed="true">Рендер</button><button type="button" data-mode="model" aria-pressed="false">3D</button></div>
+        <p id="mode-hint">Один предмет. Несколько способов увидеть.</p>
+        <div class="scene-tools"><button type="button" id="render-detail">Рассмотреть <span aria-hidden="true">＋</span></button><button type="button" id="model-spin" aria-pressed="false" hidden>Автоповорот</button><button type="button" id="model-reset" hidden>Сбросить вид</button></div>
+      </div>
+      <p class="scene-status" id="scene-status" role="status" aria-live="polite"></p>
+      <a class="journal-link" href="#study-journal">Детали и материалы проекта <span aria-hidden="true">↓</span></a>
+    </section>
+
+    <section class="study-journal" id="study-journal" aria-labelledby="journal-title">
+      <div class="journal-rule"><span>FORM 01 / OPTICAL STUDY</span><span>ПРЕДМЕТНАЯ 3D-ГРАФИКА</span></div>
+      <div class="journal-intro"><h2 id="journal-title">Форма проявляется<br>в свете.</h2><div><p>Авторская модель кинокамеры — этюд о предмете, его поверхности и характере. Корпус, оптика и органы управления собраны в одной сцене.</p><p>Большой план показывает силуэт. В приближении остаются грани, стыки, блики и мелкие детали. Оба фрагмента ниже — части того же рендера.</p></div></div>
+      <div class="detail-spread">
+        <figure><button type="button" class="detail-crop crop-one" data-detail-x="0.36" data-detail-y="0.45" aria-label="Увеличить левый фрагмент рендера"><img src="../assets/camera-studio.webp" alt="Увеличенный фрагмент той же сцены FORM 01" width="2400" height="1700" loading="lazy"><span class="crop-index">01</span><span class="crop-open" aria-hidden="true">＋</span></button><figcaption><strong>Свет / поверхность</strong><span>Фрагмент исходного рендера</span></figcaption></figure>
+        <figure><button type="button" class="detail-crop crop-two" data-detail-x="0.68" data-detail-y="0.5" aria-label="Увеличить правый фрагмент рендера"><img src="../assets/camera-studio.webp" alt="Второй увеличенный фрагмент той же сцены FORM 01" width="2400" height="1700" loading="lazy"><span class="crop-index">02</span><span class="crop-open" aria-hidden="true">＋</span></button><figcaption><strong>Геометрия / детали</strong><span>Фрагмент исходного рендера</span></figcaption></figure>
+      </div>
+      <div class="project-colophon"><p>Сцена открыта<br>для изучения.</p><dl><div><dt>Проект</dt><dd>FORM 01 / Optical study</dd></div><div><dt>Формат</dt><dd>Авторский 3D-этюд</dd></div><div><dt>Инструменты</dt><dd>Blender / Python / glTF</dd></div></dl><div class="project-downloads"><a href="../assets/camera-studio.webp" download="form-01-render.webp"><span>Рендер</span><span>WEBP ↓</span></a><a href="../assets/camera.glb" download="form-01.glb"><span>3D-модель</span><span>GLB ↓</span></a><a href="../build-tools/camera-source.blend" download><span>Исходная сцена</span><span>BLEND ↓</span></a><a href="https://github.com/m0ves/portfolio/blob/main/build-tools/camera_scene.py" target="_blank" rel="noopener"><span>Сценарий сцены</span><span>Python ↗</span></a></div></div>
+      <footer class="visual-footer"><a href="../">Все направления <span aria-hidden="true">↖</span></a><button type="button" data-brief="3D-графика">Обсудить 3D-сцену <span aria-hidden="true">↗</span></button></footer>
+    </section>
+  </main>
+
+  <dialog class="render-viewer" id="render-viewer" aria-labelledby="viewer-title">
+    <div class="viewer-toolbar"><h2 id="viewer-title">FORM 01 <span>/ Рендер в деталях</span></h2><button type="button" id="viewer-close" aria-label="Закрыть увеличенный рендер">Закрыть <span aria-hidden="true">×</span></button></div>
+    <div class="viewer-canvas" id="viewer-canvas"><img id="viewer-image" src="../assets/camera-studio.webp" alt="Полный исходный рендер FORM 01 с управляемым увеличением" width="2400" height="1700" draggable="false"></div>
+    <div class="viewer-bottom"><label for="viewer-zoom">Масштаб <output id="viewer-scale" for="viewer-zoom">100%</output></label><input id="viewer-zoom" type="range" min="100" max="250" value="100" step="5"><button type="button" id="viewer-reset">Весь кадр</button><p>Потяните кадр, чтобы рассмотреть детали.</p></div>
+  </dialog>
+</body>
+</html>

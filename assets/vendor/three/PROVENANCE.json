@@ -1,0 +1,49 @@
+{
+  "package": "three",
+  "version": "0.187.0",
+  "source": "https://registry.npmjs.org/three/-/three-0.187.0.tgz",
+  "license": "MIT",
+  "local_changes": "Addon bare three imports rewritten to relative build path; no implementation changes.",
+  "files": {
+    "build/three.module.js": {
+      "bytes": 658900,
+      "sha256": "104f56145899722094556490d787aae0617cc2fc3382f31df02d724ea1aee341"
+    },
+    "build/three.core.js": {
+      "bytes": 1474799,
+      "sha256": "613e370f76638fdef83926642bf256dc9615684922de1ce1f63a8583e5d78578"
+    },
+    "addons/controls/OrbitControls.js": {
+      "bytes": 40940,
+      "sha256": "26e9caf2ed5cd3a90fcbb5cfd2b946a3d62ff9590a6bc7fe9624ccb12a04edfd"
+    },
+    "addons/loaders/GLTFLoader.js": {
+      "bytes": 119883,
+      "sha256": "6d73c41276572349c3e9901da5c57b110cbaefab8d14c3854b16246712056a40"
+    },
+    "addons/utils/BufferGeometryUtils.js": {
+      "bytes": 39175,
+      "sha256": "c92f35979cc0020d900e7e6baa84ca4264e9215b0b01173007eb2cb0e1541a4f"
+    },
+    "addons/environments/RoomEnvironment.js": {
+      "bytes": 4982,
+      "sha256": "bb0078a0fe30efe3247595f30363f3820bfa434aab2ba41b6a8515ba7f08f1a5"
+    },
+    "addons/geometries/RoundedBoxGeometry.js": {
+      "bytes": 6492,
+      "sha256": "c549f0d766f85fa2f9b9a66f38893e535520e40b0572bfaa785cde5cc1835940"
+    },
+    "LICENSE": {
+      "bytes": 1081,
+      "sha256": "8b378ebe60e2fe500158cb0ac71cb5e8b7d92953c2abcc63a0eb90499653b5bc"
+    },
+    "package.json": {
+      "bytes": 3818,
+      "sha256": "87f2c99a8718e5fdd6f5e51427fde52c6075f2f698ddf8f7b4e162882df93940"
+    },
+    "addons/utils/SkeletonUtils.js": {
+      "bytes": 11557,
+      "sha256": "9aa4e0b725725e9f5eb07b3690e77f4966978d0a8b8963a57d2569d403664f8b"
+    }
+  }
+}

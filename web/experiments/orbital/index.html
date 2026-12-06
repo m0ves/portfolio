@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#050609"><title>Orbital / пространственная выставка — m0ves</title>
+  <meta name="description" content="Orbital — архив третьей версии портфолио Евгения Молдованова. Авторский веб-эксперимент: полноэкранная пространственная выставка семи объектов.">
+  <meta property="og:title" content="Orbital / пространственная выставка"><meta property="og:description" content="Архив авторского веб-эксперимента: семь интерактивных объектов и переходы к самостоятельным проектам."><meta property="og:image" content="https://m0ves.github.io/portfolio/assets/camera-studio.webp">
+  <link rel="icon" href="../../../assets/mark.svg" type="image/svg+xml"><link rel="preload" href="../../../shared/fonts/onest.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../../shared/common.css"><link rel="stylesheet" href="site.css">
+  <script src="../../../shared/common.js" defer></script><script type="module" src="site.js"></script>
+</head>
+<body class="exhibit-body" data-category="home">
+<a href="#project-link" class="skip-link">Перейти к выбранному проекту</a>
+<main class="exhibition" id="main">
+  <header class="exhibit-header">
+    <a class="wordmark" href="./" aria-label="m0ves — главная">m<span class="wordmark-zero">0</span>ves<span class="wordmark-point">.</span></a>
+    <span class="author-line">Евгений Молдованов<span>Дизайн · код · инженерия</span></span>
+    <nav class="header-actions" aria-label="Навигация"><button id="open-about" type="button">Автор</button><button class="index-button" id="open-index" type="button" aria-haspopup="dialog">Проекты<span class="index-glyph" aria-hidden="true"><i></i><i></i><i></i><i></i></span></button></nav>
+  </header>
+  <div class="scene-shell">
+    <div id="scene" class="scene" role="img" aria-label="Интерактивная 3D-сцена: FORM 01, авторская концепция кинокамеры"></div>
+    <img id="scene-poster" class="scene-poster" src="../../../assets/camera-studio.webp" alt="Авторский предметный рендер кинокамеры FORM 01" width="2400" height="1700">
+    <span class="scene-word" id="scene-word" aria-hidden="true">FORM 01</span>
+    <div class="scene-intro"><span class="small-label">Независимое портфолио</span><p>Объекты.<br>Интерфейсы.<br>Системы.</p></div>
+    <div class="scene-annotation" aria-hidden="true"><span id="scene-type">3D / PRODUCT STUDY</span><span class="annotation-line"></span><span id="scene-detail">Материал. Свет. Форма.</span></div>
+    <div class="scene-tools" aria-label="Управление 3D"><button id="auto-rotate" type="button" aria-pressed="false" title="Включить вращение"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 8a8 8 0 1 0 1 7M19 3v5h-5"/></svg><span>Вращение</span></button><button id="reset-view" type="button" title="Вернуть исходный ракурс"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 3H3v5m13-5h5v5M3 16v5h5m8 0h5v-5M8 12h8m-4-4v8"/></svg><span>Ракурс</span></button><button id="explode-view" type="button" aria-pressed="false" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 8 4-8 4-8-4 8-4Zm-8 9 8 4 8-4M4 17l8 4 8-4"/></svg><span>Узлы</span></button></div>
+    <p class="scene-instruction" id="scene-instruction"><span aria-hidden="true">↔</span> Вращайте объект мышью или касанием</p><span class="scene-loading" id="scene-loading" role="status">Загрузка 3D</span>
+  </div>
+  <section class="project-caption" aria-labelledby="project-title">
+    <div class="caption-heading"><div class="caption-meta"><span id="project-category">3D-графика</span><span class="meta-separator">/</span><span id="project-status">Авторский 3D-этюд</span></div><h1 id="project-title">FORM 01<span class="title-period">.</span></h1></div>
+    <div class="caption-description"><p id="project-description">Кинокамера как исследование формы, оптики и студийного света.</p><a id="project-link" href="../../../visual/">Открыть проект<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a></div>
+    <div class="project-stepper"><span id="project-counter" aria-live="polite">01 / 07</span><div><button id="previous-project" type="button" aria-label="Предыдущий проект"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5m6-6-6 6 6 6"/></svg></button><button id="next-project" type="button" aria-label="Следующий проект"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></button></div></div>
+  </section>
+  <nav class="project-dock" aria-label="Экспонаты портфолио">
+    <button class="dock-item is-selected" data-project="visual" type="button" aria-pressed="true"><svg viewBox="0 0 40 30" aria-hidden="true"><rect x="5" y="7" width="29" height="20" rx="4"/><circle cx="18" cy="17" r="7"/><path d="M10 7V3h16v4m4 8h1"/></svg><span>3D-графика</span></button>
+    <button class="dock-item" data-project="space" type="button" aria-pressed="false"><svg viewBox="0 0 40 30" aria-hidden="true"><path d="m17 4 9 4v19l-9-4V4Zm0 7L4 5v10l13 6m9-7 10 5V9L26 4M10 8v10m21-11v9"/></svg><span>CubeSat</span></button>
+    <button class="dock-item" data-project="engineering" type="button" aria-pressed="false"><svg viewBox="0 0 40 30" aria-hidden="true"><path d="M5 8h30v18H5V8Zm2-4h26l2 4H5l2-4Zm5 10v12m16-12v12M16 4V1h8v3"/></svg><span>CAD / инженерия</span></button>
+    <button class="dock-item" data-project="web" type="button" aria-pressed="false"><svg viewBox="0 0 40 30" aria-hidden="true"><rect x="4" y="3" width="32" height="24" rx="2"/><path d="M4 9h32m-25 5h8m-8 5h17M8 6h1m3 0h1"/></svg><span>Веб-дизайн</span></button>
+    <button class="dock-item" data-project="automation" type="button" aria-pressed="false"><svg viewBox="0 0 40 30" aria-hidden="true"><rect x="3" y="10" width="10" height="10" rx="2"/><rect x="27" y="2" width="10" height="10" rx="2"/><rect x="27" y="20" width="10" height="8" rx="2"/><path d="M13 15h7V7h7m-7 8v9h7"/></svg><span>Автоматизация</span></button>
+    <button class="dock-item" data-project="robotics" type="button" aria-pressed="false"><svg viewBox="0 0 40 30" aria-hidden="true"><circle cx="11" cy="25" r="3"/><circle cx="20" cy="7" r="3"/><circle cx="33" cy="15" r="2"/><path d="m12 22 7-12m4-1 8 5M5 29h13m15-12v6h-5"/></svg><span>Робототехника</span></button>
+    <button class="dock-item" data-project="media" type="button" aria-pressed="false"><svg viewBox="0 0 40 30" aria-hidden="true"><rect x="4" y="2" width="32" height="20" rx="2"/><path d="m17 7 9 5-9 5V7ZM4 27h32m-24-3v6m17-6v6"/></svg><span>Motion</span></button>
+  </nav>
+  <footer class="exhibit-footer"><span>Исследуйте в своём порядке</span><span>Реальные кейсы и авторские концепты</span><a class="archive-current" href="../../../">Текущее портфолио</a><a href="https://github.com/m0ves/portfolio" target="_blank" rel="noopener">GitHub <span aria-hidden="true">↗</span></a></footer>
+</main>
+<dialog id="project-index" class="index-dialog" aria-labelledby="index-title">
+  <div class="index-top"><a class="wordmark" href="./">m0ves.</a><button type="button" class="dialog-close" aria-label="Закрыть проекты">Закрыть <span aria-hidden="true">×</span></button></div>
+  <div class="index-heading"><p class="small-label">Разные дисциплины. Один автор.</p><h2 id="index-title">Выберите<br><span>свою орбиту.</span></h2></div>
+  <div class="index-list">
+    <a href="../../"><span class="index-name">Веб-дизайн</span><span class="index-summary">Сайты, интерфейсы, эксперименты с формой</span><span class="index-status">Живые демо</span><span aria-hidden="true">↗</span></a>
+    <a href="../../../engineering/"><span class="index-name">CAD / инженерия</span><span class="index-summary">Параметрические модели, генератор баков, STEP</span><span class="index-status">Проверяемый кейс</span><span aria-hidden="true">↗</span></a>
+    <a href="../../../visual/"><span class="index-name">3D-графика</span><span class="index-summary">Предметное моделирование, материалы, рендеры</span><span class="index-status">Авторский этюд</span><span aria-hidden="true">↗</span></a>
+    <a href="../../../engineering/cubesat/"><span class="index-name">CubeSat</span><span class="index-summary">Космическая техника и визуальное исследование компоновки</span><span class="index-status">3D-концепт</span><span aria-hidden="true">↗</span></a>
+    <a href="../../../automation/"><span class="index-name">Автоматизация</span><span class="index-summary">Telegram, сценарии обработки задач, AI-инструменты</span><span class="index-status">Интерактивный концепт</span><span aria-hidden="true">↗</span></a>
+    <a href="../../../robotics/"><span class="index-name">Робототехника</span><span class="index-summary">Кинематика, управление и траектории движения</span><span class="index-status">Демонстрация</span><span aria-hidden="true">↗</span></a>
+    <a href="../../../media/"><span class="index-name">Motion</span><span class="index-summary">Движение, монтажные сценарии, визуализация</span><span class="index-status">Интерактивный этюд</span><span aria-hidden="true">↗</span></a>
+  </div>
+  <div class="index-footer"><span>Каждое направление открывается отдельной страницей.</span><button type="button" data-brief="Веб-дизайн">Рассказать о задаче ↗</button></div>
+</dialog>
+<dialog id="about-dialog" class="about-dialog" aria-labelledby="about-title">
+  <button type="button" class="dialog-close" aria-label="Закрыть информацию об авторе">Закрыть <span aria-hidden="true">×</span></button>
+  <p class="small-label">Автор портфолио</p><h2 id="about-title">Евгений<br>Молдованов<span>.</span></h2>
+  <p class="about-lead">Мне интересно, как идея становится работающей формой — на экране, в модели и в коде.</p>
+  <p>Здесь собраны веб-эксперименты, инженерный генератор с открытыми результатами проверок и визуальные исследования. У каждого проекта указан его статус: выполненная работа, демонстрация или концепт.</p>
+  <div class="about-links"><a href="https://github.com/m0ves" target="_blank" rel="noopener">GitHub ↗</a><button type="button" data-brief="Веб-дизайн">Начать с задачи ↗</button></div>
+  <p class="about-archive">Orbital сохранён как авторский веб-эксперимент. <a href="../../../">Текущее портфолио</a> · <a href="../../../web/">Все веб-эксперименты</a>.</p>
+</dialog>
+<noscript><div class="no-script"><p>Портфолио доступно и без 3D:</p><a href="../../../visual/">3D-графика</a><a href="../../../engineering/">CAD</a><a href="../../../engineering/cubesat/">CubeSat</a><a href="../../">Веб</a><a href="../../../automation/">Автоматизация</a><a href="../../../robotics/">Робототехника</a><a href="../../../media/">Motion</a></div></noscript>
+</body>
+</html>

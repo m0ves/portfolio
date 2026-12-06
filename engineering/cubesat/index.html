@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>CubeSat / Исследование компоновки — m0ves</title>
+  <meta name="description" content="Авторская визуальная концепция CubeSat: исследуйте каркас, оптический блок, солнечные панели и открытый стек электроники. Интерактивная модель, рендер и исходники.">
+  <meta name="theme-color" content="#000000">
+  <meta property="og:title" content="CubeSat / Исследование компоновки"><meta property="og:description" content="Визуальная концепция для веб-выставки: оригинальная геометрия, материалы, свет и пять доступных для изучения узлов."><meta property="og:image" content="https://m0ves.github.io/portfolio/assets/cubesat-poster.webp">
+  <link rel="icon" href="../../assets/mark.svg" type="image/svg+xml"><link rel="stylesheet" href="../../shared/common.css"><link rel="stylesheet" href="style.css">
+  <script src="../../shared/common.js" defer></script><script type="module" src="app.js"></script>
+</head>
+<body class="cubesat-page" data-category="engineering">
+  <header id="global-nav"></header>
+  <main>
+    <section class="c-exhibit" aria-labelledby="c-title">
+      <div class="c-heading"><div><p class="c-eyebrow"><span></span>Визуальная концепция</p><h1 id="c-title">CubeSat<span> /</span></h1></div><p class="c-subtitle">Исследование <br>компоновки</p></div>
+      <div class="c-stage-layout">
+        <div class="c-stage" id="c-stage">
+          <img id="c-poster" class="c-poster" src="../../assets/cubesat-poster.webp" width="1600" height="1200" alt="Оригинальная концепция CubeSat: серебристый каркас, раскрытые солнечные панели и открытый стек электроники" fetchpriority="high">
+          <model-viewer id="c-model" camera-controls disable-pan touch-action="pan-y" interaction-prompt="none" environment-image="neutral" exposure=".85" shadow-intensity="0" camera-orbit="28deg 65deg 105%" camera-target="0m 0m 0m" min-camera-orbit="auto 3deg 30%" max-camera-orbit="auto 100deg 220%" field-of-view="28deg" loading="eager" alt="Интерактивная концептуальная модель CubeSat. Перетаскивайте для вращения; ракурсы и узлы доступны кнопками рядом." hidden><div slot="progress-bar"></div></model-viewer>
+          <p class="c-loading" id="c-loading" role="status">Загрузка модели<span></span></p>
+          <p class="c-model-status" id="c-model-status" aria-live="polite"></p>
+          <div class="c-stage-caption"><span>3U · авторская геометрия</span><span id="c-interaction">Вращайте объект мышью или касанием</span></div>
+        </div>
+        <aside class="c-inspector" aria-labelledby="c-inspector-title">
+          <p id="c-inspector-title" class="c-inspector-label">Состав модели</p>
+          <div class="c-parts" role="group" aria-label="Рассмотреть узел">
+            <button type="button" data-part="frame" aria-pressed="true"><span>01</span>Каркас<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></button>
+            <button type="button" data-part="payload" aria-pressed="false"><span>02</span>Приборный блок<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></button>
+            <button type="button" data-part="solar-left" aria-pressed="false"><span>03</span>Левое крыло<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></button>
+            <button type="button" data-part="solar-right" aria-pressed="false"><span>04</span>Правое крыло<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></button>
+            <button type="button" data-part="electronics" aria-pressed="false"><span>05</span>Электроника<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></button>
+          </div>
+          <div class="c-part-detail" aria-live="polite"><span id="c-part-metric">100 × 100 × 340,5 мм</span><p id="c-part-description">Угловые направляющие с L-образным сечением, поперечные связи, крепёж и частично открытый приборный отсек.</p></div>
+        </aside>
+      </div>
+      <div class="c-toolbar">
+        <div class="c-views" role="group" aria-label="Ракурс модели"><button type="button" data-view="front" aria-pressed="false" disabled>Спереди</button><button type="button" data-view="top" aria-pressed="false" disabled>Сверху</button><button type="button" id="c-reset" disabled>Сбросить ракурс</button></div>
+        <div class="c-display"><button type="button" id="c-rotate" aria-pressed="false" disabled><svg viewBox="0 0 18 18" aria-hidden="true"><path d="M14 5a6 6 0 1 0 1 6M14 1v4h-4"/></svg>Вращение</button><button type="button" id="c-render" aria-pressed="false">Рендер</button></div>
+        <a class="c-download" href="../../assets/cubesat.glb" download>Скачать GLB <span>↗</span></a>
+      </div>
+    </section>
+
+    <section class="c-context" aria-labelledby="c-context-title">
+      <div class="c-context-lead"><p class="c-eyebrow">Форма · материал · устройство</p><h2 id="c-context-title">Рассмотреть.<br>Разобраться.<br>Взять за основу.</h2><button type="button" class="c-brief" data-brief="Инженерный инструмент">Обсудить похожую задачу ↗</button></div>
+      <div class="c-context-copy"><p class="c-lead">Оригинальная модель для веб-выставки: от отдельных фотоэлементов и шарниров до плат, разъёмов и оптической апертуры.</p><p>Это новая визуальная концепция, а не экспорт прежней CAD-сборки. Она показывает компоновку и детализацию объекта и не подтверждает лётную готовность.</p><p>Номинальные пропорции корпуса взяты как ориентир из <a href="https://www.nasa.gov/wp-content/uploads/2018/01/cubesatdesignspecificationrev14_12022-02-09.pdf" target="_blank" rel="noopener">CubeSat Design Specification Rev. 14.1</a>. Соответствие стандарту и инженерные характеристики здесь не проверялись.</p>
+        <dl class="c-facts"><div><dt>Каркас</dt><dd>100 × 100 × 340,5 <span>мм</span></dd></div><div><dt>Раскрытая модель</dt><dd>459 × 340,5 × 113,1 <span>мм</span></dd></div><div><dt>Файл GLB</dt><dd>1,53 <span>МБ · без текстурных изображений</span></dd></div></dl>
+      </div>
+    </section>
+
+    <section class="c-files" aria-labelledby="c-files-title"><div><p class="c-eyebrow">Материалы проекта</p><h2 id="c-files-title">Всё открыто.</h2><p>Геометрия, предметный рендер и воспроизводимый источник модели.</p></div><div class="c-file-list"><a href="../../assets/cubesat.glb" download><span>Интерактивная модель</span><span>GLB · 1,53 МБ ↗</span></a><a href="../../assets/cubesat-poster.webp" download><span>Студийный рендер</span><span>WEBP · 1600 × 1200 ↗</span></a><a href="../../build-tools/cubesat-generate.py" download><span>Генератор геометрии</span><span>Python / Blender ↗</span></a><a href="../../build-tools/cubesat-source.blend" download><span>Сцена с материалами и светом</span><span>BLEND ↗</span></a><a href="../../assets/cubesat-manifest.json" download><span>Габариты и происхождение</span><span>JSON ↗</span></a><a href="https://github.com/m0ves/portfolio/blob/main/build-tools/cubesat-readme.md" target="_blank" rel="noopener"><span>Как собрать модель заново</span><span>README ↗</span></a></div></section>
+
+    <a class="c-next" href="../"><div><p class="c-eyebrow">Другой инженерный кейс</p><h2>Параметрический<br>генератор баков</h2><p>Один скрипт, две проверенные конфигурации и экспорт STEP.</p><span class="c-next-action">Открыть кейс ↗</span></div><img src="../../assets/wide-studio.webp" alt="Широкий бак — другой инженерный проект" width="1600" height="1000" loading="lazy"></a>
+  </main>
+  <noscript><p class="c-nojs">Интерактивное вращение использует JavaScript. Рендер, описание и все файлы доступны без него.</p></noscript>
+</body>
+</html>

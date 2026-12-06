@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f2f2ef">
+  <meta name="description" content="Motion Study и Adaptive Editor: интерактивная концепция технического выпуска с анимацией, главами и монтажной шкалой.">
+  <title>Motion Study · Медиа — Молдованов</title>
+  <link rel="icon" href="../../../../assets/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../shared/common.css">
+  <link rel="stylesheet" href="style.css">
+  <script src="../shared/common.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body class="media-page" data-category="media">
+  <header id="global-nav"></header>
+  <main class="media-shell">
+    <div class="media-masthead"><div><p class="media-category">НАУЧПОП / ТЕХНИЧЕСКИЕ ИСТОРИИ</p><h1>MOTION</h1></div><div class="media-project"><span>ИНТЕРАКТИВНАЯ КОНЦЕПЦИЯ</span><p>Adaptive Editor</p><button data-brief="Медиа">Обсудить выпуск</button></div></div>
+
+    <div class="editing-desk">
+      <section class="screen-panel" aria-label="Предпросмотр технического сюжета">
+        <div class="screen-toolbar"><span>ПРЕДПРОСМОТР</span><span id="scene-mode-label">КИНО / СХЕМАТИЧЕСКАЯ ОРБИТА</span><span class="frame-ratio">КАДР</span></div>
+        <div class="scene-screen" id="scene-screen" tabindex="0" aria-label="Анимация орбиты. Пробел — воспроизведение, стрелки — перемещение по времени.">
+          <canvas id="orbit-canvas" aria-label="Схематическая орбита объекта вокруг центрального тела. Положение зависит от времени на монтажной шкале."></canvas>
+          <div class="screen-title"><span id="scene-kicker">ОДИН СЮЖЕТ / НЕСКОЛЬКО СПОСОБОВ ПОКАЗАТЬ</span><h2 id="scene-title">Движение<br>становится понятным.</h2></div>
+          <div class="screen-caption" id="screen-caption"><span class="caption-marker"></span><p id="caption-text">Как описать движение одной точки?</p></div>
+          <p class="canvas-fallback" id="canvas-fallback" hidden>Этот браузер не открыл графическую сцену. Главы и монтажная шкала остаются доступны.</p>
+        </div>
+        <div class="transport"><button id="play-button" class="play-button" aria-label="Воспроизвести анимацию"><svg viewBox="0 0 24 24" aria-hidden="true"><path id="play-icon" d="M8 5L19 12L8 19Z"/></svg><span id="play-text">Смотреть</span></button><button id="restart-button" class="text-control">С начала</button><output id="current-time" class="time-code">00:07.6</output><span class="duration">/ 00:40</span><label class="speed-picker">Скорость<select id="playback-speed" aria-label="Скорость воспроизведения"><option value="0.5">0,5×</option><option value="1" selected>1×</option><option value="1.5">1,5×</option></select></label></div>
+      </section>
+
+      <aside class="edit-controls" aria-label="Слои и оформление сцены">
+        <p class="controls-heading">СОБРАТЬ КАДР</p>
+        <div class="view-picker" role="group" aria-label="Подача сцены"><button data-scene-view="cinema" aria-pressed="true">Кино</button><button data-scene-view="diagram" aria-pressed="false">Схема</button></div>
+        <fieldset class="layer-controls"><legend>Слои</legend><label><input id="layer-orbit" type="checkbox" checked><span>Траектория</span><i aria-hidden="true"></i></label><label><input id="layer-vectors" type="checkbox" checked><span>Векторы</span><i aria-hidden="true"></i></label><label><input id="layer-labels" type="checkbox" checked><span>Подписи</span><i aria-hidden="true"></i></label><label><input id="layer-captions" type="checkbox" checked><span>Титры</span><i aria-hidden="true"></i></label></fieldset>
+        <div class="chapter-inspector"><span>СЕЙЧАС В КАДРЕ</span><h3 id="inspector-chapter">Вопрос</h3><p id="inspector-description">Сначала зритель понимает, что мы собираемся объяснить.</p></div>
+        <div class="export-actions"><button id="export-frame" aria-label="Скачать кадр в PNG">Кадр PNG</button><button id="export-plan" aria-label="Скачать план в JSON">План JSON</button></div>
+      </aside>
+    </div>
+
+    <section class="timeline" aria-labelledby="timeline-title">
+      <div class="timeline-heading"><h2 id="timeline-title">СЮЖЕТ НА ШКАЛЕ</h2><p>Выбери главу или перемести курсор.</p></div>
+      <div class="timeline-grid">
+        <div class="track-labels" aria-hidden="true"><span>ВРЕМЯ</span><span>СЮЖЕТ</span><span>ГРАФИКА</span><span>ТИТРЫ</span></div>
+        <div class="timeline-content" id="timeline-content">
+          <div class="time-ruler" aria-hidden="true"><span>00:00</span><span>00:10</span><span>00:20</span><span>00:30</span><span>00:40</span></div>
+          <div class="chapter-track" role="group" aria-label="Главы демонстрации"><button data-chapter="0" class="chapter-question" aria-pressed="true"><strong>Вопрос</strong><span>Что показать</span></button><button data-chapter="1" class="chapter-path" aria-pressed="false"><strong>Траектория</strong><span>Геометрия</span></button><button data-chapter="2" class="chapter-coordinates" aria-pressed="false"><strong>Координаты</strong><span>Связи</span></button><button data-chapter="3" class="chapter-demo" aria-pressed="false"><strong>Демонстрация</strong><span>Движение</span></button></div>
+          <div class="graphics-track" aria-hidden="true"><span>ОРБИТАЛЬНАЯ СЦЕНА</span><span>ТРАЕКТОРИЯ + ВЕКТОРЫ</span></div>
+          <div class="captions-track" aria-hidden="true"><span>ВОПРОС</span><span>ОБЪЯСНЕНИЕ</span><span>ДЕМОНСТРАЦИЯ</span></div>
+          <div class="playhead" id="playhead" aria-hidden="true"><i></i></div>
+          <input class="timeline-scrubber" id="timeline-scrubber" type="range" min="0" max="40" step="0.04" value="7.6" aria-label="Время демонстрации" aria-valuetext="7,6 секунды из 40">
+        </div>
+      </div>
+    </section>
+    <footer class="media-footer"><p>Изображение, движение, объяснение.</p><span class="concept-note">Браузерный прототип будущего выпуска и монтажной системы.</span><a href="../">Все направления</a></footer>
+    <p id="media-announcement" class="media-announcement" aria-live="polite"></p>
+  </main>
+</body>
+</html>

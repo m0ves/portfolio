@@ -5,7 +5,10 @@
     graffiti: {name:'Стенография',path:'graffiti',description:'Фестиваль уличного искусства: события, участники и город.'},
     pretzel: {name:'Крендель',path:'pretzel-bakery',description:'Пекарня: ассортимент, атмосфера и демонстрационная корзина.'},
     chelphoto: {name:'Chelphoto',path:'chelphoto',description:'Портфолио фотографа: визуальная история вокруг снимков.'},
-    nutrifit: {name:'NutriFit',path:'NutriFit',description:'Лендинг приложения о питании: функции, экраны и ответы.'}
+    nutrifit: {name:'NutriFit',path:'NutriFit',description:'Лендинг приложения о питании: функции, экраны и ответы.'},
+    studioatlas: {name:'Studio / Atlas',path:'web/experiments/studio-atlas',description:'Первая версия портфолио. Предметная студия и светлый атлас: два оформления одной CAD-истории.',kind:'experiment',note:'Архив авторского портфолио: два режима, CAD-сцена и веб-галерея.'},
+    multiverse: {name:'Multiverse',path:'web/experiments/multiverse',description:'Вторая версия портфолио. Шесть отдельных миров с собственным стилем и интерактивными сценами.',kind:'experiment',note:'Архив авторского портфолио: шесть направлений и работающие прототипы.'},
+    orbital: {name:'Orbital / пространственная выставка',path:'web/experiments/orbital',description:'Третья версия портфолио. Полноэкранная выставка семи объектов: вращение, смена экспонатов и переходы к самостоятельным проектам.',kind:'experiment',note:'Архив авторского портфолио: 3D-объекты, предметные рендеры и пространственная навигация.'}
   };
   const $ = selector => document.querySelector(selector);
   const buttons = [...document.querySelectorAll('[data-project]')];
@@ -46,8 +49,11 @@
     buttons.forEach(button => button.setAttribute('aria-pressed',String(button.dataset.project === project)));
     $('#project-name').textContent = data.name;
     $('#project-description').textContent = data.description;
+    $('#project-kind').textContent = data.kind === 'experiment' ? 'Авторский веб-эксперимент.' : 'Демонстрационный сайт.';
+    $('#project-note').textContent = data.note || 'Формы и корзины без обработки реальных заявок.';
     $('#project-address').textContent = `${data.path}/`;
     $('#project-open').href = `../${data.path}/`;
+    $('#project-open').textContent = data.kind === 'experiment' ? 'Открыть эксперимент' : 'Открыть сайт';
     $('#project-source').href = `https://github.com/m0ves/portfolio/tree/main/${data.path}`;
     frame.title = `Живой предпросмотр проекта ${data.name}`;
     document.title = `${data.name} · Веб-дизайн — Молдованов`;

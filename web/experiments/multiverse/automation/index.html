@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#173bff">
+  <meta name="description" content="Telegram-боты и автоматизация: интерактивные концепты приёма заявок, помощника канала и маршрута заказа.">
+  <title>Боты и процессы — Молдованов</title>
+  <link rel="icon" href="../../../../assets/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../shared/common.css">
+  <link rel="stylesheet" href="style.css">
+  <script src="../shared/common.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body data-category="automation">
+  <header id="global-nav"></header>
+  <main class="automation" id="main-content">
+    <section class="a-opening" aria-labelledby="page-title">
+      <div class="a-opening-copy">
+        <p class="a-kicker">Telegram / n8n <span>Интерактивные концепты</span></p>
+        <h1 id="page-title">Из диалога<br>в <em>действие.</em></h1>
+        <p class="a-lead">Задать вопрос. Собрать вводные.<br>Передать задачу дальше.</p>
+        <p class="a-invitation">Пройдите короткий разговор — и посмотрите, как из ответов складывается процесс.</p>
+        <a class="a-jump" href="#conversation">Попробовать сценарий</a>
+        <div class="a-mini-route" aria-live="polite"><p id="mini-route-title">Маршрут заявки</p><div id="mini-route-steps" role="list" aria-label="Текущий маршрут"><span role="listitem">Вопросы</span><span role="listitem">Материалы</span><span role="listitem">Карточка</span><span role="listitem">Дальше</span></div></div>
+      </div>
+      <div class="a-conversation" id="conversation" aria-labelledby="conversation-title">
+        <div class="a-chat-head"><div class="a-bot-symbol" aria-hidden="true"><i></i><i></i><i></i></div><div><h2 id="conversation-title">Приём заявок</h2><p>Демонстрация диалога</p></div><span class="a-local-label">В браузере</span></div>
+        <div class="a-messages" id="messages" aria-live="polite" aria-relevant="additions text">
+          <div class="a-message a-message-bot"><span class="a-sender">Бот</span><p id="first-prompt">С чего начнём? Выберите задачу.</p></div>
+          <div class="a-message a-message-user" id="task-message" hidden><span class="a-sender">Вы</span><p id="task-answer"></p></div>
+          <div class="a-message a-message-bot" id="second-message" hidden><span class="a-sender">Бот</span><p id="second-prompt"></p></div>
+          <div class="a-message a-message-user" id="detail-message" hidden><span class="a-sender">Вы</span><p id="detail-answer"></p></div>
+          <div class="a-message a-message-bot a-message-final" id="final-message" hidden><span class="a-sender">Бот</span><p id="final-answer"></p></div>
+        </div>
+        <div class="a-replies" id="replies" aria-label="Варианты ответа"></div>
+        <div class="a-chat-foot"><span id="chat-progress">Сначала выберите задачу</span><button type="button" class="a-reset" id="reset-chat">Начать заново</button></div>
+      </div>
+      <span class="a-opening-caption">Диалог — только начало.</span>
+    </section>
+
+    <section class="a-process" aria-labelledby="process-title">
+      <div class="a-process-header"><div><p class="a-section-label">Что происходит с ответами</p><h2 id="process-title">У каждого сообщения<br>есть следующий шаг.</h2></div><p>Выберите узел маршрута,<br>чтобы увидеть его роль.</p></div>
+      <div class="a-process-layout">
+        <div class="a-route-wrap">
+          <div class="a-route" id="route" aria-label="Маршрут выбранного сценария"></div>
+          <div class="a-node-detail" id="node-detail" aria-live="polite"><span class="a-section-label">Вход</span><p>Пользователь выбирает задачу в диалоге. Следующий вопрос зависит от ответа.</p></div>
+        </div>
+        <aside class="a-result" aria-labelledby="result-title">
+          <div class="a-result-heading"><span>Результат разговора</span><span id="result-state">Пока пусто</span></div>
+          <h3 id="result-title">Карточка<br>задачи.</h3>
+          <dl id="result-fields"><div><dt>Тип</dt><dd id="result-task">Выберите в диалоге</dd></div><div><dt id="result-detail-label">Срок</dt><dd id="result-detail">Ещё не указан</dd></div><div><dt>Дальше</dt><dd id="result-next">Собрать вводные</dd></div></dl>
+          <button type="button" id="download-result" class="a-download" disabled>Скачать JSON</button>
+          <p class="a-result-note">Файл создаётся на вашем устройстве. Сообщения и заявки никуда не отправляются.</p>
+        </aside>
+      </div>
+    </section>
+
+    <section class="a-scenarios" aria-labelledby="scenarios-title">
+      <div class="a-scenarios-title"><p class="a-section-label">Три возможных применения</p><h2 id="scenarios-title">Один принцип.<br>Разные разговоры.</h2></div>
+      <div class="a-scenario-list" role="group" aria-label="Выбрать концепт">
+        <button type="button" class="a-scenario is-active" data-scenario="intake" aria-pressed="true"><span class="a-scenario-status">Концепт</span><strong>Приём заявок</strong><span>Задача, срок и маршрут к исполнению.</span><span class="a-scenario-action">Открыть диалог</span></button>
+        <button type="button" class="a-scenario" data-scenario="motionstudy" aria-pressed="false"><span class="a-scenario-status">Концепт</span><strong>Motion Study</strong><span>Помощник по материалам технического канала.</span><span class="a-scenario-action">Открыть диалог</span></button>
+        <button type="button" class="a-scenario" data-scenario="order" aria-pressed="false"><span class="a-scenario-status">Концепт</span><strong>Маршрут заказа</strong><span>Уточнение, фиксация решения и следующий шаг.</span><span class="a-scenario-action">Открыть диалог</span></button>
+      </div>
+    </section>
+    <section class="a-outro"><p>Что у вас повторяется<br>каждый день?</p><button type="button" data-brief="Автоматизация">Собрать бриф</button></section>
+    <p class="a-endnote">Сценарии показывают логику будущих интеграций. Telegram, n8n и внешние сервисы к этой демонстрации не подключены.</p>
+  </main>
+  <noscript><p class="a-noscript">Для демонстрации диалога нужен JavaScript. <a href="../">Вернуться к направлениям</a>.</p></noscript>
+</body>
+</html>

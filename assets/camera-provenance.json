@@ -1,0 +1,64 @@
+{
+  "title": "FORM 01 — Optical Study",
+  "status": "Original visual design study, not a validated physical camera",
+  "software": "Blender 4.3.2 / Cycles",
+  "geometry": "Procedurally authored original mesh; no third-party model or photograph",
+  "materials": "PBR metals, ceramic, optical glass, rubber; no external textures",
+  "render": {
+    "resolution": [
+      2400,
+      1700
+    ],
+    "samples": 256,
+    "adaptive_min_samples": 64,
+    "adaptive_threshold": 0.012,
+    "denoising": false,
+    "color_management": "AgX / Medium High Contrast",
+    "web_format": "Native Blender WebP / quality 94",
+    "png_output": "FORM_RENDER_OUTPUT/camera-studio.png; default sibling folder <repository-name>-render-output",
+    "png_sha256": "ba540f285f310aab6355477707805ce952100123a9617a2c81b6242c97c1df57",
+    "render_and_save_seconds": 497.78
+  },
+  "model": {
+    "units": "metres",
+    "gltf_up_axis": "Y",
+    "authored_objects": 528,
+    "web": {
+      "meshes": 12,
+      "materials": 12,
+      "primitives": 12,
+      "vertices": 80797,
+      "triangles": 120450,
+      "bytes": 2028660,
+      "position_max_error_mm_per_axis": 0.0016582994983743936,
+      "quantization": "KHR_mesh_quantization: signed 16-bit positions, normalized signed 16-bit normals; standard GPU decoding, no external decoder",
+      "geometry_decimated": false,
+      "optics": "Opaque coated optics in the web model; physical transmission in the Cycles render"
+    }
+  },
+  "reproduce": "blender -b -t 8 --python build-tools/camera_scene.py; add -- --no-render to regenerate geometry only",
+  "references": [
+    "https://docs.blender.org/api/4.3/bpy.types.BlendDataMeshes.html",
+    "https://docs.blender.org/manual/en/4.3/scene_layout/object/editing/join.html",
+    "https://github.com/KhronosGroup/glTF/tree/main/extensions/2.0/Khronos/KHR_mesh_quantization"
+  ],
+  "sha256": {
+    "assets/camera.glb": "ef80a218c760034151edef9816a3782c803a1454b68bac43941718caff25dd4f",
+    "assets/camera-studio.webp": "1e245693728397ef44c0c89f9ca53036f1b0d8a50ddeb4829e9686010b473dc1",
+    "build-tools/camera-source.blend": "0c2f193d6b3c455fda856f03ce849974c824e864d85f7a18f4ce7b65550144fc",
+    "build-tools/camera_scene.py": "9766413ed912b45b520e65b4a1a48ca65d2620f1da5bc7616034c450c44e8ced"
+  },
+  "editable_source": "build-tools/camera-source.blend",
+  "validation": {
+    "generator": "Full clean-scene rebuild completed using Blender 4.3.2 and --no-render; published GLB and editable scene are the generated results",
+    "web_loader": "Vendored Three.js GLTFLoader 0.187.0 parses the GLB with 12 meshes and no transmissive materials",
+    "render": "2400x1700 final Cycles render visually inspected after geometry, shading and lighting corrections",
+    "image_files": "Both PNG and WebP decoded and dimensions verified"
+  },
+  "file_bytes": {
+    "assets/camera.glb": 2028660,
+    "assets/camera-studio.webp": 538174,
+    "build-tools/camera-source.blend": 5170944,
+    "build-tools/camera_scene.py": 23780
+  }
+}

@@ -2,14 +2,15 @@
   'use strict';
   const script = document.currentScript;
   const base = new URL('../', script.src);
-  const category = document.body.dataset.category || 'home';
+  const category = document.body.dataset.navCategory || document.body.dataset.category || 'home';
+  const telegramURL = 'https://t.me/EugenePB';
   const items = [
     ['web', 'Веб', 'Дизайн и разработка', 'Веб-дизайн'],
-    ['engineering', 'Инженерия', 'Параметры, модели, STEP', 'Инженерный инструмент'],
+    ['engineering', 'CAD / инженерия', 'Параметры, модели, STEP', 'Инженерный инструмент'],
     ['automation', 'Автоматизация', 'Telegram и маршруты задач', 'Автоматизация'],
-    ['ai', 'AI / агенты', 'Инструменты и локальные модели', 'AI-система'],
+    ['visual', '3D-графика', 'Моделирование, материалы, рендеры', '3D-графика'],
     ['robotics', 'Робототехника', 'Кинематика и траектории', 'Робототехника'],
-    ['media', 'Медиа', 'Монтаж и визуальные истории', 'Медиа']
+    ['media', 'Motion', 'Монтаж и визуальные истории', 'Motion']
   ];
   const here = items.find(item => item[0] === category);
   const nav = document.getElementById('global-nav');
@@ -18,13 +19,13 @@
   menu.className = 'global-dialog';
   menu.id = 'global-menu';
   menu.setAttribute('aria-labelledby', 'global-menu-title');
-  menu.innerHTML = `<div class="global-dialog-head"><span id="global-menu-title">Выберите направление</span><button type="button" class="global-close" aria-label="Закрыть направления">×</button></div><div class="global-menu-grid">${items.map((item, index) => `<a href="${new URL(item[0] + '/', base).href}"${item[0] === category ? ' aria-current="page"' : ''}><small>0${index + 1}</small><div><strong>${item[1]}</strong><span>${item[2]}</span></div></a>`).join('')}</div><div class="global-dialog-foot"><span>Кейсы, веб-демо и интерактивные концепты.</span><a href="${base.href}">Открыть весь каталог</a></div>`;
+  menu.innerHTML = `<div class="global-dialog-head"><span id="global-menu-title">Выберите направление</span><button type="button" class="global-close" aria-label="Закрыть направления">×</button></div><div class="global-menu-grid">${items.map((item, index) => `<a href="${new URL(item[0] + '/', base).href}"${item[0] === category ? ' aria-current="page"' : ''}><small>0${index + 1}</small><div><strong>${item[1]}</strong><span>${item[2]}</span></div></a>`).join('')}</div><div class="global-dialog-foot"><span>Кейсы, веб-демо и интерактивные концепты.</span><div class="global-dialog-foot-links"><a href="${base.href}">Открыть весь каталог</a><a class="global-contact-link" href="${telegramURL}" target="_blank" rel="noopener" aria-label="Написать Евгению Молдованову в Telegram; откроется новая вкладка">Написать в Telegram <span aria-hidden="true">↗</span></a></div></div>`;
   document.body.append(menu);
   const brief = document.createElement('dialog');
   brief.className = 'global-dialog';
   brief.id = 'global-brief';
   brief.setAttribute('aria-labelledby', 'brief-title');
-  brief.innerHTML = `<div class="global-dialog-head"><span>Начало проекта</span><button type="button" class="global-close" aria-label="Закрыть бриф">×</button></div><div class="brief-layout"><div><h2 id="brief-title">Что будем делать?</h2><p>Несколько деталей — и готов текст, с которого можно начать разговор.</p><form class="brief-form"><label>Направление<select name="direction">${items.map(item => `<option>${item[3]}</option>`).join('')}</select></label><label>Задача<textarea name="task" placeholder="Что должно получиться и для кого?" maxlength="2500"></textarea></label><label>Исходные материалы<input name="materials" placeholder="Ссылка, модель, текст, примеры" maxlength="500"></label><label>Ориентир по сроку<input name="timing" placeholder="Например: обсудим после оценки" maxlength="160"></label></form></div><div class="brief-preview"><label for="brief-text">Ваш бриф</label><textarea id="brief-text" readonly spellcheck="false"></textarea><div class="brief-actions"><button type="button" id="brief-copy">Скопировать</button><button type="button" id="brief-download">Скачать .txt</button></div><div class="brief-status" role="status" aria-live="polite"></div><p>Текст остаётся в этом окне. Отправьте его самостоятельно удобным способом.</p></div></div>`;
+  brief.innerHTML = `<div class="global-dialog-head"><span>Начало проекта</span><button type="button" class="global-close" aria-label="Закрыть бриф">×</button></div><div class="brief-layout"><div><h2 id="brief-title">Что будем делать?</h2><p>Несколько деталей — и готов текст, с которого можно начать разговор.</p><form class="brief-form"><label>Направление<select name="direction">${items.map(item => `<option>${item[3]}</option>`).join('')}</select></label><label>Задача<textarea name="task" placeholder="Что должно получиться и для кого?" maxlength="2500"></textarea></label><label>Исходные материалы<input name="materials" placeholder="Ссылка, модель, текст, примеры" maxlength="500"></label><label>Ориентир по сроку<input name="timing" placeholder="Например: обсудим после оценки" maxlength="160"></label></form></div><div class="brief-preview"><label for="brief-text">Ваш бриф</label><textarea id="brief-text" readonly spellcheck="false"></textarea><div class="brief-actions"><button type="button" id="brief-copy">Скопировать</button><button type="button" id="brief-download">Скачать .txt</button></div><div class="brief-status" role="status" aria-live="polite"></div><a class="brief-contact" href="${telegramURL}" target="_blank" rel="noopener" aria-label="Открыть Telegram Евгения Молдованова, @EugenePB; откроется новая вкладка"><span>Открыть Telegram<small>@EugenePB</small></span><span aria-hidden="true">↗</span></a><p class="brief-contact-note">Скопируйте бриф и отправьте Евгению в Telegram. Текст остаётся у вас до отправки.</p></div></div>`;
   document.body.append(brief);
   const form = brief.querySelector('form');
   const output = brief.querySelector('#brief-text');
@@ -53,13 +54,13 @@
   form.addEventListener('input', updateBrief);
   form.addEventListener('submit', event => event.preventDefault());
   brief.querySelector('#brief-copy').addEventListener('click', async () => {
-    try { await navigator.clipboard.writeText(output.value); status.textContent = 'Бриф скопирован.'; }
+    try { await navigator.clipboard.writeText(output.value); status.textContent = 'Бриф скопирован. Откройте Telegram и вставьте текст.'; }
     catch { output.focus(); output.select(); status.textContent = 'Выделил текст. Скопируйте его сочетанием Ctrl+C или ⌘C.'; }
   });
   brief.querySelector('#brief-download').addEventListener('click', () => {
     const url = URL.createObjectURL(new Blob([output.value], {type:'text/plain;charset=utf-8'}));
     const link = document.createElement('a'); link.href = url; link.download = 'project-brief.txt'; link.click();
-    setTimeout(() => URL.revokeObjectURL(url), 1000); status.textContent = 'Файл брифа подготовлен.';
+    setTimeout(() => URL.revokeObjectURL(url), 1000); status.textContent = 'Файл брифа подготовлен. Его можно прикрепить в Telegram.';
   });
   updateBrief();
 })();

@@ -1,0 +1,239 @@
+{
+  "format": 1,
+  "policy": "Historical HTML/CSS/JS; shared root assets, fonts, original demos and CAD case; current editorial naming.",
+  "snapshots": [
+    {
+      "name": "studio-atlas",
+      "source_commit": "6f9e87b83ad6608bc1045b5af13a480de442a014",
+      "entry": "web/experiments/studio-atlas/",
+      "files": [
+        {
+          "source": "index.html",
+          "target": "web/experiments/studio-atlas/index.html",
+          "source_sha256": "50f9929ce76104c7fd15984c63bcb98735b97cdcb19659823bba02e3c5c9e884",
+          "relocated_sha256": "0d5fc40203fbda5cbc45542e5aae440194c7ba92d9bcd18d1794b2522991a761",
+          "bytes": 22411
+        },
+        {
+          "source": "site.css",
+          "target": "web/experiments/studio-atlas/site.css",
+          "source_sha256": "fe4a9431bc6c2cf8082515fb8ef8f390c943b3603526e2a8d860814f5026cb50",
+          "relocated_sha256": "fe4a9431bc6c2cf8082515fb8ef8f390c943b3603526e2a8d860814f5026cb50",
+          "bytes": 50463
+        },
+        {
+          "source": "site.js",
+          "target": "web/experiments/studio-atlas/site.js",
+          "source_sha256": "40da81c4e430d52f8a5c9a952e2426e929e7c9858dc9a751abb571a9ee33e8b5",
+          "relocated_sha256": "89c415a3e5d2a83489f66c24e273c44dd41ba542381f74834c78a18efd1e0f61",
+          "bytes": 29002
+        }
+      ]
+    },
+    {
+      "name": "multiverse",
+      "source_commit": "fd41d6329e563393961cac3f3b40732bac9a2f98",
+      "entry": "web/experiments/multiverse/",
+      "files": [
+        {
+          "source": "index.html",
+          "target": "web/experiments/multiverse/index.html",
+          "source_sha256": "8f86e263d6ea09a989c6f922409bfd210d1d2c2c9ada4ec9f5c7384ead43cafb",
+          "relocated_sha256": "4365e764112948e2fa07488527463c6eda6e58a50346c500aece66ef993fdd7c",
+          "bytes": 10830
+        },
+        {
+          "source": "site.css",
+          "target": "web/experiments/multiverse/site.css",
+          "source_sha256": "5d436f454e245b4cbd8f1b9723a24e8b03ba2d7dbd1999d5e2164a0b9c7a49bd",
+          "relocated_sha256": "5d436f454e245b4cbd8f1b9723a24e8b03ba2d7dbd1999d5e2164a0b9c7a49bd",
+          "bytes": 12611
+        },
+        {
+          "source": "site.js",
+          "target": "web/experiments/multiverse/site.js",
+          "source_sha256": "099c2efcefaafc240b79180b575d2ed83c6f0d962771ab9a4fb0059806e1720b",
+          "relocated_sha256": "099c2efcefaafc240b79180b575d2ed83c6f0d962771ab9a4fb0059806e1720b",
+          "bytes": 1958
+        },
+        {
+          "source": "shared/common.css",
+          "target": "web/experiments/multiverse/shared/common.css",
+          "source_sha256": "795a276594d8c5f8957f96a6ca8337e4d75ddf1f4c40485408541934994580a7",
+          "relocated_sha256": "2679f1f38af4aa638aa15fcbfc68c96d1b05c0593763884e8f86b0572a5ce45b",
+          "bytes": 5828
+        },
+        {
+          "source": "shared/common.js",
+          "target": "web/experiments/multiverse/shared/common.js",
+          "source_sha256": "acd38f9023c6e0b3340716e81df4ae872a229cbbf0d0caa647567c9344ca3229",
+          "relocated_sha256": "e573ec746b01809205f3b20f8532b200c3aa12cc2d6a68122fae6483abbe5412",
+          "bytes": 7146
+        },
+        {
+          "source": "web/index.html",
+          "target": "web/experiments/multiverse/web/index.html",
+          "source_sha256": "73604a8fe0942f733f477259138848adcd8d8e1f892152b1e8456929d0ac2efd",
+          "relocated_sha256": "e0094795294f59c1bc32be91729d1592b95a4ebd92a045264a482fd410a3750d",
+          "bytes": 4727
+        },
+        {
+          "source": "web/style.css",
+          "target": "web/experiments/multiverse/web/style.css",
+          "source_sha256": "b80535fd4a9ac10466600248a703557d1cea65e0164bee7f9bfab7593f282074",
+          "relocated_sha256": "b80535fd4a9ac10466600248a703557d1cea65e0164bee7f9bfab7593f282074",
+          "bytes": 11180
+        },
+        {
+          "source": "web/app.js",
+          "target": "web/experiments/multiverse/web/app.js",
+          "source_sha256": "38e6a4776c2d29454b30b8cda66902b7437382fa4a79984aa74817d51c6e4047",
+          "relocated_sha256": "8bce4cc43430838bb81075fddb16fb6c7a9a247b2c9c12bf8e7d2f39fb965201",
+          "bytes": 5883
+        },
+        {
+          "source": "engineering/index.html",
+          "target": "web/experiments/multiverse/engineering/index.html",
+          "source_sha256": "8a043eed72dbf1073d0fd84e66f9b9ad7d02dcbbb96e464d16b5a78e4037a659",
+          "relocated_sha256": "6111aa2860f0245cf355d76dcfbe37c23ee8016b9ebe3a863ff8cbf066c056c4",
+          "bytes": 9871
+        },
+        {
+          "source": "engineering/style.css",
+          "target": "web/experiments/multiverse/engineering/style.css",
+          "source_sha256": "fbde352bf94256031cc735cb6762acb1e06ba34b59f4a6b6192506088b4c317a",
+          "relocated_sha256": "fbde352bf94256031cc735cb6762acb1e06ba34b59f4a6b6192506088b4c317a",
+          "bytes": 11929
+        },
+        {
+          "source": "engineering/app.js",
+          "target": "web/experiments/multiverse/engineering/app.js",
+          "source_sha256": "b15f3315fb4b35e1886a122eb93ca5cce90538770c49215d8dfe56fd224ea5ab",
+          "relocated_sha256": "7a73cc6bf822a8bb3ecf47e3d07e589976d37817394e7c728aa39926b7cd57b3",
+          "bytes": 7523
+        },
+        {
+          "source": "automation/index.html",
+          "target": "web/experiments/multiverse/automation/index.html",
+          "source_sha256": "e46498a57425b6cc0b417355303515b1b36992c50bb74f3dd5a8d12b70d26381",
+          "relocated_sha256": "7b7f3e4a4c79d492742044cc4e0b065c932b4e6f94528fdba318e47acde52737",
+          "bytes": 7511
+        },
+        {
+          "source": "automation/style.css",
+          "target": "web/experiments/multiverse/automation/style.css",
+          "source_sha256": "044df134fbe3b023831b24e2d0336e79956bd904d3385c8c0abd2592c77dd5b4",
+          "relocated_sha256": "044df134fbe3b023831b24e2d0336e79956bd904d3385c8c0abd2592c77dd5b4",
+          "bytes": 14968
+        },
+        {
+          "source": "automation/app.js",
+          "target": "web/experiments/multiverse/automation/app.js",
+          "source_sha256": "dd39a36c545ae9613bc71e4838d9af3ad9f3c2c71acec21e8662d857494c09ad",
+          "relocated_sha256": "efff091c98b4ca241c0e43240da2ebf4d79d97a6ad9f03fde3ad3178d9e4d4cb",
+          "bytes": 15080
+        },
+        {
+          "source": "ai/index.html",
+          "target": "web/experiments/multiverse/ai/index.html",
+          "source_sha256": "9a22c8fe5b71104e1f5aff63cb6a0dcc5cc0a893fd395a10171e651d8bd19a0a",
+          "relocated_sha256": "64fb591f82c0695ef964b1cbbb9ed2787ffc28642c6145aeae3743115592b6fd",
+          "bytes": 9535
+        },
+        {
+          "source": "ai/style.css",
+          "target": "web/experiments/multiverse/ai/style.css",
+          "source_sha256": "ba44adf5e7cf16aa2529a074383f39ffc43163612ade200b0296d8193225f602",
+          "relocated_sha256": "ba44adf5e7cf16aa2529a074383f39ffc43163612ade200b0296d8193225f602",
+          "bytes": 17107
+        },
+        {
+          "source": "ai/app.js",
+          "target": "web/experiments/multiverse/ai/app.js",
+          "source_sha256": "537278cbd39e60a104f772b052991f6d5b23f962b3facae40beaddbdd812d900",
+          "relocated_sha256": "537278cbd39e60a104f772b052991f6d5b23f962b3facae40beaddbdd812d900",
+          "bytes": 13882
+        },
+        {
+          "source": "robotics/index.html",
+          "target": "web/experiments/multiverse/robotics/index.html",
+          "source_sha256": "10b182167b7f9f9c2d14124d660a583b05873ef7b193cd9187d26de747572848",
+          "relocated_sha256": "62cb995f75285569d844bddf9a7b239e5219155f3def1f0bc22d17da458d436e",
+          "bytes": 12023
+        },
+        {
+          "source": "robotics/style.css",
+          "target": "web/experiments/multiverse/robotics/style.css",
+          "source_sha256": "8f16bd7cc4ff23bcc1374691cacdfe028b1f53bb968334694857c89dd2d01994",
+          "relocated_sha256": "8f16bd7cc4ff23bcc1374691cacdfe028b1f53bb968334694857c89dd2d01994",
+          "bytes": 12614
+        },
+        {
+          "source": "robotics/app.js",
+          "target": "web/experiments/multiverse/robotics/app.js",
+          "source_sha256": "bb0a709a28ce7d8fa6da2a7479eea5124bbcd79376899195930b1d823439878a",
+          "relocated_sha256": "4d9818a9253e3ba10e76cdef7b76a6195e6e8727a1f8924569f4dcb9d8c5572d",
+          "bytes": 7732
+        },
+        {
+          "source": "media/index.html",
+          "target": "web/experiments/multiverse/media/index.html",
+          "source_sha256": "34186e505c8d6ad50c478afcaaf285ff8cdf1c45219e3c114071eca84d7ed284",
+          "relocated_sha256": "23b0e22b6e25b7a8b0a64ea13578b53e59d84467aadfab8f97346df37b3f4396",
+          "bytes": 7251
+        },
+        {
+          "source": "media/style.css",
+          "target": "web/experiments/multiverse/media/style.css",
+          "source_sha256": "38bd624c2e6eebb7ca111d5344b0e9a2565c34ddcb75fadcbbe4e5239bbe6749",
+          "relocated_sha256": "38bd624c2e6eebb7ca111d5344b0e9a2565c34ddcb75fadcbbe4e5239bbe6749",
+          "bytes": 18343
+        },
+        {
+          "source": "media/app.js",
+          "target": "web/experiments/multiverse/media/app.js",
+          "source_sha256": "57209a8d363b2c2d05a8ce466eeb823a8bf513fd5a472c075518cdced29a1c56",
+          "relocated_sha256": "5cbb36fbd6dfb119846a349128985e98515b1ee4b887f43e852225360b87f659",
+          "bytes": 14306
+        },
+        {
+          "source": "robotics/kinematics.mjs",
+          "target": "web/experiments/multiverse/robotics/kinematics.mjs",
+          "source_sha256": "c2316b4c314e895c32b08d17ae06fbdbfd147ef85a878b1508b736714b243c35",
+          "relocated_sha256": "c2316b4c314e895c32b08d17ae06fbdbfd147ef85a878b1508b736714b243c35",
+          "bytes": 2611
+        }
+      ]
+    },
+    {
+      "name": "orbital",
+      "source_kind": "captured_workspace_snapshot",
+      "source_snapshot": "v3-orbital-snapshot",
+      "entry": "web/experiments/orbital/",
+      "scope": "V3 fullscreen home exhibition only; shared root engine, assets, fonts and current standalone case pages.",
+      "files": [
+        {
+          "source": "index.html",
+          "target": "web/experiments/orbital/index.html",
+          "source_sha256": "89390c370fed0593ddf9dba4e24c7381fecbd905ab95098e94ca2226590066d6",
+          "relocated_sha256": "0dabdcc1ef93caa4a1e1a4639ad9d373a9853242d0d8097c87d512a7dc6c8436",
+          "bytes": 12565
+        },
+        {
+          "source": "site.css",
+          "target": "web/experiments/orbital/site.css",
+          "source_sha256": "ded176d365dda8cd620b133121308d86afcca3be2b330b327217be2452f94c90",
+          "relocated_sha256": "545225cf42aa6c887df0866256caf7f98a5fb1e9ef6830df7f4080857c30ff3c",
+          "bytes": 15997
+        },
+        {
+          "source": "site.js",
+          "target": "web/experiments/orbital/site.js",
+          "source_sha256": "81cb9f6b399ffe4fdab4aaa3e21d2d280a4b48d891f0902f262e425e3834f0c9",
+          "relocated_sha256": "49b0dec6a12891fb29837d3882e7dc1fe98279f91a65aad188a579a3a16a45ed",
+          "bytes": 8856
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#dcff4f">
+  <meta name="description" content="Веб-дизайн Евгения Молдованова: пять самостоятельных проектов в живой интерактивной галерее.">
+  <title>Веб-дизайн — Молдованов</title>
+  <link rel="icon" href="../../../../assets/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../shared/common.css">
+  <link rel="stylesheet" href="style.css">
+  <script src="../shared/common.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body class="web-page" data-category="web">
+  <header id="global-nav"></header>
+  <main class="web-shell" id="web-main">
+    <div class="web-masthead">
+      <h1>WEB<span class="masthead-period">.</span></h1>
+      <div class="masthead-copy"><p>Интерфейс —<br>часть характера.</p><span>ВЕБ-ДИЗАЙН / HTML / CSS / JS</span></div>
+      <button class="web-brief" data-brief="Веб-дизайн">Обсудить сайт</button>
+    </div>
+
+    <div class="web-workspace">
+      <aside class="project-rail">
+        <p class="rail-label">ВЫБРАННЫЕ РАБОТЫ</p>
+        <nav class="project-picker" aria-label="Выбрать веб-проект">
+          <button data-project="steelfox" aria-pressed="true"><strong>Стальной<br> Лис</strong><span>Спорт / клуб</span></button>
+          <button data-project="graffiti" aria-pressed="false"><strong>Стенография</strong><span>Культура / фестиваль</span></button>
+          <button data-project="pretzel" aria-pressed="false"><strong>Крендель</strong><span>Еда / пекарня</span></button>
+          <button data-project="chelphoto" aria-pressed="false"><strong>Chelphoto</strong><span>Фотография / портфолио</span></button>
+          <button data-project="nutrifit" aria-pressed="false"><strong>NutriFit</strong><span>Питание / приложение</span></button>
+        </nav>
+        <div class="rail-note"><span class="note-rule"></span><p>Открой сайт.<br>Прокрути. Попробуй.</p><span>Здесь работают сами страницы.</span></div>
+      </aside>
+
+      <section class="project-room" aria-labelledby="project-name">
+        <div class="project-heading"><div class="project-title-group"><h2 id="project-name">Стальной Лис</h2><span class="demo-badge">5 веб-демо</span></div><p id="project-description">Клуб единоборств: крупная типографика, контраст и характер.</p></div>
+        <div class="browser-window" id="browser-window" data-device="desktop">
+          <div class="browser-toolbar">
+            <span class="window-word">LIVE</span>
+            <span id="project-address" class="project-address">steel-fox/</span>
+            <div class="device-picker" role="group" aria-label="Ширина предпросмотра"><button data-device="desktop" aria-pressed="true">Десктоп</button><button data-device="mobile" aria-pressed="false">Телефон</button></div>
+            <button id="fullscreen-button" class="fullscreen-button" aria-label="Развернуть предпросмотр на весь экран">Развернуть</button>
+          </div>
+          <div class="iframe-surround" id="iframe-surround"><iframe id="project-frame" src="../../../../steel-fox/" title="Живой предпросмотр проекта Стальной Лис" loading="eager" referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+          <div class="browser-bottom"><span id="load-status" role="status">Загрузка страницы</span><span id="viewport-size">Десктоп</span></div>
+        </div>
+        <div class="project-actions"><p>Демонстрационные сайты.<br><span>Формы и корзины без обработки реальных заявок.</span></p><div><a id="project-source" href="https://github.com/m0ves/portfolio/tree/main/steel-fox" target="_blank" rel="noopener">Исходники</a><a id="project-open" class="open-project" href="../../../../steel-fox/" target="_blank" rel="noopener">Открыть сайт</a></div></div>
+      </section>
+    </div>
+    <p class="web-bottomline"><span>Разные задачи. Разная подача.</span><a href="../">Все направления</a></p>
+    <p class="web-announcement" id="web-announcement" aria-live="polite"></p>
+  </main>
+</body>
+</html>

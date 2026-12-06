@@ -1,5 +1,7 @@
 # Local Blender scenes, renders and backups.
 *.blend*
+!camera-source.blend
+!cubesat-source.blend
 *.png
 *.exr
 *.tif

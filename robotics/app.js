@@ -70,8 +70,8 @@ $('#r-play').addEventListener('click',()=>{if(playing){setPlaying(false);return;
 $('#r-reset').addEventListener('click',()=>{choosePath(pathName,false);setPoint(initial.x,initial.y);});
 $('#r-export').addEventListener('click',()=>{
   const points=path.points.map(p=>`${p.x.toFixed(3)},${(-p.y).toFixed(3)}`).join(' ');
-  const content=`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 -190 240 210" width="720" height="630"><title>Plotter Lab — ${pathName}</title><desc>Geometric path in millimetre coordinates. Ideal planar two-link simulation; no hardware commands.</desc><polyline points="${points}" fill="none" stroke="#ed4f1b" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/></svg>`;
-  const url=URL.createObjectURL(new Blob([content],{type:'image/svg+xml'})),a=document.createElement('a');a.href=url;a.download=`plotter-${pathName}.svg`;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1000);
+  const content=`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 -190 240 210" width="720" height="630"><title>Кинематика / 2R-механизм — ${pathName}</title><desc>Geometric path in millimetre coordinates. Ideal planar two-link simulation; no hardware commands.</desc><polyline points="${points}" fill="none" stroke="#ed4f1b" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/></svg>`;
+  const url=URL.createObjectURL(new Blob([content],{type:'image/svg+xml'})),a=document.createElement('a');a.href=url;a.download=`kinematics-${pathName}.svg`;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1000);
 });
 document.addEventListener('visibilitychange',()=>{if(document.hidden&&playing)setPlaying(false);});
 choosePath('circle',false);render();

@@ -1,0 +1,99 @@
+{
+  "title": "CubeSat / 3U — original visual exhibit concept",
+  "status": "NEW VISUAL CONCEPT. No engineering, manufacturing or flight validation.",
+  "provenance": "Generated from original primitives and custom geometry by cubesat-generate.py. Not an export, modification or verification of the user’s earlier CAD assembly. No external model, client image, photograph or texture was used.",
+  "units": "metres",
+  "up_axis": "Y",
+  "wing_axis": "X",
+  "front_axis": "+Z",
+  "origin": "frame geometric center; parent assembly origins at [0,0,0]",
+  "nominal_frame_dimensions_m": {
+    "X": 0.1,
+    "Y": 0.3405,
+    "Z": 0.1
+  },
+  "deployed_bounds_m": {
+    "min": [
+      -0.22949999570846558,
+      -0.17024999856948853,
+      -0.05105749890208244
+    ],
+    "max": [
+      0.22949999570846558,
+      0.17024999856948853,
+      0.06200000271201134
+    ],
+    "size": [
+      0.45899999141693115,
+      0.34049999713897705,
+      0.11305750161409378
+    ]
+  },
+  "groups": [
+    {
+      "node": "frame",
+      "mesh": "frame.mesh",
+      "explode_translation_m": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "node": "payload",
+      "mesh": "payload.mesh",
+      "explode_translation_m": [
+        0,
+        0.085,
+        0
+      ]
+    },
+    {
+      "node": "solar-left",
+      "mesh": "solar-left.mesh",
+      "explode_translation_m": [
+        -0.065,
+        0,
+        0
+      ]
+    },
+    {
+      "node": "solar-right",
+      "mesh": "solar-right.mesh",
+      "explode_translation_m": [
+        0.065,
+        0,
+        0
+      ]
+    },
+    {
+      "node": "electronics",
+      "mesh": "electronics.mesh",
+      "explode_translation_m": [
+        0,
+        0,
+        0.13
+      ]
+    }
+  ],
+  "materials": "PBR base color, metallic, roughness and clearcoat; no image textures",
+  "geometry_notes": [
+    "Chamfered silver L-section rails and frame cross-ties",
+    "Two symmetric wings with 72 individually chamfered photovoltaic cells and modeled conductive grids",
+    "Deployable hinges, torsion springs, harnesses and rear stiffeners",
+    "Six-board electronics stack with standoffs, ICs, passives, headers and terminals",
+    "Machined optical aperture and planar antenna patch",
+    "Restrained gold foil modeled with shallow physical wrinkles"
+  ],
+  "reference": {
+    "title": "Cal Poly CubeSat Design Specification Rev.14.1",
+    "url": "https://www.nasa.gov/wp-content/uploads/2018/01/cubesatdesignspecificationrev14_12022-02-09.pdf",
+    "use": "Nominal 3U body proportions only. No claim of CDS compliance."
+  },
+  "generator": "build-tools/cubesat-generate.py",
+  "model": "assets/cubesat.glb",
+  "poster": "assets/cubesat-poster.webp",
+  "glb_bytes": 1534588,
+  "mesh_vertices": 24029,
+  "mesh_polygons": 17400
+}

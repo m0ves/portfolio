@@ -1,0 +1,65 @@
+(() => {
+  'use strict';
+  const script = document.currentScript;
+  const base = new URL('../', script.src);
+  const category = document.body.dataset.category || 'home';
+  const items = [
+    ['web', 'Веб', 'Дизайн и разработка', 'Веб-дизайн'],
+    ['engineering', 'Инженерия', 'Параметры, модели, STEP', 'Инженерный инструмент'],
+    ['automation', 'Автоматизация', 'Telegram и маршруты задач', 'Автоматизация'],
+    ['ai', 'AI / агенты', 'Интерактивная схема задачи', 'AI-система'],
+    ['robotics', 'Робототехника', 'Кинематика и траектории', 'Робототехника'],
+    ['media', 'Медиа', 'Монтаж и визуальные истории', 'Медиа']
+  ];
+  const here = items.find(item => item[0] === category);
+  const nav = document.getElementById('global-nav');
+  if (nav) nav.innerHTML = `<nav class="global-bar" aria-label="Основная навигация"><a class="global-brand" href="${base.href}" aria-label="m0ves — главная">m0ves<span>.</span></a><span class="global-category">${here ? here[1] : 'Евгений Молдованов'}</span><div class="global-spacer"></div><div class="global-links"><a href="https://github.com/m0ves/portfolio" target="_blank" rel="noopener">GitHub</a><button type="button" class="global-brief-button" data-brief="${here ? here[3] : 'Веб-дизайн'}">Собрать бриф</button><button type="button" class="global-menu-button" id="global-menu-open" aria-haspopup="dialog">Направления<span class="global-menu-symbol" aria-hidden="true"><i></i><i></i></span></button></div></nav>`;
+  const menu = document.createElement('dialog');
+  menu.className = 'global-dialog';
+  menu.id = 'global-menu';
+  menu.setAttribute('aria-labelledby', 'global-menu-title');
+  menu.innerHTML = `<div class="global-dialog-head"><span id="global-menu-title">Выберите направление</span><button type="button" class="global-close" aria-label="Закрыть направления">×</button></div><div class="global-menu-grid">${items.map((item, index) => `<a href="${new URL(item[0] + '/', base).href}"${item[0] === category ? ' aria-current="page"' : ''}><small>0${index + 1}</small><div><strong>${item[1]}</strong><span>${item[2]}</span></div></a>`).join('')}</div><div class="global-dialog-foot"><span>Кейсы, веб-демо и интерактивные концепты.</span><a href="${base.href}">Открыть весь каталог</a></div>`;
+  document.body.append(menu);
+  const brief = document.createElement('dialog');
+  brief.className = 'global-dialog';
+  brief.id = 'global-brief';
+  brief.setAttribute('aria-labelledby', 'brief-title');
+  brief.innerHTML = `<div class="global-dialog-head"><span>Начало проекта</span><button type="button" class="global-close" aria-label="Закрыть бриф">×</button></div><div class="brief-layout"><div><h2 id="brief-title">Что будем делать?</h2><p>Несколько деталей — и готов текст, с которого можно начать разговор.</p><form class="brief-form"><label>Направление<select name="direction">${items.map(item => `<option>${item[3]}</option>`).join('')}</select></label><label>Задача<textarea name="task" placeholder="Что должно получиться и для кого?" maxlength="2500"></textarea></label><label>Исходные материалы<input name="materials" placeholder="Ссылка, модель, текст, примеры" maxlength="500"></label><label>Ориентир по сроку<input name="timing" placeholder="Например: обсудим после оценки" maxlength="160"></label></form></div><div class="brief-preview"><label for="brief-text">Ваш бриф</label><textarea id="brief-text" readonly spellcheck="false"></textarea><div class="brief-actions"><button type="button" id="brief-copy">Скопировать</button><button type="button" id="brief-download">Скачать .txt</button></div><div class="brief-status" role="status" aria-live="polite"></div><p>Текст остаётся в этом окне. Отправьте его самостоятельно удобным способом.</p></div></div>`;
+  document.body.append(brief);
+  const form = brief.querySelector('form');
+  const output = brief.querySelector('#brief-text');
+  const status = brief.querySelector('.brief-status');
+  function updateBrief() {
+    const data = new FormData(form);
+    output.value = `Задача: ${data.get('direction')}\n\n${String(data.get('task')).trim() || '[Опишите ожидаемый результат]'}\n\nИсходные материалы: ${String(data.get('materials')).trim() || 'Обсудим'}\nСрок: ${String(data.get('timing')).trim() || 'После оценки задачи'}\n\nПортфолио: ${new URL(category === 'home' ? '' : category + '/', base).href}`;
+    status.textContent = '';
+  }
+  let returnFocus;
+  function show(dialog) { returnFocus = document.activeElement; dialog.showModal(); document.body.style.overflow = 'hidden'; }
+  for (const dialog of [menu, brief]) {
+    dialog.querySelector('.global-close').addEventListener('click', () => dialog.close());
+    dialog.addEventListener('click', event => { if (event.target === dialog) { const r = dialog.getBoundingClientRect(); if (event.clientX < r.left || event.clientX > r.right || event.clientY < r.top || event.clientY > r.bottom) dialog.close(); } });
+    dialog.addEventListener('close', () => { document.body.style.overflow = ''; returnFocus?.focus(); });
+  }
+  document.getElementById('global-menu-open')?.addEventListener('click', () => show(menu));
+  document.addEventListener('click', event => {
+    const button = event.target.closest('[data-brief]');
+    if (!button) return;
+    const value = button.dataset.brief;
+    const selected = items.find(item => item[3] === value || item[1] === value);
+    if (selected) form.elements.direction.value = selected[3];
+    updateBrief(); show(brief);
+  });
+  form.addEventListener('input', updateBrief);
+  form.addEventListener('submit', event => event.preventDefault());
+  brief.querySelector('#brief-copy').addEventListener('click', async () => {
+    try { await navigator.clipboard.writeText(output.value); status.textContent = 'Бриф скопирован.'; }
+    catch { output.focus(); output.select(); status.textContent = 'Выделил текст. Скопируйте его сочетанием Ctrl+C или ⌘C.'; }
+  });
+  brief.querySelector('#brief-download').addEventListener('click', () => {
+    const url = URL.createObjectURL(new Blob([output.value], {type:'text/plain;charset=utf-8'}));
+    const link = document.createElement('a'); link.href = url; link.download = 'project-brief.txt'; link.click();
+    setTimeout(() => URL.revokeObjectURL(url), 1000); status.textContent = 'Файл брифа подготовлен.';
+  });
+  updateBrief();
+})();
