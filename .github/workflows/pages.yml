@@ -28,6 +28,8 @@ jobs:
           for file in site.js shared/common.js shared/orbit-scene.js visual/app.js engineering/cubesat/app.js web/app.js engineering/app.js automation/app.js ai/app.js robotics/app.js robotics/kinematics.mjs media/app.js; do
             node --check "$file"
           done
+      - name: Check static asset versions
+        run: python3 build-tools/version-assets.py --check
       - name: Configure Pages
         uses: actions/configure-pages@v5
       - name: Upload static site
