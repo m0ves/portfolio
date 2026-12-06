@@ -1,0 +1,6 @@
+tall.step: body 740 x 345 x 470 mm; tower X=-22.2, Y=0.0 mm; wall=3.2 mm; opening clear
+wide.step: body 880 x 500 x 245 mm; tower X=-220.0, Y=70.0 mm; wall=4.5 mm; opening clear
+FreeCAD 1.0.0, Libs: 1.0.0R
+(C) 2001-2024 FreeCAD contributors
+FreeCAD is free and open-source software licensed under the terms of LGPL2+ license.
+

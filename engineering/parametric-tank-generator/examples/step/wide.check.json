@@ -1,0 +1,13 @@
+{
+  "solids": 97,
+  "body_mm": [
+    880.0,
+    500.0,
+    245.0
+  ],
+  "pairs_tested": 24,
+  "collisions": [],
+  "total_volume_mm3": 7637145.51,
+  "step_reopened_valid": 97,
+  "step_volume_delta_mm3": 0.0002
+}

@@ -1,0 +1,34 @@
+{
+  "checked_on": "2026-12-06",
+  "files": {
+    "generator": {
+      "name": "generate.py",
+      "size_bytes": 10889,
+      "sha256": "1de4dbbe3c36f45019b9a5a08ea8a84b9738adddeb18ab70ee55d5d1f221c1fd"
+    },
+    "tall_config": {
+      "name": "tall.json",
+      "size_bytes": 556,
+      "sha256": "a121a82147ab07439374f1e28a2956a759f82b54cdd654075f2c243dc8500376"
+    },
+    "wide_config": {
+      "name": "wide.json",
+      "size_bytes": 401,
+      "sha256": "79fcf151f21202500a1b5638f71f12b1e483371208045a8b75cbb141dc118f2b"
+    },
+    "tall_step_rebuilt": {
+      "name": "tall.step",
+      "size_bytes": 2194576,
+      "sha256": "aeb201fa5bb9ccf66ef1d7d71d2818612ea5d08a9d4e09f5d4d209da92c08370"
+    },
+    "wide_step_rebuilt": {
+      "name": "wide.step",
+      "size_bytes": 2023637,
+      "sha256": "bc6ebccd481f8492c96d283aeeb6f21cbe4230bc98e85c978d6750f486376f8d"
+    }
+  },
+  "check_json_matches_original": {
+    "tall": true,
+    "wide": true
+  }
+}

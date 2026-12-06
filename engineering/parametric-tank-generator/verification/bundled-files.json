@@ -1,0 +1,42 @@
+{
+  "checked_on": "2026-12-06",
+  "notes": "Bundled STEP files and generator are byte-for-byte copies of the supplied source archive; rebuilt STEP hashes are recorded separately in reproduction-manifest.json.",
+  "files": {
+    "generate.py": {
+      "sha256": "1de4dbbe3c36f45019b9a5a08ea8a84b9738adddeb18ab70ee55d5d1f221c1fd",
+      "bytes": 10889
+    },
+    "requirements.txt": {
+      "sha256": "34385cd1ac77715e84b0d0f217da569868f3d2ef49992211845dee1147daecd0",
+      "bytes": 16
+    },
+    "examples/tall.json": {
+      "sha256": "a121a82147ab07439374f1e28a2956a759f82b54cdd654075f2c243dc8500376",
+      "bytes": 556
+    },
+    "examples/wide.json": {
+      "sha256": "79fcf151f21202500a1b5638f71f12b1e483371208045a8b75cbb141dc118f2b",
+      "bytes": 401
+    },
+    "examples/step/tall.step": {
+      "sha256": "5fa05a9cda8bf99d4f316f697d9e7be36d4aefae892ad0f836117831ceef8176",
+      "bytes": 2194576
+    },
+    "examples/step/tall.check.json": {
+      "sha256": "488ae6a5c709fb48a2c8e14ea81a9aa045b7ffe04a3602247a309bb42b799e5b",
+      "bytes": 213
+    },
+    "examples/step/wide.step": {
+      "sha256": "e167f7cfed3a35cfc8736edededbcbdba97e10342251c5480749211507b1a2bc",
+      "bytes": 2023637
+    },
+    "examples/step/wide.check.json": {
+      "sha256": "f0d358f4f6361d182c4e41e0dbe661b1b91e26daae2cef47138606dfc89f20f8",
+      "bytes": 210
+    },
+    "assets/comparison.jpg": {
+      "sha256": "bcc04287e6a572465740e0c750e946c64712dd43eeda40141f2dc2a95aae4898",
+      "bytes": 366440
+    }
+  }
+}

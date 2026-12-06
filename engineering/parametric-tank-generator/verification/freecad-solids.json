@@ -1,0 +1,49 @@
+{
+  "freecad_version": "1.0.0",
+  "cases": {
+    "tall": {
+      "solids": 102,
+      "valid_solids": 102,
+      "candidate_pairs": 20,
+      "overlaps_above_0_01_mm3": [],
+      "volume_delta_mm3": 0.000335,
+      "assembly_bbox_mm": [
+        752.0,
+        413.0,
+        540.1
+      ],
+      "assembly_min_xyz_mm": [
+        -372.0,
+        -206.5,
+        -22.0
+      ],
+      "assembly_max_xyz_mm": [
+        380.0,
+        206.5,
+        518.1
+      ]
+    },
+    "wide": {
+      "solids": 97,
+      "valid_solids": 97,
+      "candidate_pairs": 24,
+      "overlaps_above_0_01_mm3": [],
+      "volume_delta_mm3": 0.000212,
+      "assembly_bbox_mm": [
+        884.0,
+        568.0,
+        315.1
+      ],
+      "assembly_min_xyz_mm": [
+        -442.0,
+        -284.0,
+        -22.0
+      ],
+      "assembly_max_xyz_mm": [
+        442.0,
+        284.0,
+        293.1
+      ]
+    }
+  }
+}
