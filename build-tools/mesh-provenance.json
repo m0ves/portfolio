@@ -1,0 +1,33 @@
+{
+  "source_generator_sha256": "1de4dbbe3c36f45019b9a5a08ea8a84b9738adddeb18ab70ee55d5d1f221c1fd",
+  "linear_deflection_mm": 0.18,
+  "angular_deflection_rad": 0.12,
+  "visual_scale_m_per_mm": 0.001,
+  "visual_vertical_offset_m": 0.022,
+  "cases": {
+    "tall": {
+      "source_config": "examples/tall.json",
+      "source_config_sha256": "a121a82147ab07439374f1e28a2956a759f82b54cdd654075f2c243dc8500376",
+      "body_dimensions_mm": [
+        740,
+        345,
+        470
+      ],
+      "objects": 102,
+      "vertices": 47438,
+      "triangles": 46192
+    },
+    "wide": {
+      "source_config": "parameter_proof/wide.json",
+      "source_config_sha256": "79fcf151f21202500a1b5638f71f12b1e483371208045a8b75cbb141dc118f2b",
+      "body_dimensions_mm": [
+        880,
+        500,
+        245
+      ],
+      "objects": 97,
+      "vertices": 40554,
+      "triangles": 39364
+    }
+  }
+}

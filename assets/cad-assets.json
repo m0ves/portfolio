@@ -1,0 +1,94 @@
+{
+  "source_generator_sha256": "1de4dbbe3c36f45019b9a5a08ea8a84b9738adddeb18ab70ee55d5d1f221c1fd",
+  "geometry": "Unchanged CadQuery build(config); tessellated B-Rep solids",
+  "customer_photographs_used": false,
+  "glb_units": "metres",
+  "glb_up_axis": "Y",
+  "display_vertical_offset_m": 0.022,
+  "tessellation": {
+    "linear_deflection_mm": 0.18,
+    "angular_deflection_rad": 0.12,
+    "decimation": false
+  },
+  "rendering": {
+    "application": "Blender 4.3.2",
+    "engine": "Cycles",
+    "samples_max": 192,
+    "view_transform": "AgX",
+    "materials": "Visual PBR finishes; not engineering material assignments",
+    "webp_quality": 92
+  },
+  "animation": {
+    "name": "Explode",
+    "duration_s": 2.0,
+    "interpolation": "LINEAR",
+    "assembled_time_s": 0.0,
+    "purpose": "Illustrative exploded view, not a physical assembly sequence"
+  },
+  "models": {
+    "tall": {
+      "source_config": "examples/tall.json",
+      "source_config_sha256": "a121a82147ab07439374f1e28a2956a759f82b54cdd654075f2c243dc8500376",
+      "body_dimensions_mm": [
+        740,
+        345,
+        470
+      ],
+      "objects": 102,
+      "vertices": 47438,
+      "triangles": 46192,
+      "file": "tall.glb",
+      "bytes": 1451004,
+      "sha256": "a7e68789d21b369bf1da10a2796bc3b00e5e4ef75ec4aaee0acc4e0c335250ad",
+      "materials": 6,
+      "animated_nodes": 101
+    },
+    "wide": {
+      "source_config": "parameter_proof/wide.json",
+      "source_config_sha256": "79fcf151f21202500a1b5638f71f12b1e483371208045a8b75cbb141dc118f2b",
+      "body_dimensions_mm": [
+        880,
+        500,
+        245
+      ],
+      "objects": 97,
+      "vertices": 40554,
+      "triangles": 39364,
+      "file": "wide.glb",
+      "bytes": 1241532,
+      "sha256": "6d7456621fbd6bb354833dcf5253779f1efc89fb345d657287e05288285041e2",
+      "materials": 6,
+      "animated_nodes": 96
+    }
+  },
+  "images": {
+    "tall-studio": {
+      "file": "tall-studio.webp",
+      "width": 1600,
+      "height": 1000,
+      "bytes": 80204,
+      "sha256": "3ae2f2f44c078d3b6d9d39958c4a7a6f9261b52200fc9231efb69d415d2fd277"
+    },
+    "wide-studio": {
+      "file": "wide-studio.webp",
+      "width": 1600,
+      "height": 1000,
+      "bytes": 70716,
+      "sha256": "8eb5b4bfed65e3fa0a5fce9b2bd39f37d70596c2fdb784c648370726bb1fc935"
+    },
+    "tall-light": {
+      "file": "tall-light.webp",
+      "width": 1600,
+      "height": 1000,
+      "bytes": 93312,
+      "sha256": "84ca514e0d2b1b0fee6a9b68baf70b9cda7ba41bf0b4cd28a961da892661f400"
+    },
+    "wide-light": {
+      "file": "wide-light.webp",
+      "width": 1600,
+      "height": 1000,
+      "bytes": 72784,
+      "sha256": "2040e4869b53b0e8e95851042f212bb5b292f9008157b70241cc2b9ca91a8c74"
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "tall": {
+    "file": "tall.glb",
+    "bytes": 1451004,
+    "animation": "Explode",
+    "duration_s": 2.0,
+    "animated_nodes": 101,
+    "default_assembled_transform_unchanged": true,
+    "mesh_binary_unchanged": true
+  },
+  "wide": {
+    "file": "wide.glb",
+    "bytes": 1241532,
+    "animation": "Explode",
+    "duration_s": 2.0,
+    "animated_nodes": 96,
+    "default_assembled_transform_unchanged": true,
+    "mesh_binary_unchanged": true
+  }
+}

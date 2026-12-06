@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+*.py[cod]
+engineering/parametric-tank-generator/out/
+.DS_Store
+Thumbs.db

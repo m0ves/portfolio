@@ -1,0 +1,21 @@
+# Local Blender scenes, renders and backups.
+*.blend*
+*.png
+*.exr
+*.tif
+*.tiff
+
+# CAD tessellation payloads and unanimated export backups.
+*-mesh.json
+*-static.glb
+
+# Logs, Python caches and temporary work.
+*.log
+__pycache__/
+*.py[cod]
+.pycompile/
+.cache/
+*.tmp
+*.tmp.*
+*.bak
+*~

@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="ru" data-view="studio">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#171d20">
+  <meta name="description" content="Евгений Молдованов. Инженерная автоматизация и веб-проекты. Параметрические CAD-модели, интерактивное 3D и открытые исходники.">
+  <title>Молдованов — инженерия и веб</title>
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="preload" as="image" href="assets/tall-studio.webp" fetchpriority="high">
+  <script>try{document.documentElement.dataset.view=new URLSearchParams(location.search).get('view')==='atlas'?'atlas':'studio'}catch(e){}</script>
+  <link rel="stylesheet" href="site.css">
+  <script src="site.js" defer></script>
+</head>
+<body data-section="studio" data-project="tank" data-variant="tall">
+  <a class="skip-link" href="#content">Перейти к содержимому</a>
+  <svg class="svg-library" aria-hidden="true"><defs>
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M5 19 19 5M5 5h14v14"/></symbol>
+    <symbol id="plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+    <symbol id="close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+    <symbol id="download" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 17v4h16v-4"/></symbol>
+    <symbol id="orbit" viewBox="0 0 24 24"><ellipse cx="12" cy="12" rx="10" ry="4.5" transform="rotate(-35 12 12)"/><path d="m12 4 5 3v7l-5 3-5-3V7l5-3Z"/></symbol>
+  </defs></svg>
+
+  <header class="topbar">
+    <a class="brand" href="#studio" aria-label="Евгений Молдованов — на главную">
+      <svg class="brand-mark" viewBox="0 0 44 44" aria-hidden="true"><path d="M5 35V9l17 15L39 9v26M5 9h9l8 7 8-7h9M5 35h9V23m16 0v12h9"/></svg>
+      <span>МОЛДОВАНОВ<small>ЕВГЕНИЙ · ИНЖЕНЕРИЯ / ВЕБ</small></span>
+    </a>
+    <nav class="section-nav" aria-label="Разделы портфолио">
+      <a href="#studio" data-section-link="studio" aria-current="page">Студия</a>
+      <a href="#engineering" data-section-link="engineering">Инженерия</a>
+      <a href="#web" data-section-link="web">Веб-проекты</a>
+      <a href="#about" data-section-link="about">О проекте</a>
+    </nav>
+    <a class="github-link" href="https://github.com/m0ves/portfolio" target="_blank" rel="noopener">GitHub</a>
+  </header>
+
+  <div class="workspace">
+    <aside class="catalog" aria-label="Каталог проектов">
+      <div class="catalog-heading"><span>КАТАЛОГ</span><span>01 — 06</span></div>
+      <div class="catalog-group-label">Инженерия</div>
+      <button class="project-link is-active" data-project-link="tank" aria-pressed="true"><span class="project-number">01</span><span>Генератор<br>баков<small>Python / CadQuery / STEP</small></span><i aria-hidden="true"></i></button>
+      <div class="catalog-group-label web-group-label">Веб-проекты</div>
+      <button class="project-link" data-project-link="nutrifit" aria-pressed="false"><span class="project-number">02</span><span>NutriFit<small>Питание</small></span><i aria-hidden="true"></i></button>
+      <button class="project-link" data-project-link="chelphoto" aria-pressed="false"><span class="project-number">03</span><span>Chelphoto<small>Фотография</small></span><i aria-hidden="true"></i></button>
+      <button class="project-link" data-project-link="graffiti" aria-pressed="false"><span class="project-number">04</span><span>Стенография<small>Фестиваль</small></span><i aria-hidden="true"></i></button>
+      <button class="project-link" data-project-link="pretzel" aria-pressed="false"><span class="project-number">05</span><span>Крендель<small>Пекарня</small></span><i aria-hidden="true"></i></button>
+      <button class="project-link" data-project-link="steelfox" aria-pressed="false"><span class="project-number">06</span><span>Стальной Лис<small>Единоборства</small></span><i aria-hidden="true"></i></button>
+      <div class="catalog-footer">
+        <span class="catalog-caption">CAD, автоматизация<br>и веб.</span>
+        <a href="https://github.com/m0ves" target="_blank" rel="noopener">m0ves</a>
+      </div>
+      <noscript><p>Для интерактивного каталога нужен JavaScript. <a href="engineering/parametric-tank-generator/README.md">Описание CAD-кейса</a>; веб-проекты: <a href="NutriFit/">NutriFit</a>, <a href="chelphoto/">Chelphoto</a>, <a href="graffiti/">Стенография</a>, <a href="pretzel-bakery/">Крендель</a>, <a href="steel-fox/">Стальной Лис</a>.</p></noscript>
+    </aside>
+
+    <main id="content" tabindex="-1">
+      <section id="tank-stage" class="tank-stage stage" aria-labelledby="tank-title">
+        <div class="stage-heading">
+          <div class="eyebrow"><span class="tiny-square"></span>01 / ПАРАМЕТРИЧЕСКАЯ ГЕОМЕТРИЯ</div>
+          <h1 id="tank-title"><span>Одна логика.</span><em>Две формы.</em></h1>
+          <p class="stage-intro">Один Python-скрипт.<br>Два JSON. Две проверенные сборки.</p>
+        </div>
+
+        <div class="visual-frame" id="visual-frame">
+          <div class="atlas-cross atlas-cross-a" aria-hidden="true"></div><div class="atlas-cross atlas-cross-b" aria-hidden="true"></div>
+          <img id="tank-render" class="tank-render" src="assets/tall-studio.webp" alt="Студийный рендер высокого бака, построенного из точной CAD-геометрии" width="1600" height="1000" fetchpriority="high">
+          <div id="model-container" class="model-container" hidden>
+            <model-viewer id="tank-model" camera-controls disable-pan touch-action="pan-y" interaction-prompt="none" environment-image="neutral" exposure="1" shadow-intensity="0.7" shadow-softness="0.8" camera-orbit="35deg 65deg 105%" min-camera-orbit="auto 3deg 35%" max-camera-orbit="auto 90deg 250%" field-of-view="30deg" loading="eager" alt="Точная интерактивная CAD-модель бака. Перетаскивайте для вращения; используйте ракурсы под моделью.">
+              <button slot="hotspot-flange" class="hotspot" id="flange-hotspot" data-position="-0.0222m 0.499m 0.05015m" data-normal="0 1 0" aria-label="Параметры фланца верхнего узла"><span>01</span><span class="hotspot-label">Фланец</span></button>
+              <button slot="hotspot-wall" class="hotspot" id="wall-hotspot" data-position="0m 0.257m 0.1725m" data-normal="0 0 1" aria-label="Толщина и размеры корпуса"><span>02</span><span class="hotspot-label">Корпус</span></button>
+              <div slot="progress-bar"></div>
+            </model-viewer>
+          </div>
+          <div class="scene-tag"><span id="scene-medium">СТУДИЙНЫЙ РЕНДЕР</span><span class="scene-tag-rule"></span><span id="scene-body-count">102 CAD-ТЕЛА</span></div>
+          <div class="atlas-dimension dimension-length"><span id="dimension-length">L 740 мм</span></div>
+          <div class="atlas-dimension dimension-height"><span id="dimension-height">H 470 мм</span></div>
+        </div>
+
+        <div class="scene-actions">
+          <div class="scene-action-line">
+            <button id="toggle-3d" class="model-button"><svg><use href="#orbit"/></svg><span>Вращать модель</span></button>
+            <span class="scene-hint" id="scene-hint">Точная геометрия из STEP</span>
+          </div>
+          <div id="model-progress" class="model-progress" role="progressbar" aria-label="Загрузка 3D-модели" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" hidden><span></span></div>
+          <p id="model-message" class="model-message" aria-live="polite"></p>
+          <div id="camera-presets" class="camera-presets" aria-label="Ракурсы модели" hidden>
+            <button data-camera="overview" aria-pressed="true">3/4</button><button data-camera="top" aria-pressed="false">Сверху</button><button data-camera="flange" aria-pressed="false">Фланец</button><button data-camera="end" aria-pressed="false">Торец</button>
+          </div>
+        </div>
+
+        <div class="variant-panel">
+          <div class="panel-label">КОНФИГУРАЦИЯ <span>/ ДВА ВАРИАНТА</span></div>
+          <div class="variant-switch" role="group" aria-label="Выбрать проверенную конфигурацию">
+            <button data-variant-button="tall" aria-pressed="true"><span>01</span><strong>Высокий</strong><small>740 × 345 × 470</small></button>
+            <button data-variant-button="wide" aria-pressed="false"><span>02</span><strong>Широкий</strong><small>880 × 500 × 245</small></button>
+          </div>
+          <div class="explode-control" id="explode-control">
+            <label for="explode-slider">Разнесённая схема <output id="explode-value">0%</output></label>
+            <input id="explode-slider" type="range" min="0" max="100" value="0" step="1" disabled aria-describedby="explode-caption">
+            <span id="explode-caption">Доступна во вращаемом 3D</span>
+          </div>
+        </div>
+
+        <aside class="spec-panel" aria-label="Параметры выбранного бака">
+          <div class="spec-title"><span>ПАСПОРТ ФОРМЫ</span><span id="variant-code">T — 01</span></div>
+          <div class="dimension-reading"><strong id="body-dimensions">740<span>×</span>345<span>×</span>470</strong><span>ГАБАРИТЫ КОРПУСА, ММ</span></div>
+          <dl class="spec-list">
+            <div><dt>Стенка</dt><dd><span id="wall-value">3,2</span> <small>мм</small></dd></div>
+            <div><dt>Радиус</dt><dd><span id="radius-value">55</span> <small>мм</small></dd></div>
+            <div><dt>Фланец X / Y</dt><dd id="flange-value">−22,2 / 0 <small>мм</small></dd></div>
+            <div><dt>Верхние узлы</dt><dd id="top-value">10</dd></div>
+          </dl>
+          <div class="verification-note"><span class="status-dot"></span><p>Геометрия проверена<br><strong>CadQuery + FreeCAD</strong></p><button class="small-square" data-open-details aria-label="Открыть результаты проверки"><svg><use href="#plus"/></svg></button></div>
+          <div class="spec-actions">
+            <a id="step-link" class="download-link" href="engineering/parametric-tank-generator/examples/step/tall.step" download>Скачать STEP<svg><use href="#download"/></svg></a>
+            <button id="open-editor" class="text-link">Настроить JSON</button>
+          </div>
+        </aside>
+
+        <div class="stage-footnote"><span>PYTHON → CADQUERY → STEP</span><button data-open-details>Описание и проверка</button><span class="footnote-right">Геометрия по двум исходным JSON</span></div>
+      </section>
+
+      <section id="web-stage" class="web-stage stage" aria-labelledby="web-title" hidden>
+        <div class="web-heading"><div><div class="eyebrow" id="web-eyebrow">02 / ВЕБ-ПРОЕКТ</div><h1 id="web-title">NutriFit</h1></div><p id="web-description">Лендинг о питании.</p></div>
+        <div class="browser-frame" id="browser-frame" data-size="desktop">
+          <div class="browser-toolbar"><span class="browser-dots" aria-hidden="true"><i></i><i></i><i></i></span><span class="browser-address" id="web-address">NutriFit/</span><div class="viewport-switch" role="group" aria-label="Размер предпросмотра"><button data-preview-size="desktop" aria-pressed="true">Десктоп</button><button data-preview-size="mobile" aria-pressed="false">Телефон</button></div></div>
+          <div class="iframe-surround"><iframe id="web-preview" title="Предпросмотр проекта NutriFit" loading="lazy" sandbox="allow-scripts allow-same-origin allow-forms allow-popups" referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+        </div>
+        <div class="web-actions"><p><span id="web-preview-status" aria-live="polite">Живой предпросмотр</span><small>HTML / CSS / JS · демонстрация без серверной обработки</small></p><div><a id="web-source" class="text-link" href="https://github.com/m0ves/portfolio/tree/main/NutriFit" target="_blank" rel="noopener">Исходники </a><a id="web-open" class="solid-link" href="NutriFit/" target="_blank" rel="noopener">Открыть отдельно </a></div></div>
+      </section>
+
+      <section id="about-stage" class="about-stage stage" aria-labelledby="about-title" hidden>
+        <div class="eyebrow">ОБ АВТОРЕ И ПОРТФОЛИО</div>
+        <h1 id="about-title">Евгений<br><em>Молдованов.</em></h1>
+        <div class="about-layout"><p class="about-lead">Инженерная геометрия.<br>Код, который её строит.<br>Интерфейсы, которыми пользуются.</p><div class="about-copy"><p>Здесь собраны CAD-автоматизация и веб-проекты. Каждую работу можно открыть, рассмотреть и изучить по исходному коду.</p><p>Первый инженерный кейс — генератор баков: два набора параметров, точные модели, экспорт STEP и результаты геометрических проверок.</p><p>Сама витрина работает как статический сайт: 3D, разнесённая схема, предпросмотр веб-проектов и подготовка JSON выполняются в браузере.</p><a class="solid-link" href="https://github.com/m0ves" target="_blank" rel="noopener">Профиль на GitHub </a></div></div>
+        <div class="about-index"><div><span>01</span><strong>Инженерия</strong><p>Python / CadQuery / STEP</p><a href="#engineering">К модели</a></div><div><span>05</span><strong>Веб-проекты</strong><p>HTML / CSS / JavaScript</p><a href="#web">В каталог</a></div><div><span>02</span><strong>Способа смотреть</strong><p>Предметная студия / Атлас</p><button id="about-switch-view">Сменить оформление</button></div></div>
+      </section>
+    </main>
+  </div>
+
+  <footer class="site-footer"><span>ПОРТФОЛИО / 2026</span><div class="view-picker"><span>ВАРИАНТ ОФОРМЛЕНИЯ</span><div role="group" aria-label="Вариант оформления"><button data-view-button="studio" aria-pressed="true">01 Студия</button><button data-view-button="atlas" aria-pressed="false">02 Атлас</button></div></div><span class="footer-signature">Форма следует параметрам.</span></footer>
+  <div id="announcement" class="sr-only" role="status" aria-live="polite"></div>
+
+  <dialog id="case-dialog" class="side-dialog" aria-labelledby="case-dialog-title">
+    <div class="dialog-header"><span class="eyebrow">КЕЙС 01 / ИНЖЕНЕРИЯ</span><button class="close-dialog" data-close-dialog="case-dialog" aria-label="Закрыть описание"><svg><use href="#close"/></svg></button></div>
+    <h2 id="case-dialog-title">Один скрипт.<br>Проверяемый результат.</h2>
+    <p class="dialog-intro">Python/CadQuery строит сборку из JSON и экспортирует STEP. В обоих вариантах использован один и тот же исходный скрипт.</p>
+    <div class="dialog-section"><h3>Два набора параметров</h3><div class="table-scroll"><table><caption class="sr-only">Сравнение двух подтверждённых вариантов бака</caption><thead><tr><th>Параметр</th><th>Высокий</th><th>Широкий</th></tr></thead><tbody><tr><th>Корпус, мм</th><td>740 × 345 × 470</td><td>880 × 500 × 245</td></tr><tr><th>Стенка, мм</th><td>3,2</td><td>4,5</td></tr><tr><th>Радиус, мм</th><td>55</td><td>67</td></tr><tr><th>Фланец X / Y, мм</th><td>−22,2 / 0</td><td>−220 / +70</td></tr><tr><th>Твёрдые тела</th><td>102</td><td>97</td></tr><tr><th>Объёмные пересечения &gt; 0,01 мм³</th><td>0</td><td>0</td></tr></tbody></table></div><p class="fine-print">Размеры относятся к корпусу. Полная сборка с опорами и верхними узлами: 752 × 413 × 540,1 мм и 884 × 568 × 315,1 мм.</p></div>
+    <div class="dialog-section"><h3>Что подтверждено</h3><ol class="proof-list"><li><span>01</span>Повторное построение обоих вариантов без изменений Python-скрипта.</li><li><span>02</span>Импорт STEP в CadQuery и FreeCAD, корректность тел и проверка пересечений.</li><li><span>03</span>Измерение положения фланца, проходного отверстия и толщины верхней стенки в контрольной точке.</li><li><span>04</span>Открытие исходных STEP в КОМПАС‑3D проверено автором проекта.</li></ol></div>
+    <div class="dialog-section"><h3>Границы модели</h3><p>Крепёж, опоры и отдельные узлы упрощены. Прочность, герметичность и технология изготовления не рассчитывались. Разнесённая схема иллюстрирует состав модели; она не задаёт последовательность сборки.</p><p>Параметры меняются в JSON, затем модель строится Python-скриптом. На сайте показаны две заранее построенные конфигурации.</p></div>
+    <div class="dialog-links"><a href="https://github.com/m0ves/portfolio/tree/main/engineering/parametric-tank-generator" target="_blank" rel="noopener">README и исходный код </a><a href="engineering/parametric-tank-generator/verification/freecad-solids.json" target="_blank" rel="noopener">Результаты проверки FreeCAD </a><a id="json-link" href="engineering/parametric-tank-generator/examples/tall.json" download>JSON выбранного варианта <svg><use href="#download"/></svg></a><a id="dialog-step-link" href="engineering/parametric-tank-generator/examples/step/tall.step" download>STEP выбранного варианта <svg><use href="#download"/></svg></a></div>
+  </dialog>
+
+  <dialog id="editor-dialog" class="side-dialog editor-dialog" aria-labelledby="editor-title">
+    <div class="dialog-header"><span class="eyebrow">ПОДГОТОВКА КОНФИГУРАЦИИ</span><button class="close-dialog" data-close-dialog="editor-dialog" aria-label="Закрыть редактор"><svg><use href="#close"/></svg></button></div>
+    <h2 id="editor-title">Следующая<br>форма — ваша.</h2>
+    <p class="dialog-intro">Измените параметры выбранного примера и скачайте новый JSON для генератора.</p>
+    <form id="config-form" novalidate>
+      <fieldset><legend>Корпус <span>мм</span></legend><div class="input-grid"><label>Длина L<input name="length" type="number" min="420" step="1" required inputmode="decimal"></label><label>Ширина W<input name="width" type="number" min="200" step="1" required inputmode="decimal"></label><label>Высота H<input name="height" type="number" min="150" step="1" required inputmode="decimal"></label><label>Стенка<input name="wall" type="number" min="1" max="10" step="0.1" required inputmode="decimal"></label><label class="wide-input">Радиус скругления<input name="corner_radius" type="number" min="10.6" step="0.1" required inputmode="decimal"></label></div></fieldset>
+      <fieldset><legend>Главный верхний узел</legend><div class="input-grid"><label>Позиция вдоль корпуса, u<input name="tower_u" type="number" min="0" max="1" step="0.01" required inputmode="decimal"></label><label>Положение Y, мм<input name="tower_y" type="number" step="1" required inputmode="decimal"></label></div><p class="coordinate-help">X = (u − 0,5) × L <strong id="editor-x">−22,2 мм</strong></p></fieldset>
+      <div id="editor-errors" class="editor-errors" role="alert" hidden></div>
+      <p class="editor-notice">Визуализация остаётся исходной. Новый JSON нужно передать Python-генератору: геометрия не перестраивается на сайте.</p>
+      <button class="solid-link config-submit" type="submit">Скачать новый JSON <svg><use href="#download"/></svg></button>
+      <p id="editor-success" class="editor-success" role="status"></p>
+    </form>
+    <div class="dialog-section"><h3>Построить STEP</h3><code class="command">python generate.py tank-custom.json out/custom.step</code><p class="fine-print">Проверка в браузере предварительная. Итоговое построение и геометрические проверки выполняет генератор. <a href="https://github.com/m0ves/portfolio/tree/main/engineering/parametric-tank-generator#запуск-генератора" target="_blank" rel="noopener">Установка и команды запуска</a></p></div>
+  </dialog>
+</body>
+</html>
