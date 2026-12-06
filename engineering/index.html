@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Инженерия — Евгений Молдованов</title>
+  <meta name="description" content="Параметрическая CAD-геометрия: реальный генератор баков на Python/CadQuery, две проверенные сборки, интерактивное 3D и экспорт STEP.">
+  <meta name="theme-color" content="#101210"><link rel="icon" href="../assets/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../shared/common.css"><link rel="stylesheet" href="style.css">
+  <script src="../shared/common.js" defer></script><script src="app.js" defer></script>
+</head>
+<body class="engineering-page" data-category="engineering">
+  <header id="global-nav"></header>
+  <main>
+    <section class="e-hero" aria-labelledby="e-title">
+      <div class="e-topline"><p>ПАРАМЕТРИЧЕСКОЕ МОДЕЛИРОВАНИЕ</p><p>Python / CadQuery / STEP</p></div>
+      <h1 id="e-title">Геометрия</h1>
+      <div class="e-story"><p>Один скрипт.<br><strong>Две проверенные формы.</strong></p><span>Параметрический<br>генератор баков</span></div>
+      <div class="e-art" id="e-art">
+        <div class="e-orbit" aria-hidden="true"></div>
+        <img class="e-poster" id="e-poster" src="../assets/tall-studio.webp" width="1600" height="1000" alt="Студийный рендер высокого бака из геометрии генератора" fetchpriority="high">
+        <model-viewer id="e-model" camera-controls disable-pan touch-action="pan-y" interaction-prompt="none" environment-image="neutral" exposure="1.05" shadow-intensity="0.55" shadow-softness="0.8" camera-orbit="35deg 66deg 105%" min-camera-orbit="auto 3deg 35%" max-camera-orbit="auto 90deg 250%" field-of-view="28deg" loading="eager" alt="Интерактивная модель бака. Перетаскивайте для вращения, используйте кнопки ракурсов." hidden>
+          <button slot="hotspot-flange" id="e-flange" class="e-hotspot" data-position="-0.0222m 0.499m 0.05015m" data-normal="0 1 0" aria-label="Положение фланца: открыть параметры"><span></span><b>Фланец</b></button>
+          <div slot="progress-bar"></div>
+        </model-viewer>
+        <div class="e-loading" id="e-loading" role="status">Загрузка 3D<span></span></div>
+        <p class="e-model-message" id="e-model-message" aria-live="polite"></p>
+      </div>
+      <div class="e-side-label"><strong id="e-solids">102</strong><span>CAD-тела<br>в этой сборке</span></div>
+      <div class="e-camera" aria-label="Ракурсы модели"><button data-camera="overview" aria-pressed="true">3/4</button><button data-camera="top" aria-pressed="false">Сверху</button><button data-camera="flange" aria-pressed="false">Фланец</button><button data-camera="end" aria-pressed="false">Торец</button><button id="e-render-toggle" aria-pressed="false">Рендер</button></div>
+      <div class="e-console">
+        <div class="e-configurations" role="group" aria-label="Выбрать вариант бака">
+          <button data-variant="tall" aria-pressed="true"><span>Высокий</span><strong>740 × 345 × 470</strong><small>Стенка 3,2 мм</small></button>
+          <button data-variant="wide" aria-pressed="false"><span>Широкий</span><strong>880 × 500 × 245</strong><small>Стенка 4,5 мм</small></button>
+        </div>
+        <div class="e-explode"><label for="e-explode">Разнести детали <output id="e-explode-value">0%</output></label><input id="e-explode" type="range" min="0" max="100" value="0" disabled aria-describedby="e-explode-note"><p id="e-explode-note">Иллюстрация состава модели</p></div>
+        <div class="e-main-actions"><button class="e-outline" data-dialog="e-proof">Параметры и проверка</button><a class="e-solid" id="e-step" href="parametric-tank-generator/examples/step/tall.step" download>Скачать STEP</a></div>
+      </div>
+      <div class="e-stage-foot"><span>Габариты относятся к корпусу · мм</span><a href="https://github.com/m0ves/portfolio/tree/main/engineering/parametric-tank-generator" target="_blank" rel="noopener">Исходники и запуск</a><span id="e-mode-status">Точная CAD-геометрия</span></div>
+    </section>
+
+    <section class="e-method" aria-labelledby="e-method-title">
+      <div class="e-method-intro"><span class="e-kicker">ИНСТРУМЕНТ ВМЕСТО РУЧНОГО ПОВТОРЕНИЯ</span><h2 id="e-method-title">Параметры меняются.<br>Логика остаётся.</h2><p>Размеры, стенка и положение узлов живут в JSON. Один Python-скрипт строит новую сборку и сохраняет STEP для CAD-систем.</p><button class="e-solid" data-brief="Инженерный инструмент">Обсудить похожую задачу</button></div>
+      <div class="e-code-panel"><div class="e-code-tabs" role="group" aria-label="JSON примера"><button data-code="tall" aria-pressed="true">tall.json</button><button data-code="wide" aria-pressed="false">wide.json</button></div><pre><code id="e-code"></code></pre><div class="e-code-footer"><span>Фрагмент конфигурации</span><a id="e-json" href="parametric-tank-generator/examples/tall.json" download>Полный JSON</a></div></div>
+    </section>
+
+    <section class="e-directions" aria-labelledby="e-directions-title"><div><span class="e-kicker">ДРУГИЕ ЗАДАЧИ ЭТОГО НАПРАВЛЕНИЯ</span><h2 id="e-directions-title">От одной детали<br>к инструменту.</h2></div><div class="e-direction-list"><article><span>КОНЦЕПТ</span><h3>Параметрические семейства</h3><p>Корпуса, крепления и переходники с общей логикой построения. Меняется набор параметров — сохраняется структура модели.</p></article><article><span>КОНЦЕПТ</span><h3>Техническая документация</h3><p>Связать параметры изделия, спецификацию и оформление документов в воспроизводимый процесс.</p></article></div></section>
+  </main>
+
+  <dialog class="e-dialog" id="e-proof" aria-labelledby="e-proof-title">
+    <div class="e-dialog-head"><span>ПРОВЕРЕННЫЙ CAD-КЕЙС</span><button data-close="e-proof" aria-label="Закрыть параметры">×</button></div>
+    <h2 id="e-proof-title">За формой<br>стоят параметры.</h2><p>Оба варианта повторно построены одним неизменённым Python-скриптом.</p>
+    <div class="e-table-wrap"><table><caption>Сравнение двух конфигураций</caption><thead><tr><th>Параметр</th><th>Высокий</th><th>Широкий</th></tr></thead><tbody><tr><th>Корпус, мм</th><td>740 × 345 × 470</td><td>880 × 500 × 245</td></tr><tr><th>Стенка, мм</th><td>3,2</td><td>4,5</td></tr><tr><th>Радиус, мм</th><td>55</td><td>67</td></tr><tr><th>Фланец X / Y, мм</th><td>−22,2 / 0</td><td>−220 / +70</td></tr><tr><th>Корректные твёрдые тела</th><td>102</td><td>97</td></tr><tr><th>Пересечения &gt; 0,01 мм³</th><td>0</td><td>0</td></tr></tbody></table></div>
+    <div class="e-proof-copy"><h3>Что проверено</h3><p>Повторное построение, импорт STEP в CadQuery и FreeCAD, корректность тел и объёмные пересечения. Во FreeCAD измерены положение фланца, проходное отверстие и толщина верхней стенки в контрольной точке.</p><p>Открытие исходных STEP в КОМПАС‑3D проверено автором проекта.</p><h3>Границы модели</h3><p>Крепёж, опоры и отдельные узлы упрощены. Прочность, герметичность и технология изготовления не рассчитывались. Разнесённый вид показывает состав модели, а не последовательность сборки.</p><p>Полные сборки с опорами и верхними узлами: 752 × 413 × 540,1 мм и 884 × 568 × 315,1 мм.</p></div>
+    <div class="e-proof-links"><a href="https://github.com/m0ves/portfolio/blob/main/engineering/parametric-tank-generator/README.md" target="_blank" rel="noopener">README и команды запуска</a><a href="parametric-tank-generator/verification/freecad-solids.json" target="_blank" rel="noopener">Результаты FreeCAD</a><a href="parametric-tank-generator/examples/step/tall.step" download>Высокий · STEP</a><a href="parametric-tank-generator/examples/step/wide.step" download>Широкий · STEP</a></div>
+  </dialog>
+  <noscript><p class="e-nojs">Интерактивная модель использует JavaScript. <a href="https://github.com/m0ves/portfolio/tree/main/engineering/parametric-tank-generator">Описание, исходники и STEP доступны на GitHub.</a></p></noscript>
+</body>
+</html>

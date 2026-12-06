@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0a100f">
+  <meta name="description" content="Navigator: интерактивная концепция локальной агентной среды. Исследуйте маршрут задачи, входные данные и проверку результата.">
+  <title>Navigator / AI-системы — Молдованов</title>
+  <link rel="icon" href="../assets/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../shared/common.css">
+  <link rel="stylesheet" href="style.css">
+  <script src="../shared/common.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body data-category="ai">
+  <header id="global-nav"></header>
+  <main class="navigator" id="main-content">
+    <section class="n-title-block" aria-labelledby="page-title">
+      <div class="n-title-line"><p class="n-kicker">Локальные модели / агентные системы</p><span class="n-concept">Концепт</span></div>
+      <h1 id="page-title">Navigator<span aria-hidden="true">_</span></h1>
+      <div class="n-title-bottom"><p>Маршрут задачи.<br> Данные каждого шага.</p><div class="n-demo-statement"><span>Интерактивная архитектура</span><p>Подготовленные примеры. Исследуйте маршрут и данные каждого шага.</p></div></div>
+    </section>
+
+    <section class="n-lab" aria-label="Исследование маршрутов задач">
+      <div class="n-taskbar"><span class="n-taskbar-label">Входная задача</span><div class="n-tasks" role="group" aria-label="Выбрать пример задачи"><button type="button" data-task="document" aria-pressed="true">Разобрать документ</button><button type="button" data-task="cad" aria-pressed="false">Подготовить CAD</button><button type="button" data-task="meeting" aria-pressed="false">Обработать встречу</button></div><span class="n-execution-label">Демо / без API</span></div>
+      <div class="n-lab-layout">
+        <div class="n-map-column">
+          <div class="n-map-scroll" tabindex="0" aria-label="Граф инструментов; на узком экране доступна горизонтальная прокрутка">
+            <div class="n-map" id="graph">
+              <div class="n-map-grid" aria-hidden="true"></div>
+              <span class="n-map-label n-map-label-input">ДАННЫЕ</span><span class="n-map-label n-map-label-tools">ИНСТРУМЕНТЫ</span><span class="n-map-label n-map-label-output">РЕЗУЛЬТАТ</span>
+              <svg class="n-connections" viewBox="0 0 1100 560" preserveAspectRatio="none" aria-hidden="true"><defs><filter id="wire-glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="3"/></filter></defs><path data-edge="input-router" d="M180 280 H220"/><path data-edge="router-extract" d="M380 280 C430 280 420 125 470 125"/><path data-edge="router-build" d="M380 280 H470"/><path data-edge="router-transcribe" d="M380 280 C430 280 420 435 470 435"/><path data-edge="extract-verify" d="M630 125 C685 125 665 280 720 280"/><path data-edge="build-verify" d="M630 280 H720"/><path data-edge="transcribe-verify" d="M630 435 C685 435 665 280 720 280"/><path data-edge="verify-output" d="M880 280 H920"/></svg>
+              <button type="button" class="n-node" data-node="input" style="--x:9.09;--y:50" aria-pressed="true"><span class="n-node-symbol" aria-hidden="true">[ ]</span><strong>Вход</strong><small>Исходные данные</small><span class="n-node-state">Ожидает</span></button>
+              <button type="button" class="n-node" data-node="router" style="--x:27.27;--y:50" aria-pressed="false"><span class="n-node-symbol" aria-hidden="true">⋈</span><strong>Маршрут</strong><small>Выбор инструмента</small><span class="n-node-state">Ожидает</span></button>
+              <button type="button" class="n-node" data-node="extract" style="--x:50;--y:22.32" aria-pressed="false"><span class="n-node-symbol" aria-hidden="true">≡</span><strong>Извлечение</strong><small>Текст и структура</small><span class="n-node-state">Ожидает</span></button>
+              <button type="button" class="n-node" data-node="build" style="--x:50;--y:50" aria-pressed="false"><span class="n-node-symbol" aria-hidden="true">{ }</span><strong>Построение</strong><small>Скрипт и параметры</small><span class="n-node-state">Не участвует</span></button>
+              <button type="button" class="n-node" data-node="transcribe" style="--x:50;--y:77.68" aria-pressed="false"><span class="n-node-symbol n-wave" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><strong>Расшифровка</strong><small>Речь и решения</small><span class="n-node-state">Не участвует</span></button>
+              <button type="button" class="n-node" data-node="verify" style="--x:72.73;--y:50" aria-pressed="false"><span class="n-node-symbol" aria-hidden="true">✓</span><strong>Проверка</strong><small>Условия результата</small><span class="n-node-state">Ожидает</span></button>
+              <button type="button" class="n-node" data-node="output" style="--x:90.91;--y:50" aria-pressed="false"><span class="n-node-symbol" aria-hidden="true">=</span><strong>Результат</strong><small>Файл или данные</small><span class="n-node-state">Ожидает</span></button>
+              <span class="n-coordinate n-coordinate-a" aria-hidden="true">INPUT</span><span class="n-coordinate n-coordinate-b" aria-hidden="true">OUTPUT</span>
+            </div>
+          </div>
+          <div class="n-runbar"><div class="n-run-buttons"><button type="button" class="n-primary" id="run-example">Пройти пример</button><button type="button" class="n-step" id="next-step">Следующий шаг</button><button type="button" class="n-reset" id="reset-example">Сбросить</button></div><span id="step-progress" aria-live="polite">Шаг 1 из 5</span></div>
+          <p class="n-map-caption">Нажмите на любой узел, чтобы увидеть его вход и выход. Подсветка показывает маршрут выбранной задачи.</p>
+        </div>
+        <aside class="n-inspector" aria-labelledby="inspector-title">
+          <div class="n-inspector-head"><span>Инспектор шага</span><span id="node-mode">В маршруте</span></div>
+          <h2 id="inspector-title">Вход</h2>
+          <p id="node-description">Исходные данные для выбранного примера.</p>
+          <div class="n-payload"><div><span>Вход</span><span id="input-format">text</span></div><pre id="node-input" tabindex="0"></pre></div>
+          <div class="n-payload n-payload-output"><div><span>Выход</span><span id="output-format">json</span></div><pre id="node-output" tabindex="0"></pre></div>
+          <button type="button" class="n-export" id="export-example">Скачать пример JSON</button>
+          <a id="real-case" class="n-real-case" href="../engineering/" hidden>Открыть реальный CAD-кейс</a>
+        </aside>
+      </div>
+    </section>
+
+    <section class="n-method" aria-labelledby="method-title"><div><p class="n-kicker">Принцип архитектуры</p><h2 id="method-title">Каждый шаг<br>можно проверить.</h2></div><div class="n-method-copy"><p>Система должна показывать, какие данные получила, какой инструмент выбрала и на чём основан результат.</p><p>В этом концепте можно исследовать маршруты документа, CAD-конфигурации и записи встречи. В реальной системе к этим точкам подключаются модели, скрипты и проверяемые источники.</p></div></section>
+    <section class="n-directions" aria-label="Проектируемые системы"><article><span>Концепт</span><h3>Navigator</h3><p>Общая среда для задач, специализированных инструментов и проверки результата.</p></article><article><span>Концепт</span><h3>Локальный сервер</h3><p>Модели, память, хранилище и доступ с нескольких устройств.</p></article><article><span>Концепт</span><h3>Ассистент на встрече</h3><p>Расшифровка разговора, принятые решения и список дальнейших задач.</p></article></section>
+    <section class="n-outro"><p>Какую задачу<br>передадим системе?</p><button type="button" data-brief="AI-система">Собрать бриф</button></section>
+  </main>
+  <noscript><p class="n-noscript">Для исследования графа нужен JavaScript. <a href="../">Вернуться к направлениям</a>.</p></noscript>
+</body>
+</html>

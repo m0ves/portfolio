@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Робототехника — Евгений Молдованов</title>
+  <meta name="description" content="Интерактивная лаборатория кинематики: управляйте двухзвенным манипулятором, проверяйте рабочую область и экспортируйте SVG-траекторию. Концепты робототехнических проектов.">
+  <meta name="theme-color" content="#f6f5f0"><link rel="icon" href="../assets/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../shared/common.css"><link rel="stylesheet" href="style.css">
+  <script src="../shared/common.js" defer></script><script type="module" src="app.js"></script>
+</head>
+<body class="robotics-page" data-category="robotics">
+  <header id="global-nav"></header>
+  <main>
+    <section class="r-lab" aria-labelledby="r-title">
+      <div class="r-topline"><p>LAB / 02</p><p><span class="r-dot"></span> ИНТЕРАКТИВНЫЙ КОНЦЕПТ</p></div>
+      <div class="r-heading"><h1 id="r-title">Робототехника.</h1><p>Задайте точку. <br>Механика найдёт движение.</p></div>
+      <div class="r-workspace">
+        <div class="r-plane">
+          <div class="r-plane-label"><span>PLANAR ARM</span><strong>2 DOF</strong></div>
+          <div class="r-coordinate-note">X / Y · мм<br><span>Звенья 160 + 120 мм</span></div>
+          <svg id="r-scene" viewBox="0 0 1000 700" role="group" aria-labelledby="r-svg-title r-svg-description">
+            <title id="r-svg-title">Двухзвенный плоский манипулятор</title>
+            <desc id="r-svg-description">Оранжевые звенья длиной 160 и 120 миллиметров. Перетащите перекрестие цели или задайте X и Y в панели. Кольцо обозначает достижимую рабочую область.</desc>
+            <defs>
+              <pattern id="r-grid-small" width="25" height="25" patternUnits="userSpaceOnUse"><path d="M 25 0 L 0 0 0 25" fill="none" stroke="#d6d7ce" stroke-width=".65"/></pattern>
+              <pattern id="r-grid" width="100" height="100" patternUnits="userSpaceOnUse"><rect width="100" height="100" fill="url(#r-grid-small)"/><path d="M 100 0 L 0 0 0 100" fill="none" stroke="#bfc2b8" stroke-width="1"/></pattern>
+              <mask id="r-workspace-mask"><rect width="1000" height="700" fill="black"/><circle cx="500" cy="350" r="280" fill="white"/><circle cx="500" cy="350" r="40" fill="black"/></mask>
+            </defs>
+            <rect width="1000" height="700" fill="url(#r-grid)"/>
+            <rect width="1000" height="700" fill="#ff6935" opacity=".055" mask="url(#r-workspace-mask)"/>
+            <g fill="none" stroke="#989c91" stroke-width="1"><path d="M 45 350 H 955 M 500 45 V 655"/><circle cx="500" cy="350" r="280" stroke-dasharray="5 8"/><circle cx="500" cy="350" r="40" stroke-dasharray="3 5"/></g>
+            <g class="r-axis-label" fill="#62685f"><text x="951" y="338">+X</text><text x="513" y="55">+Y</text><text x="787" y="373">280</text><text x="553" y="373">40</text><text x="451" y="375">0</text><text x="62" y="675">РАБОЧАЯ ОБЛАСТЬ / 40–280 ММ</text></g>
+            <polyline id="r-guide" fill="none" stroke="#a3a99a" stroke-width="2" stroke-dasharray="5 6" stroke-linejoin="round"/>
+            <polyline id="r-trace" fill="none" stroke="#ee4e19" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+            <g id="r-geometry" aria-hidden="true">
+              <line id="r-link1-edge" x1="500" y1="350" x2="660" y2="350" stroke="#283028" stroke-width="34" stroke-linecap="round"/>
+              <line id="r-link1" x1="500" y1="350" x2="660" y2="350" stroke="#ff6935" stroke-width="26" stroke-linecap="round"/>
+              <line id="r-link2-edge" x1="660" y1="350" x2="680" y2="230" stroke="#283028" stroke-width="30" stroke-linecap="round"/>
+              <line id="r-link2" x1="660" y1="350" x2="680" y2="230" stroke="#ff6935" stroke-width="22" stroke-linecap="round"/>
+              <circle cx="500" cy="350" r="27" fill="#f6f5f0" stroke="#283028" stroke-width="3"/><circle cx="500" cy="350" r="15" fill="#283028"/><path d="M 494 350 H 506 M 500 344 V 356" stroke="#fff" stroke-width="2"/>
+              <g id="r-elbow"><circle r="20" fill="#f6f5f0" stroke="#283028" stroke-width="3"/><circle r="9" fill="#283028"/><circle r="3" fill="#f6f5f0"/></g>
+              <g id="r-tool"><circle r="12" fill="#f6f5f0" stroke="#283028" stroke-width="3"/><circle r="4" fill="#283028"/></g>
+              <text id="r-link1-label" class="r-link-label">L₁ 160</text><text id="r-link2-label" class="r-link-label">L₂ 120</text>
+            </g>
+            <line id="r-unreachable-line" stroke="#d34020" stroke-width="2" stroke-dasharray="5 5" hidden/>
+            <g id="r-target" class="r-target" tabindex="0" role="button" aria-label="Цель манипулятора. Стрелки перемещают на 5 мм; Shift со стрелками — на 1 мм; Home возвращает исходную точку.">
+              <circle class="r-target-halo" r="30"/><circle class="r-target-ring" r="19"/><path d="M -30 0 H -11 M 11 0 H 30 M 0 -30 V -11 M 0 11 V 30"/>
+              <circle class="r-target-hit" r="34"/>
+            </g>
+          </svg>
+          <div class="r-plane-foot"><span>ПЕРЕТАЩИТЕ ПЕРЕКРЕСТИЕ</span><button id="r-reset" class="r-text-button">Сбросить ↺</button></div>
+        </div>
+        <aside class="r-controls" aria-label="Управление кинематикой">
+          <div class="r-controls-heading"><span>ПУЛЬТ</span><span id="r-status" class="r-reachable" role="status">Цель достижима</span></div>
+          <fieldset class="r-inputs"><legend>Координаты цели, мм</legend><label>X <input id="r-x" type="number" min="-350" max="350" step="1" value="180" inputmode="decimal"></label><label>Y <input id="r-y" type="number" min="-350" max="350" step="1" value="110" inputmode="decimal"></label></fieldset>
+          <div class="r-angles"><div><span>Плечо · θ₁</span><output id="r-angle1">0,0°</output></div><div><span>Локоть · θ₂</span><output id="r-angle2">0,0°</output></div></div>
+          <div class="r-elbow-choice"><span>Ветвь решения</span><div role="group" aria-label="Положение локтя"><button data-elbow="1" aria-pressed="true">Локоть +</button><button data-elbow="-1" aria-pressed="false">Локоть −</button></div></div>
+          <div class="r-path-choice"><span>Траектория инструмента</span><div role="group" aria-label="Форма траектории"><button data-path="circle" aria-pressed="true" aria-label="Окружность"><span aria-hidden="true">○</span>Круг</button><button data-path="square" aria-pressed="false" aria-label="Квадрат"><span aria-hidden="true">□</span>Квадрат</button><button data-path="monogram" aria-pressed="false" aria-label="Буква М"><span aria-hidden="true">М</span>Буква</button></div></div>
+          <div class="r-speed"><label for="r-speed">Скорость <output id="r-speed-value">60 мм/с</output></label><input id="r-speed" type="range" min="20" max="120" step="10" value="60"></div>
+          <button class="r-play" id="r-play" aria-pressed="false"><span id="r-play-icon" aria-hidden="true">▶</span><span id="r-play-label">Запустить траекторию</span></button>
+          <div class="r-progress"><span id="r-progress-fill"></span></div>
+          <button class="r-export" id="r-export">Экспорт траектории <span>SVG ↗</span></button>
+          <p class="r-control-note" id="r-control-note">Два звена, две ветви решения. Обе приводят инструмент в одну точку.</p>
+        </aside>
+      </div>
+      <div class="r-lab-bottom"><p>Координата → обратная кинематика → угол → движение.</p><span>ДЕМОНСТРАЦИЯ В БРАУЗЕРЕ</span></div>
+    </section>
+
+    <section class="r-explainer" aria-labelledby="r-explainer-title"><span class="r-kicker">ПОНЯТЬ ДО СБОРКИ</span><div><h2 id="r-explainer-title">Сначала — модель.<br>Потом — механизм.</h2><p>У реального устройства всё сложнее. Здесь можно исследовать геометрию: рабочую область, два положения локтя и движение рабочего инструмента по траектории.</p><details><summary>Что моделирует эта сцена</summary><p>Идеальный плоский манипулятор с двумя вращательными шарнирами и звеньями 160 и 120 мм. Углы вычисляются аналитически, а траектория проходится с постоянной линейной скоростью по её отрезкам.</p><p>Ограничения приводов, столкновения, люфты, ускорения и нагрузки в модель не включены. За пределами рабочей области показано ближайшее достижимое положение инструмента. Сцена не подключена к оборудованию; SVG содержит геометрическую траекторию.</p></details></div></section>
+
+    <section class="r-projects" aria-labelledby="r-projects-title"><div class="r-projects-heading"><div><span class="r-kicker">НАПРАВЛЕНИЯ ДЛЯ СЛЕДУЮЩИХ РАБОТ</span><h2 id="r-projects-title">От формулы<br>к устройству.</h2></div><p>Концепты показывают возможные задачи. Это не выполненные заказы и не отчёты об испытаниях.</p></div>
+      <article><span class="r-project-number">01</span><div><span class="r-concept">КОНЦЕПТ</span><h3>Plotter Lab</h3><p>Траектории, кинематика и подготовка движения для небольшого рисующего механизма.</p></div><span class="r-project-tag">ГЕОМЕТРИЯ / ДВИЖЕНИЕ</span></article>
+      <article><span class="r-project-number">02</span><div><span class="r-concept">КОНЦЕПТ</span><h3>SITL Playground</h3><p>Сценарии для виртуального аппарата: автоматизация проверки поведения до перехода к физическому прототипу.</p></div><span class="r-project-tag">СИМУЛЯЦИЯ / СЦЕНАРИИ</span></article>
+      <article><span class="r-project-number">03</span><div><span class="r-concept">КОНЦЕПТ</span><h3>Логика контроллера</h3><p>Состояния, входы и выходы: наглядная отладка алгоритма управления небольшим устройством.</p></div><span class="r-project-tag">КОНТРОЛЛЕРЫ / ЛОГИКА</span></article>
+      <div class="r-cta"><p>Есть механизм,<br>которому нужна логика?</p><button data-brief="Робототехника">Обсудить задачу <span>↗</span></button></div>
+    </section>
+  </main>
+  <noscript><p class="r-nojs">Для управления манипулятором нужен JavaScript. Это концептуальная демонстрация плоской двухзвенной кинематики.</p></noscript>
+</body>
+</html>
