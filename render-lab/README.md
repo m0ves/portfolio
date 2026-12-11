@@ -5,13 +5,13 @@ Reference renderer: [three-gpu-pathtracer](https://github.com/gkjohnson/three-gp
 ## Build and preview
 Requires Node 22.12+ (or a compatible newer Node). From this directory:
 ```sh
-npm install
+npm ci
 npm run check
 npm run dev
 npm run build
 npm run preview
 ```
-The Vite build produces a portable static site in dist/ with relative asset URLs. Do not copy node_modules or publish the raw source as a runnable site. Direct rendering dependency versions match upstream v0.0.30's peer ranges; commit a generated lockfile after successful build. Do not upgrade three-mesh-bvh independently without regression testing.
+The Vite build produces a portable static site in dist/ with relative asset URLs. Do not copy node_modules or publish the raw source as a runnable site. Direct rendering dependency versions match upstream v0.0.30's peer ranges; Use the committed lockfile for reproducible installs. Do not upgrade three-mesh-bvh independently without regression testing.
 
 ## Integration
 `src/studio.js` is the reusable core: load a GLB, normalize display scale, studio lighting, orbit controls, WebGPU progressive rendering, WebGL preview/fallback, pixel budgets, lifecycle. `src/main.js` is only the portfolio-specific model selection and UI. For an Azimut site, copy the core and supply that site's approved models and posters. Eventually publish a shared package instead of maintaining divergent copies. The existing homepage and its orbit-scene engine are untouched.
@@ -28,3 +28,5 @@ The Vite build produces a portable static site in dist/ with relative asset URLs
 ## Material library
 
 Six stock PBR presets and two 1K HDRI studios are declared in stock-assets.json. The actual files are stored under public/materials and shipped by Vite. Select the floor and light presets in the Render Lab UI; the engineering GLB source materials stay unchanged. For future scenes, import loadStockMaterial and loadStockEnvironment from src/material-library.js and supply a local baseUrl if the library is mounted at a different path. Run python3 scripts/import-stock.py --verify to validate completeness and hashes. The import script can rebuild the library from the original providers; it is not invoked in the browser or a normal build.
+
+The initial import produced 23 verified binary files (16,677,404 bytes). The temporary import workflow was removed after the files were committed. Normal CI uses npm ci and verifies the local assets without contacting the stock providers. To curate additional assets, update stock-assets.json, run the importer manually, inspect the provenance and commit the files.
