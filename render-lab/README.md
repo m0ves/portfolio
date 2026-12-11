@@ -1,6 +1,6 @@
 # Render Lab · draft
 
-Reference renderer: [three-gpu-pathtracer](https://github.com/gkjohnson/three-gpu-pathtracer), MIT. The author's [studio rover example](https://gkjohnson.github.io/tools/docs/three-gpu-pathtracer/) is the visual/performance reference. No NASA model or other external imagery is included. Original portfolio GLBs and posters are imported locally.
+Reference renderer: [three-gpu-pathtracer](https://github.com/gkjohnson/three-gpu-pathtracer), MIT. The author's [studio rover example](https://gkjohnson.github.io/tools/docs/three-gpu-pathtracer/) is the visual/performance reference. No NASA model is included. CC0 stock materials and HDRIs are catalogued separately; all assets are served locally. Original portfolio GLBs and posters are imported locally.
 
 ## Build and preview
 Requires Node 22.12+ (or a compatible newer Node). From this directory:
@@ -24,3 +24,7 @@ The Vite build produces a portable static site in dist/ with relative asset URLs
 - Keep a static poster available; no rendering at all on browsers without WebGL2 or WebGPU.
 - Verify notices for all distributed libraries and rights to every published asset.
 - Only after these tests, add a build step to the Pages workflow and navigation links. No production deployment in this branch.
+
+## Material library
+
+Six stock PBR presets and two 1K HDRI studios are declared in stock-assets.json. The actual files are stored under public/materials and shipped by Vite. Select the floor and light presets in the Render Lab UI; the engineering GLB source materials stay unchanged. For future scenes, import loadStockMaterial and loadStockEnvironment from src/material-library.js and supply a local baseUrl if the library is mounted at a different path. Run python3 scripts/import-stock.py --verify to validate completeness and hashes. The import script can rebuild the library from the original providers; it is not invoked in the browser or a normal build.

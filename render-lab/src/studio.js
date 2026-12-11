@@ -1,4 +1,5 @@
 import * as THREE from 'three';
+import { loadStockMaterial, loadStockEnvironment } from './material-library.js';
 import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
 import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
 import { RectAreaLightUniformsLib } from 'three/addons/lights/RectAreaLightUniformsLib.js';
@@ -22,10 +23,13 @@ function studioEnvironment() {
   return texture;
 }
 
-export async function createStudioScene(modelUrl) {
+export async function createStudioScene(modelUrl, { floorMaterial = 'brushed-concrete', environment = 'soft-studio' } = {}) {
   const scene = new THREE.Scene();
   scene.background = new THREE.Color(0x252c36);
-  scene.environment = studioEnvironment();
+  scene.environment = await loadStockEnvironment(environment).catch(error => {
+    console.warn('HDRI fallback', error);
+    return studioEnvironment();
+  });
   scene.environmentIntensity = .55;
   const model = (await new GLTFLoader().loadAsync(modelUrl)).scene;
   const wrapper = new THREE.Group();
@@ -41,8 +45,11 @@ export async function createStudioScene(modelUrl) {
   const center = bounds.getCenter(new THREE.Vector3());
   wrapper.position.set(-center.x, -bounds.min.y + .025, -center.z);
   scene.add(wrapper);
-  const floor = new THREE.Mesh(new THREE.PlaneGeometry(80, 80),
-    new THREE.MeshStandardMaterial({ color: 0x4c5562, roughness: .36, metalness: .12 }));
+  const floorPBR = await loadStockMaterial(floorMaterial, { repeat: 40 }).catch(error => {
+    console.warn('Floor material fallback', error);
+    return new THREE.MeshStandardMaterial({ color: 0x4c5562, roughness: .36, metalness: .12 });
+  });
+  const floor = new THREE.Mesh(new THREE.PlaneGeometry(80, 80), floorPBR);
   floor.rotation.x = -Math.PI / 2;
   scene.add(floor);
   const target = new THREE.Vector3(0, size.y * (2.2 / largest) / 2 + .025, 0);
@@ -77,9 +84,9 @@ function disposeScene(scene) {
  * One isolated view. The host owns the poster and status UI.
  * Scene changes invalidate the accumulated image; for a different GLB, remount.
  */
-export async function mountStudio(host, { modelUrl, mode = 'auto', onStatus = () => {} }) {
+export async function mountStudio(host, { modelUrl, mode = 'auto', floorMaterial, environment, onStatus = () => {} }) {
   const profile = matchMedia('(pointer: coarse)').matches ? PROFILES.mobile : PROFILES.desktop;
-  const { scene, camera, target } = await createStudioScene(modelUrl);
+  const { scene, camera, target } = await createStudioScene(modelUrl, { floorMaterial, environment });
   const controls = new OrbitControls(camera, host);
   controls.target.copy(target);
   controls.enableDamping = true; controls.enablePan = false;
