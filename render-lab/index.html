@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Render Lab — физическая визуализация</title>
+<link rel="stylesheet" href="./src/style.css">
+</head>
+<body>
+<main>
+<header><a href="../../">M0VES / PORTFOLIO</a><span>RENDER LAB · 01</span></header>
+<section class="intro"><p class="eyebrow">MATERIALS / LIGHT / OPTICS</p><h1>Физическая визуализация</h1><p>Экспериментальная студия для существующих моделей портфолио. Вращайте сцену, остановите камеру и наблюдайте накопление сэмплов.</p></section>
+<div class="toolbar">
+<label>Объект <select id="model"><option value="cubesat">CubeSat</option><option value="camera">Камера</option><option value="tank">Инженерная ёмкость</option></select></label>
+<label>Режим <select id="quality"><option value="auto">Path tracing (при поддержке)</option><option value="fast">Экономный WebGL</option></select></label>
+<label>Поверхность <select id="floor"></select></label>
+<label>Освещение <select id="environment"></select></label>
+<button id="reset" type="button" disabled>Сбросить вид</button>
+</div>
+<section id="stage" aria-label="Интерактивная 3D-сцена"><img id="poster" alt="Предварительная визуализация выбранной модели"><div id="viewport" aria-label="Управление камерой"></div></section>
+<footer><span id="status" role="status" aria-live="polite">Загрузка модели…</span><span id="provenance"></span></footer>
+<p class="note">Оригинальные модели портфолио; масштаб нормализован для презентации. Концепции CubeSat и камеры не являются изделиями, прошедшими инженерную валидацию. Рендерер: <a href="https://github.com/gkjohnson/three-gpu-pathtracer">Garrett Johnson / three-gpu-pathtracer</a> (MIT). Текстуры и HDRI: <a href="https://ambientcg.com/">ambientCG</a>, <a href="https://polyhaven.com/">Poly Haven</a> (CC0). <a href="./materials/provenance.json">Источники материалов</a>.</p>
+</main><script type="module" src="./src/main.js"></script>
+</body></html>
