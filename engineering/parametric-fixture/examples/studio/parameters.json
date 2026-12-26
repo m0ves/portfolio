@@ -1,0 +1,10 @@
+{
+  "name": "studio",
+  "base_width_mm": 360.0,
+  "base_depth_mm": 260.0,
+  "base_thickness_mm": 14.0,
+  "work_width_mm": 176.0,
+  "work_depth_mm": 124.0,
+  "work_height_mm": 35.0,
+  "reach_mm": 30.0
+}

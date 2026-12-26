@@ -14,3 +14,6 @@
 .section-fit{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:30px;align-items:center;margin-top:22px;border:1px solid var(--line);padding:clamp(16px,3vw,32px);background:var(--paper)}.section-fit .mono{font-size:11px;color:var(--sub);text-transform:uppercase}.section-fit h3{margin:8px 0;font-size:clamp(25px,3vw,40px);line-height:1.04;letter-spacing:-.04em;color:var(--forest)}.section-fit p{font-size:14px;line-height:1.55;color:var(--sub);margin:0}.section-fit img{max-width:100%;height:auto}@media(max-width:680px){.section-fit{grid-template-columns:1fr;gap:12px}}
 
 .code-and-copy pre{max-height:420px;white-space:pre-wrap;overflow-wrap:anywhere;align-self:start}.code-label{display:block;color:#9eb8a9;font:11px/1.5 var(--mono);letter-spacing:.06em;text-transform:uppercase;margin-bottom:12px}
+
+/* Explicit inline sizing prevents aspect-ratio/min-height transfer from widening narrow screens. */
+@media(max-width:850px){.case{grid-template-columns:minmax(0,1fr)}.stage{width:100%;max-width:100%;min-width:0}}

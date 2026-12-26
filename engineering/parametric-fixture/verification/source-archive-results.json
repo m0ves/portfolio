@@ -1,0 +1,17 @@
+{
+  "passed": true,
+  "configuration": {
+    "name": "archive_custom",
+    "base_width_mm": 379,
+    "base_depth_mm": 270,
+    "base_thickness_mm": 13,
+    "work_width_mm": 181,
+    "work_depth_mm": 128,
+    "work_height_mm": 35,
+    "reach_mm": 29
+  },
+  "solids": 42,
+  "step_bytes": 1588672,
+  "triangles": 31488,
+  "note": "Ran extracted source archive in new temporary folder."
+}

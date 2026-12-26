@@ -1,0 +1,69 @@
+{
+  "source_zip_sha256": "d85e43a54110210076fb0ab92e68b78a0846657f877553f1976514912fd7bd5f",
+  "source_zip_bytes": 26251,
+  "fresh_extract": true,
+  "noncatalog_config": {
+    "name": "acceptance",
+    "frame_width_mm": 777,
+    "frame_depth_mm": 413,
+    "height_mm": 1298,
+    "pitch_mm": 72,
+    "shelf_slots": [
+      1,
+      5,
+      10
+    ],
+    "finish": "pearl"
+  },
+  "solid_count": 101,
+  "envelope_mm": [
+    851.0,
+    523.0,
+    1298.0
+  ],
+  "max_overlap_mm3": 0.0,
+  "part_skus": 15,
+  "joint_count": 36,
+  "step_reimport": {
+    "solid_count": 101,
+    "all_valid": true,
+    "max_relative_volume_difference": 6.307431262313409e-12,
+    "pass": true
+  },
+  "mesh": {
+    "nodes": 101,
+    "max_bbox_error_mm": 0.02009658535644121,
+    "instance_triangles": 69644,
+    "unique_triangles": 24232,
+    "zero_area_triangles": 0,
+    "unique_meshes": 26,
+    "glb_bytes": 760212
+  },
+  "generated_files": {
+    "parts.zip": {
+      "bytes": 277692,
+      "sha256": "b26436118d128ed8d96f6187730f332287de167402b0bb06107bb710d6fb6166"
+    },
+    "assembly.step": {
+      "bytes": 4447298,
+      "sha256": "d4529ebe197481fdacb3ce1936803580d1f24780a177e4a6f3580515a82966c6"
+    },
+    "bom.csv": {
+      "bytes": 1946,
+      "sha256": "cd43a34ac006e4cc0d767af999916f9d0513dfc860c858c6cbeea48b0b89eccf"
+    },
+    "config.json": {
+      "bytes": 182,
+      "sha256": "a6b6ab6703cff1936ad9347f0af20d91e650d6cfbdfac23b46e4663a763cc3b1"
+    },
+    "verification.json": {
+      "bytes": 66151,
+      "sha256": "efd9ac71051d717bf73bc76bf45ced01c2f985f50192a9b783fa3bce8588ca43"
+    },
+    "assembly.glb": {
+      "bytes": 760212,
+      "sha256": "1d0eca20a4178877af857c58ec59953ac3eefa8576f9318249b982848f153350"
+    }
+  },
+  "pass": true
+}

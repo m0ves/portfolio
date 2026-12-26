@@ -13,3 +13,10 @@
 @media(max-width:700px){.web-page .web-masthead{grid-template-columns:1fr;gap:14px}.web-page .masthead-copy{grid-column:1;grid-row:2;justify-content:flex-start}.web-page .masthead-copy p{font-size:18px;line-height:1.2}.web-page .web-brief{grid-column:1;grid-row:3;justify-self:start}}
 .web-page .project-actions p .project-kind{font-size:inherit;color:inherit}.web-page .experiment-picker strong{font-style:italic}.web-page .project-picker button[data-project=studioatlas]{margin-top:14px;border-top:1px solid #11150f80}.web-page .rail-label{line-height:1.5}.web-page .project-actions>p{max-width:390px}
 @media(max-width:760px){.web-page .project-picker button[data-project=studioatlas]{margin-top:0;border-top:0;border-left:1px solid #11150f55;padding-left:23px}.web-page .project-picker button[data-project=studioatlas][aria-pressed=true]:before{left:23px}.web-page .project-actions>p{max-width:none}}
+
+/* Category controls keep the expanded portfolio browsable without losing the live preview. */
+.web-page .project-filters{display:flex;flex-wrap:wrap;gap:6px;margin:-7px 0 8px}
+.web-page .project-filters button{border:1px solid #11150f75;border-radius:20px;padding:7px 11px;background:transparent;color:#11150f;font-size:12px;line-height:1.2}
+.web-page .project-filters button[aria-pressed=true]{background:#11150f;color:#dcff4f}
+.web-page .project-count{font-size:12px;color:#434c24;margin-bottom:6px}
+@media(max-width:760px){.web-page .project-filters{margin:0 0 8px}.web-page .project-filters button{min-height:36px;font-size:13px}.web-page .project-picker{scroll-padding-inline:12px}.web-page .project-picker button[data-project=studioatlas]:first-child{border-left:0;padding-left:0}}

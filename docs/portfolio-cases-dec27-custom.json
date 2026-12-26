@@ -1,0 +1,75 @@
+{
+  "purpose": "Independent non-catalog parameter regeneration, not physical manufacturing validation",
+  "ALIGN": {
+    "input": {
+      "name": "client_check",
+      "base_width_mm": 360,
+      "base_depth_mm": 270,
+      "base_thickness_mm": 14,
+      "work_width_mm": 160,
+      "work_depth_mm": 106,
+      "work_height_mm": 34,
+      "reach_mm": 30
+    },
+    "valid_solids": 42,
+    "pair_check": {
+      "pairs": 861,
+      "boolean_candidates": 35,
+      "max_overlap_mm3": 0,
+      "overlaps": [],
+      "passed": true
+    },
+    "base_bounds_mm": [
+      -180.0,
+      -135.0,
+      0.0,
+      180.0,
+      135.0,
+      14.0
+    ],
+    "step_roundtrip": {
+      "solids": 42,
+      "valid": 42,
+      "max_relative_volume_error": 1.0000094498957894e-12,
+      "passed": true
+    },
+    "passed": true,
+    "step_sha256": "9a5d3f06fa345440cfc213c6cb04679b1e5a16bd52c8430e0a21dbc9438c9f29",
+    "generator_sha256": "75ffa5823fa8049564ba07ebd6c04f34b827ac8a3dc62ec5a250aef29a5928b0"
+  },
+  "TESSERA": {
+    "input": {
+      "name": "client_check",
+      "frame_width_mm": 820,
+      "frame_depth_mm": 430,
+      "height_mm": 1340,
+      "pitch_mm": 72,
+      "shelf_slots": [
+        0,
+        4,
+        8,
+        12
+      ],
+      "finish": "pearl"
+    },
+    "valid_solids": 120,
+    "measured_envelope_mm": [
+      894.0,
+      540.0,
+      1340.0
+    ],
+    "pair_candidates": 7140,
+    "exact_boolean_pairs": 136,
+    "max_overlap_mm3": 0.0,
+    "joint_count": 44,
+    "step_roundtrip": {
+      "solid_count": 120,
+      "all_valid": true,
+      "max_relative_volume_difference": 3.722193485225903e-11,
+      "pass": true
+    },
+    "passed": true,
+    "step_sha256": "b0f2518efc406c6852f52fa8c8053ac15d4fa93f9221259e9468751912861144",
+    "generator_sha256": "c44a331e948ebad5623599e086a265e4f95f877be5a655c4c00c0b95aea582e1"
+  }
+}

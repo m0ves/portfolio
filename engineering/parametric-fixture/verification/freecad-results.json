@@ -1,0 +1,49 @@
+{
+  "FreeCAD": [
+    "1",
+    "0",
+    "0",
+    "",
+    "https://code.launchpad.net/~vcs-imports/freecad/trunk",
+    "2026/08/25 11:49:11"
+  ],
+  "cases": {
+    "compact": {
+      "native_solids": 42,
+      "expected": 42,
+      "valid": 42,
+      "max_bbox_error_mm": 2.2635000007653616e-07,
+      "max_relative_volume_error": 2.364539552633699e-10,
+      "actual_boolean_calls": 35,
+      "all_pairs": 861,
+      "max_overlap_mm3": 0,
+      "overlaps": [],
+      "passed": true
+    },
+    "studio": {
+      "native_solids": 42,
+      "expected": 42,
+      "valid": 42,
+      "max_bbox_error_mm": 2.2635000007653616e-07,
+      "max_relative_volume_error": 3.9338067859416045e-10,
+      "actual_boolean_calls": 35,
+      "all_pairs": 861,
+      "max_overlap_mm3": 0,
+      "overlaps": [],
+      "passed": true
+    },
+    "wide": {
+      "native_solids": 42,
+      "expected": 42,
+      "valid": 42,
+      "max_bbox_error_mm": 2.2635000007653616e-07,
+      "max_relative_volume_error": 5.35422590976842e-10,
+      "actual_boolean_calls": 35,
+      "all_pairs": 861,
+      "max_overlap_mm3": 0,
+      "overlaps": [],
+      "passed": true
+    }
+  },
+  "all_pass": true
+}

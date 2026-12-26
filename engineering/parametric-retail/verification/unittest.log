@@ -1,0 +1,27 @@
+Cannot create cache home directory: '/home/agent/.cache/ezdxf', cache files will not be saved.
+See also issue https://github.com/mozman/ezdxf/issues/923.
+test_01_unknown (__main__.T.test_01_unknown) ... ok
+test_02_width (__main__.T.test_02_width) ... ok
+test_03_depth (__main__.T.test_03_depth) ... ok
+test_04_height (__main__.T.test_04_height) ... ok
+test_05_pitch (__main__.T.test_05_pitch) ... ok
+test_06_sorted (__main__.T.test_06_sorted) ... ok
+test_07_unique (__main__.T.test_07_unique) ... ok
+test_08_slot_type (__main__.T.test_08_slot_type) ... ok
+test_09_spacing (__main__.T.test_09_spacing) ... ok
+test_10_slot_end (__main__.T.test_10_slot_end) ... ok
+test_11_slot_start (__main__.T.test_11_slot_start) ... ok
+test_12_nan (__main__.T.test_12_nan) ... ok
+test_13_finish (__main__.T.test_13_finish) ... ok
+test_14_path (__main__.T.test_14_path) ... ok
+test_15_boolean_dimension (__main__.T.test_15_boolean_dimension) ... ok
+test_16_catalog_configs (__main__.T.test_16_catalog_configs) ... ok
+test_17_slot_mapping (__main__.T.test_17_slot_mapping) ... ok
+test_18_noncatalog_real_geometry (__main__.T.test_18_noncatalog_real_geometry) ... acceptance {"solid_count": 101, "unique_skus": 15, "measured_envelope_mm": [851.0, 523.0, 1298.0], "pair_candidates": 5050, "exact_boolean_pairs": 112, "max_overlap_mm3": 0.0, "joint_count": 36, "step_reimport": {"solid_count": 101, "all_valid": true, "max_relative_volume_difference": 6.307431262313409e-12, "pass": true}, "seconds": 1.895, "pass_": true}
+ok
+test_19_bom_and_parts (__main__.T.test_19_bom_and_parts) ... ok
+
+----------------------------------------------------------------------
+Ran 19 tests in 8.193s
+
+OK

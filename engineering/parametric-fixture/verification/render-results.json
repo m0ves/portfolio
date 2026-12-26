@@ -1,0 +1,65 @@
+{
+  "all_pass": true,
+  "renders": [
+    {
+      "name": "studio-work",
+      "engine": "Blender Cycles CPU",
+      "samples": 80,
+      "resolution": [
+        1000,
+        760
+      ],
+      "raw_png_sha256": "5335756891510a9f33a0effcd303d5a9bad6a4ede71512e80a0353d192c78cfa",
+      "webp_sha256": "6ca1078f2e4ef5a450fd6e8384c930a3eafedd4b2ffad8bdcc673db1f29c9d43",
+      "raw_bytes": 1060318,
+      "webp_bytes": 21424,
+      "finished": true,
+      "postprocessing": "ffmpeg single-frame NLMeans s=3.0:p=5:r=11, then WebP quality 86"
+    },
+    {
+      "name": "compact-empty",
+      "engine": "Blender Cycles CPU",
+      "samples": 80,
+      "resolution": [
+        1000,
+        760
+      ],
+      "raw_png_sha256": "5fe350b1f765ad631ea242537404b4f6521ce500b77f0712d8daeb6ad8c73b86",
+      "webp_sha256": "de975392f2410021db2985957287e47f60d8003ad44fa1dcc7f676c912bd9854",
+      "raw_bytes": 1058323,
+      "webp_bytes": 24680,
+      "finished": true,
+      "postprocessing": "ffmpeg single-frame NLMeans s=3.0:p=5:r=11, then WebP quality 86"
+    },
+    {
+      "name": "wide-empty",
+      "engine": "Blender Cycles CPU",
+      "samples": 80,
+      "resolution": [
+        1000,
+        760
+      ],
+      "raw_png_sha256": "f9221a03d74adba4ccf1b500f0e2fb9ed7a7e6e491ba60eccc32116b1abf5661",
+      "webp_sha256": "e706873bf189c56ff4a26622a0e6347063afb8644840f166986ec7a3c40e6f3f",
+      "raw_bytes": 1034327,
+      "webp_bytes": 19150,
+      "finished": true,
+      "postprocessing": "ffmpeg single-frame NLMeans s=3.0:p=5:r=11, then WebP quality 86"
+    },
+    {
+      "name": "studio-explode",
+      "engine": "Blender Cycles CPU",
+      "samples": 80,
+      "resolution": [
+        1000,
+        760
+      ],
+      "raw_png_sha256": "5f765cac668fa1357d16aa2271d6ec9fdfa409625ba4f133ff83147cb70bee7d",
+      "webp_sha256": "8c169f385c2a24ab747b077b1b309cc0fa55d2d070e44c02dc1e39b3e1086ab6",
+      "raw_bytes": 1107139,
+      "webp_bytes": 24342,
+      "finished": true,
+      "postprocessing": "ffmpeg single-frame NLMeans s=3.0:p=5:r=11, then WebP quality 86"
+    }
+  ]
+}

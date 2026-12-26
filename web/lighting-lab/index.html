@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#eae6dc">
+  <meta name="description" content="LUMEN / Lighting Lab: независимый концепт сайта световой мастерской с коллекцией авторских светильников, 3D-конфигуратором, подбором отделок и сравнением комплектаций.">
+  <title>LUMEN — Световая мастерская, коллекция 01</title>
+  <link rel="icon" type="image/svg+xml" href="mark.svg">
+  <link rel="preload" href="../../shared/fonts/onest.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="app.mjs"></script>
+</head>
+<body>
+  <a class="skip" href="#lab">Перейти к подбору светильника</a>
+  <header class="mast">
+    <a class="logo" href="#top" aria-label="LUMEN — в начало"><i></i>LUMEN<span>LIGHTING LAB.</span></a>
+    <nav aria-label="Разделы сайта"><a href="#collection">Коллекция</a><a href="#lab">Конфигуратор</a><a href="#compare">Сравнение <span id="nav-count" class="count">0</span></a></nav>
+    <a class="portfolio-link" href="../">Портфолио <span>↗</span></a>
+  </header>
+  <main id="top">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-content">
+        <p class="eyebrow"><span class="live-dot"></span>ATELIER 01 / КОЛЛЕКЦИЯ ФОРМ</p>
+        <h1 id="hero-title">Свет как<br><em>материал.</em></h1>
+        <p>Три силуэта. Спокойные поверхности. Живой свет, который меняется вместе с пространством.</p>
+        <a class="hero-cta" href="#lab">Собрать свой светильник <span aria-hidden="true">↘</span></a>
+        <div class="hero-meta"><span>01 — 03</span><span>Дизайн-концепт · 2026</span></div>
+      </div>
+      <figure class="hero-image">
+        <img src="assets/collection.webp" alt="Три оригинальных светильника LUMEN: терракотовый настольный, белый подвесной и оливковый напольный в тёплом архитектурном интерьере" width="1320" height="980" fetchpriority="high">
+        <figcaption>СЕРИЯ 01 <span>·</span> ТЕПЛО МИНЕРАЛОВ</figcaption>
+        <div class="hero-index">L<span>01</span>.</div>
+      </figure>
+    </section>
+
+    <section class="wrap collection" id="collection" aria-labelledby="collection-title">
+      <div class="section-head">
+        <div><p class="eyebrow">01 / КАТАЛОГ</p><h2 id="collection-title">Три характера<br><em>одного света.</em></h2></div>
+        <p>От чтения в одиночестве до общего стола. Выберите предмет, затем свои пропорции, поверхность и температуру света.</p>
+      </div>
+      <div id="product-grid" class="product-grid" role="list">
+        <article class="product-card" role="listitem">
+          <div class="image-wrap"><img src="assets/mira.webp" width="900" height="760" alt="Mira — светильник с куполообразным плафоном и латунным основанием" loading="lazy"><span>01 / TABLE</span></div>
+          <div class="product-detail"><div><h3>Mira</h3><span>Настольный</span></div><strong>от 24 500 ₽</strong></div><button data-product="mira" type="button" class="product-button">Настроить <span>↗</span></button>
+        </article>
+        <article class="product-card" role="listitem">
+          <div class="image-wrap"><img src="assets/vesper.webp" width="900" height="760" alt="Vesper — подвесной светильник с широким матовым отражателем" loading="lazy"><span>02 / PENDANT</span></div>
+          <div class="product-detail"><div><h3>Vesper</h3><span>Подвесной</span></div><strong>от 31 800 ₽</strong></div><button data-product="vesper" type="button" class="product-button">Настроить <span>↗</span></button>
+        </article>
+        <article class="product-card" role="listitem">
+          <div class="image-wrap"><img src="assets/terra.webp" width="900" height="760" alt="Terra — высокий оливковый напольный светильник с раскрытым конусом" loading="lazy"><span>03 / FLOOR</span></div>
+          <div class="product-detail"><div><h3>Terra</h3><span>Напольный</span></div><strong>от 45 900 ₽</strong></div><button data-product="terra" type="button" class="product-button">Настроить <span>↗</span></button>
+        </article>
+      </div>
+    </section>
+
+    <section class="lab-section" id="lab" aria-labelledby="lab-title">
+      <div class="wrap">
+        <div class="section-head lab-head"><div><p class="eyebrow">02 / LIGHTING LAB</p><h2 id="lab-title">Соберите <em>свой.</em></h2></div><p>Меняйте форму, фактуру и свет. Параметры, модели и расчёт связаны между собой.</p></div>
+        <div class="workspace">
+          <section class="stage-column" aria-label="Модель светильника">
+            <div class="stage" id="stage">
+              <div class="stage-top">
+                <div><span class="stage-kicker">LUMEN / КОЛЛЕКЦИЯ 01</span><strong id="stage-name">MIRA</strong></div>
+                <span class="stage-status" id="stage-status" role="status">Студийный рендер</span>
+              </div>
+              <div class="model-viewport" id="model-viewport">
+                <img id="stage-poster" src="assets/mira.webp" alt="Студийный рендер базовой конфигурации Mira" width="900" height="760">
+                <div id="fallback" hidden></div>
+                <div id="canvas-host" hidden></div>
+              </div>
+              <div class="viewbar" aria-label="Настройки просмотра">
+                <button id="activate-3d" type="button" aria-pressed="false">◎ <span>3D-модель</span></button>
+                <button id="view-orbit" data-view="orbit" aria-label="Перспектива" aria-pressed="true" disabled type="button">◈</button>
+                <button id="view-front" data-view="front" aria-label="Вид спереди" aria-pressed="false" disabled type="button">□</button>
+                <button id="view-under" data-view="under" aria-label="Вид снизу" aria-pressed="false" disabled type="button">▽</button>
+                <button id="zoom-out" aria-label="Отдалить" disabled type="button">−</button>
+                <button id="zoom-in" aria-label="Приблизить" disabled type="button">+</button>
+              </div>
+              <div class="stage-bottom"><span id="stage-dim">Ø 300 × 470 мм</span><button type="button" id="night-toggle" aria-pressed="false"><span aria-hidden="true">◐</span> Вечерний свет</button></div>
+            </div>
+            <div class="stage-info">
+              <div><span class="micro">АРТИКУЛ КОНФИГУРАЦИИ</span><code id="config-code">MIRA–S–CL–BR–2700–75</code></div>
+              <button id="reset-camera" type="button" class="text-btn" disabled>Сбросить вид ↺</button>
+            </div>
+            <div id="model-notice">Изображение базовой конфигурации. Измените параметры или включите 3D. Вращение мышью и клавишами, +/− масштаб.</div>
+            <div class="facts">
+              <div><small>01 / ГЕОМЕТРИЯ</small><span id="dimensions-fact">Ø 300 × 470 мм</span></div>
+              <div><small>02 / LED</small><span id="source-fact">8 Вт / 680 лм*</span></div>
+              <div><small>03 / СВЕТ</small><span id="temperature-fact">2700 К · 75%</span></div>
+            </div>
+            <p class="fineprint">* Номинальные демонстрационные параметры. Оттенки и яркость на экране условны; фактическая фотометрия и электробезопасность не проверялись.</p>
+          </section>
+          <section class="config-panel" aria-label="Настройка светильника">
+            <div class="config-heading"><div><p class="eyebrow" id="product-kind">01 / НАСТОЛЬНЫЙ</p><h3 id="product-name">Mira.</h3></div><button id="reset-config" class="text-btn" type="button">Стандарт ↺</button></div>
+            <p id="product-description" class="product-desc">Округлый металлический купол, тонкая опора и рассеиватель с тёплым свечением.</p>
+            <form id="config-form" novalidate>
+              <fieldset><legend>01. Модель</legend><div class="segments" id="model-choices"></div></fieldset>
+              <fieldset><legend>02. Размер <output id="size-label">Ø 300 × 470 мм</output></legend><div class="segments" id="size-choices"></div></fieldset>
+              <fieldset><legend>03. Плафон <output id="shade-label">Глина</output></legend><div class="swatches" id="shade-choices"></div></fieldset>
+              <fieldset><legend>04. Металл <output id="metal-label">Матовая латунь</output></legend><div class="swatches metal-swatches" id="metal-choices"></div></fieldset>
+              <fieldset><legend>05. Температура, K <output id="kelvin-label">Тёплый</output></legend><div class="segments temps" id="light-choices"></div><div class="light-gradient" aria-hidden="true"></div></fieldset>
+              <fieldset class="brightness-field"><legend>06. Яркость <output id="brightness-label" for="brightness">75%</output></legend><input type="range" min="0" max="100" step="1" value="75" id="brightness" aria-label="Яркость"><div class="range-label"><span>Выкл.</span><span>100%</span></div></fieldset>
+            </form>
+            <a class="mobile-model" href="#stage">К модели ↑</a>
+            <div class="estimate"><div><p class="micro">РАСЧЁТНАЯ СТОИМОСТЬ</p><strong id="estimate" aria-live="polite">—</strong><small>Демо-цена без оплаты и заказа.</small></div><button type="button" id="open-spec" class="primary">Спецификация <span>↗</span></button></div>
+            <div class="action-row">
+              <button id="add-compare" type="button">+ В сравнение</button><button id="share" type="button">Ссылка ↗</button><button id="import" type="button">Загрузить JSON ↓</button><input id="import-file" type="file" accept=".json,application/json" hidden>
+            </div>
+            <div class="share-field" id="share-field" hidden><label for="share-url">Ссылка на конфигурацию</label><input id="share-url" readonly></div>
+            <div id="feedback" role="status" aria-live="polite"></div>
+            <noscript><p class="fineprint">Для выбора параметров нужен JavaScript. Каталог остаётся доступен.</p></noscript>
+          </section>
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap compare-section" id="compare" aria-labelledby="compare-title">
+      <div class="section-head"><div><p class="eyebrow">03 / ВЫБОР</p><h2 id="compare-title">Сохраните <em>варианты.</em></h2></div><p>Сравните до трёх собранных конфигураций. Изменения в лаборатории не затрагивают сохранённые варианты.</p></div>
+      <div class="compare-toolbar"><span id="compare-status" class="micro">0 ИЗ 3 ВАРИАНТОВ</span><button type="button" id="clear-compare" class="text-btn" disabled>Очистить</button></div>
+      <div id="compare-grid" class="compare-grid"></div>
+      <template id="empty-template"><div class="comparison-empty"><span>+</span><strong>Новый вариант</strong><p>Соберите конфигурацию в лаборатории, затем добавьте её в сравнение.</p><a href="#lab">Перейти к настройкам ↗</a></div></template>
+    </section>
+
+    <section class="editorial">
+      <div class="wrap editorial-grid"><div><p class="eyebrow">04 / МЕТОД</p><h2>Не просто<br><em>каталог.</em></h2></div><article><span>01</span><h3>Параметрическая форма.</h3><p>Силуэты строятся из профилей, вращаемых вокруг оси. Размеры задают реальную геометрию, а не масштаб изображения.</p></article><article><span>02</span><h3>Один источник данных.</h3><p>Каталог, спецификация, цена и интерактивная модель используют общую таблицу параметров. Варианты можно восстановить из JSON.</p></article><article><span>03</span><h3>Локальный подбор.</h3><p>Всё работает на стороне браузера. Сохранение и выгрузка не требуют аккаунта и не отправляют запросов продавцу.</p></article></div>
+    </section>
+  </main>
+
+  <footer class="footer"><div class="wrap footer-inner"><a class="logo" href="#top"><i></i>LUMEN<span>LIGHTING LAB.</span></a><p>Независимый демонстрационный проект веб-разработки и визуализации. Не действующий магазин.</p><div class="footer-links"><a href="../">Веб-портфолио ↗</a><a href="../../#contact">Обсудить похожий проект ↗</a></div></div></footer>
+  <dialog id="spec-dialog" aria-labelledby="spec-title">
+    <div class="dialog-body">
+      <div class="dialog-head"><div><p class="eyebrow">LUMEN / ЛИСТ КОНФИГУРАЦИИ</p><h2 id="spec-title">Ваш светильник.</h2></div><button type="button" id="close-spec" aria-label="Закрыть">×</button></div>
+      <div id="spec-summary"></div>
+      <table class="spec-table"><thead><tr><th scope="col">Позиция</th><th scope="col">Цена</th></tr></thead><tbody id="spec-lines"></tbody><tfoot><tr><th scope="row">Итого</th><td id="spec-total"></td></tr></tfoot></table>
+      <label class="comment-label" for="brief-comment">Комментарий для проекта (необязательно)</label><textarea rows="3" maxlength="1000" id="brief-comment" placeholder="Например: для спальни в тёплых тонах"></textarea>
+      <p class="fineprint">Скачивание создаёт локальный бриф. Ничего не отправляется, цены демонстрационные. Производство, светораспределение и электробезопасность не сертифицированы.</p>
+      <div class="dialog-actions"><button type="button" id="download-json" class="primary">Скачать JSON ↓</button><button type="button" id="download-csv" class="secondary">Скачать CSV ↓</button></div>
+    </div>
+  </dialog>
+</body>
+</html>

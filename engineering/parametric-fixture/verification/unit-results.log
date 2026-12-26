@@ -1,0 +1,27 @@
+Cannot create cache home directory: '/home/agent/.cache/ezdxf', cache files will not be saved.
+See also issue https://github.com/mozman/ezdxf/issues/923.
+test_15_distinct_parameter_geometry (__main__.Geometry.test_15_distinct_parameter_geometry) ... ok
+test_16_positive_overlap_rejected (__main__.Geometry.test_16_positive_overlap_rejected) ... ok
+test_17_contact_is_not_overlap (__main__.Geometry.test_17_contact_is_not_overlap) ... ok
+test_18_real_cli_fourth_case_and_safe_repeat (__main__.Geometry.test_18_real_cli_fourth_case_and_safe_repeat) ... ok
+test_19_exported_native_counts (__main__.Geometry.test_19_exported_native_counts) ... ok
+test_20_exported_same_contact_planes (__main__.Geometry.test_20_exported_same_contact_planes) ... ok
+test_01_three_inputs (__main__.Inputs.test_01_three_inputs) ... ok
+test_02_bool (__main__.Inputs.test_02_bool) ... ok
+test_03_nan (__main__.Inputs.test_03_nan) ... ok
+test_04_inf (__main__.Inputs.test_04_inf) ... ok
+test_05_min (__main__.Inputs.test_05_min) ... ok
+test_06_max (__main__.Inputs.test_06_max) ... ok
+test_07_name_escape (__main__.Inputs.test_07_name_escape) ... ok
+test_08_bad_name (__main__.Inputs.test_08_bad_name) ... ok
+test_09_non_numeric (__main__.Inputs.test_09_non_numeric) ... ok
+test_10_unknown_field (__main__.Inputs.test_10_unknown_field) ... ok
+test_11_missing_field (__main__.Inputs.test_11_missing_field) ... ok
+test_12_insufficient_X (__main__.Inputs.test_12_insufficient_X) ... ok
+test_13_insufficient_Y (__main__.Inputs.test_13_insufficient_Y) ... ok
+test_14_numeric_float_accepted (__main__.Inputs.test_14_numeric_float_accepted) ... ok
+
+----------------------------------------------------------------------
+Ran 20 tests in 9.101s
+
+OK

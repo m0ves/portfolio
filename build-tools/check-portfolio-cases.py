@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Verify the four independent showcase cases and their local HTML references.
+"""Verify the independent showcase cases and their local HTML references.
 
 Run from any directory. This is a static release gate, not a browser/CAD test.
 """
@@ -17,6 +17,10 @@ CASES = (
     "web/strata-atlas",
     "engineering/parametric-enclosure",
     "engineering/parametric-workshop",
+    "web/lighting-lab",
+    "web/operations-studio",
+    "engineering/parametric-fixture",
+    "engineering/parametric-retail",
 )
 ENTRY_PAGES = ("index.html", "web/index.html", "engineering/index.html")
 

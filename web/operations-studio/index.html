@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#172720">
+  <meta name="description" content="ORBITAL OPS — интерактивный демонстрационный B2B-диспетчер заказов: зависимости, сроки, загрузка, реестр, локальные данные.">
+  <title>ORBITAL OPS — Диспетчерская заказов</title>
+  <link rel="icon" type="image/svg+xml" href="assets/mark.svg">
+  <link rel="preload" href="assets/onest.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="app.mjs"></script>
+</head>
+<body>
+  <a class="skip" href="#workspace">К рабочей области</a>
+  <div class="shell">
+    <aside class="side" aria-label="Навигация по рабочей области">
+      <div class="brand"><img src="assets/mark.svg" width="40" height="40" alt=""><div><strong>ORBITAL<span> / </span>OPS</strong><small>ORDER OPERATIONS</small></div></div>
+      <div class="workspace-label"><div class="workspace-icon" aria-hidden="true">M<span>.</span></div><div><strong>Мастерская</strong><small>Демо-пространство</small></div><span class="workspace-indicator" aria-hidden="true"></span></div>
+      <p class="nav-caption">РАБОЧАЯ ОБЛАСТЬ</p>
+      <nav class="navigation" aria-label="Представления">
+        <button type="button" class="nav-btn" data-view="board" aria-current="page"><span class="nav-i" data-icon="board"></span><span>Диспетчерская</span><span class="nav-count" id="nav-count">—</span></button>
+        <button type="button" class="nav-btn" data-view="registry"><span class="nav-i" data-icon="list"></span><span>Реестр заказов</span></button>
+        <button type="button" class="nav-btn" data-view="analytics"><span class="nav-i" data-icon="bars"></span><span>Аналитика</span></button>
+      </nav>
+      <p class="nav-caption service-caption">СЕРВИС</p>
+      <button type="button" class="nav-btn data-nav" id="data-nav"><span class="nav-i" data-icon="database"></span><span>Данные и экспорт</span></button>
+      <div class="side-bottom">
+        <div class="side-note"><span class="side-note-mark" data-icon="lock"></span><strong>Ваша рабочая копия</strong><p>Все изменения остаются в браузере. В демо нет внешнего сервера.</p><span id="side-storage"><i></i>Локальное сохранение</span></div>
+        <a class="portfolio-link" href="../"><span>Портфолио</span><span data-icon="external"></span></a>
+      </div>
+    </aside>
+    <div class="body">
+      <header class="topbar">
+        <div class="breadcrumbs"><span>Рабочее пространство</span><span data-icon="chevron"></span><strong id="breadcrumb">Диспетчерская</strong></div>
+        <div class="topbar-actions"><span class="demo-label"><i></i>ДЕМО</span><span class="sep" aria-hidden="true"></span><button type="button" class="icon-button" id="data-top" title="Данные и экспорт" aria-label="Данные и экспорт"><span data-icon="database"></span><span class="data-top-label">Данные</span></button><span class="user-avatar" aria-label="Демонстрационная роль: диспетчер">ОД</span></div>
+      </header>
+      <main class="content" id="workspace" tabindex="-1">
+        <header class="page-head"><div><div class="eyebrow"><span class="accent-line"></span> ОПЕРАЦИОННЫЙ КОНТУР <span>/</span> 01</div><h1 id="page-title">Диспетчерская</h1><p id="page-subtitle">Ведите заказы от планирования до приёмки.</p></div><div class="page-actions"><div class="date-pill"><span data-icon="calendar"></span><span>Срез <strong id="reference-date"></strong></span></div><button type="button" class="primary" id="new-order"><span data-icon="plus"></span>Новый заказ</button></div></header>
+        <div id="storage-warning" class="warning-panel" hidden></div>
+        <section id="metrics" class="metrics" aria-label="Показатели заказов"></section>
+        <section id="work-view" class="work-view" aria-label="Рабочие заказы">
+          <div class="section-head"><div class="section-title"><h2 id="work-heading">Поток заказов</h2><span id="result-count" class="count-pill" aria-live="polite"></span></div><div id="view-switch" class="view-switch" aria-label="Вид заказов"><button type="button" data-view="board" class="switch-btn" aria-pressed="true"><span data-icon="board"></span>Доска</button><button type="button" data-view="registry" class="switch-btn" aria-pressed="false"><span data-icon="list"></span>Реестр</button></div></div>
+          <div class="toolbar filters-collapsed" id="toolbar">
+            <label class="search-wrap"><span data-icon="search"></span><span class="sr">Поиск заказов</span><input id="search" type="search" placeholder="Поиск по заказам…" autocomplete="off"><kbd aria-hidden="true">/</kbd></label>
+            <button type="button" class="secondary mobile-filter-btn" id="mobile-filters" aria-expanded="false" aria-controls="filter-options"><span data-icon="filter"></span><span id="mobile-filter-label">Фильтры</span></button>
+            <div class="filter-options" id="filter-options">
+              <label class="filter"><span class="sr">Исполнитель</span><select id="owner-filter" aria-label="Исполнитель"><option value="all">Все исполнители</option></select></label>
+              <label class="filter"><span class="sr">Приоритет</span><select id="priority-filter" aria-label="Приоритет"><option value="all">Все приоритеты</option><option value="high">Высокий</option><option value="normal">Обычный</option><option value="low">Низкий</option></select></label>
+              <label class="filter"><span class="sr">Сроки и блокировки</span><select id="urgency-filter" aria-label="Сроки и блокировки"><option value="all">Все сроки</option><option value="late">Просрочено</option><option value="soon">До 3 дней</option><option value="blocked">Заблокировано</option></select></label>
+              <label class="filter stage-select"><span class="sr">Этап</span><select id="stage-filter" aria-label="Этап"><option value="all">Все этапы</option></select></label>
+              <label class="filter sort-select"><span class="sr">Сортировка</span><select id="sort-filter" aria-label="Сортировка"><option value="priority">По приоритету</option><option value="due">По сроку</option><option value="id">По номеру</option></select></label>
+              <button type="button" class="text-btn reset-filters" id="reset-filters" hidden><span data-icon="reset"></span>Сбросить</button>
+            </div>
+          </div>
+          <div id="order-content"></div>
+          <div class="board-foot" id="board-foot"><span data-icon="info"></span><span>Перетаскивайте карточки между соседними этапами или меняйте этап в заказе. Зависимые работы открываются после приёмки предыдущих.</span></div>
+        </section>
+        <section id="analytics-view" hidden aria-label="Аналитика заказов"></section>
+        <footer class="footer"><span>ORBITAL OPS / Demo workspace</span><span>Синтетические данные · <button type="button" class="text-link" id="data-footer">Управление данными</button></span></footer>
+      </main>
+    </div>
+  </div>
+  <dialog id="order-dialog" class="drawer" aria-labelledby="dialog-title">
+    <div id="order-dialog-content"></div>
+  </dialog>
+  <dialog id="data-dialog" class="modal" aria-labelledby="data-title">
+    <div class="modal-head"><div><div class="eyebrow">ЛОКАЛЬНАЯ КОПИЯ</div><h2 id="data-title">Данные и экспорт</h2></div><button type="button" class="icon-button" aria-label="Закрыть" data-close="data-dialog"><span data-icon="cross"></span></button></div>
+    <p class="muted modal-intro">Сохраните рабочий срез или восстановите его из JSON. Сервер не используется.</p>
+    <div class="data-actions"><button type="button" class="outline-card" id="export-json"><span class="action-icon" data-icon="download"></span><span><strong>Экспорт JSON</strong><small>Все заказы и история · для восстановления</small></span><span data-icon="chevron"></span></button><button type="button" class="outline-card" id="export-csv"><span class="action-icon" data-icon="download"></span><span><strong>Экспорт CSV</strong><small>Полный реестр · Excel / таблицы</small></span><span data-icon="chevron"></span></button></div><p id="export-status" class="small-muted" role="status"></p>
+    <hr>
+    <label class="field import-label"><span>Импорт рабочей копии</span><input type="file" id="import-file" accept=".json,application/json"><small>ORBITAL OPS v1, до 1 МБ. Проверяются поля и граф зависимостей.</small></label>
+    <div id="import-preview" aria-live="polite"></div><button type="button" class="primary full" id="import-confirm" hidden>Заменить рабочую копию</button>
+    <hr><button type="button" class="text-btn destructive" id="reset-demo"><span data-icon="reset"></span>Вернуть исходные демо-данные</button><p class="small-muted">Текущая рабочая копия будет заменена только после подтверждения.</p>
+  </dialog>
+  <dialog id="confirm-dialog" class="confirm-modal" aria-labelledby="confirm-title">
+    <div class="modal-head"><div><div class="eyebrow">ПОДТВЕРЖДЕНИЕ</div><h2 id="confirm-title"></h2></div><button type="button" class="icon-button" aria-label="Закрыть" data-close="confirm-dialog"><span data-icon="cross"></span></button></div>
+    <p id="confirm-body"></p><div class="modal-footer"><button type="button" class="secondary" data-close="confirm-dialog">Отмена</button><button type="button" class="primary" id="confirm-accept">Подтвердить</button></div>
+  </dialog>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <noscript><p class="noscript">Для работы демонстрационного диспетчера необходим JavaScript.</p></noscript>
+</body>
+</html>

@@ -1,0 +1,202 @@
+{
+  "engine": "Chromium/ANGLE SwiftShader, local HTTP project prefix; no physical phone/GPU",
+  "passed": 37,
+  "total": 37,
+  "checks": [
+    {
+      "name": "Desktop HTTP 200",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Desktop no overflow",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Lazy initial GLB",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Initial state A360",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "compact dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "compact real STEP link",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "compact selected button",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "wide dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "wide real STEP link",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "wide selected button",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "studio dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "studio real STEP link",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "studio selected button",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "3D canvas visible",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "42 named model parts loaded",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Actual 3D image has variation",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Exploded value",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Exploded visible changes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Release resets explosion",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Distinct release render",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Top camera still renders",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Variant retains 3D",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Restore latest inputs",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Invalid geometry form detected",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "JSON real download",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "STEP bytes exact",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "390 no overflow",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "390 touch select",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "390 accessible GLB control",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "320 no overflow",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "320 touch select",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "320 accessible GLB control",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "No-WebGL fallback visible poster",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "No-WebGL STEP usable",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "No page JS errors",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "No local HTTP errors",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "No external network",
+      "passed": true,
+      "detail": []
+    }
+  ],
+  "metrics": {
+    "desktop_initial": {
+      "w": 1440,
+      "sw": 1440,
+      "bytes": 111758,
+      "dcl": 223.79999999993015,
+      "model": false
+    },
+    "software_3d_activate_ms": 889.5
+  }
+}

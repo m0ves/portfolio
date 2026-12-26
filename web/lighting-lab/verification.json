@@ -1,0 +1,238 @@
+{
+  "checks": [
+    "default state 28,400 RUB and expected configuration",
+    "desktop 1440 no overflow",
+    "collection renders loaded",
+    "cold load avoids downloading Three.js",
+    "catalog opens Vesper default with correct size and price",
+    "SVG fallback diagram corresponds to changed geometry and lighting",
+    "alternative estimate independently correct",
+    "keyboard radio changes finish and price",
+    "brightness zero valid and price unchanged",
+    "night switches diagram appearance",
+    "snapshot duplicate prevented",
+    "changed lamp resets valid defaults and alternative size",
+    "three independent comparison snapshots",
+    "fourth snapshot rejected",
+    "state and snapshots survive reload",
+    "editing snapshot restores original exact parameters",
+    "remove individual comparison snapshot",
+    "native accessible dialog and initial focus",
+    "actual JSON download matches state, estimate and brief",
+    "actual CSV contains same estimate",
+    "Escape closes dialog and restores trigger focus",
+    "import recalculates tampered price",
+    "invalid import leaves current state unchanged",
+    "arbitrary integral brightness imports without range mismatch",
+    "share URL reconstructs exact selected configuration",
+    "clear comparisons",
+    "real Mira geometry, size, draws",
+    "render on demand; no idle frame loop",
+    "all six Three.js measured envelopes match selected dimensions",
+    "different shapes alter actual rendered pixels",
+    "surface and light changes applied to actual rendered group",
+    "night toggles actual lighting and pixels",
+    "front camera selected",
+    "under camera renders distinct image",
+    "keyboard camera orbit works",
+    "zoom changes actual camera scale",
+    "reset returns camera to original zoom",
+    "toggle off releases canvas and returns to original poster",
+    "3D can re-open after releasing context",
+    "desktop no JS errors or unexpected HTTP failures",
+    "no external runtime HTTP requests",
+    "mobile 390px no horizontal overflow",
+    "mobile 390px controls update geometry and estimate",
+    "mobile 390px dialog fits",
+    "mobile WebGL actually draws and layout remains within viewport",
+    "mobile live material change",
+    "mobile 390px no page errors or HTTP failures",
+    "mobile 320px no horizontal overflow",
+    "mobile 320px controls update geometry and estimate",
+    "mobile 320px dialog fits",
+    "mobile 320px no page errors or HTTP failures",
+    "768px intermediate/large layout no overflow",
+    "768px stage and configurator fit viewport width",
+    "1024px intermediate/large layout no overflow",
+    "1024px stage and configurator fit viewport width",
+    "1280px intermediate/large layout no overflow",
+    "1280px stage and configurator fit viewport width",
+    "1920px intermediate/large layout no overflow",
+    "1920px stage and configurator fit viewport width",
+    "actual WebGL API unavailable, fallback SVG appears without uncaught JS exception",
+    "fallback updates shape and pricing",
+    "spec preserved without WebGL"
+  ],
+  "count": 62,
+  "geometry": [
+    {
+      "product": "mira",
+      "size": "s",
+      "diameter_mm": 300,
+      "height_mm": 470,
+      "triangles": 24770,
+      "mesh_triangles": 13056,
+      "draw_calls": 18,
+      "parts": 9
+    },
+    {
+      "product": "mira",
+      "size": "m",
+      "diameter_mm": 360,
+      "height_mm": 540,
+      "triangles": 24770,
+      "mesh_triangles": 13056,
+      "draw_calls": 18,
+      "parts": 9
+    },
+    {
+      "product": "vesper",
+      "size": "s",
+      "diameter_mm": 420,
+      "height_mm": 650,
+      "triangles": 17538,
+      "mesh_triangles": 9216,
+      "draw_calls": 13,
+      "parts": 6
+    },
+    {
+      "product": "vesper",
+      "size": "m",
+      "diameter_mm": 520,
+      "height_mm": 800,
+      "triangles": 17538,
+      "mesh_triangles": 9216,
+      "draw_calls": 13,
+      "parts": 6
+    },
+    {
+      "product": "terra",
+      "size": "s",
+      "diameter_mm": 370,
+      "height_mm": 1470,
+      "triangles": 19970,
+      "mesh_triangles": 10560,
+      "draw_calls": 16,
+      "parts": 8
+    },
+    {
+      "product": "terra",
+      "size": "m",
+      "diameter_mm": 440,
+      "height_mm": 1660,
+      "triangles": 19970,
+      "mesh_triangles": 10560,
+      "draw_calls": 16,
+      "parts": 8
+    }
+  ],
+  "initial_resources": [
+    [
+      "http://127.0.0.1:8837/shared/fonts/onest.woff2",
+      84036
+    ],
+    [
+      "http://127.0.0.1:8837/web/lighting-lab/style.css",
+      25790
+    ],
+    [
+      "http://127.0.0.1:8837/web/lighting-lab/assets/mira.webp",
+      8872
+    ],
+    [
+      "http://127.0.0.1:8837/web/lighting-lab/assets/collection.webp",
+      16154
+    ],
+    [
+      "http://127.0.0.1:8837/web/lighting-lab/app.mjs",
+      14074
+    ],
+    [
+      "http://127.0.0.1:8837/web/lighting-lab/diagram.mjs",
+      4238
+    ],
+    [
+      "http://127.0.0.1:8837/web/lighting-lab/domain.mjs",
+      5241
+    ],
+    [
+      "http://127.0.0.1:8837/web/lighting-lab/assets/vesper.webp",
+      7676
+    ],
+    [
+      "http://127.0.0.1:8837/web/lighting-lab/assets/terra.webp",
+      5960
+    ],
+    [
+      "http://127.0.0.1:8837/web/lighting-lab/assets/catalog.json",
+      7525
+    ]
+  ],
+  "live_resources": [
+    [
+      "http://127.0.0.1:8837/shared/fonts/onest.woff2",
+      84036
+    ],
+    [
+      "http://127.0.0.1:8837/web/lighting-lab/style.css",
+      0
+    ],
+    [
+      "http://127.0.0.1:8837/web/lighting-lab/app.mjs",
+      14074
+    ],
+    [
+      "http://127.0.0.1:8837/web/lighting-lab/assets/collection.webp",
+      16154
+    ],
+    [
+      "http://127.0.0.1:8837/web/lighting-lab/assets/mira.webp",
+      8872
+    ],
+    [
+      "http://127.0.0.1:8837/web/lighting-lab/assets/vesper.webp",
+      7676
+    ],
+    [
+      "http://127.0.0.1:8837/web/lighting-lab/assets/terra.webp",
+      0
+    ],
+    [
+      "http://127.0.0.1:8837/web/lighting-lab/domain.mjs",
+      5241
+    ],
+    [
+      "http://127.0.0.1:8837/web/lighting-lab/diagram.mjs",
+      4238
+    ],
+    [
+      "http://127.0.0.1:8837/web/lighting-lab/assets/catalog.json",
+      7525
+    ],
+    [
+      "http://127.0.0.1:8837/web/lighting-lab/scene.mjs",
+      10206
+    ],
+    [
+      "http://127.0.0.1:8837/assets/vendor/three/build/three.module.js",
+      658900
+    ],
+    [
+      "http://127.0.0.1:8837/assets/vendor/three/build/three.core.js",
+      1474799
+    ]
+  ],
+  "navigation": {
+    "dcl": 93.19999999995343,
+    "load": 93.5999999998603,
+    "decoded": 15764,
+    "transfer": 16064
+  },
+  "activation_ms": 211.5,
+  "logs": [],
+  "limitations": [
+    "Local Chromium software SwiftShader; no device/physical photometry benchmark.",
+    "Forced WebGL context failure exercised.",
+    "Latency is a local observation, not production network speed."
+  ]
+}

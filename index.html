@@ -12,9 +12,9 @@
   <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
   <link rel="preload" href="shared/fonts/onest.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="shared/common.css?v=428f5ecd6a59136db5df260f">
-  <link rel="stylesheet" href="site.css?v=2168c4e4f686e822b4469daa">
-  <script src="shared/common.js?v=ffa6f21a10eabad339f71528" defer></script>
-  <script src="site.js?v=084f7804126dd57a9a57fb27" defer></script>
+  <link rel="stylesheet" href="site.css?v=19550868b7b09876205f7b38">
+  <script src="shared/common.js?v=809642045de72012dabfdc99" defer></script>
+  <script src="site.js?v=a4c9015fe027ee9cacdd2ec0" defer></script>
 </head>
 <body class="home-page" data-category="home">
   <a class="home-skip" href="#services">Перейти к выбору задачи</a>
@@ -61,7 +61,7 @@
             </div>
           </div>
           <div class="service-work-caption"><div><strong id="service-work-title">FORMA / System 01</strong><span id="service-work-status">Демонстрационный 3D-конфигуратор</span></div><a id="service-work-link" href="web/?project=forma">Открыть работу <span aria-hidden="true">↗</span></a></div>
-          <p class="service-proof" id="service-proof">В галерее — семь веб-демо и три авторские версии портфолио.</p>
+          <p class="service-proof" id="service-proof">В галерее — девять веб-демо и три авторские версии портфолио.</p>
         </div>
         <div class="service-description">
           <p class="service-overline" id="service-overline">Дизайн + разработка</p>
@@ -78,10 +78,18 @@
 
     <section class="selected-work section-width" id="works" aria-labelledby="works-title">
       <header class="section-heading"><div><p class="eyebrow">Работы и веб-эксперименты</p><h2 id="works-title">Можно открыть.<br>И попробовать.</h2></div><a class="quiet-link" href="web/">Вся веб-галерея <span aria-hidden="true">↗</span></a></header>
+      <div class="new-case-strip" aria-label="Последние работы">
+        <a href="web/lighting-lab/" class="new-case-card"><img src="assets/case-lumen.webp" width="800" height="520" loading="lazy" decoding="async" alt="Реальный предпросмотр каталога светильников LUMEN"><div><span>3D / ВЕБ</span><strong>LUMEN <i aria-hidden="true">↗</i></strong><p>Конфигуратор светильников</p></div></a>
+        <a href="web/operations-studio/" class="new-case-card"><img src="assets/case-ops.webp" width="800" height="520" loading="lazy" decoding="async" alt="Рабочее место диспетчера заказов ORBITAL OPS"><div><span>B2B / ВЕБ-ПРИЛОЖЕНИЕ</span><strong>ORBITAL OPS <i aria-hidden="true">↗</i></strong><p>Заказы, сроки, аналитика</p></div></a>
+        <a href="engineering/parametric-fixture/" class="new-case-card"><img src="assets/case-align.webp" width="800" height="520" loading="lazy" decoding="async" alt="Рендер параметрической оснастки ALIGN"><div><span>CAD / PYTHON</span><strong>ALIGN <i aria-hidden="true">↗</i></strong><p>Модульная сборочная оснастка</p></div></a>
+        <a href="engineering/parametric-retail/" class="new-case-card"><img src="assets/case-tessera.webp" width="800" height="520" loading="lazy" decoding="async" alt="Рендер параметрической стойки TESSERA"><div><span>CAD / PYTHON</span><strong>TESSERA <i aria-hidden="true">↗</i></strong><p>Модульная витрина</p></div></a>
+      </div>
       <div class="work-editorial">
-        <div class="web-index"><div class="index-label"><span>ВЕБ</span><span>7 демо / 3 эксперимента</span></div><div class="web-index-links">
+        <div class="web-index"><div class="index-label"><span>ВЕБ</span><span>9 демо / 3 эксперимента</span></div><div class="web-index-links">
           <a href="web/?project=forma"><strong>FORMA</strong><span>Мебель / 3D-конфигуратор</span><i aria-hidden="true">↗</i></a>
           <a href="web/?project=strata"><strong>STRATA ATLAS</strong><span>Архитектура / 3D-подбор</span><i aria-hidden="true">↗</i></a>
+          <a href="web/?project=lumen"><strong>LUMEN</strong><span>Свет / 3D-конфигуратор</span><i aria-hidden="true">↗</i></a>
+          <a href="web/?project=ops"><strong>ORBITAL OPS</strong><span>Сервис / веб-приложение</span><i aria-hidden="true">↗</i></a>
           <a href="web/?project=steelfox"><strong>Стальной Лис</strong><span>Спорт / клуб</span><i aria-hidden="true">↗</i></a>
           <a href="web/?project=graffiti"><strong>Стенография</strong><span>Культура / фестиваль</span><i aria-hidden="true">↗</i></a>
           <a href="web/?project=pretzel"><strong>Крендель</strong><span>Еда / пекарня</span><i aria-hidden="true">↗</i></a>
@@ -92,7 +100,7 @@
           <a href="web/experiments/orbital/" class="archive-work"><strong>Orbital</strong><span>Авторский эксперимент</span><i aria-hidden="true">↗</i></a>
         </div></div>
         <div class="case-notes">
-          <article class="case-note case-note-cad"><a class="case-note-image" href="engineering/"><img src="assets/wide-light.webp" alt="Широкий бак: второй вариант, построенный тем же Python-скриптом" width="1600" height="1000" loading="lazy"></a><div class="case-note-copy"><p class="case-kind">CAD / ПРОВЕРЯЕМЫЙ КЕЙС</p><h3><a href="engineering/">Один скрипт.<br>Два разных бака. <span aria-hidden="true">↗</span></a></h3><p>Два JSON → два STEP. Изменяются габариты, стенка и положение фланца.</p><p class="case-evidence">Геометрия проверена во FreeCAD. Импорт STEP в КОМПАС‑3D проверен автором.</p><p class="case-evidence">Новые генераторы: <a href="engineering/parametric-enclosure/">корпус электроники ↗</a> · <a href="engineering/parametric-workshop/">органайзер мастерской ↗</a></p></div></article>
+          <article class="case-note case-note-cad"><a class="case-note-image" href="engineering/"><img src="assets/wide-light.webp" alt="Широкий бак: второй вариант, построенный тем же Python-скриптом" width="1600" height="1000" loading="lazy"></a><div class="case-note-copy"><p class="case-kind">CAD / ПРОВЕРЯЕМЫЙ КЕЙС</p><h3><a href="engineering/">Один скрипт.<br>Два разных бака. <span aria-hidden="true">↗</span></a></h3><p>Два JSON → два STEP. Изменяются габариты, стенка и положение фланца.</p><p class="case-evidence">Геометрия проверена во FreeCAD. Импорт STEP в КОМПАС‑3D проверен автором.</p><p class="case-evidence">Новые генераторы: <a href="engineering/parametric-enclosure/">корпус электроники ↗</a> · <a href="engineering/parametric-workshop/">органайзер мастерской ↗</a> · <a href="engineering/parametric-fixture/">сборочный кондуктор ↗</a> · <a href="engineering/parametric-retail/">витрина ↗</a></p></div></article>
           <article class="case-note case-note-visual"><a class="case-note-image" href="visual/"><img src="assets/camera-studio.webp" alt="Кинокамера FORM 01 в авторской студийной 3D-сцене" width="2400" height="1700" loading="lazy"></a><div class="case-note-copy"><p class="case-kind">3D / АВТОРСКИЙ ЭТЮД</p><h3><a href="visual/">FORM 01 <span aria-hidden="true">↗</span></a></h3><p>Предметная модель, материалы и студийный свет. Можно рассмотреть рендер и повращать модель.</p></div></article>
         </div>
       </div>

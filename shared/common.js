@@ -30,9 +30,12 @@
   const form = brief.querySelector('form');
   const output = brief.querySelector('#brief-text');
   const status = brief.querySelector('.brief-status');
+  let caseReference = '';
+  let caseName = '';
   function updateBrief() {
     const data = new FormData(form);
     output.value = `Задача: ${data.get('direction')}\n\n${String(data.get('task')).trim() || '[Опишите ожидаемый результат]'}\n\nИсходные материалы: ${String(data.get('materials')).trim() || 'Обсудим'}\nСрок: ${String(data.get('timing')).trim() || 'После оценки задачи'}\n\nПортфолио: https://m0ves.github.io/portfolio/${category === 'home' ? '' : category + '/'}`;
+    if (caseReference) output.value += '\nПример для обсуждения: ' + caseName + '\nhttps://m0ves.github.io/portfolio/' + caseReference;
     status.textContent = '';
   }
   let returnFocus;
@@ -47,6 +50,9 @@
     const button = event.target.closest('[data-brief]');
     if (!button) return;
     const value = button.dataset.brief;
+    const path = button.dataset.briefReference || '';
+    caseReference = /^(?:[a-zA-Z0-9_-]+\/)+$/.test(path) ? path : '';
+    caseName = caseReference ? (button.dataset.briefCase || 'Выбранный кейс') : '';
     const selected = items.find(item => item[3] === value || item[1] === value);
     if (selected) form.elements.direction.value = selected[3];
     updateBrief(); show(brief);

@@ -1,0 +1,3535 @@
+{
+  "case": "compact",
+  "units": "mm",
+  "solid_count": 101,
+  "all_solids_valid": true,
+  "expected_envelope_mm": [
+    754.0,
+    510.0,
+    1100.0
+  ],
+  "measured_envelope_mm": [
+    754.0,
+    510.0,
+    1100.0
+  ],
+  "envelope_bbox_mm": [
+    -377.0,
+    -255.0,
+    0.0,
+    377.0,
+    255.0,
+    1100.0
+  ],
+  "envelope_pass": true,
+  "pair_candidates": 5050,
+  "exact_boolean_pairs": 112,
+  "max_overlap_mm3": 0.0,
+  "overlaps": [],
+  "joint_count": 36,
+  "probes": [
+    {
+      "joint": "floor_lf0",
+      "axis": [
+        0,
+        0,
+        -1
+      ],
+      "centre_mm": [
+        -351.0,
+        -182.0,
+        29.0
+      ],
+      "nominal_mm": 8,
+      "bore_mm": 8.6,
+      "grip_mm": 16.0,
+      "body_ids": [
+        "base_l",
+        "plate_lf"
+      ],
+      "probe_overlap_mm3": 0,
+      "head_recess_overlap_mm3": 0,
+      "passed": true
+    },
+    {
+      "joint": "floor_lf1",
+      "axis": [
+        0,
+        0,
+        -1
+      ],
+      "centre_mm": [
+        -293.0,
+        -182.0,
+        29.0
+      ],
+      "nominal_mm": 8,
+      "bore_mm": 8.6,
+      "grip_mm": 16.0,
+      "body_ids": [
+        "base_l",
+        "plate_lf"
+      ],
+      "probe_overlap_mm3": 0,
+      "head_recess_overlap_mm3": 0,
+      "passed": true
+    },
+    {
+      "joint": "floor_lb0",
+      "axis": [
+        0,
+        0,
+        -1
+      ],
+      "centre_mm": [
+        -351.0,
+        182.0,
+        29.0
+      ],
+      "nominal_mm": 8,
+      "bore_mm": 8.6,
+      "grip_mm": 16.0,
+      "body_ids": [
+        "base_l",
+        "plate_lb"
+      ],
+      "probe_overlap_mm3": 0,
+      "head_recess_overlap_mm3": 0,
+      "passed": true
+    },
+    {
+      "joint": "floor_lb1",
+      "axis": [
+        0,
+        0,
+        -1
+      ],
+      "centre_mm": [
+        -293.0,
+        182.0,
+        29.0
+      ],
+      "nominal_mm": 8,
+      "bore_mm": 8.6,
+      "grip_mm": 16.0,
+      "body_ids": [
+        "base_l",
+        "plate_lb"
+      ],
+      "probe_overlap_mm3": 0,
+      "head_recess_overlap_mm3": 0,
+      "passed": true
+    },
+    {
+      "joint": "floor_rf0",
+      "axis": [
+        0,
+        0,
+        -1
+      ],
+      "centre_mm": [
+        293.0,
+        -182.0,
+        29.0
+      ],
+      "nominal_mm": 8,
+      "bore_mm": 8.6,
+      "grip_mm": 16.0,
+      "body_ids": [
+        "base_r",
+        "plate_rf"
+      ],
+      "probe_overlap_mm3": 0,
+      "head_recess_overlap_mm3": 0,
+      "passed": true
+    },
+    {
+      "joint": "floor_rf1",
+      "axis": [
+        0,
+        0,
+        -1
+      ],
+      "centre_mm": [
+        351.0,
+        -182.0,
+        29.0
+      ],
+      "nominal_mm": 8,
+      "bore_mm": 8.6,
+      "grip_mm": 16.0,
+      "body_ids": [
+        "base_r",
+        "plate_rf"
+      ],
+      "probe_overlap_mm3": 0,
+      "head_recess_overlap_mm3": 0,
+      "passed": true
+    },
+    {
+      "joint": "floor_rb0",
+      "axis": [
+        0,
+        0,
+        -1
+      ],
+      "centre_mm": [
+        293.0,
+        182.0,
+        29.0
+      ],
+      "nominal_mm": 8,
+      "bore_mm": 8.6,
+      "grip_mm": 16.0,
+      "body_ids": [
+        "base_r",
+        "plate_rb"
+      ],
+      "probe_overlap_mm3": 0,
+      "head_recess_overlap_mm3": 0,
+      "passed": true
+    },
+    {
+      "joint": "floor_rb1",
+      "axis": [
+        0,
+        0,
+        -1
+      ],
+      "centre_mm": [
+        351.0,
+        182.0,
+        29.0
+      ],
+      "nominal_mm": 8,
+      "bore_mm": 8.6,
+      "grip_mm": 16.0,
+      "body_ids": [
+        "base_r",
+        "plate_rb"
+      ],
+      "probe_overlap_mm3": 0,
+      "head_recess_overlap_mm3": 0,
+      "passed": true
+    },
+    {
+      "joint": "tie_0_l",
+      "axis": [
+        0,
+        1,
+        0
+      ],
+      "centre_mm": [
+        -322.0,
+        164.0,
+        115
+      ],
+      "nominal_mm": 8,
+      "bore_mm": 8.6,
+      "grip_mm": 56.0,
+      "body_ids": [
+        "post_lb",
+        "rear_tie_0"
+      ],
+      "probe_overlap_mm3": 0,
+      "head_recess_overlap_mm3": 0,
+      "passed": true
+    },
+    {
+      "joint": "tie_0_r",
+      "axis": [
+        0,
+        1,
+        0
+      ],
+      "centre_mm": [
+        322.0,
+        164.0,
+        115
+      ],
+      "nominal_mm": 8,
+      "bore_mm": 8.6,
+      "grip_mm": 56.0,
+      "body_ids": [
+        "post_rb",
+        "rear_tie_0"
+      ],
+      "probe_overlap_mm3": 0,
+      "head_recess_overlap_mm3": 0,
+      "passed": true
+    },
+    {
+      "joint": "tie_1_l",
+      "axis": [
+        0,
+        1,
+        0
+      ],
+      "centre_mm": [
+        -322.0,
+        164.0,
+        1030.0
+      ],
+      "nominal_mm": 8,
+      "bore_mm": 8.6,
+      "grip_mm": 56.0,
+      "body_ids": [
+        "post_lb",
+        "rear_tie_1"
+      ],
+      "probe_overlap_mm3": 0,
+      "head_recess_overlap_mm3": 0,
+      "passed": true
+    },
+    {
+      "joint": "tie_1_r",
+      "axis": [
+        0,
+        1,
+        0
+      ],
+      "centre_mm": [
+        322.0,
+        164.0,
+        1030.0
+      ],
+      "nominal_mm": 8,
+      "bore_mm": 8.6,
+      "grip_mm": 56.0,
+      "body_ids": [
+        "post_rb",
+        "rear_tie_1"
+      ],
+      "probe_overlap_mm3": 0,
+      "head_recess_overlap_mm3": 0,
+      "passed": true
+    },
+    {
+      "joint": "rail_0_lf",
+      "axis": [
+        1,
+        0,
+        0
+      ],
+      "centre_mm": [
+        -340.0,
+        -182.0,
+        250.0
+      ],
+      "nominal_mm": 8,
+      "bore_mm": 8.6,
+      "grip_mm": 64.0,
+      "body_ids": [
+        "post_lf",
+        "rail_0_l"
+      ],
+      "probe_overlap_mm3": 0,
+      "head_recess_overlap_mm3": 0,
+      "passed": true
+    },
+    {
+      "joint": "rail_0_lb",
+      "axis": [
+        1,
+        0,
+        0
+      ],
+      "centre_mm": [
+        -340.0,
+        182.0,
+        250.0
+      ],
+      "nominal_mm": 8,
+      "bore_mm": 8.6,
+      "grip_mm": 64.0,
+      "body_ids": [
+        "post_lb",
+        "rail_0_l"
+      ],
+      "probe_overlap_mm3": 0,
+      "head_recess_overlap_mm3": 0,
+      "passed": true
+    },
+    {
+      "joint": "rail_0_rf",
+      "axis": [
+        -1,
+        0,
+        0
+      ],
+      "centre_mm": [
+        340.0,
+        -182.0,
+        250.0
+      ],
+      "nominal_mm": 8,
+      "bore_mm": 8.6,
+      "grip_mm": 64.0,
+      "body_ids": [
+        "post_rf",
+        "rail_0_r"
+      ],
+      "probe_overlap_mm3": 0,
+      "head_recess_overlap_mm3": 0,
+      "passed": true
+    },
+    {
+      "joint": "rail_0_rb",
+      "axis": [
+        -1,
+        0,
+        0
+      ],
+      "centre_mm": [
+        340.0,
+        182.0,
+        250.0
+      ],
+      "nominal_mm": 8,
+      "bore_mm": 8.6,
+      "grip_mm": 64.0,
+      "body_ids": [
+        "post_rb",
+        "rail_0_r"
+      ],
+      "probe_overlap_mm3": 0,
+      "head_recess_overlap_mm3": 0,
+      "passed": true
+    },
+    {
+      "joint": "deck_0_lf",
+      "axis": [
+        0,
+        0,
+        -1
+      ],
+      "centre_mm": [
+        -290.0,
+        -105.0,
+        285.0
+      ],
+      "nominal_mm": 6,
+      "bore_mm": 6.6,
+      "grip_mm": 53.0,
+      "body_ids": [
+        "deck_0",
+        "rail_0_l"
+      ],
+      "probe_overlap_mm3": 0,
+      "head_recess_overlap_mm3": 0,
+      "passed": true
+    },
+    {
+      "joint": "deck_0_lb",
+      "axis": [
+        0,
+        0,
+        -1
+      ],
+      "centre_mm": [
+        -290.0,
+        105.0,
+        285.0
+      ],
+      "nominal_mm": 6,
+      "bore_mm": 6.6,
+      "grip_mm": 53.0,
+      "body_ids": [
+        "deck_0",
+        "rail_0_l"
+      ],
+      "probe_overlap_mm3": 0,
+      "head_recess_overlap_mm3": 0,
+      "passed": true
+    },
+    {
+      "joint": "deck_0_rf",
+      "axis": [
+        0,
+        0,
+        -1
+      ],
+      "centre_mm": [
+        290.0,
+        -105.0,
+        285.0
+      ],
+      "nominal_mm": 6,
+      "bore_mm": 6.6,
+      "grip_mm": 53.0,
+      "body_ids": [
+        "deck_0",
+        "rail_0_r"
+      ],
+      "probe_overlap_mm3": 0,
+      "head_recess_overlap_mm3": 0,
+      "passed": true
+    },
+    {
+      "joint": "deck_0_rb",
+      "axis": [
+        0,
+        0,
+        -1
+      ],
+      "centre_mm": [
+        290.0,
+        105.0,
+        285.0
+      ],
+      "nominal_mm": 6,
+      "bore_mm": 6.6,
+      "grip_mm": 53.0,
+      "body_ids": [
+        "deck_0",
+        "rail_0_r"
+      ],
+      "probe_overlap_mm3": 0,
+      "head_recess_overlap_mm3": 0,
+      "passed": true
+    },
+    {
+      "joint": "rail_1_lf",
+      "axis": [
+        1,
+        0,
+        0
+      ],
+      "centre_mm": [
+        -340.0,
+        -182.0,
+        570.0
+      ],
+      "nominal_mm": 8,
+      "bore_mm": 8.6,
+      "grip_mm": 64.0,
+      "body_ids": [
+        "post_lf",
+        "rail_1_l"
+      ],
+      "probe_overlap_mm3": 0,
+      "head_recess_overlap_mm3": 0,
+      "passed": true
+    },
+    {
+      "joint": "rail_1_lb",
+      "axis": [
+        1,
+        0,
+        0
+      ],
+      "centre_mm": [
+        -340.0,
+        182.0,
+        570.0
+      ],
+      "nominal_mm": 8,
+      "bore_mm": 8.6,
+      "grip_mm": 64.0,
+      "body_ids": [
+        "post_lb",
+        "rail_1_l"
+      ],
+      "probe_overlap_mm3": 0,
+      "head_recess_overlap_mm3": 0,
+      "passed": true
+    },
+    {
+      "joint": "rail_1_rf",
+      "axis": [
+        -1,
+        0,
+        0
+      ],
+      "centre_mm": [
+        340.0,
+        -182.0,
+        570.0
+      ],
+      "nominal_mm": 8,
+      "bore_mm": 8.6,
+      "grip_mm": 64.0,
+      "body_ids": [
+        "post_rf",
+        "rail_1_r"
+      ],
+      "probe_overlap_mm3": 0,
+      "head_recess_overlap_mm3": 0,
+      "passed": true
+    },
+    {
+      "joint": "rail_1_rb",
+      "axis": [
+        -1,
+        0,
+        0
+      ],
+      "centre_mm": [
+        340.0,
+        182.0,
+        570.0
+      ],
+      "nominal_mm": 8,
+      "bore_mm": 8.6,
+      "grip_mm": 64.0,
+      "body_ids": [
+        "post_rb",
+        "rail_1_r"
+      ],
+      "probe_overlap_mm3": 0,
+      "head_recess_overlap_mm3": 0,
+      "passed": true
+    },
+    {
+      "joint": "deck_1_lf",
+      "axis": [
+        0,
+        0,
+        -1
+      ],
+      "centre_mm": [
+        -290.0,
+        -105.0,
+        605.0
+      ],
+      "nominal_mm": 6,
+      "bore_mm": 6.6,
+      "grip_mm": 53.0,
+      "body_ids": [
+        "deck_1",
+        "rail_1_l"
+      ],
+      "probe_overlap_mm3": 0,
+      "head_recess_overlap_mm3": 0,
+      "passed": true
+    },
+    {
+      "joint": "deck_1_lb",
+      "axis": [
+        0,
+        0,
+        -1
+      ],
+      "centre_mm": [
+        -290.0,
+        105.0,
+        605.0
+      ],
+      "nominal_mm": 6,
+      "bore_mm": 6.6,
+      "grip_mm": 53.0,
+      "body_ids": [
+        "deck_1",
+        "rail_1_l"
+      ],
+      "probe_overlap_mm3": 0,
+      "head_recess_overlap_mm3": 0,
+      "passed": true
+    },
+    {
+      "joint": "deck_1_rf",
+      "axis": [
+        0,
+        0,
+        -1
+      ],
+      "centre_mm": [
+        290.0,
+        -105.0,
+        605.0
+      ],
+      "nominal_mm": 6,
+      "bore_mm": 6.6,
+      "grip_mm": 53.0,
+      "body_ids": [
+        "deck_1",
+        "rail_1_r"
+      ],
+      "probe_overlap_mm3": 0,
+      "head_recess_overlap_mm3": 0,
+      "passed": true
+    },
+    {
+      "joint": "deck_1_rb",
+      "axis": [
+        0,
+        0,
+        -1
+      ],
+      "centre_mm": [
+        290.0,
+        105.0,
+        605.0
+      ],
+      "nominal_mm": 6,
+      "bore_mm": 6.6,
+      "grip_mm": 53.0,
+      "body_ids": [
+        "deck_1",
+        "rail_1_r"
+      ],
+      "probe_overlap_mm3": 0,
+      "head_recess_overlap_mm3": 0,
+      "passed": true
+    },
+    {
+      "joint": "rail_2_lf",
+      "axis": [
+        1,
+        0,
+        0
+      ],
+      "centre_mm": [
+        -340.0,
+        -182.0,
+        890.0
+      ],
+      "nominal_mm": 8,
+      "bore_mm": 8.6,
+      "grip_mm": 64.0,
+      "body_ids": [
+        "post_lf",
+        "rail_2_l"
+      ],
+      "probe_overlap_mm3": 0,
+      "head_recess_overlap_mm3": 0,
+      "passed": true
+    },
+    {
+      "joint": "rail_2_lb",
+      "axis": [
+        1,
+        0,
+        0
+      ],
+      "centre_mm": [
+        -340.0,
+        182.0,
+        890.0
+      ],
+      "nominal_mm": 8,
+      "bore_mm": 8.6,
+      "grip_mm": 64.0,
+      "body_ids": [
+        "post_lb",
+        "rail_2_l"
+      ],
+      "probe_overlap_mm3": 0,
+      "head_recess_overlap_mm3": 0,
+      "passed": true
+    },
+    {
+      "joint": "rail_2_rf",
+      "axis": [
+        -1,
+        0,
+        0
+      ],
+      "centre_mm": [
+        340.0,
+        -182.0,
+        890.0
+      ],
+      "nominal_mm": 8,
+      "bore_mm": 8.6,
+      "grip_mm": 64.0,
+      "body_ids": [
+        "post_rf",
+        "rail_2_r"
+      ],
+      "probe_overlap_mm3": 0,
+      "head_recess_overlap_mm3": 0,
+      "passed": true
+    },
+    {
+      "joint": "rail_2_rb",
+      "axis": [
+        -1,
+        0,
+        0
+      ],
+      "centre_mm": [
+        340.0,
+        182.0,
+        890.0
+      ],
+      "nominal_mm": 8,
+      "bore_mm": 8.6,
+      "grip_mm": 64.0,
+      "body_ids": [
+        "post_rb",
+        "rail_2_r"
+      ],
+      "probe_overlap_mm3": 0,
+      "head_recess_overlap_mm3": 0,
+      "passed": true
+    },
+    {
+      "joint": "deck_2_lf",
+      "axis": [
+        0,
+        0,
+        -1
+      ],
+      "centre_mm": [
+        -290.0,
+        -105.0,
+        925.0
+      ],
+      "nominal_mm": 6,
+      "bore_mm": 6.6,
+      "grip_mm": 53.0,
+      "body_ids": [
+        "deck_2",
+        "rail_2_l"
+      ],
+      "probe_overlap_mm3": 0,
+      "head_recess_overlap_mm3": 0,
+      "passed": true
+    },
+    {
+      "joint": "deck_2_lb",
+      "axis": [
+        0,
+        0,
+        -1
+      ],
+      "centre_mm": [
+        -290.0,
+        105.0,
+        925.0
+      ],
+      "nominal_mm": 6,
+      "bore_mm": 6.6,
+      "grip_mm": 53.0,
+      "body_ids": [
+        "deck_2",
+        "rail_2_l"
+      ],
+      "probe_overlap_mm3": 0,
+      "head_recess_overlap_mm3": 0,
+      "passed": true
+    },
+    {
+      "joint": "deck_2_rf",
+      "axis": [
+        0,
+        0,
+        -1
+      ],
+      "centre_mm": [
+        290.0,
+        -105.0,
+        925.0
+      ],
+      "nominal_mm": 6,
+      "bore_mm": 6.6,
+      "grip_mm": 53.0,
+      "body_ids": [
+        "deck_2",
+        "rail_2_r"
+      ],
+      "probe_overlap_mm3": 0,
+      "head_recess_overlap_mm3": 0,
+      "passed": true
+    },
+    {
+      "joint": "deck_2_rb",
+      "axis": [
+        0,
+        0,
+        -1
+      ],
+      "centre_mm": [
+        290.0,
+        105.0,
+        925.0
+      ],
+      "nominal_mm": 6,
+      "bore_mm": 6.6,
+      "grip_mm": 53.0,
+      "body_ids": [
+        "deck_2",
+        "rail_2_r"
+      ],
+      "probe_overlap_mm3": 0,
+      "head_recess_overlap_mm3": 0,
+      "passed": true
+    }
+  ],
+  "deck_gaps": [
+    {
+      "shelf": 0,
+      "deck_height_mm": 290.0,
+      "left_clearance_mm": 2.0,
+      "right_clearance_mm": 2.0,
+      "rail_seat_left_mm": 0.0,
+      "rail_seat_right_mm": 0.0,
+      "pass_": true
+    },
+    {
+      "shelf": 1,
+      "deck_height_mm": 610.0,
+      "left_clearance_mm": 2.0,
+      "right_clearance_mm": 2.0,
+      "rail_seat_left_mm": 0.0,
+      "rail_seat_right_mm": 0.0,
+      "pass_": true
+    },
+    {
+      "shelf": 2,
+      "deck_height_mm": 930.0,
+      "left_clearance_mm": 2.0,
+      "right_clearance_mm": 2.0,
+      "rail_seat_left_mm": 0.0,
+      "rail_seat_right_mm": 0.0,
+      "pass_": true
+    }
+  ],
+  "part_manifest": [
+    {
+      "name": "base_l",
+      "kind": "base",
+      "sku": "base-strip",
+      "material": "powder-coated steel",
+      "color_srgb": [
+        0.77,
+        0.74,
+        0.66
+      ],
+      "bbox_mm": [
+        -377.0,
+        -255.0,
+        13.0,
+        -267.0,
+        255.0,
+        23.0
+      ],
+      "volume_mm3": 558461.8762368025,
+      "explode_mm": [
+        -100,
+        0,
+        0
+      ],
+      "detail": "110 \u00d7 510 \u00d7 10; 4 \u00d88.6 holes"
+    },
+    {
+      "name": "pad_lf",
+      "kind": "pad",
+      "sku": "elastomer-pad",
+      "material": "elastomer",
+      "color_srgb": [
+        0.16,
+        0.17,
+        0.16
+      ],
+      "bbox_mm": [
+        -372.0,
+        -254.0,
+        0.0,
+        -272.0,
+        -206.0,
+        13.0
+      ],
+      "volume_mm3": 61998.265361880025,
+      "explode_mm": [
+        -100,
+        -25,
+        -35
+      ],
+      "detail": "100 \u00d7 48 \u00d7 13, bonded concept"
+    },
+    {
+      "name": "plate_lf",
+      "kind": "plate",
+      "sku": "post-plate",
+      "material": "steel",
+      "color_srgb": [
+        0.77,
+        0.74,
+        0.66
+      ],
+      "bbox_mm": [
+        -366.0,
+        -215.0,
+        23.0,
+        -278.0,
+        -149.0,
+        29.0
+      ],
+      "volume_mm3": 34104.58942531535,
+      "explode_mm": [
+        -120,
+        -60,
+        40
+      ],
+      "detail": "88 \u00d7 66 \u00d7 6; welded to post in concept; weld not modelled"
+    },
+    {
+      "name": "floor_lf0_bolt",
+      "kind": "fastener",
+      "sku": "m8-bolt-16-flange",
+      "material": "steel hardware",
+      "color_srgb": [
+        0.54,
+        0.56,
+        0.57
+      ],
+      "bbox_mm": [
+        -359.1,
+        -190.1,
+        3.899999999999998,
+        -342.9,
+        -173.9,
+        35.2
+      ],
+      "volume_mm3": 2276.6559091394174,
+      "explode_mm": [
+        -100,
+        0,
+        60
+      ],
+      "detail": "M8 nominal, grip 16 mm; threads omitted"
+    },
+    {
+      "name": "floor_lf0_nut",
+      "kind": "fastener",
+      "sku": "m8-flange-nut",
+      "material": "steel hardware",
+      "color_srgb": [
+        0.54,
+        0.56,
+        0.57
+      ],
+      "bbox_mm": [
+        -359.25,
+        -190.25,
+        5.499999999999999,
+        -342.75,
+        -173.75,
+        13.000000000000002
+      ],
+      "volume_mm3": 798.9368568716429,
+      "explode_mm": [
+        -120,
+        -60,
+        -20
+      ],
+      "detail": "M8 nominal flange nut; threads omitted"
+    },
+    {
+      "name": "floor_lf1_bolt",
+      "kind": "fastener",
+      "sku": "m8-bolt-16-flange",
+      "material": "steel hardware",
+      "color_srgb": [
+        0.54,
+        0.56,
+        0.57
+      ],
+      "bbox_mm": [
+        -301.1,
+        -190.1,
+        3.899999999999998,
+        -284.9,
+        -173.9,
+        35.2
+      ],
+      "volume_mm3": 2276.6559091394174,
+      "explode_mm": [
+        -100,
+        0,
+        60
+      ],
+      "detail": "M8 nominal, grip 16 mm; threads omitted"
+    },
+    {
+      "name": "floor_lf1_nut",
+      "kind": "fastener",
+      "sku": "m8-flange-nut",
+      "material": "steel hardware",
+      "color_srgb": [
+        0.54,
+        0.56,
+        0.57
+      ],
+      "bbox_mm": [
+        -301.25,
+        -190.25,
+        5.499999999999999,
+        -284.75,
+        -173.75,
+        13.000000000000002
+      ],
+      "volume_mm3": 798.9368568716429,
+      "explode_mm": [
+        -120,
+        -60,
+        -20
+      ],
+      "detail": "M8 nominal flange nut; threads omitted"
+    },
+    {
+      "name": "post_lf",
+      "kind": "post",
+      "sku": "front-post",
+      "material": "powder-coated steel",
+      "color_srgb": [
+        0.77,
+        0.74,
+        0.66
+      ],
+      "bbox_mm": [
+        -340.0,
+        -200.0,
+        29.0,
+        -304.0,
+        -164.0,
+        1096.0
+      ],
+      "volume_mm3": 315068.1932926709,
+      "explode_mm": [
+        -135,
+        -110,
+        55
+      ],
+      "detail": "36 \u00d7 36 \u00d7 2.2 hollow; X hole pitch 80 mm"
+    },
+    {
+      "name": "cap_lf",
+      "kind": "cap",
+      "sku": "post-cap",
+      "material": "polymer cap",
+      "color_srgb": [
+        0.16,
+        0.17,
+        0.16
+      ],
+      "bbox_mm": [
+        -340.0,
+        -200.0,
+        1084.0,
+        -304.0,
+        -164.0,
+        1100.0
+      ],
+      "volume_mm3": 16862.498760197625,
+      "explode_mm": [
+        -135,
+        -110,
+        125
+      ],
+      "detail": "31.2 mm plug; nominal 0.2 mm radial/side gap"
+    },
+    {
+      "name": "pad_lb",
+      "kind": "pad",
+      "sku": "elastomer-pad",
+      "material": "elastomer",
+      "color_srgb": [
+        0.16,
+        0.17,
+        0.16
+      ],
+      "bbox_mm": [
+        -372.0,
+        206.0,
+        0.0,
+        -272.0,
+        254.0,
+        13.0
+      ],
+      "volume_mm3": 61998.265361880025,
+      "explode_mm": [
+        -100,
+        25,
+        -35
+      ],
+      "detail": "100 \u00d7 48 \u00d7 13, bonded concept"
+    },
+    {
+      "name": "plate_lb",
+      "kind": "plate",
+      "sku": "post-plate",
+      "material": "steel",
+      "color_srgb": [
+        0.77,
+        0.74,
+        0.66
+      ],
+      "bbox_mm": [
+        -366.0,
+        149.0,
+        23.0,
+        -278.0,
+        215.0,
+        29.0
+      ],
+      "volume_mm3": 34104.58942531535,
+      "explode_mm": [
+        -120,
+        60,
+        40
+      ],
+      "detail": "88 \u00d7 66 \u00d7 6; welded to post in concept; weld not modelled"
+    },
+    {
+      "name": "floor_lb0_bolt",
+      "kind": "fastener",
+      "sku": "m8-bolt-16-flange",
+      "material": "steel hardware",
+      "color_srgb": [
+        0.54,
+        0.56,
+        0.57
+      ],
+      "bbox_mm": [
+        -359.1,
+        173.9,
+        3.899999999999998,
+        -342.9,
+        190.1,
+        35.2
+      ],
+      "volume_mm3": 2276.6559091394174,
+      "explode_mm": [
+        -100,
+        0,
+        60
+      ],
+      "detail": "M8 nominal, grip 16 mm; threads omitted"
+    },
+    {
+      "name": "floor_lb0_nut",
+      "kind": "fastener",
+      "sku": "m8-flange-nut",
+      "material": "steel hardware",
+      "color_srgb": [
+        0.54,
+        0.56,
+        0.57
+      ],
+      "bbox_mm": [
+        -359.25,
+        173.75,
+        5.499999999999999,
+        -342.75,
+        190.25,
+        13.000000000000002
+      ],
+      "volume_mm3": 798.9368568716429,
+      "explode_mm": [
+        -120,
+        60,
+        -20
+      ],
+      "detail": "M8 nominal flange nut; threads omitted"
+    },
+    {
+      "name": "floor_lb1_bolt",
+      "kind": "fastener",
+      "sku": "m8-bolt-16-flange",
+      "material": "steel hardware",
+      "color_srgb": [
+        0.54,
+        0.56,
+        0.57
+      ],
+      "bbox_mm": [
+        -301.1,
+        173.9,
+        3.899999999999998,
+        -284.9,
+        190.1,
+        35.2
+      ],
+      "volume_mm3": 2276.6559091394174,
+      "explode_mm": [
+        -100,
+        0,
+        60
+      ],
+      "detail": "M8 nominal, grip 16 mm; threads omitted"
+    },
+    {
+      "name": "floor_lb1_nut",
+      "kind": "fastener",
+      "sku": "m8-flange-nut",
+      "material": "steel hardware",
+      "color_srgb": [
+        0.54,
+        0.56,
+        0.57
+      ],
+      "bbox_mm": [
+        -301.25,
+        173.75,
+        5.499999999999999,
+        -284.75,
+        190.25,
+        13.000000000000002
+      ],
+      "volume_mm3": 798.9368568716429,
+      "explode_mm": [
+        -120,
+        60,
+        -20
+      ],
+      "detail": "M8 nominal flange nut; threads omitted"
+    },
+    {
+      "name": "post_lb",
+      "kind": "post",
+      "sku": "rear-post",
+      "material": "powder-coated steel",
+      "color_srgb": [
+        0.77,
+        0.74,
+        0.66
+      ],
+      "bbox_mm": [
+        -340.0,
+        164.0,
+        29.0,
+        -304.0,
+        200.0,
+        1096.0
+      ],
+      "volume_mm3": 314557.0184688201,
+      "explode_mm": [
+        -135,
+        110,
+        55
+      ],
+      "detail": "36 \u00d7 36 \u00d7 2.2 hollow; X hole pitch 80 mm"
+    },
+    {
+      "name": "cap_lb",
+      "kind": "cap",
+      "sku": "post-cap",
+      "material": "polymer cap",
+      "color_srgb": [
+        0.16,
+        0.17,
+        0.16
+      ],
+      "bbox_mm": [
+        -340.0,
+        164.0,
+        1084.0,
+        -304.0,
+        200.0,
+        1100.0
+      ],
+      "volume_mm3": 16862.49876019762,
+      "explode_mm": [
+        -135,
+        110,
+        125
+      ],
+      "detail": "31.2 mm plug; nominal 0.2 mm radial/side gap"
+    },
+    {
+      "name": "base_r",
+      "kind": "base",
+      "sku": "base-strip",
+      "material": "powder-coated steel",
+      "color_srgb": [
+        0.77,
+        0.74,
+        0.66
+      ],
+      "bbox_mm": [
+        267.0,
+        -255.0,
+        13.0,
+        377.0,
+        255.0,
+        23.0
+      ],
+      "volume_mm3": 558461.8762368025,
+      "explode_mm": [
+        100,
+        0,
+        0
+      ],
+      "detail": "110 \u00d7 510 \u00d7 10; 4 \u00d88.6 holes"
+    },
+    {
+      "name": "pad_rf",
+      "kind": "pad",
+      "sku": "elastomer-pad",
+      "material": "elastomer",
+      "color_srgb": [
+        0.16,
+        0.17,
+        0.16
+      ],
+      "bbox_mm": [
+        272.0,
+        -254.0,
+        0.0,
+        372.0,
+        -206.0,
+        13.0
+      ],
+      "volume_mm3": 61998.265361880025,
+      "explode_mm": [
+        100,
+        -25,
+        -35
+      ],
+      "detail": "100 \u00d7 48 \u00d7 13, bonded concept"
+    },
+    {
+      "name": "plate_rf",
+      "kind": "plate",
+      "sku": "post-plate",
+      "material": "steel",
+      "color_srgb": [
+        0.77,
+        0.74,
+        0.66
+      ],
+      "bbox_mm": [
+        278.0,
+        -215.0,
+        23.0,
+        366.0,
+        -149.0,
+        29.0
+      ],
+      "volume_mm3": 34104.58942531535,
+      "explode_mm": [
+        120,
+        -60,
+        40
+      ],
+      "detail": "88 \u00d7 66 \u00d7 6; welded to post in concept; weld not modelled"
+    },
+    {
+      "name": "floor_rf0_bolt",
+      "kind": "fastener",
+      "sku": "m8-bolt-16-flange",
+      "material": "steel hardware",
+      "color_srgb": [
+        0.54,
+        0.56,
+        0.57
+      ],
+      "bbox_mm": [
+        284.9,
+        -190.1,
+        3.899999999999998,
+        301.1,
+        -173.9,
+        35.2
+      ],
+      "volume_mm3": 2276.6559091394174,
+      "explode_mm": [
+        100,
+        0,
+        60
+      ],
+      "detail": "M8 nominal, grip 16 mm; threads omitted"
+    },
+    {
+      "name": "floor_rf0_nut",
+      "kind": "fastener",
+      "sku": "m8-flange-nut",
+      "material": "steel hardware",
+      "color_srgb": [
+        0.54,
+        0.56,
+        0.57
+      ],
+      "bbox_mm": [
+        284.75,
+        -190.25,
+        5.499999999999999,
+        301.25,
+        -173.75,
+        13.000000000000002
+      ],
+      "volume_mm3": 798.9368568716429,
+      "explode_mm": [
+        120,
+        -60,
+        -20
+      ],
+      "detail": "M8 nominal flange nut; threads omitted"
+    },
+    {
+      "name": "floor_rf1_bolt",
+      "kind": "fastener",
+      "sku": "m8-bolt-16-flange",
+      "material": "steel hardware",
+      "color_srgb": [
+        0.54,
+        0.56,
+        0.57
+      ],
+      "bbox_mm": [
+        342.9,
+        -190.1,
+        3.899999999999998,
+        359.1,
+        -173.9,
+        35.2
+      ],
+      "volume_mm3": 2276.6559091394174,
+      "explode_mm": [
+        100,
+        0,
+        60
+      ],
+      "detail": "M8 nominal, grip 16 mm; threads omitted"
+    },
+    {
+      "name": "floor_rf1_nut",
+      "kind": "fastener",
+      "sku": "m8-flange-nut",
+      "material": "steel hardware",
+      "color_srgb": [
+        0.54,
+        0.56,
+        0.57
+      ],
+      "bbox_mm": [
+        342.75,
+        -190.25,
+        5.499999999999999,
+        359.25,
+        -173.75,
+        13.000000000000002
+      ],
+      "volume_mm3": 798.9368568716429,
+      "explode_mm": [
+        120,
+        -60,
+        -20
+      ],
+      "detail": "M8 nominal flange nut; threads omitted"
+    },
+    {
+      "name": "post_rf",
+      "kind": "post",
+      "sku": "front-post",
+      "material": "powder-coated steel",
+      "color_srgb": [
+        0.77,
+        0.74,
+        0.66
+      ],
+      "bbox_mm": [
+        304.0,
+        -200.0,
+        29.0,
+        340.0,
+        -164.0,
+        1096.0
+      ],
+      "volume_mm3": 315068.1932926708,
+      "explode_mm": [
+        135,
+        -110,
+        55
+      ],
+      "detail": "36 \u00d7 36 \u00d7 2.2 hollow; X hole pitch 80 mm"
+    },
+    {
+      "name": "cap_rf",
+      "kind": "cap",
+      "sku": "post-cap",
+      "material": "polymer cap",
+      "color_srgb": [
+        0.16,
+        0.17,
+        0.16
+      ],
+      "bbox_mm": [
+        304.0,
+        -200.0,
+        1084.0,
+        340.0,
+        -164.0,
+        1100.0
+      ],
+      "volume_mm3": 16862.498760197625,
+      "explode_mm": [
+        135,
+        -110,
+        125
+      ],
+      "detail": "31.2 mm plug; nominal 0.2 mm radial/side gap"
+    },
+    {
+      "name": "pad_rb",
+      "kind": "pad",
+      "sku": "elastomer-pad",
+      "material": "elastomer",
+      "color_srgb": [
+        0.16,
+        0.17,
+        0.16
+      ],
+      "bbox_mm": [
+        272.0,
+        206.0,
+        0.0,
+        372.0,
+        254.0,
+        13.0
+      ],
+      "volume_mm3": 61998.265361880025,
+      "explode_mm": [
+        100,
+        25,
+        -35
+      ],
+      "detail": "100 \u00d7 48 \u00d7 13, bonded concept"
+    },
+    {
+      "name": "plate_rb",
+      "kind": "plate",
+      "sku": "post-plate",
+      "material": "steel",
+      "color_srgb": [
+        0.77,
+        0.74,
+        0.66
+      ],
+      "bbox_mm": [
+        278.0,
+        149.0,
+        23.0,
+        366.0,
+        215.0,
+        29.0
+      ],
+      "volume_mm3": 34104.58942531535,
+      "explode_mm": [
+        120,
+        60,
+        40
+      ],
+      "detail": "88 \u00d7 66 \u00d7 6; welded to post in concept; weld not modelled"
+    },
+    {
+      "name": "floor_rb0_bolt",
+      "kind": "fastener",
+      "sku": "m8-bolt-16-flange",
+      "material": "steel hardware",
+      "color_srgb": [
+        0.54,
+        0.56,
+        0.57
+      ],
+      "bbox_mm": [
+        284.9,
+        173.9,
+        3.899999999999998,
+        301.1,
+        190.1,
+        35.2
+      ],
+      "volume_mm3": 2276.6559091394174,
+      "explode_mm": [
+        100,
+        0,
+        60
+      ],
+      "detail": "M8 nominal, grip 16 mm; threads omitted"
+    },
+    {
+      "name": "floor_rb0_nut",
+      "kind": "fastener",
+      "sku": "m8-flange-nut",
+      "material": "steel hardware",
+      "color_srgb": [
+        0.54,
+        0.56,
+        0.57
+      ],
+      "bbox_mm": [
+        284.75,
+        173.75,
+        5.499999999999999,
+        301.25,
+        190.25,
+        13.000000000000002
+      ],
+      "volume_mm3": 798.9368568716429,
+      "explode_mm": [
+        120,
+        60,
+        -20
+      ],
+      "detail": "M8 nominal flange nut; threads omitted"
+    },
+    {
+      "name": "floor_rb1_bolt",
+      "kind": "fastener",
+      "sku": "m8-bolt-16-flange",
+      "material": "steel hardware",
+      "color_srgb": [
+        0.54,
+        0.56,
+        0.57
+      ],
+      "bbox_mm": [
+        342.9,
+        173.9,
+        3.899999999999998,
+        359.1,
+        190.1,
+        35.2
+      ],
+      "volume_mm3": 2276.6559091394174,
+      "explode_mm": [
+        100,
+        0,
+        60
+      ],
+      "detail": "M8 nominal, grip 16 mm; threads omitted"
+    },
+    {
+      "name": "floor_rb1_nut",
+      "kind": "fastener",
+      "sku": "m8-flange-nut",
+      "material": "steel hardware",
+      "color_srgb": [
+        0.54,
+        0.56,
+        0.57
+      ],
+      "bbox_mm": [
+        342.75,
+        173.75,
+        5.499999999999999,
+        359.25,
+        190.25,
+        13.000000000000002
+      ],
+      "volume_mm3": 798.9368568716429,
+      "explode_mm": [
+        120,
+        60,
+        -20
+      ],
+      "detail": "M8 nominal flange nut; threads omitted"
+    },
+    {
+      "name": "post_rb",
+      "kind": "post",
+      "sku": "rear-post",
+      "material": "powder-coated steel",
+      "color_srgb": [
+        0.77,
+        0.74,
+        0.66
+      ],
+      "bbox_mm": [
+        304.0,
+        164.0,
+        29.0,
+        340.0,
+        200.0,
+        1096.0
+      ],
+      "volume_mm3": 314557.0184688201,
+      "explode_mm": [
+        135,
+        110,
+        55
+      ],
+      "detail": "36 \u00d7 36 \u00d7 2.2 hollow; X hole pitch 80 mm"
+    },
+    {
+      "name": "cap_rb",
+      "kind": "cap",
+      "sku": "post-cap",
+      "material": "polymer cap",
+      "color_srgb": [
+        0.16,
+        0.17,
+        0.16
+      ],
+      "bbox_mm": [
+        304.0,
+        164.0,
+        1084.0,
+        340.0,
+        200.0,
+        1100.0
+      ],
+      "volume_mm3": 16862.49876019762,
+      "explode_mm": [
+        135,
+        110,
+        125
+      ],
+      "detail": "31.2 mm plug; nominal 0.2 mm radial/side gap"
+    },
+    {
+      "name": "rear_tie_0",
+      "kind": "tie",
+      "sku": "rear-tie",
+      "material": "powder-coated steel",
+      "color_srgb": [
+        0.77,
+        0.74,
+        0.66
+      ],
+      "bbox_mm": [
+        -340.0,
+        200.0,
+        96.0,
+        340.0,
+        220.0,
+        134.0
+      ],
+      "volume_mm3": 159860.025176149,
+      "explode_mm": [
+        0,
+        180,
+        -55
+      ],
+      "detail": "680 \u00d7 20 \u00d7 38, hollow, end-open"
+    },
+    {
+      "name": "tie_0_l_bolt",
+      "kind": "fastener",
+      "sku": "m8-bolt-56-flange",
+      "material": "steel hardware",
+      "color_srgb": [
+        0.54,
+        0.56,
+        0.57
+      ],
+      "bbox_mm": [
+        -330.1,
+        157.8,
+        106.9,
+        -313.9,
+        229.1,
+        123.1
+      ],
+      "volume_mm3": 4287.275207436887,
+      "explode_mm": [
+        -135,
+        50,
+        55
+      ],
+      "detail": "M8 nominal, grip 56 mm; threads omitted"
+    },
+    {
+      "name": "tie_0_l_nut",
+      "kind": "fastener",
+      "sku": "m8-flange-nut",
+      "material": "steel hardware",
+      "color_srgb": [
+        0.54,
+        0.56,
+        0.57
+      ],
+      "bbox_mm": [
+        -330.25,
+        220.0,
+        106.75,
+        -313.75,
+        227.5,
+        123.25
+      ],
+      "volume_mm3": 798.9368568716429,
+      "explode_mm": [
+        0,
+        240,
+        -55
+      ],
+      "detail": "M8 nominal flange nut; threads omitted"
+    },
+    {
+      "name": "tie_0_r_bolt",
+      "kind": "fastener",
+      "sku": "m8-bolt-56-flange",
+      "material": "steel hardware",
+      "color_srgb": [
+        0.54,
+        0.56,
+        0.57
+      ],
+      "bbox_mm": [
+        313.9,
+        157.8,
+        106.9,
+        330.1,
+        229.1,
+        123.1
+      ],
+      "volume_mm3": 4287.275207436887,
+      "explode_mm": [
+        135,
+        50,
+        55
+      ],
+      "detail": "M8 nominal, grip 56 mm; threads omitted"
+    },
+    {
+      "name": "tie_0_r_nut",
+      "kind": "fastener",
+      "sku": "m8-flange-nut",
+      "material": "steel hardware",
+      "color_srgb": [
+        0.54,
+        0.56,
+        0.57
+      ],
+      "bbox_mm": [
+        313.75,
+        220.0,
+        106.75,
+        330.25,
+        227.5,
+        123.25
+      ],
+      "volume_mm3": 798.9368568716429,
+      "explode_mm": [
+        0,
+        240,
+        -55
+      ],
+      "detail": "M8 nominal flange nut; threads omitted"
+    },
+    {
+      "name": "rear_tie_1",
+      "kind": "tie",
+      "sku": "rear-tie",
+      "material": "powder-coated steel",
+      "color_srgb": [
+        0.77,
+        0.74,
+        0.66
+      ],
+      "bbox_mm": [
+        -340.0,
+        200.0,
+        1011.0,
+        340.0,
+        220.0,
+        1049.0
+      ],
+      "volume_mm3": 159860.02517615014,
+      "explode_mm": [
+        0,
+        180,
+        55
+      ],
+      "detail": "680 \u00d7 20 \u00d7 38, hollow, end-open"
+    },
+    {
+      "name": "tie_1_l_bolt",
+      "kind": "fastener",
+      "sku": "m8-bolt-56-flange",
+      "material": "steel hardware",
+      "color_srgb": [
+        0.54,
+        0.56,
+        0.57
+      ],
+      "bbox_mm": [
+        -330.1,
+        157.8,
+        1021.9,
+        -313.9,
+        229.1,
+        1038.1
+      ],
+      "volume_mm3": 4287.275207436878,
+      "explode_mm": [
+        -135,
+        50,
+        55
+      ],
+      "detail": "M8 nominal, grip 56 mm; threads omitted"
+    },
+    {
+      "name": "tie_1_l_nut",
+      "kind": "fastener",
+      "sku": "m8-flange-nut",
+      "material": "steel hardware",
+      "color_srgb": [
+        0.54,
+        0.56,
+        0.57
+      ],
+      "bbox_mm": [
+        -330.25,
+        220.0,
+        1021.75,
+        -313.75,
+        227.5,
+        1038.25
+      ],
+      "volume_mm3": 798.9368568716433,
+      "explode_mm": [
+        0,
+        240,
+        55
+      ],
+      "detail": "M8 nominal flange nut; threads omitted"
+    },
+    {
+      "name": "tie_1_r_bolt",
+      "kind": "fastener",
+      "sku": "m8-bolt-56-flange",
+      "material": "steel hardware",
+      "color_srgb": [
+        0.54,
+        0.56,
+        0.57
+      ],
+      "bbox_mm": [
+        313.9,
+        157.8,
+        1021.9,
+        330.1,
+        229.1,
+        1038.1
+      ],
+      "volume_mm3": 4287.275207436878,
+      "explode_mm": [
+        135,
+        50,
+        55
+      ],
+      "detail": "M8 nominal, grip 56 mm; threads omitted"
+    },
+    {
+      "name": "tie_1_r_nut",
+      "kind": "fastener",
+      "sku": "m8-flange-nut",
+      "material": "steel hardware",
+      "color_srgb": [
+        0.54,
+        0.56,
+        0.57
+      ],
+      "bbox_mm": [
+        313.75,
+        220.0,
+        1021.75,
+        330.25,
+        227.5,
+        1038.25
+      ],
+      "volume_mm3": 798.9368568716433,
+      "explode_mm": [
+        0,
+        240,
+        55
+      ],
+      "detail": "M8 nominal flange nut; threads omitted"
+    },
+    {
+      "name": "rail_0_l",
+      "kind": "rail",
+      "sku": "shelf-side-rail",
+      "material": "powder-coated steel",
+      "color_srgb": [
+        0.77,
+        0.74,
+        0.66
+      ],
+      "bbox_mm": [
+        -304.0,
+        -200.0,
+        232.0,
+        -276.0,
+        200.0,
+        268.0
+      ],
+      "volume_mm3": 104083.76006896982,
+      "explode_mm": [
+        -110,
+        0,
+        40
+      ],
+      "detail": "28 \u00d7 400 \u00d7 36, 2.2 wall; two \u00d88.6 + two \u00d86.6 bores"
+    },
+    {
+      "name": "rail_0_lf_bolt",
+      "kind": "fastener",
+      "sku": "m8-bolt-64-flange",
+      "material": "steel hardware",
+      "color_srgb": [
+        0.54,
+        0.56,
+        0.57
+      ],
+      "bbox_mm": [
+        -346.2,
+        -190.1,
+        241.9,
+        -266.9,
+        -173.9,
+        258.1
+      ],
+      "volume_mm3": 4689.399067096375,
+      "explode_mm": [
+        -195,
+        -110,
+        55
+      ],
+      "detail": "M8 nominal, grip 64 mm; threads omitted"
+    },
+    {
+      "name": "rail_0_lf_nut",
+      "kind": "fastener",
+      "sku": "m8-flange-nut",
+      "material": "steel hardware",
+      "color_srgb": [
+        0.54,
+        0.56,
+        0.57
+      ],
+      "bbox_mm": [
+        -276.0,
+        -190.25,
+        241.75,
+        -268.5,
+        -173.75,
+        258.25
+      ],
+      "volume_mm3": 798.9368568716426,
+      "explode_mm": [
+        -50,
+        0,
+        40
+      ],
+      "detail": "M8 nominal flange nut; threads omitted"
+    },
+    {
+      "name": "rail_0_lb_bolt",
+      "kind": "fastener",
+      "sku": "m8-bolt-64-flange",
+      "material": "steel hardware",
+      "color_srgb": [
+        0.54,
+        0.56,
+        0.57
+      ],
+      "bbox_mm": [
+        -346.2,
+        173.9,
+        241.9,
+        -266.9,
+        190.1,
+        258.1
+      ],
+      "volume_mm3": 4689.399067096375,
+      "explode_mm": [
+        -195,
+        110,
+        55
+      ],
+      "detail": "M8 nominal, grip 64 mm; threads omitted"
+    },
+    {
+      "name": "rail_0_lb_nut",
+      "kind": "fastener",
+      "sku": "m8-flange-nut",
+      "material": "steel hardware",
+      "color_srgb": [
+        0.54,
+        0.56,
+        0.57
+      ],
+      "bbox_mm": [
+        -276.0,
+        173.75,
+        241.75,
+        -268.5,
+        190.25,
+        258.25
+      ],
+      "volume_mm3": 798.9368568716426,
+      "explode_mm": [
+        -50,
+        0,
+        40
+      ],
+      "detail": "M8 nominal flange nut; threads omitted"
+    },
+    {
+      "name": "rail_0_r",
+      "kind": "rail",
+      "sku": "shelf-side-rail",
+      "material": "powder-coated steel",
+      "color_srgb": [
+        0.77,
+        0.74,
+        0.66
+      ],
+      "bbox_mm": [
+        276.0,
+        -200.0,
+        232.0,
+        304.0,
+        200.0,
+        268.0
+      ],
+      "volume_mm3": 104083.76006896982,
+      "explode_mm": [
+        110,
+        0,
+        40
+      ],
+      "detail": "28 \u00d7 400 \u00d7 36, 2.2 wall; two \u00d88.6 + two \u00d86.6 bores"
+    },
+    {
+      "name": "rail_0_rf_bolt",
+      "kind": "fastener",
+      "sku": "m8-bolt-64-flange",
+      "material": "steel hardware",
+      "color_srgb": [
+        0.54,
+        0.56,
+        0.57
+      ],
+      "bbox_mm": [
+        266.9,
+        -190.1,
+        241.9,
+        346.2,
+        -173.9,
+        258.1
+      ],
+      "volume_mm3": 4689.399067096373,
+      "explode_mm": [
+        195,
+        -110,
+        55
+      ],
+      "detail": "M8 nominal, grip 64 mm; threads omitted"
+    },
+    {
+      "name": "rail_0_rf_nut",
+      "kind": "fastener",
+      "sku": "m8-flange-nut",
+      "material": "steel hardware",
+      "color_srgb": [
+        0.54,
+        0.56,
+        0.57
+      ],
+      "bbox_mm": [
+        268.5,
+        -190.25,
+        241.75,
+        276.0,
+        -173.75,
+        258.25
+      ],
+      "volume_mm3": 798.9368568716428,
+      "explode_mm": [
+        50,
+        0,
+        40
+      ],
+      "detail": "M8 nominal flange nut; threads omitted"
+    },
+    {
+      "name": "rail_0_rb_bolt",
+      "kind": "fastener",
+      "sku": "m8-bolt-64-flange",
+      "material": "steel hardware",
+      "color_srgb": [
+        0.54,
+        0.56,
+        0.57
+      ],
+      "bbox_mm": [
+        266.9,
+        173.9,
+        241.9,
+        346.2,
+        190.1,
+        258.1
+      ],
+      "volume_mm3": 4689.399067096373,
+      "explode_mm": [
+        195,
+        110,
+        55
+      ],
+      "detail": "M8 nominal, grip 64 mm; threads omitted"
+    },
+    {
+      "name": "rail_0_rb_nut",
+      "kind": "fastener",
+      "sku": "m8-flange-nut",
+      "material": "steel hardware",
+      "color_srgb": [
+        0.54,
+        0.56,
+        0.57
+      ],
+      "bbox_mm": [
+        268.5,
+        173.75,
+        241.75,
+        276.0,
+        190.25,
+        258.25
+      ],
+      "volume_mm3": 798.9368568716428,
+      "explode_mm": [
+        50,
+        0,
+        40
+      ],
+      "detail": "M8 nominal flange nut; threads omitted"
+    },
+    {
+      "name": "deck_0",
+      "kind": "deck",
+      "sku": "deck-panel",
+      "material": "veneered wood concept",
+      "color_srgb": [
+        0.71,
+        0.49,
+        0.3
+      ],
+      "bbox_mm": [
+        -302.0,
+        -198.0,
+        268.0,
+        302.0,
+        198.0,
+        290.0
+      ],
+      "volume_mm3": 5257004.171990149,
+      "explode_mm": [
+        0,
+        -160,
+        90
+      ],
+      "detail": "604 \u00d7 396 \u00d7 22; 4 recessed holes"
+    },
+    {
+      "name": "deck_0_lf_bolt",
+      "kind": "fastener",
+      "sku": "m6-bolt-53-socket",
+      "material": "steel hardware",
+      "color_srgb": [
+        0.54,
+        0.56,
+        0.57
+      ],
+      "bbox_mm": [
+        -295.9,
+        -110.9,
+        224.4,
+        -284.1,
+        -99.1,
+        289.8
+      ],
+      "volume_mm3": 2192.0047914775414,
+      "explode_mm": [
+        0,
+        -160,
+        150
+      ],
+      "detail": "M6 nominal, grip 53 mm; threads omitted"
+    },
+    {
+      "name": "deck_0_lf_nut",
+      "kind": "fastener",
+      "sku": "m6-flange-nut",
+      "material": "steel hardware",
+      "color_srgb": [
+        0.54,
+        0.56,
+        0.57
+      ],
+      "bbox_mm": [
+        -296.5,
+        -111.5,
+        226.0,
+        -283.5,
+        -98.5,
+        232.0
+      ],
+      "volume_mm3": 405.32074896162527,
+      "explode_mm": [
+        -110,
+        0,
+        -20
+      ],
+      "detail": "M6 nominal flange nut; threads omitted"
+    },
+    {
+      "name": "deck_0_lb_bolt",
+      "kind": "fastener",
+      "sku": "m6-bolt-53-socket",
+      "material": "steel hardware",
+      "color_srgb": [
+        0.54,
+        0.56,
+        0.57
+      ],
+      "bbox_mm": [
+        -295.9,
+        99.1,
+        224.4,
+        -284.1,
+        110.9,
+        289.8
+      ],
+      "volume_mm3": 2192.0047914775414,
+      "explode_mm": [
+        0,
+        -160,
+        150
+      ],
+      "detail": "M6 nominal, grip 53 mm; threads omitted"
+    },
+    {
+      "name": "deck_0_lb_nut",
+      "kind": "fastener",
+      "sku": "m6-flange-nut",
+      "material": "steel hardware",
+      "color_srgb": [
+        0.54,
+        0.56,
+        0.57
+      ],
+      "bbox_mm": [
+        -296.5,
+        98.5,
+        226.0,
+        -283.5,
+        111.5,
+        232.0
+      ],
+      "volume_mm3": 405.32074896162527,
+      "explode_mm": [
+        -110,
+        0,
+        -20
+      ],
+      "detail": "M6 nominal flange nut; threads omitted"
+    },
+    {
+      "name": "deck_0_rf_bolt",
+      "kind": "fastener",
+      "sku": "m6-bolt-53-socket",
+      "material": "steel hardware",
+      "color_srgb": [
+        0.54,
+        0.56,
+        0.57
+      ],
+      "bbox_mm": [
+        284.1,
+        -110.9,
+        224.4,
+        295.9,
+        -99.1,
+        289.8
+      ],
+      "volume_mm3": 2192.0047914775414,
+      "explode_mm": [
+        0,
+        -160,
+        150
+      ],
+      "detail": "M6 nominal, grip 53 mm; threads omitted"
+    },
+    {
+      "name": "deck_0_rf_nut",
+      "kind": "fastener",
+      "sku": "m6-flange-nut",
+      "material": "steel hardware",
+      "color_srgb": [
+        0.54,
+        0.56,
+        0.57
+      ],
+      "bbox_mm": [
+        283.5,
+        -111.5,
+        226.0,
+        296.5,
+        -98.5,
+        232.0
+      ],
+      "volume_mm3": 405.32074896162527,
+      "explode_mm": [
+        110,
+        0,
+        -20
+      ],
+      "detail": "M6 nominal flange nut; threads omitted"
+    },
+    {
+      "name": "deck_0_rb_bolt",
+      "kind": "fastener",
+      "sku": "m6-bolt-53-socket",
+      "material": "steel hardware",
+      "color_srgb": [
+        0.54,
+        0.56,
+        0.57
+      ],
+      "bbox_mm": [
+        284.1,
+        99.1,
+        224.4,
+        295.9,
+        110.9,
+        289.8
+      ],
+      "volume_mm3": 2192.0047914775414,
+      "explode_mm": [
+        0,
+        -160,
+        150
+      ],
+      "detail": "M6 nominal, grip 53 mm; threads omitted"
+    },
+    {
+      "name": "deck_0_rb_nut",
+      "kind": "fastener",
+      "sku": "m6-flange-nut",
+      "material": "steel hardware",
+      "color_srgb": [
+        0.54,
+        0.56,
+        0.57
+      ],
+      "bbox_mm": [
+        283.5,
+        98.5,
+        226.0,
+        296.5,
+        111.5,
+        232.0
+      ],
+      "volume_mm3": 405.32074896162527,
+      "explode_mm": [
+        110,
+        0,
+        -20
+      ],
+      "detail": "M6 nominal flange nut; threads omitted"
+    },
+    {
+      "name": "rail_1_l",
+      "kind": "rail",
+      "sku": "shelf-side-rail",
+      "material": "powder-coated steel",
+      "color_srgb": [
+        0.77,
+        0.74,
+        0.66
+      ],
+      "bbox_mm": [
+        -304.0,
+        -200.0,
+        552.0,
+        -276.0,
+        200.0,
+        588.0
+      ],
+      "volume_mm3": 104083.7600689697,
+      "explode_mm": [
+        -110,
+        0,
+        64
+      ],
+      "detail": "28 \u00d7 400 \u00d7 36, 2.2 wall; two \u00d88.6 + two \u00d86.6 bores"
+    },
+    {
+      "name": "rail_1_lf_bolt",
+      "kind": "fastener",
+      "sku": "m8-bolt-64-flange",
+      "material": "steel hardware",
+      "color_srgb": [
+        0.54,
+        0.56,
+        0.57
+      ],
+      "bbox_mm": [
+        -346.2,
+        -190.1,
+        561.9,
+        -266.9,
+        -173.9,
+        578.1
+      ],
+      "volume_mm3": 4689.399067096381,
+      "explode_mm": [
+        -195,
+        -110,
+        55
+      ],
+      "detail": "M8 nominal, grip 64 mm; threads omitted"
+    },
+    {
+      "name": "rail_1_lf_nut",
+      "kind": "fastener",
+      "sku": "m8-flange-nut",
+      "material": "steel hardware",
+      "color_srgb": [
+        0.54,
+        0.56,
+        0.57
+      ],
+      "bbox_mm": [
+        -276.0,
+        -190.25,
+        561.75,
+        -268.5,
+        -173.75,
+        578.25
+      ],
+      "volume_mm3": 798.9368568716427,
+      "explode_mm": [
+        -50,
+        0,
+        64
+      ],
+      "detail": "M8 nominal flange nut; threads omitted"
+    },
+    {
+      "name": "rail_1_lb_bolt",
+      "kind": "fastener",
+      "sku": "m8-bolt-64-flange",
+      "material": "steel hardware",
+      "color_srgb": [
+        0.54,
+        0.56,
+        0.57
+      ],
+      "bbox_mm": [
+        -346.2,
+        173.9,
+        561.9,
+        -266.9,
+        190.1,
+        578.1
+      ],
+      "volume_mm3": 4689.399067096381,
+      "explode_mm": [
+        -195,
+        110,
+        55
+      ],
+      "detail": "M8 nominal, grip 64 mm; threads omitted"
+    },
+    {
+      "name": "rail_1_lb_nut",
+      "kind": "fastener",
+      "sku": "m8-flange-nut",
+      "material": "steel hardware",
+      "color_srgb": [
+        0.54,
+        0.56,
+        0.57
+      ],
+      "bbox_mm": [
+        -276.0,
+        173.75,
+        561.75,
+        -268.5,
+        190.25,
+        578.25
+      ],
+      "volume_mm3": 798.9368568716427,
+      "explode_mm": [
+        -50,
+        0,
+        64
+      ],
+      "detail": "M8 nominal flange nut; threads omitted"
+    },
+    {
+      "name": "rail_1_r",
+      "kind": "rail",
+      "sku": "shelf-side-rail",
+      "material": "powder-coated steel",
+      "color_srgb": [
+        0.77,
+        0.74,
+        0.66
+      ],
+      "bbox_mm": [
+        276.0,
+        -200.0,
+        552.0,
+        304.0,
+        200.0,
+        588.0
+      ],
+      "volume_mm3": 104083.7600689697,
+      "explode_mm": [
+        110,
+        0,
+        64
+      ],
+      "detail": "28 \u00d7 400 \u00d7 36, 2.2 wall; two \u00d88.6 + two \u00d86.6 bores"
+    },
+    {
+      "name": "rail_1_rf_bolt",
+      "kind": "fastener",
+      "sku": "m8-bolt-64-flange",
+      "material": "steel hardware",
+      "color_srgb": [
+        0.54,
+        0.56,
+        0.57
+      ],
+      "bbox_mm": [
+        266.9,
+        -190.1,
+        561.9,
+        346.2,
+        -173.9,
+        578.1
+      ],
+      "volume_mm3": 4689.399067096381,
+      "explode_mm": [
+        195,
+        -110,
+        55
+      ],
+      "detail": "M8 nominal, grip 64 mm; threads omitted"
+    },
+    {
+      "name": "rail_1_rf_nut",
+      "kind": "fastener",
+      "sku": "m8-flange-nut",
+      "material": "steel hardware",
+      "color_srgb": [
+        0.54,
+        0.56,
+        0.57
+      ],
+      "bbox_mm": [
+        268.5,
+        -190.25,
+        561.75,
+        276.0,
+        -173.75,
+        578.25
+      ],
+      "volume_mm3": 798.9368568716427,
+      "explode_mm": [
+        50,
+        0,
+        64
+      ],
+      "detail": "M8 nominal flange nut; threads omitted"
+    },
+    {
+      "name": "rail_1_rb_bolt",
+      "kind": "fastener",
+      "sku": "m8-bolt-64-flange",
+      "material": "steel hardware",
+      "color_srgb": [
+        0.54,
+        0.56,
+        0.57
+      ],
+      "bbox_mm": [
+        266.9,
+        173.9,
+        561.9,
+        346.2,
+        190.1,
+        578.1
+      ],
+      "volume_mm3": 4689.399067096381,
+      "explode_mm": [
+        195,
+        110,
+        55
+      ],
+      "detail": "M8 nominal, grip 64 mm; threads omitted"
+    },
+    {
+      "name": "rail_1_rb_nut",
+      "kind": "fastener",
+      "sku": "m8-flange-nut",
+      "material": "steel hardware",
+      "color_srgb": [
+        0.54,
+        0.56,
+        0.57
+      ],
+      "bbox_mm": [
+        268.5,
+        173.75,
+        561.75,
+        276.0,
+        190.25,
+        578.25
+      ],
+      "volume_mm3": 798.9368568716427,
+      "explode_mm": [
+        50,
+        0,
+        64
+      ],
+      "detail": "M8 nominal flange nut; threads omitted"
+    },
+    {
+      "name": "deck_1",
+      "kind": "deck",
+      "sku": "deck-panel",
+      "material": "veneered wood concept",
+      "color_srgb": [
+        0.71,
+        0.49,
+        0.3
+      ],
+      "bbox_mm": [
+        -302.0,
+        -198.0,
+        588.0,
+        302.0,
+        198.0,
+        610.0
+      ],
+      "volume_mm3": 5257004.171990149,
+      "explode_mm": [
+        0,
+        -160,
+        128
+      ],
+      "detail": "604 \u00d7 396 \u00d7 22; 4 recessed holes"
+    },
+    {
+      "name": "deck_1_lf_bolt",
+      "kind": "fastener",
+      "sku": "m6-bolt-53-socket",
+      "material": "steel hardware",
+      "color_srgb": [
+        0.54,
+        0.56,
+        0.57
+      ],
+      "bbox_mm": [
+        -295.9,
+        -110.9,
+        544.4,
+        -284.1,
+        -99.1,
+        609.8000000000001
+      ],
+      "volume_mm3": 2192.0047914775396,
+      "explode_mm": [
+        0,
+        -160,
+        188
+      ],
+      "detail": "M6 nominal, grip 53 mm; threads omitted"
+    },
+    {
+      "name": "deck_1_lf_nut",
+      "kind": "fastener",
+      "sku": "m6-flange-nut",
+      "material": "steel hardware",
+      "color_srgb": [
+        0.54,
+        0.56,
+        0.57
+      ],
+      "bbox_mm": [
+        -296.5,
+        -111.5,
+        546.0,
+        -283.5,
+        -98.5,
+        552.0
+      ],
+      "volume_mm3": 405.32074896162527,
+      "explode_mm": [
+        -110,
+        0,
+        4
+      ],
+      "detail": "M6 nominal flange nut; threads omitted"
+    },
+    {
+      "name": "deck_1_lb_bolt",
+      "kind": "fastener",
+      "sku": "m6-bolt-53-socket",
+      "material": "steel hardware",
+      "color_srgb": [
+        0.54,
+        0.56,
+        0.57
+      ],
+      "bbox_mm": [
+        -295.9,
+        99.1,
+        544.4,
+        -284.1,
+        110.9,
+        609.8000000000001
+      ],
+      "volume_mm3": 2192.00479147754,
+      "explode_mm": [
+        0,
+        -160,
+        188
+      ],
+      "detail": "M6 nominal, grip 53 mm; threads omitted"
+    },
+    {
+      "name": "deck_1_lb_nut",
+      "kind": "fastener",
+      "sku": "m6-flange-nut",
+      "material": "steel hardware",
+      "color_srgb": [
+        0.54,
+        0.56,
+        0.57
+      ],
+      "bbox_mm": [
+        -296.5,
+        98.5,
+        546.0,
+        -283.5,
+        111.5,
+        552.0
+      ],
+      "volume_mm3": 405.32074896162527,
+      "explode_mm": [
+        -110,
+        0,
+        4
+      ],
+      "detail": "M6 nominal flange nut; threads omitted"
+    },
+    {
+      "name": "deck_1_rf_bolt",
+      "kind": "fastener",
+      "sku": "m6-bolt-53-socket",
+      "material": "steel hardware",
+      "color_srgb": [
+        0.54,
+        0.56,
+        0.57
+      ],
+      "bbox_mm": [
+        284.1,
+        -110.9,
+        544.4,
+        295.9,
+        -99.1,
+        609.8000000000001
+      ],
+      "volume_mm3": 2192.0047914775396,
+      "explode_mm": [
+        0,
+        -160,
+        188
+      ],
+      "detail": "M6 nominal, grip 53 mm; threads omitted"
+    },
+    {
+      "name": "deck_1_rf_nut",
+      "kind": "fastener",
+      "sku": "m6-flange-nut",
+      "material": "steel hardware",
+      "color_srgb": [
+        0.54,
+        0.56,
+        0.57
+      ],
+      "bbox_mm": [
+        283.5,
+        -111.5,
+        546.0,
+        296.5,
+        -98.5,
+        552.0
+      ],
+      "volume_mm3": 405.32074896162527,
+      "explode_mm": [
+        110,
+        0,
+        4
+      ],
+      "detail": "M6 nominal flange nut; threads omitted"
+    },
+    {
+      "name": "deck_1_rb_bolt",
+      "kind": "fastener",
+      "sku": "m6-bolt-53-socket",
+      "material": "steel hardware",
+      "color_srgb": [
+        0.54,
+        0.56,
+        0.57
+      ],
+      "bbox_mm": [
+        284.1,
+        99.1,
+        544.4,
+        295.9,
+        110.9,
+        609.8000000000001
+      ],
+      "volume_mm3": 2192.00479147754,
+      "explode_mm": [
+        0,
+        -160,
+        188
+      ],
+      "detail": "M6 nominal, grip 53 mm; threads omitted"
+    },
+    {
+      "name": "deck_1_rb_nut",
+      "kind": "fastener",
+      "sku": "m6-flange-nut",
+      "material": "steel hardware",
+      "color_srgb": [
+        0.54,
+        0.56,
+        0.57
+      ],
+      "bbox_mm": [
+        283.5,
+        98.5,
+        546.0,
+        296.5,
+        111.5,
+        552.0
+      ],
+      "volume_mm3": 405.32074896162527,
+      "explode_mm": [
+        110,
+        0,
+        4
+      ],
+      "detail": "M6 nominal flange nut; threads omitted"
+    },
+    {
+      "name": "rail_2_l",
+      "kind": "rail",
+      "sku": "shelf-side-rail",
+      "material": "powder-coated steel",
+      "color_srgb": [
+        0.77,
+        0.74,
+        0.66
+      ],
+      "bbox_mm": [
+        -304.0,
+        -200.0,
+        872.0,
+        -276.0,
+        200.0,
+        908.0
+      ],
+      "volume_mm3": 104083.7600689697,
+      "explode_mm": [
+        -110,
+        0,
+        88
+      ],
+      "detail": "28 \u00d7 400 \u00d7 36, 2.2 wall; two \u00d88.6 + two \u00d86.6 bores"
+    },
+    {
+      "name": "rail_2_lf_bolt",
+      "kind": "fastener",
+      "sku": "m8-bolt-64-flange",
+      "material": "steel hardware",
+      "color_srgb": [
+        0.54,
+        0.56,
+        0.57
+      ],
+      "bbox_mm": [
+        -346.2,
+        -190.1,
+        881.9,
+        -266.9,
+        -173.9,
+        898.1
+      ],
+      "volume_mm3": 4689.399067096381,
+      "explode_mm": [
+        -195,
+        -110,
+        55
+      ],
+      "detail": "M8 nominal, grip 64 mm; threads omitted"
+    },
+    {
+      "name": "rail_2_lf_nut",
+      "kind": "fastener",
+      "sku": "m8-flange-nut",
+      "material": "steel hardware",
+      "color_srgb": [
+        0.54,
+        0.56,
+        0.57
+      ],
+      "bbox_mm": [
+        -276.0,
+        -190.25,
+        881.75,
+        -268.5,
+        -173.75,
+        898.25
+      ],
+      "volume_mm3": 798.9368568716427,
+      "explode_mm": [
+        -50,
+        0,
+        88
+      ],
+      "detail": "M8 nominal flange nut; threads omitted"
+    },
+    {
+      "name": "rail_2_lb_bolt",
+      "kind": "fastener",
+      "sku": "m8-bolt-64-flange",
+      "material": "steel hardware",
+      "color_srgb": [
+        0.54,
+        0.56,
+        0.57
+      ],
+      "bbox_mm": [
+        -346.2,
+        173.9,
+        881.9,
+        -266.9,
+        190.1,
+        898.1
+      ],
+      "volume_mm3": 4689.399067096381,
+      "explode_mm": [
+        -195,
+        110,
+        55
+      ],
+      "detail": "M8 nominal, grip 64 mm; threads omitted"
+    },
+    {
+      "name": "rail_2_lb_nut",
+      "kind": "fastener",
+      "sku": "m8-flange-nut",
+      "material": "steel hardware",
+      "color_srgb": [
+        0.54,
+        0.56,
+        0.57
+      ],
+      "bbox_mm": [
+        -276.0,
+        173.75,
+        881.75,
+        -268.5,
+        190.25,
+        898.25
+      ],
+      "volume_mm3": 798.9368568716427,
+      "explode_mm": [
+        -50,
+        0,
+        88
+      ],
+      "detail": "M8 nominal flange nut; threads omitted"
+    },
+    {
+      "name": "rail_2_r",
+      "kind": "rail",
+      "sku": "shelf-side-rail",
+      "material": "powder-coated steel",
+      "color_srgb": [
+        0.77,
+        0.74,
+        0.66
+      ],
+      "bbox_mm": [
+        276.0,
+        -200.0,
+        872.0,
+        304.0,
+        200.0,
+        908.0
+      ],
+      "volume_mm3": 104083.7600689697,
+      "explode_mm": [
+        110,
+        0,
+        88
+      ],
+      "detail": "28 \u00d7 400 \u00d7 36, 2.2 wall; two \u00d88.6 + two \u00d86.6 bores"
+    },
+    {
+      "name": "rail_2_rf_bolt",
+      "kind": "fastener",
+      "sku": "m8-bolt-64-flange",
+      "material": "steel hardware",
+      "color_srgb": [
+        0.54,
+        0.56,
+        0.57
+      ],
+      "bbox_mm": [
+        266.9,
+        -190.1,
+        881.9,
+        346.2,
+        -173.9,
+        898.1
+      ],
+      "volume_mm3": 4689.399067096381,
+      "explode_mm": [
+        195,
+        -110,
+        55
+      ],
+      "detail": "M8 nominal, grip 64 mm; threads omitted"
+    },
+    {
+      "name": "rail_2_rf_nut",
+      "kind": "fastener",
+      "sku": "m8-flange-nut",
+      "material": "steel hardware",
+      "color_srgb": [
+        0.54,
+        0.56,
+        0.57
+      ],
+      "bbox_mm": [
+        268.5,
+        -190.25,
+        881.75,
+        276.0,
+        -173.75,
+        898.25
+      ],
+      "volume_mm3": 798.9368568716427,
+      "explode_mm": [
+        50,
+        0,
+        88
+      ],
+      "detail": "M8 nominal flange nut; threads omitted"
+    },
+    {
+      "name": "rail_2_rb_bolt",
+      "kind": "fastener",
+      "sku": "m8-bolt-64-flange",
+      "material": "steel hardware",
+      "color_srgb": [
+        0.54,
+        0.56,
+        0.57
+      ],
+      "bbox_mm": [
+        266.9,
+        173.9,
+        881.9,
+        346.2,
+        190.1,
+        898.1
+      ],
+      "volume_mm3": 4689.399067096381,
+      "explode_mm": [
+        195,
+        110,
+        55
+      ],
+      "detail": "M8 nominal, grip 64 mm; threads omitted"
+    },
+    {
+      "name": "rail_2_rb_nut",
+      "kind": "fastener",
+      "sku": "m8-flange-nut",
+      "material": "steel hardware",
+      "color_srgb": [
+        0.54,
+        0.56,
+        0.57
+      ],
+      "bbox_mm": [
+        268.5,
+        173.75,
+        881.75,
+        276.0,
+        190.25,
+        898.25
+      ],
+      "volume_mm3": 798.9368568716427,
+      "explode_mm": [
+        50,
+        0,
+        88
+      ],
+      "detail": "M8 nominal flange nut; threads omitted"
+    },
+    {
+      "name": "deck_2",
+      "kind": "deck",
+      "sku": "deck-panel",
+      "material": "veneered wood concept",
+      "color_srgb": [
+        0.71,
+        0.49,
+        0.3
+      ],
+      "bbox_mm": [
+        -302.0,
+        -198.0,
+        908.0,
+        302.0,
+        198.0,
+        930.0
+      ],
+      "volume_mm3": 5257004.171990149,
+      "explode_mm": [
+        0,
+        -160,
+        166
+      ],
+      "detail": "604 \u00d7 396 \u00d7 22; 4 recessed holes"
+    },
+    {
+      "name": "deck_2_lf_bolt",
+      "kind": "fastener",
+      "sku": "m6-bolt-53-socket",
+      "material": "steel hardware",
+      "color_srgb": [
+        0.54,
+        0.56,
+        0.57
+      ],
+      "bbox_mm": [
+        -295.9,
+        -110.9,
+        864.4,
+        -284.1,
+        -99.1,
+        929.8000000000001
+      ],
+      "volume_mm3": 2192.004791477539,
+      "explode_mm": [
+        0,
+        -160,
+        226
+      ],
+      "detail": "M6 nominal, grip 53 mm; threads omitted"
+    },
+    {
+      "name": "deck_2_lf_nut",
+      "kind": "fastener",
+      "sku": "m6-flange-nut",
+      "material": "steel hardware",
+      "color_srgb": [
+        0.54,
+        0.56,
+        0.57
+      ],
+      "bbox_mm": [
+        -296.5,
+        -111.5,
+        866.0,
+        -283.5,
+        -98.5,
+        872.0
+      ],
+      "volume_mm3": 405.32074896162527,
+      "explode_mm": [
+        -110,
+        0,
+        28
+      ],
+      "detail": "M6 nominal flange nut; threads omitted"
+    },
+    {
+      "name": "deck_2_lb_bolt",
+      "kind": "fastener",
+      "sku": "m6-bolt-53-socket",
+      "material": "steel hardware",
+      "color_srgb": [
+        0.54,
+        0.56,
+        0.57
+      ],
+      "bbox_mm": [
+        -295.9,
+        99.1,
+        864.4,
+        -284.1,
+        110.9,
+        929.8000000000001
+      ],
+      "volume_mm3": 2192.004791477539,
+      "explode_mm": [
+        0,
+        -160,
+        226
+      ],
+      "detail": "M6 nominal, grip 53 mm; threads omitted"
+    },
+    {
+      "name": "deck_2_lb_nut",
+      "kind": "fastener",
+      "sku": "m6-flange-nut",
+      "material": "steel hardware",
+      "color_srgb": [
+        0.54,
+        0.56,
+        0.57
+      ],
+      "bbox_mm": [
+        -296.5,
+        98.5,
+        866.0,
+        -283.5,
+        111.5,
+        872.0
+      ],
+      "volume_mm3": 405.32074896162527,
+      "explode_mm": [
+        -110,
+        0,
+        28
+      ],
+      "detail": "M6 nominal flange nut; threads omitted"
+    },
+    {
+      "name": "deck_2_rf_bolt",
+      "kind": "fastener",
+      "sku": "m6-bolt-53-socket",
+      "material": "steel hardware",
+      "color_srgb": [
+        0.54,
+        0.56,
+        0.57
+      ],
+      "bbox_mm": [
+        284.1,
+        -110.9,
+        864.4,
+        295.9,
+        -99.1,
+        929.8000000000001
+      ],
+      "volume_mm3": 2192.004791477539,
+      "explode_mm": [
+        0,
+        -160,
+        226
+      ],
+      "detail": "M6 nominal, grip 53 mm; threads omitted"
+    },
+    {
+      "name": "deck_2_rf_nut",
+      "kind": "fastener",
+      "sku": "m6-flange-nut",
+      "material": "steel hardware",
+      "color_srgb": [
+        0.54,
+        0.56,
+        0.57
+      ],
+      "bbox_mm": [
+        283.5,
+        -111.5,
+        866.0,
+        296.5,
+        -98.5,
+        872.0
+      ],
+      "volume_mm3": 405.32074896162527,
+      "explode_mm": [
+        110,
+        0,
+        28
+      ],
+      "detail": "M6 nominal flange nut; threads omitted"
+    },
+    {
+      "name": "deck_2_rb_bolt",
+      "kind": "fastener",
+      "sku": "m6-bolt-53-socket",
+      "material": "steel hardware",
+      "color_srgb": [
+        0.54,
+        0.56,
+        0.57
+      ],
+      "bbox_mm": [
+        284.1,
+        99.1,
+        864.4,
+        295.9,
+        110.9,
+        929.8000000000001
+      ],
+      "volume_mm3": 2192.004791477539,
+      "explode_mm": [
+        0,
+        -160,
+        226
+      ],
+      "detail": "M6 nominal, grip 53 mm; threads omitted"
+    },
+    {
+      "name": "deck_2_rb_nut",
+      "kind": "fastener",
+      "sku": "m6-flange-nut",
+      "material": "steel hardware",
+      "color_srgb": [
+        0.54,
+        0.56,
+        0.57
+      ],
+      "bbox_mm": [
+        283.5,
+        98.5,
+        866.0,
+        296.5,
+        111.5,
+        872.0
+      ],
+      "volume_mm3": 405.32074896162527,
+      "explode_mm": [
+        110,
+        0,
+        28
+      ],
+      "detail": "M6 nominal flange nut; threads omitted"
+    }
+  ],
+  "pass_": true,
+  "seconds": 2.189,
+  "step_reimport": {
+    "solid_count": 101,
+    "all_valid": true,
+    "max_relative_volume_difference": 6.307711748417348e-12,
+    "pass": true
+  },
+  "unique_skus": 15,
+  "web_mesh": {
+    "nodes": 101,
+    "max_bbox_error_mm": 0.02009658535644121,
+    "instance_triangles": 63756,
+    "unique_triangles": 21288,
+    "zero_area_triangles": 0,
+    "unique_meshes": 26,
+    "glb_bytes": 672836
+  }
+}

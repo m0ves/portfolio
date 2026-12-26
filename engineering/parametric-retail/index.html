@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="TESSERA — параметрический генератор модульных дисплейных стоек. Три CAD-сборки, STEP, STL, BOM, интерактивный 3D и редактор параметров.">
+  <meta name="theme-color" content="#f4f0e9">
+  <title>TESSERA — параметрические торговые витрины · m0ves</title>
+  <link rel="icon" href="../../assets/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script type="importmap">{"imports":{"three":"../../assets/vendor/three/build/three.module.js","three/addons/":"../../assets/vendor/three/addons/"}}</script>
+  <script type="module" src="app.js"></script>
+</head>
+<body>
+<a class="skip" href="#showcase">К конфигурациям</a>
+<header class="topbar wrap">
+  <a class="brand" href="../../" aria-label="m0ves, портфолио">m0ves<span>.</span></a>
+  <nav aria-label="Навигация проекта"><a href="../">Инженерные проекты</a><a href="#editor">Параметры</a><a href="#proof">Проверки</a></nav>
+  <div class="topcode"><span class="dot"></span> CAD CASE / 03</div>
+</header>
+<main class="wrap">
+  <section class="intro">
+    <div class="intro-main">
+      <div class="kicker">Система торговой мебели <i></i> T–01 / 2026</div>
+      <h1>TESSERA<span>.</span></h1>
+    </div>
+    <div class="intro-side"><h2>Пространство<br> под ваш масштаб.</h2><p>Модульная витрина из болтовых узлов. Один параметрический генератор, три пропорции, переставляемые полки и отдельные CAD-детали.</p></div>
+  </section>
+  <section id="showcase" aria-label="Каталог проверенных конфигураций">
+    <div class="case-top"><span class="label">01 / Коллекция</span><span class="label">Номинальная геометрия · мм</span></div>
+    <div class="stage-layout">
+      <div class="image-col">
+        <div class="stage" id="stage">
+          <picture><source id="poster-wide" media="(min-width:1051px)" srcset="assets/atelier_wide.webp"><img id="poster" src="assets/atelier.webp" alt="Витрина TESSERA Atelier, визуализация фактической CAD-сборки" width="1120" height="840" fetchpriority="high"></picture>
+          <div id="canvas-host" class="canvas-host" hidden></div>
+          <div class="stage-top"><span class="scene-tag"><span class="dot"></span><span id="status">Студийный рендер</span></span><span id="serial" class="serial">02 / ATELIER</span></div>
+          <div class="stage-bottom"><span id="picked">T–01 &nbsp; / &nbsp; сборка</span><button type="button" class="glass" id="toggle-3d">⤢ &nbsp; Открыть 3D</button></div>
+        </div>
+        <div class="view-tools" id="tools" hidden>
+          <div class="view-buttons" aria-label="Ракурс">
+            <button type="button" data-view="iso" aria-pressed="true">3/4</button><button type="button" data-view="front" aria-pressed="false">Спереди</button><button type="button" data-view="back" aria-pressed="false">Сзади</button>
+          </div>
+          <label class="explode"><span>Разнести детали</span><input id="explode" type="range" min="0" max="100" step="5" value="0"><output id="explode-value">0%</output></label>
+          <label class="filter"><span>Группа</span><select id="group"><option value="all">Вся сборка</option><option value="frame">Каркас</option><option value="deck">Полки</option><option value="fastener">Крепёж</option></select></label>
+        </div>
+        <p class="stage-note" id="stage-note" aria-live="polite">Рендер из экспортированной CAD-геометрии. 3D загружается только по запросу.</p>
+      </div>
+      <aside class="control">
+        <div class="sidebar-title"><div><span class="label">Выбор модели</span><h2 id="case-name">Atelier</h2></div><span class="count">03</span></div>
+        <div class="cases" role="group" aria-label="Выберите витрину">
+          <button type="button" class="case" data-case="compact" aria-pressed="false"><span class="case-no">01</span><span><b>Compact</b><small>3 полки · 680 мм</small></span><span class="swatch pearl" aria-hidden="true"></span></button>
+          <button type="button" class="case active" data-case="atelier" aria-pressed="true"><span class="case-no">02</span><span><b>Atelier</b><small>4 полки · 900 мм</small></span><span class="swatch graphite" aria-hidden="true"></span></button>
+          <button type="button" class="case" data-case="gallery" aria-pressed="false"><span class="case-no">03</span><span><b>Gallery</b><small>5 полок · 1160 мм</small></span><span class="swatch moss" aria-hidden="true"></span></button>
+        </div>
+        <dl class="facts">
+          <div><dt>Габарит по основанию</dt><dd id="dims">974 × 550 × 1470</dd></div>
+          <div><dt>Высоты полок, мм</dt><dd id="heights">290 / 610 / 930 / 1250</dd></div>
+          <div><dt>Шаг отверстий</dt><dd id="pitch">80 мм</dd></div>
+          <div><dt>Твёрдые тела / соединения</dt><dd id="bodies">120 / 44</dd></div>
+          <div><dt>Объём пересечений</dt><dd class="pass">0 мм³</dd></div>
+        </dl>
+        <div class="downloads">
+          <a id="step-link" class="primary" href="examples/atelier/assembly.step" download>Скачать сборку STEP <span>↓</span></a>
+          <div class="download-row"><a id="parts-link" href="examples/atelier/parts.zip" download>STL детали ↓</a><a id="bom-link" href="examples/atelier/bom.csv" download>BOM ↓</a><a id="glb-link" href="examples/atelier/assembly.glb" download>GLB ↓</a></div>
+          <a id="qa-link" href="examples/atelier/verification.json" class="qa">Протокол этой сборки ↗</a>
+        </div>
+      </aside>
+    </div>
+  </section>
+  <section class="construction">
+    <div class="case-top"><span class="label">02 / Система соединений</span><span class="label">Детали · CAD → Render</span></div>
+    <div class="construction-title"><h2>Каждый узел<br>можно разобрать.</h2><p>Стойки с сеткой отверстий, боковые трубчатые балки, задние поперечины, монтажные пластины и мебельные панели. Детали не слиты в одну поверхность.</p></div>
+    <div class="feature-grid">
+      <figure><img src="assets/atelier_exploded.webp" alt="Разнесённый вид полок, каркаса и отдельного крепежа Atelier" width="1120" height="840" loading="lazy"><figcaption><span>01 / Состав</span> Разнесённый вид показывает отдельные детали, а не траекторию реальной сборки.</figcaption></figure>
+      <figure><img src="assets/atelier_detail.webp" alt="Реальные отверстия профиля и болтовое соединение опоры полки" width="1000" height="750" loading="lazy"><figcaption><span>02 / Соединение</span> Болты M8 в отверстиях Ø8,6 и утопленные головки M6 в панели. Резьба не моделируется.</figcaption></figure>
+    </div>
+    <div class="spec-strip"><div><b>36 × 36</b><small>полый профиль, мм</small></div><div><b>22</b><small>панель, мм</small></div><div><b>2,0</b><small>зазор панели по бокам, мм</small></div><div><b>0,3</b><small>радиальный зазор болта, мм</small></div></div>
+  </section>
+  <section class="editor-section" id="editor" aria-label="Редактор параметров генератора">
+    <div class="case-top"><span class="label">03 / Ваша конфигурация</span><span class="label">JSON → Python → STEP</span></div>
+    <div class="editor-title"><h2>Размер меняет<br>всю сборку.</h2><p>Подготовьте входные параметры для Python. Здесь показан размерный эскиз; точная 3D-геометрия и STEP создаются генератором, не масштабированием готовой модели.</p></div>
+    <div class="editor-layout">
+      <div class="parameters">
+        <div class="form-head"><span class="label">Параметры каркаса</span><button type="button" id="reset-config">Сбросить</button></div>
+        <div class="field-grid">
+          <label>Ширина каркаса, мм<input id="width" type="number" min="620" max="1240" value="900" step="1"></label>
+          <label>Глубина каркаса, мм<input id="depth" type="number" min="380" max="520" value="440" step="1"></label>
+          <label>Высота, мм<input id="height" type="number" min="1000" max="1900" value="1470" step="1"></label>
+          <label>Шаг отверстий, мм<input id="hole-pitch" type="number" min="64" max="96" step="1" value="80"></label>
+        </div>
+        <label class="finish-select">Отделка<select id="finish"><option value="graphite">Графит + дуб</option><option value="pearl">Тёплый белый</option><option value="moss">Шалфей + дуб</option></select></label>
+        <label class="slots-label">Номера уровней (от 0, через запятую)<input id="slots" type="text" inputmode="text" value="0, 4, 8, 12" aria-describedby="hint-slots"><small id="hint-slots">От 2 до 5 полок; ≥180 мм между центрами.</small></label>
+        <div id="slot-list" class="slot-list" role="group" aria-label="Уровни отверстий"></div>
+        <div id="form-message" role="status" aria-live="polite"></div>
+        <button id="export-config" type="button" class="primary">Скачать JSON <span>↓</span></button>
+        <a class="source" href="tessera-source.zip" download>Исходник Python и примеры ↓</a>
+      </div>
+      <figure class="blueprint">
+        <div class="blueprint-top"><span class="label">T–01 / Вид спереди</span><span>Масштаб условный</span></div>
+        <svg id="blueprint" viewBox="0 0 640 520" role="img" aria-labelledby="sketch-title"><title id="sketch-title">Размерный эскиз новой витрины</title></svg>
+        <figcaption id="sketch-caption">Габарит основания 974 × 550 мм; 4 полки. Эскиз не является CAD или расчётом несущей способности.</figcaption>
+      </figure>
+    </div>
+  </section>
+  <section class="proof-section" id="proof">
+    <div class="case-top"><span class="label">04 / Контроль</span><span class="label">Проверка фактических файлов</span></div>
+    <div class="proof-content"><h2>Проверено<br>в двух CAD.</h2><div class="proof-stats">
+      <div><strong>360</strong><span>валидных твёрдых тел суммарно, импорт STEP в CadQuery и FreeCAD</span></div>
+      <div><strong>21 781</strong><span>проверенная пара тел в трёх собранных моделях; 408 точных Boolean-пар</span></div>
+      <div><strong>132</strong><span>совмещённых болтовых, панельных и опорных соединения; цилиндрические пробы без пересечений</span></div>
+      <div><strong>45</strong><span>отдельных STL (по 15 SKU), замкнутые сетки проверены</span></div>
+    </div></div>
+    <p class="caveat"><strong>Границы:</strong> демонстрационная геометрия, не сертифицированная торговая мебель. Устойчивость, жёсткость, грузоподъёмность, сварка, фактическое изготовление и эксплуатация требуют отдельного инженерного расчёта и испытаний. Резьба, сварные швы и реальные закупочные артикулы не моделируются.</p>
+    <div class="proof-links"><a href="verification/freecad-results.json">Повторный импорт FreeCAD ↗</a><a href="verification/mesh-results.json">Проверка сеток ↗</a><a href="README.md">Документация ↗</a><a href="verification/browser-results.json">Браузерные проверки ↗</a></div>
+  </section>
+</main>
+<footer class="wrap footer"><a href="../../" class="brand">m0ves<span>.</span></a><span>Оригинальный демонстрационный проект · TESSERA</span><a href="../">К портфолио ↑</a></footer>
+</body></html>

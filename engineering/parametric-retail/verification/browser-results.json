@@ -1,0 +1,316 @@
+{
+  "engine": "Headless Chromium, ANGLE SwiftShader, project-prefix HTTP test; mobile emulation, no physical device",
+  "checks": [
+    {
+      "name": "desktop status",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "desktop no overflow",
+      "pass": true,
+      "detail": [
+        1440,
+        1440
+      ]
+    },
+    {
+      "name": "default exact model",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "accessible catalog",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "no GLB STEP or viewer on initial load",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "source ZIP link",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "3D named body count 120",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "actual draw calls 120",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "triangle count",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "canvas visible",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "actual canvas ray selects CAD part",
+      "pass": true,
+      "detail": "post lf"
+    },
+    {
+      "name": "explode slider applies actual node transforms",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "front orientation selected",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "rear orientation selected",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "shelf filter applied",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "fastener filter applied",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "full assembly restored",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "3D named body count 101",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "actual draw calls 101",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "compact exact metadata",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "3D named body count 139",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "actual draw calls 139",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "gallery exact metadata",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "GLB only on inspect",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "3D disposed and poster restored",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "gallery render loaded",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "STEP download byte identity",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "valid custom editor",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "dimension diagram drawn",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "invalid spacing blocks export",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "invalid envelope blocks export",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "repaired parameters unlock export",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "slot toggle updates input",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "slot toggle restored",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "custom JSON matches Python schema",
+      "pass": true,
+      "detail": {
+        "name": "tessera-custom",
+        "frame_width_mm": 777,
+        "frame_depth_mm": 413,
+        "height_mm": 1298,
+        "pitch_mm": 72,
+        "shelf_slots": [
+          1,
+          5,
+          10
+        ],
+        "finish": "pearl"
+      }
+    },
+    {
+      "name": "reset selected gallery preset",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "detail and exploded actual image assets",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "desktop no script/HTTP errors",
+      "pass": true,
+      "detail": {
+        "script": [],
+        "http": []
+      }
+    },
+    {
+      "name": "mobile 390 no overflow",
+      "pass": true,
+      "detail": [
+        390,
+        390
+      ]
+    },
+    {
+      "name": "mobile 390 variant",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "3D named body count 101",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "actual draw calls 101",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "mobile 390 WebGL no overflow",
+      "pass": true,
+      "detail": [
+        390,
+        390
+      ]
+    },
+    {
+      "name": "mobile 390 editor no overflow",
+      "pass": true,
+      "detail": [
+        390,
+        390
+      ]
+    },
+    {
+      "name": "mobile 390 form",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "mobile 390 errors",
+      "pass": true,
+      "detail": {
+        "script": [],
+        "http": []
+      }
+    },
+    {
+      "name": "mobile 320 no overflow",
+      "pass": true,
+      "detail": [
+        320,
+        320
+      ]
+    },
+    {
+      "name": "mobile 320 variant",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "mobile 320 editor no overflow",
+      "pass": true,
+      "detail": [
+        320,
+        320
+      ]
+    },
+    {
+      "name": "mobile 320 form",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "mobile 320 errors",
+      "pass": true,
+      "detail": {
+        "script": [],
+        "http": []
+      }
+    },
+    {
+      "name": "no WebGL graceful fallback",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "fallback editor remains available",
+      "pass": true,
+      "detail": null
+    }
+  ],
+  "passed": 53,
+  "total": 53,
+  "measurements": {
+    "cold_initial_bytes": 297059,
+    "cold_initial_dcl_ms": 199.19999999995343,
+    "software_webgl_activation_ms": 283.2
+  }
+}

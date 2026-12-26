@@ -102,7 +102,7 @@ document.addEventListener('DOMContentLoaded', function() {
             const submitBtn = this.querySelector('button[type="submit"]');
             const originalText = submitBtn.textContent;
             
-            submitBtn.innerHTML = '<i class="fas fa-check"></i> ЗАЯВКА ОТПРАВЛЕНА';
+            submitBtn.innerHTML = '<i class="fas fa-check"></i> ДЕМО: ЗАЯВКА НЕ ОТПРАВЛЕНА';
             submitBtn.disabled = true;
             
             setTimeout(() => {

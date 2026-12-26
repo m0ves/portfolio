@@ -1,0 +1,13 @@
+{
+  "name": "compact",
+  "frame_width_mm": 680,
+  "frame_depth_mm": 400,
+  "height_mm": 1100,
+  "pitch_mm": 80,
+  "shelf_slots": [
+    0,
+    4,
+    8
+  ],
+  "finish": "pearl"
+}

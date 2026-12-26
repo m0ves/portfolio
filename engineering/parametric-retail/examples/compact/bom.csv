@@ -1,0 +1,16 @@
+sku,kind,material,quantity,representative_part,dimensions_sorted_mm,part_detail,volume_each_mm3
+base-strip,base,powder-coated steel,2,base_l,10.0 × 110.0 × 510.0,110 × 510 × 10; 4 Ø8.6 holes,558461.876
+elastomer-pad,pad,elastomer,4,pad_lf,13.0 × 48.0 × 100.0,"100 × 48 × 13, bonded concept",61998.265
+post-plate,plate,steel,4,plate_lf,6.0 × 66.0 × 88.0,88 × 66 × 6; welded to post in concept; weld not modelled,34104.589
+m8-bolt-16-flange,fastener,steel hardware,8,floor_lf0_bolt,16.2 × 16.2 × 31.3,"M8 nominal, grip 16 mm; threads omitted",2276.656
+m8-flange-nut,fastener,steel hardware,24,floor_lf0_nut,7.5 × 16.5 × 16.5,M8 nominal flange nut; threads omitted,798.937
+front-post,post,powder-coated steel,2,post_lf,36.0 × 36.0 × 1067.0,36 × 36 × 2.2 hollow; X hole pitch 80 mm,315068.193
+post-cap,cap,polymer cap,4,cap_lf,16.0 × 36.0 × 36.0,31.2 mm plug; nominal 0.2 mm radial/side gap,16862.499
+rear-post,post,powder-coated steel,2,post_lb,36.0 × 36.0 × 1067.0,36 × 36 × 2.2 hollow; X hole pitch 80 mm,314557.018
+rear-tie,tie,powder-coated steel,2,rear_tie_0,20.0 × 38.0 × 680.0,"680 × 20 × 38, hollow, end-open",159860.025
+m8-bolt-56-flange,fastener,steel hardware,4,tie_0_l_bolt,16.2 × 16.2 × 71.3,"M8 nominal, grip 56 mm; threads omitted",4287.275
+shelf-side-rail,rail,powder-coated steel,6,rail_0_l,28.0 × 36.0 × 400.0,"28 × 400 × 36, 2.2 wall; two Ø8.6 + two Ø6.6 bores",104083.76
+m8-bolt-64-flange,fastener,steel hardware,12,rail_0_lf_bolt,16.2 × 16.2 × 79.3,"M8 nominal, grip 64 mm; threads omitted",4689.399
+deck-panel,deck,veneered wood concept,3,deck_0,22.0 × 396.0 × 604.0,604 × 396 × 22; 4 recessed holes,5257004.172
+m6-bolt-53-socket,fastener,steel hardware,12,deck_0_lf_bolt,11.8 × 11.8 × 65.4,"M6 nominal, grip 53 mm; threads omitted",2192.005
+m6-flange-nut,fastener,steel hardware,12,deck_0_lf_nut,6.0 × 13.0 × 13.0,M6 nominal flange nut; threads omitted,405.321

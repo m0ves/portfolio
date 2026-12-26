@@ -30,6 +30,12 @@ jobs:
           done
       - name: Check static asset versions
         run: python3 build-tools/version-assets.py --check
+      - name: Verify portfolio case paths and scripts
+        run: python3 build-tools/check-portfolio-cases.py
+      - name: Run deterministic application tests
+        run: |
+          node --test web/operations-studio/tests/domain.test.mjs web/lighting-lab/tests/domain.test.mjs
+          node engineering/parametric-retail/tests/test_config.mjs
       - name: Configure Pages
         uses: actions/configure-pages@v5
       - name: Upload static site

@@ -1,0 +1,233 @@
+{
+  "actual_frames": [
+    {
+      "file": "atelier.webp",
+      "actual_glb": "atelier",
+      "mesh_count": 120,
+      "samples": 80,
+      "dimensions": [
+        1120,
+        840
+      ],
+      "blender": "4.3.2",
+      "source_bbox_m": [
+        [
+          -0.4870000183582306,
+          -0.2750000059604645,
+          0.0
+        ],
+        [
+          0.4870000183582306,
+          0.2750000059604645,
+          1.4700000286102295
+        ]
+      ],
+      "active_bbox_m": [
+        [
+          -0.4870000183582306,
+          -0.2750000059604645,
+          0.0
+        ],
+        [
+          0.4870000183582306,
+          0.2750000059604645,
+          1.4700000286102295
+        ]
+      ],
+      "render_wall_time": "01:35.24",
+      "engine": "Cycles CPU, 2 threads, no denoising",
+      "bytes": 51628,
+      "sha256": "a2b0440de5f835805a5324e6e7448dda32bdd02aa598f3a289d60b2ac415d235",
+      "visually_reviewed": true
+    },
+    {
+      "file": "compact.webp",
+      "actual_glb": "compact",
+      "mesh_count": 101,
+      "samples": 80,
+      "dimensions": [
+        1120,
+        840
+      ],
+      "blender": "4.3.2",
+      "source_bbox_m": [
+        [
+          -0.37700000405311584,
+          -0.2549999952316284,
+          0.0
+        ],
+        [
+          0.37700000405311584,
+          0.2549999952316284,
+          1.100000023841858
+        ]
+      ],
+      "active_bbox_m": [
+        [
+          -0.37700000405311584,
+          -0.2549999952316284,
+          0.0
+        ],
+        [
+          0.37700000405311584,
+          0.2549999952316284,
+          1.100000023841858
+        ]
+      ],
+      "render_wall_time": "01:37.67",
+      "engine": "Cycles CPU, 2 threads, no denoising",
+      "bytes": 55472,
+      "sha256": "a9a3a2ca85af4a1431c028263517c13376e278be7d9557175890678f3daa66ce",
+      "visually_reviewed": true
+    },
+    {
+      "file": "gallery.webp",
+      "actual_glb": "gallery",
+      "mesh_count": 139,
+      "samples": 80,
+      "dimensions": [
+        1120,
+        840
+      ],
+      "blender": "4.3.2",
+      "source_bbox_m": [
+        [
+          -0.6169999837875366,
+          -0.29499998688697815,
+          0.0
+        ],
+        [
+          0.6169999837875366,
+          0.29499998688697815,
+          1.7899999618530273
+        ]
+      ],
+      "active_bbox_m": [
+        [
+          -0.6169999837875366,
+          -0.29499998688697815,
+          0.0
+        ],
+        [
+          0.6169999837875366,
+          0.29499998688697815,
+          1.7899999618530273
+        ]
+      ],
+      "render_wall_time": "02:06.58",
+      "engine": "Cycles CPU, 2 threads, no denoising",
+      "bytes": 58616,
+      "sha256": "02cc63e65ae3d1e3504e19907c0e657af89d167af0220e35add636f4ffbcb3d3",
+      "visually_reviewed": true
+    },
+    {
+      "file": "atelier_detail.webp",
+      "actual_glb": "atelier",
+      "mesh_count": 120,
+      "samples": 80,
+      "dimensions": [
+        1000,
+        750
+      ],
+      "blender": "4.3.2",
+      "source_bbox_m": [
+        [
+          -0.4870000183582306,
+          -0.2750000059604645,
+          0.0
+        ],
+        [
+          0.4870000183582306,
+          0.2750000059604645,
+          1.4700000286102295
+        ]
+      ],
+      "active_bbox_m": [
+        [
+          -0.4870000183582306,
+          -0.2750000059604645,
+          0.0
+        ],
+        [
+          0.4870000183582306,
+          0.2750000059604645,
+          1.4700000286102295
+        ]
+      ],
+      "render_wall_time": "02:22.36",
+      "engine": "Cycles CPU, 2 threads, no denoising",
+      "bytes": 54334,
+      "sha256": "c74323dfc5df4496984be11801bb1de55a7ecfe5d035f664c6ae1a06a65ad22b",
+      "visually_reviewed": true
+    },
+    {
+      "file": "atelier_exploded.webp",
+      "actual_glb": "atelier",
+      "mesh_count": 120,
+      "samples": 48,
+      "dimensions": [
+        1120,
+        840
+      ],
+      "blender": "4.3.2",
+      "source_bbox_m": [
+        [
+          -0.4870000183582306,
+          -0.2750000059604645,
+          0.0
+        ],
+        [
+          0.4870000183582306,
+          0.2750000059604645,
+          1.4700000286102295
+        ]
+      ],
+      "active_bbox_m": [
+        [
+          -0.6512000560760498,
+          -0.37800002098083496,
+          -0.03500000014901161
+        ],
+        [
+          0.6512000560760498,
+          0.48750001192092896,
+          1.5950000286102295
+        ]
+      ],
+      "render_wall_time": "00:53.38",
+      "engine": "Cycles CPU, 2 threads, no denoising",
+      "bytes": 83374,
+      "sha256": "bc809d96922ad90d638ae118dcf67e5db4951b78dc119975d8961d8cdfd16bb4",
+      "visually_reviewed": true
+    }
+  ],
+  "derived_backdrops": [
+    {
+      "file": "compact_wide.webp",
+      "dimensions": [
+        1344,
+        840
+      ],
+      "derivation": "original full 4:3 actual render, mirror-pad empty sides only to 16:10",
+      "sha256": "09b92d9f22f01ca7c9956a18446cd6702a12d9b24914476038b98227ade3852f"
+    },
+    {
+      "file": "atelier_wide.webp",
+      "dimensions": [
+        1344,
+        840
+      ],
+      "derivation": "original full 4:3 actual render, mirror-pad empty sides only to 16:10",
+      "sha256": "19395d9f5192eb46c4a7cf209e3ac21959eb598dd30d7c92a442045c5f928797"
+    },
+    {
+      "file": "gallery_wide.webp",
+      "dimensions": [
+        1344,
+        840
+      ],
+      "derivation": "original full 4:3 actual render, mirror-pad empty sides only to 16:10",
+      "sha256": "94a6518d96e253c17db61caafb1dd0e6f0ba5741962b2333c572897cdd14e34c"
+    }
+  ]
+}

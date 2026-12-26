@@ -1,0 +1,902 @@
+{
+  "cases": {
+    "atelier": {
+      "glb": {
+        "nodes": 120,
+        "meshes": 32,
+        "instance_triangles": 81896,
+        "max_bbox_error_mm": 0.02000019699346467,
+        "max_normal_length_error": 1.1920928955078125e-07,
+        "bad_nodes": 0,
+        "pass": true
+      },
+      "stl": {
+        "base-strip": {
+          "triangles": 1708,
+          "edges_not_two": 0,
+          "area_zero": 0,
+          "signed_volume_mm3": 602463.3093367139,
+          "bbox_mm": [
+            0.0,
+            0.0,
+            0.0,
+            110.0,
+            550.0,
+            10.0
+          ],
+          "all_finite": true,
+          "native_volume_mm3": 602461.8762368025,
+          "relative_volume_error": 2.378739581443781e-06,
+          "bbox_error_mm": 0.0,
+          "pass": true
+        },
+        "elastomer-pad": {
+          "triangles": 348,
+          "edges_not_two": 0,
+          "area_zero": 0,
+          "signed_volume_mm3": 61996.894747477454,
+          "bbox_mm": [
+            0.0,
+            0.0,
+            0.0,
+            100.0,
+            48.0,
+            13.0
+          ],
+          "all_finite": true,
+          "native_volume_mm3": 61998.265361880025,
+          "relative_volume_error": 2.21073024312978e-05,
+          "bbox_error_mm": 0.0,
+          "pass": true
+        },
+        "post-plate": {
+          "triangles": 1028,
+          "edges_not_two": 0,
+          "area_zero": 0,
+          "signed_volume_mm3": 34105.080997711055,
+          "bbox_mm": [
+            0.0,
+            0.0,
+            0.0,
+            88.0,
+            66.0,
+            6.0
+          ],
+          "all_finite": true,
+          "native_volume_mm3": 34104.58942531535,
+          "relative_volume_error": 1.4413672880549727e-05,
+          "bbox_error_mm": 0.0,
+          "pass": true
+        },
+        "m8-bolt-16-flange": {
+          "triangles": 692,
+          "edges_not_two": 0,
+          "area_zero": 0,
+          "signed_volume_mm3": 2275.133661764173,
+          "bbox_mm": [
+            2.3092638912203256e-14,
+            -5.329070518200751e-15,
+            -4.5769511331669824e-17,
+            16.200000762939453,
+            16.200000762939453,
+            31.299999237060547
+          ],
+          "all_finite": true,
+          "native_volume_mm3": 2276.6559091394174,
+          "relative_volume_error": 0.0006686330460098467,
+          "bbox_error_mm": 7.629394644936838e-07,
+          "pass": true
+        },
+        "m8-flange-nut": {
+          "triangles": 696,
+          "edges_not_two": 0,
+          "area_zero": 0,
+          "signed_volume_mm3": 799.0106991596714,
+          "bbox_mm": [
+            0.0,
+            0.0,
+            0.0,
+            16.5,
+            16.5,
+            7.5
+          ],
+          "all_finite": true,
+          "native_volume_mm3": 798.9368568716432,
+          "relative_volume_error": 9.242568720308133e-05,
+          "bbox_error_mm": 2.6645352591003757e-15,
+          "pass": true
+        },
+        "front-post": {
+          "triangles": 9552,
+          "edges_not_two": 0,
+          "area_zero": 0,
+          "signed_volume_mm3": 423846.4657467492,
+          "bbox_mm": [
+            0.0,
+            0.0,
+            0.0,
+            36.0,
+            36.0,
+            1437.0
+          ],
+          "all_finite": true,
+          "native_volume_mm3": 423843.0562330419,
+          "relative_volume_error": 8.044283508087137e-06,
+          "bbox_error_mm": 0.0,
+          "pass": true
+        },
+        "post-cap": {
+          "triangles": 364,
+          "edges_not_two": 0,
+          "area_zero": 0,
+          "signed_volume_mm3": 16862.48805579795,
+          "bbox_mm": [
+            0.0,
+            0.0,
+            0.0,
+            36.0,
+            36.0,
+            16.0
+          ],
+          "all_finite": true,
+          "native_volume_mm3": 16862.49876019762,
+          "relative_volume_error": 6.348050680078517e-07,
+          "bbox_error_mm": 0.0,
+          "pass": true
+        },
+        "rear-post": {
+          "triangles": 10912,
+          "edges_not_two": 0,
+          "area_zero": 0,
+          "signed_volume_mm3": 423335.7678855628,
+          "bbox_mm": [
+            0.0,
+            0.0,
+            0.0,
+            36.0,
+            36.0,
+            1437.0
+          ],
+          "all_finite": true,
+          "native_volume_mm3": 423331.8814091906,
+          "relative_volume_error": 9.180684335081678e-06,
+          "bbox_error_mm": 0.0,
+          "pass": true
+        },
+        "rear-tie": {
+          "triangles": 1392,
+          "edges_not_two": 0,
+          "area_zero": 0,
+          "signed_volume_mm3": 211745.3373714145,
+          "bbox_mm": [
+            0.0,
+            0.0,
+            0.0,
+            900.0,
+            20.0,
+            38.0
+          ],
+          "all_finite": true,
+          "native_volume_mm3": 211744.825176149,
+          "relative_volume_error": 2.418926956427754e-06,
+          "bbox_error_mm": 0.0,
+          "pass": true
+        },
+        "m8-bolt-56-flange": {
+          "triangles": 692,
+          "edges_not_two": 0,
+          "area_zero": 0,
+          "signed_volume_mm3": 4283.878864791413,
+          "bbox_mm": [
+            2.3092638912203256e-14,
+            0.0,
+            -5.329070518200751e-15,
+            16.200000762939453,
+            71.30000305175781,
+            16.200000762939453
+          ],
+          "all_finite": true,
+          "native_volume_mm3": 4287.275207436887,
+          "relative_volume_error": 0.0007921914225572487,
+          "bbox_error_mm": 3.0517578295530257e-06,
+          "pass": true
+        },
+        "shelf-side-rail": {
+          "triangles": 2752,
+          "edges_not_two": 0,
+          "area_zero": 0,
+          "signed_volume_mm3": 114574.13681388805,
+          "bbox_mm": [
+            0.0,
+            0.0,
+            0.0,
+            28.0,
+            440.0,
+            36.0
+          ],
+          "all_finite": true,
+          "native_volume_mm3": 114573.36006896968,
+          "relative_volume_error": 6.779454821839058e-06,
+          "bbox_error_mm": 0.0,
+          "pass": true
+        },
+        "m8-bolt-64-flange": {
+          "triangles": 692,
+          "edges_not_two": 0,
+          "area_zero": 0,
+          "signed_volume_mm3": 4685.627843064923,
+          "bbox_mm": [
+            0.0,
+            -5.329070518200751e-15,
+            0.0,
+            79.30000305175781,
+            16.200000762939453,
+            16.200000762939453
+          ],
+          "all_finite": true,
+          "native_volume_mm3": 4689.399067096375,
+          "relative_volume_error": 0.0008042019835576335,
+          "bbox_error_mm": 3.0517578011313162e-06,
+          "pass": true
+        },
+        "deck-panel": {
+          "triangles": 3052,
+          "edges_not_two": 0,
+          "area_zero": 0,
+          "signed_volume_mm3": 7898767.561402753,
+          "bbox_mm": [
+            0.0,
+            0.0,
+            0.0,
+            824.0,
+            436.0,
+            22.0
+          ],
+          "all_finite": true,
+          "native_volume_mm3": 7898764.171990149,
+          "relative_volume_error": 4.291066970060431e-07,
+          "bbox_error_mm": 0.0,
+          "pass": true
+        },
+        "m6-bolt-53-socket": {
+          "triangles": 692,
+          "edges_not_two": 0,
+          "area_zero": 0,
+          "signed_volume_mm3": 2189.9183741193024,
+          "bbox_mm": [
+            -2.3092638912203256e-14,
+            5.329070518200751e-15,
+            -3.6739402930577075e-16,
+            11.800000190734863,
+            11.800000190734863,
+            65.4000015258789
+          ],
+          "all_finite": true,
+          "native_volume_mm3": 2192.0047914775414,
+          "relative_volume_error": 0.0009518306558229114,
+          "bbox_error_mm": 1.5258789005656581e-06,
+          "pass": true
+        },
+        "m6-flange-nut": {
+          "triangles": 696,
+          "edges_not_two": 0,
+          "area_zero": 0,
+          "signed_volume_mm3": 405.30618430811523,
+          "bbox_mm": [
+            0.0,
+            0.0,
+            -3.8208981271261645e-16,
+            13.0,
+            13.0,
+            6.0
+          ],
+          "all_finite": true,
+          "native_volume_mm3": 405.32074896162527,
+          "relative_volume_error": 3.593364896158915e-05,
+          "bbox_error_mm": 3.8208981271261645e-16,
+          "pass": true
+        }
+      },
+      "pass": true
+    },
+    "compact": {
+      "glb": {
+        "nodes": 101,
+        "meshes": 26,
+        "instance_triangles": 63756,
+        "max_bbox_error_mm": 0.02000019699346467,
+        "max_normal_length_error": 1.1920928955078125e-07,
+        "bad_nodes": 0,
+        "pass": true
+      },
+      "stl": {
+        "base-strip": {
+          "triangles": 1708,
+          "edges_not_two": 0,
+          "area_zero": 0,
+          "signed_volume_mm3": 558463.309259314,
+          "bbox_mm": [
+            0.0,
+            0.0,
+            0.0,
+            110.0,
+            510.0,
+            10.0
+          ],
+          "all_finite": true,
+          "native_volume_mm3": 558461.8762368025,
+          "relative_volume_error": 2.5660167191374356e-06,
+          "bbox_error_mm": 0.0,
+          "pass": true
+        },
+        "elastomer-pad": {
+          "triangles": 348,
+          "edges_not_two": 0,
+          "area_zero": 0,
+          "signed_volume_mm3": 61996.894747477454,
+          "bbox_mm": [
+            0.0,
+            0.0,
+            0.0,
+            100.0,
+            48.0,
+            13.0
+          ],
+          "all_finite": true,
+          "native_volume_mm3": 61998.265361880025,
+          "relative_volume_error": 2.21073024312978e-05,
+          "bbox_error_mm": 0.0,
+          "pass": true
+        },
+        "post-plate": {
+          "triangles": 1028,
+          "edges_not_two": 0,
+          "area_zero": 0,
+          "signed_volume_mm3": 34105.080997711055,
+          "bbox_mm": [
+            0.0,
+            0.0,
+            0.0,
+            88.0,
+            66.0,
+            6.0
+          ],
+          "all_finite": true,
+          "native_volume_mm3": 34104.58942531535,
+          "relative_volume_error": 1.4413672880549727e-05,
+          "bbox_error_mm": 0.0,
+          "pass": true
+        },
+        "m8-bolt-16-flange": {
+          "triangles": 692,
+          "edges_not_two": 0,
+          "area_zero": 0,
+          "signed_volume_mm3": 2275.133661764173,
+          "bbox_mm": [
+            2.3092638912203256e-14,
+            -5.329070518200751e-15,
+            -4.5769511331669824e-17,
+            16.200000762939453,
+            16.200000762939453,
+            31.299999237060547
+          ],
+          "all_finite": true,
+          "native_volume_mm3": 2276.6559091394174,
+          "relative_volume_error": 0.0006686330460098467,
+          "bbox_error_mm": 7.629394644936838e-07,
+          "pass": true
+        },
+        "m8-flange-nut": {
+          "triangles": 696,
+          "edges_not_two": 0,
+          "area_zero": 0,
+          "signed_volume_mm3": 799.0106991596714,
+          "bbox_mm": [
+            0.0,
+            0.0,
+            0.0,
+            16.5,
+            16.5,
+            7.5
+          ],
+          "all_finite": true,
+          "native_volume_mm3": 798.9368568716429,
+          "relative_volume_error": 9.242568720336596e-05,
+          "bbox_error_mm": 2.6645352591003757e-15,
+          "pass": true
+        },
+        "front-post": {
+          "triangles": 6152,
+          "edges_not_two": 0,
+          "area_zero": 0,
+          "signed_volume_mm3": 315070.3911873338,
+          "bbox_mm": [
+            0.0,
+            0.0,
+            0.0,
+            36.0,
+            36.0,
+            1067.0
+          ],
+          "all_finite": true,
+          "native_volume_mm3": 315068.1932926709,
+          "relative_volume_error": 6.9759331779581535e-06,
+          "bbox_error_mm": 0.0,
+          "pass": true
+        },
+        "post-cap": {
+          "triangles": 364,
+          "edges_not_two": 0,
+          "area_zero": 0,
+          "signed_volume_mm3": 16862.48805579795,
+          "bbox_mm": [
+            0.0,
+            0.0,
+            0.0,
+            36.0,
+            36.0,
+            16.0
+          ],
+          "all_finite": true,
+          "native_volume_mm3": 16862.498760197625,
+          "relative_volume_error": 6.348050682235953e-07,
+          "bbox_error_mm": 0.0,
+          "pass": true
+        },
+        "rear-post": {
+          "triangles": 7512,
+          "edges_not_two": 0,
+          "area_zero": 0,
+          "signed_volume_mm3": 314559.6925866073,
+          "bbox_mm": [
+            0.0,
+            0.0,
+            0.0,
+            36.0,
+            36.0,
+            1067.0
+          ],
+          "all_finite": true,
+          "native_volume_mm3": 314557.0184688201,
+          "relative_volume_error": 8.501217999312651e-06,
+          "bbox_error_mm": 0.0,
+          "pass": true
+        },
+        "rear-tie": {
+          "triangles": 1392,
+          "edges_not_two": 0,
+          "area_zero": 0,
+          "signed_volume_mm3": 159860.52859722936,
+          "bbox_mm": [
+            0.0,
+            0.0,
+            0.0,
+            680.0,
+            20.0,
+            38.0
+          ],
+          "all_finite": true,
+          "native_volume_mm3": 159860.025176149,
+          "relative_volume_error": 3.149136751368656e-06,
+          "bbox_error_mm": 0.0,
+          "pass": true
+        },
+        "m8-bolt-56-flange": {
+          "triangles": 692,
+          "edges_not_two": 0,
+          "area_zero": 0,
+          "signed_volume_mm3": 4283.878864791413,
+          "bbox_mm": [
+            2.3092638912203256e-14,
+            0.0,
+            -5.329070518200751e-15,
+            16.200000762939453,
+            71.30000305175781,
+            16.200000762939453
+          ],
+          "all_finite": true,
+          "native_volume_mm3": 4287.275207436887,
+          "relative_volume_error": 0.0007921914225572487,
+          "bbox_error_mm": 3.0517578295530257e-06,
+          "pass": true
+        },
+        "shelf-side-rail": {
+          "triangles": 2752,
+          "edges_not_two": 0,
+          "area_zero": 0,
+          "signed_volume_mm3": 104084.53502403219,
+          "bbox_mm": [
+            0.0,
+            0.0,
+            0.0,
+            28.0,
+            400.0,
+            36.0
+          ],
+          "all_finite": true,
+          "native_volume_mm3": 104083.76006896982,
+          "relative_volume_error": 7.445494492673663e-06,
+          "bbox_error_mm": 0.0,
+          "pass": true
+        },
+        "m8-bolt-64-flange": {
+          "triangles": 692,
+          "edges_not_two": 0,
+          "area_zero": 0,
+          "signed_volume_mm3": 4685.627843064923,
+          "bbox_mm": [
+            0.0,
+            -5.329070518200751e-15,
+            0.0,
+            79.30000305175781,
+            16.200000762939453,
+            16.200000762939453
+          ],
+          "all_finite": true,
+          "native_volume_mm3": 4689.399067096375,
+          "relative_volume_error": 0.0008042019835576335,
+          "bbox_error_mm": 3.0517578011313162e-06,
+          "pass": true
+        },
+        "deck-panel": {
+          "triangles": 3052,
+          "edges_not_two": 0,
+          "area_zero": 0,
+          "signed_volume_mm3": 5257007.561402752,
+          "bbox_mm": [
+            0.0,
+            0.0,
+            0.0,
+            604.0,
+            396.0,
+            22.0
+          ],
+          "all_finite": true,
+          "native_volume_mm3": 5257004.171990149,
+          "relative_volume_error": 6.44742231973141e-07,
+          "bbox_error_mm": 0.0,
+          "pass": true
+        },
+        "m6-bolt-53-socket": {
+          "triangles": 692,
+          "edges_not_two": 0,
+          "area_zero": 0,
+          "signed_volume_mm3": 2189.9183741193024,
+          "bbox_mm": [
+            -2.3092638912203256e-14,
+            5.329070518200751e-15,
+            -3.6739402930577075e-16,
+            11.800000190734863,
+            11.800000190734863,
+            65.4000015258789
+          ],
+          "all_finite": true,
+          "native_volume_mm3": 2192.0047914775414,
+          "relative_volume_error": 0.0009518306558229114,
+          "bbox_error_mm": 1.5258789005656581e-06,
+          "pass": true
+        },
+        "m6-flange-nut": {
+          "triangles": 696,
+          "edges_not_two": 0,
+          "area_zero": 0,
+          "signed_volume_mm3": 405.30618430811523,
+          "bbox_mm": [
+            0.0,
+            0.0,
+            -3.8208981271261645e-16,
+            13.0,
+            13.0,
+            6.0
+          ],
+          "all_finite": true,
+          "native_volume_mm3": 405.32074896162527,
+          "relative_volume_error": 3.593364896158915e-05,
+          "bbox_error_mm": 3.8208981271261645e-16,
+          "pass": true
+        }
+      },
+      "pass": true
+    },
+    "gallery": {
+      "glb": {
+        "nodes": 139,
+        "meshes": 32,
+        "instance_triangles": 95620,
+        "max_bbox_error_mm": 0.020000196993350983,
+        "max_normal_length_error": 1.1920928955078125e-07,
+        "bad_nodes": 0,
+        "pass": true
+      },
+      "stl": {
+        "base-strip": {
+          "triangles": 1708,
+          "edges_not_two": 0,
+          "area_zero": 0,
+          "signed_volume_mm3": 646463.3088660991,
+          "bbox_mm": [
+            0.0,
+            0.0,
+            0.0,
+            110.0,
+            590.0,
+            10.0
+          ],
+          "all_finite": true,
+          "native_volume_mm3": 646461.8762368024,
+          "relative_volume_error": 2.2161079397476344e-06,
+          "bbox_error_mm": 0.0,
+          "pass": true
+        },
+        "elastomer-pad": {
+          "triangles": 348,
+          "edges_not_two": 0,
+          "area_zero": 0,
+          "signed_volume_mm3": 61996.894747477454,
+          "bbox_mm": [
+            0.0,
+            0.0,
+            0.0,
+            100.0,
+            48.0,
+            13.0
+          ],
+          "all_finite": true,
+          "native_volume_mm3": 61998.265361880025,
+          "relative_volume_error": 2.21073024312978e-05,
+          "bbox_error_mm": 0.0,
+          "pass": true
+        },
+        "post-plate": {
+          "triangles": 1028,
+          "edges_not_two": 0,
+          "area_zero": 0,
+          "signed_volume_mm3": 34105.080997711055,
+          "bbox_mm": [
+            0.0,
+            0.0,
+            0.0,
+            88.0,
+            66.0,
+            6.0
+          ],
+          "all_finite": true,
+          "native_volume_mm3": 34104.58942531535,
+          "relative_volume_error": 1.4413672880549727e-05,
+          "bbox_error_mm": 0.0,
+          "pass": true
+        },
+        "m8-bolt-16-flange": {
+          "triangles": 692,
+          "edges_not_two": 0,
+          "area_zero": 0,
+          "signed_volume_mm3": 2275.133661764173,
+          "bbox_mm": [
+            2.3092638912203256e-14,
+            -5.329070518200751e-15,
+            -4.5769511331669824e-17,
+            16.200000762939453,
+            16.200000762939453,
+            31.299999237060547
+          ],
+          "all_finite": true,
+          "native_volume_mm3": 2276.655909139418,
+          "relative_volume_error": 0.0006686330460100464,
+          "bbox_error_mm": 7.629394644936838e-07,
+          "pass": true
+        },
+        "m8-flange-nut": {
+          "triangles": 696,
+          "edges_not_two": 0,
+          "area_zero": 0,
+          "signed_volume_mm3": 799.0106991596714,
+          "bbox_mm": [
+            0.0,
+            0.0,
+            0.0,
+            16.5,
+            16.5,
+            7.5
+          ],
+          "all_finite": true,
+          "native_volume_mm3": 798.9368568716427,
+          "relative_volume_error": 9.242568720365058e-05,
+          "bbox_error_mm": 2.6645352591003757e-15,
+          "pass": true
+        },
+        "front-post": {
+          "triangles": 10912,
+          "edges_not_two": 0,
+          "area_zero": 0,
+          "signed_volume_mm3": 518516.5863959184,
+          "bbox_mm": [
+            0.0,
+            0.0,
+            0.0,
+            36.0,
+            36.0,
+            1757.0
+          ],
+          "all_finite": true,
+          "native_volume_mm3": 518512.6814091905,
+          "relative_volume_error": 7.531130612376821e-06,
+          "bbox_error_mm": 0.0,
+          "pass": true
+        },
+        "post-cap": {
+          "triangles": 364,
+          "edges_not_two": 0,
+          "area_zero": 0,
+          "signed_volume_mm3": 16862.48805579795,
+          "bbox_mm": [
+            0.0,
+            0.0,
+            0.0,
+            36.0,
+            36.0,
+            16.0
+          ],
+          "all_finite": true,
+          "native_volume_mm3": 16862.498760197646,
+          "relative_volume_error": 6.34805069518057e-07,
+          "bbox_error_mm": 0.0,
+          "pass": true
+        },
+        "rear-post": {
+          "triangles": 12272,
+          "edges_not_two": 0,
+          "area_zero": 0,
+          "signed_volume_mm3": 518005.8885347315,
+          "bbox_mm": [
+            0.0,
+            0.0,
+            0.0,
+            36.0,
+            36.0,
+            1757.0
+          ],
+          "all_finite": true,
+          "native_volume_mm3": 518001.5065853399,
+          "relative_volume_error": 8.459337156197197e-06,
+          "bbox_error_mm": 0.0,
+          "pass": true
+        },
+        "rear-tie": {
+          "triangles": 1392,
+          "edges_not_two": 0,
+          "area_zero": 0,
+          "signed_volume_mm3": 273063.7484804459,
+          "bbox_mm": [
+            0.0,
+            0.0,
+            0.0,
+            1160.0,
+            20.0,
+            38.0
+          ],
+          "all_finite": true,
+          "native_volume_mm3": 273063.225176148,
+          "relative_volume_error": 1.9164217281262613e-06,
+          "bbox_error_mm": 0.0,
+          "pass": true
+        },
+        "m8-bolt-56-flange": {
+          "triangles": 692,
+          "edges_not_two": 0,
+          "area_zero": 0,
+          "signed_volume_mm3": 4283.878864791413,
+          "bbox_mm": [
+            2.3092638912203256e-14,
+            0.0,
+            -5.329070518200751e-15,
+            16.200000762939453,
+            71.30000305175781,
+            16.200000762939453
+          ],
+          "all_finite": true,
+          "native_volume_mm3": 4287.275207436889,
+          "relative_volume_error": 0.0007921914225576726,
+          "bbox_error_mm": 3.0517578011313162e-06,
+          "pass": true
+        },
+        "shelf-side-rail": {
+          "triangles": 2752,
+          "edges_not_two": 0,
+          "area_zero": 0,
+          "signed_volume_mm3": 125063.738603744,
+          "bbox_mm": [
+            0.0,
+            0.0,
+            0.0,
+            28.0,
+            480.0,
+            36.0
+          ],
+          "all_finite": true,
+          "native_volume_mm3": 125062.96006896968,
+          "relative_volume_error": 6.225142711238585e-06,
+          "bbox_error_mm": 0.0,
+          "pass": true
+        },
+        "m8-bolt-64-flange": {
+          "triangles": 692,
+          "edges_not_two": 0,
+          "area_zero": 0,
+          "signed_volume_mm3": 4685.627843064923,
+          "bbox_mm": [
+            0.0,
+            -5.329070518200751e-15,
+            0.0,
+            79.30000305175781,
+            16.200000762939453,
+            16.200000762939453
+          ],
+          "all_finite": true,
+          "native_volume_mm3": 4689.399067096377,
+          "relative_volume_error": 0.000804201983558021,
+          "bbox_error_mm": 3.0517577442878974e-06,
+          "pass": true
+        },
+        "deck-panel": {
+          "triangles": 3052,
+          "edges_not_two": 0,
+          "area_zero": 0,
+          "signed_volume_mm3": 11346607.557624748,
+          "bbox_mm": [
+            0.0,
+            0.0,
+            0.0,
+            1084.0,
+            476.0,
+            22.0
+          ],
+          "all_finite": true,
+          "native_volume_mm3": 11346604.171990141,
+          "relative_volume_error": 2.9838307174421254e-07,
+          "bbox_error_mm": 0.0,
+          "pass": true
+        },
+        "m6-bolt-53-socket": {
+          "triangles": 692,
+          "edges_not_two": 0,
+          "area_zero": 0,
+          "signed_volume_mm3": 2189.9183741193024,
+          "bbox_mm": [
+            -2.3092638912203256e-14,
+            5.329070518200751e-15,
+            -3.6739402930577075e-16,
+            11.800000190734863,
+            11.800000190734863,
+            65.4000015258789
+          ],
+          "all_finite": true,
+          "native_volume_mm3": 2192.0047914775473,
+          "relative_volume_error": 0.0009518306558256057,
+          "bbox_error_mm": 1.5258789005656581e-06,
+          "pass": true
+        },
+        "m6-flange-nut": {
+          "triangles": 696,
+          "edges_not_two": 0,
+          "area_zero": 0,
+          "signed_volume_mm3": 405.30618430811523,
+          "bbox_mm": [
+            0.0,
+            0.0,
+            -3.8208981271261645e-16,
+            13.0,
+            13.0,
+            6.0
+          ],
+          "all_finite": true,
+          "native_volume_mm3": 405.3207489616254,
+          "relative_volume_error": 3.5933648961869624e-05,
+          "bbox_error_mm": 3.8208981271261645e-16,
+          "pass": true
+        }
+      },
+      "pass": true
+    }
+  },
+  "all_pass": true
+}

@@ -1,0 +1,284 @@
+{
+  "all_pass": true,
+  "valid_solids": 42,
+  "base_bounds_mm": [
+    -230.0,
+    -160.0,
+    0.0,
+    230.0,
+    160.0,
+    16.0
+  ],
+  "base_bounds_passed": true,
+  "pair_check": {
+    "pairs": 861,
+    "boolean_candidates": 35,
+    "max_overlap_mm3": 0,
+    "overlaps": [],
+    "passed": true
+  },
+  "reference_overlap_max_mm3": 0,
+  "anchor_probes": [
+    {
+      "group": "x_stop_front",
+      "base_bore_intersection_mm3": 0.0,
+      "passed": true
+    },
+    {
+      "group": "x_clamp_front",
+      "base_bore_intersection_mm3": 0.0,
+      "passed": true
+    },
+    {
+      "group": "x_stop_rear",
+      "base_bore_intersection_mm3": 0.0,
+      "passed": true
+    },
+    {
+      "group": "x_clamp_rear",
+      "base_bore_intersection_mm3": 0.0,
+      "passed": true
+    },
+    {
+      "group": "y_stop",
+      "base_bore_intersection_mm3": 0.0,
+      "passed": true
+    },
+    {
+      "group": "y_clamp",
+      "base_bore_intersection_mm3": 0.0,
+      "passed": true
+    },
+    {
+      "group": "foot_1",
+      "base_bore_intersection_mm3": 0.0,
+      "passed": true
+    },
+    {
+      "group": "foot_2",
+      "base_bore_intersection_mm3": 0.0,
+      "passed": true
+    },
+    {
+      "group": "foot_3",
+      "base_bore_intersection_mm3": 0.0,
+      "passed": true
+    },
+    {
+      "group": "foot_4",
+      "base_bore_intersection_mm3": 0.0,
+      "passed": true
+    }
+  ],
+  "release_samples": [
+    {
+      "group": "x_clamp_front",
+      "open_mm": 0,
+      "pair_checks": 120,
+      "max_overlap_mm3": 0,
+      "overlaps": [],
+      "passed": true
+    },
+    {
+      "group": "x_clamp_front",
+      "open_mm": 4,
+      "pair_checks": 120,
+      "max_overlap_mm3": 0,
+      "overlaps": [],
+      "passed": true
+    },
+    {
+      "group": "x_clamp_front",
+      "open_mm": 8,
+      "pair_checks": 120,
+      "max_overlap_mm3": 0,
+      "overlaps": [],
+      "passed": true
+    },
+    {
+      "group": "x_clamp_rear",
+      "open_mm": 0,
+      "pair_checks": 120,
+      "max_overlap_mm3": 0,
+      "overlaps": [],
+      "passed": true
+    },
+    {
+      "group": "x_clamp_rear",
+      "open_mm": 4,
+      "pair_checks": 120,
+      "max_overlap_mm3": 0,
+      "overlaps": [],
+      "passed": true
+    },
+    {
+      "group": "x_clamp_rear",
+      "open_mm": 8,
+      "pair_checks": 120,
+      "max_overlap_mm3": 0,
+      "overlaps": [],
+      "passed": true
+    },
+    {
+      "group": "y_clamp",
+      "open_mm": 0,
+      "pair_checks": 120,
+      "max_overlap_mm3": 0,
+      "overlaps": [],
+      "passed": true
+    },
+    {
+      "group": "y_clamp",
+      "open_mm": 4,
+      "pair_checks": 120,
+      "max_overlap_mm3": 0,
+      "overlaps": [],
+      "passed": true
+    },
+    {
+      "group": "y_clamp",
+      "open_mm": 8,
+      "pair_checks": 120,
+      "max_overlap_mm3": 0,
+      "overlaps": [],
+      "passed": true
+    }
+  ],
+  "upper_access": [
+    {
+      "group": "x_stop_front",
+      "upper_radius_mm": 8,
+      "upper_height_mm": 15,
+      "obstructions": [],
+      "passed": true
+    },
+    {
+      "group": "x_clamp_front",
+      "upper_radius_mm": 8,
+      "upper_height_mm": 15,
+      "obstructions": [],
+      "passed": true
+    },
+    {
+      "group": "x_stop_rear",
+      "upper_radius_mm": 8,
+      "upper_height_mm": 15,
+      "obstructions": [],
+      "passed": true
+    },
+    {
+      "group": "x_clamp_rear",
+      "upper_radius_mm": 8,
+      "upper_height_mm": 15,
+      "obstructions": [],
+      "passed": true
+    },
+    {
+      "group": "y_stop",
+      "upper_radius_mm": 8,
+      "upper_height_mm": 15,
+      "obstructions": [],
+      "passed": true
+    },
+    {
+      "group": "y_clamp",
+      "upper_radius_mm": 8,
+      "upper_height_mm": 15,
+      "obstructions": [],
+      "passed": true
+    }
+  ],
+  "lower_access": [
+    {
+      "group": "x_stop_front",
+      "tool_radius_mm": 8,
+      "obstructions": [],
+      "passed": true
+    },
+    {
+      "group": "x_clamp_front",
+      "tool_radius_mm": 8,
+      "obstructions": [],
+      "passed": true
+    },
+    {
+      "group": "x_stop_rear",
+      "tool_radius_mm": 8,
+      "obstructions": [],
+      "passed": true
+    },
+    {
+      "group": "x_clamp_rear",
+      "tool_radius_mm": 8,
+      "obstructions": [],
+      "passed": true
+    },
+    {
+      "group": "y_stop",
+      "tool_radius_mm": 8,
+      "obstructions": [],
+      "passed": true
+    },
+    {
+      "group": "y_clamp",
+      "tool_radius_mm": 8,
+      "obstructions": [],
+      "passed": true
+    }
+  ],
+  "contact_planes": [
+    {
+      "group": "x_stop_front",
+      "target_mm": -129.0,
+      "actual_mm": -129.0,
+      "abs_error_mm": 0.0,
+      "passed": true
+    },
+    {
+      "group": "x_clamp_front",
+      "target_mm": 129.0,
+      "actual_mm": 129.0,
+      "abs_error_mm": 0.0,
+      "passed": true
+    },
+    {
+      "group": "x_stop_rear",
+      "target_mm": -129.0,
+      "actual_mm": -129.0,
+      "abs_error_mm": 0.0,
+      "passed": true
+    },
+    {
+      "group": "x_clamp_rear",
+      "target_mm": 129.0,
+      "actual_mm": 129.0,
+      "abs_error_mm": 0.0,
+      "passed": true
+    },
+    {
+      "group": "y_stop",
+      "target_mm": -86.0,
+      "actual_mm": -85.99999999999999,
+      "abs_error_mm": 1.4210854715202004e-14,
+      "passed": true
+    },
+    {
+      "group": "y_clamp",
+      "target_mm": 86.0,
+      "actual_mm": 86.0,
+      "abs_error_mm": 0.0,
+      "passed": true
+    }
+  ],
+  "limitations": [
+    "Nominal B-rep only; no tolerances, physical clamp force, load, thread engagement, wear or manufacture.",
+    "Release sampled only at 0/4/8 mm; not continuous collision validation. Mounting slots permit manual relocation only with bolts loose and unloaded.",
+    "Tool envelope is a simplified cylinder; actual wrench, user's hands, and real access have not been tested."
+  ],
+  "cadquery_step_roundtrip": {
+    "solids": 42,
+    "valid": 42,
+    "max_relative_volume_error": 9.974469657192478e-13,
+    "passed": true
+  }
+}

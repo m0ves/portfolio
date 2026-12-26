@@ -1,0 +1,42 @@
+{
+  "name": "ALIGN",
+  "release": "parametric-fixture",
+  "cases": [
+    "compact",
+    "studio",
+    "wide"
+  ],
+  "native_solids": 126,
+  "solids_per_case": 42,
+  "all_native_placement_pairs": 2583,
+  "max_overlap_mm3": 0,
+  "independent_freecad_pairs": 2583,
+  "max_independent_bbox_error_mm": 2.2635000007653616e-07,
+  "release_samples": 27,
+  "release_pair_checks": 3240,
+  "anchor_probes": 30,
+  "tool_envelope_checks": 36,
+  "nominal_contact_planes": 18,
+  "watertight_stl": 126,
+  "unique_sku_stl": 33,
+  "glb_triangles_each": 31488,
+  "source_archive_custom_case": true,
+  "python_tests": 20,
+  "browser_assertions": 37,
+  "browser_assertions_total": 37,
+  "initial_resource_transfer_B": 111758,
+  "software_3d_activate_ms": 889.5,
+  "real_cpu_cycles_frames": 4,
+  "samples_per_frame": 80,
+  "paid_generation_usd": 0,
+  "physical_validation": false,
+  "card_preview": "assets/preview.webp",
+  "interactive_preview": "assets/lab-preview.webp",
+  "product_render": "assets/studio-work.webp",
+  "limitations": [
+    "Digital concept, not manufacturing ready",
+    "Threads represented as smooth envelopes",
+    "Release positions sampled; no continuous collision proof",
+    "No physical tooling/force, no KOMPAS native import, software WebGL only"
+  ]
+}

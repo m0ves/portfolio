@@ -1,0 +1,2171 @@
+{
+  "cases": {
+    "compact": {
+      "stl": {
+        "base": {
+          "triangles": 3604,
+          "degenerate": 0,
+          "nonmanifold_edges": 0,
+          "winding_errors": 0,
+          "bbox_error_mm": 0.0,
+          "volume_error_fraction": 3.6735815467658034e-06,
+          "zip_matches_individual": true,
+          "passed": true
+        },
+        "x_stop_front_body": {
+          "triangles": 988,
+          "degenerate": 0,
+          "nonmanifold_edges": 0,
+          "winding_errors": 0,
+          "bbox_error_mm": 3.051757815342171e-07,
+          "volume_error_fraction": 2.173034383326672e-06,
+          "zip_matches_individual": true,
+          "passed": true
+        },
+        "x_stop_front_mount_bolt": {
+          "triangles": 336,
+          "degenerate": 0,
+          "nonmanifold_edges": 0,
+          "winding_errors": 0,
+          "bbox_error_mm": 6.137695329755388e-07,
+          "volume_error_fraction": 0.0006965678283252552,
+          "zip_matches_individual": true,
+          "passed": true
+        },
+        "x_stop_front_washer": {
+          "triangles": 632,
+          "degenerate": 0,
+          "nonmanifold_edges": 0,
+          "winding_errors": 0,
+          "bbox_error_mm": 0.00553131103515625,
+          "volume_error_fraction": 0.0010538377276336475,
+          "zip_matches_individual": true,
+          "passed": true
+        },
+        "x_stop_front_nut": {
+          "triangles": 340,
+          "degenerate": 0,
+          "nonmanifold_edges": 0,
+          "winding_errors": 0,
+          "bbox_error_mm": 3.051757815342171e-06,
+          "volume_error_fraction": 0.0006163410631274105,
+          "zip_matches_individual": true,
+          "passed": true
+        },
+        "x_clamp_front_body": {
+          "triangles": 1308,
+          "degenerate": 0,
+          "nonmanifold_edges": 0,
+          "winding_errors": 0,
+          "bbox_error_mm": 3.051757815342171e-07,
+          "volume_error_fraction": 2.0104185533637644e-05,
+          "zip_matches_individual": true,
+          "passed": true
+        },
+        "x_clamp_front_pad": {
+          "triangles": 312,
+          "degenerate": 0,
+          "nonmanifold_edges": 0,
+          "winding_errors": 0,
+          "bbox_error_mm": 0.00632476806640625,
+          "volume_error_fraction": 0.0010538871515038456,
+          "zip_matches_individual": true,
+          "passed": true
+        },
+        "x_clamp_front_lead_screw": {
+          "triangles": 312,
+          "degenerate": 0,
+          "nonmanifold_edges": 0,
+          "winding_errors": 0,
+          "bbox_error_mm": 0.00237274169921875,
+          "volume_error_fraction": 0.0010538903763278598,
+          "zip_matches_individual": true,
+          "passed": true
+        },
+        "x_clamp_front_hand_knob": {
+          "triangles": 2084,
+          "degenerate": 0,
+          "nonmanifold_edges": 0,
+          "winding_errors": 0,
+          "bbox_error_mm": 0.001117706298828125,
+          "volume_error_fraction": 0.00011858385942502266,
+          "zip_matches_individual": true,
+          "passed": true
+        },
+        "x_clamp_front_mount_bolt": {
+          "triangles": 336,
+          "degenerate": 0,
+          "nonmanifold_edges": 0,
+          "winding_errors": 0,
+          "bbox_error_mm": 6.137695329755388e-07,
+          "volume_error_fraction": 0.0006966069812792733,
+          "zip_matches_individual": true,
+          "passed": true
+        },
+        "x_clamp_front_washer": {
+          "triangles": 632,
+          "degenerate": 0,
+          "nonmanifold_edges": 0,
+          "winding_errors": 0,
+          "bbox_error_mm": 0.00553131103515625,
+          "volume_error_fraction": 0.0010538364442570236,
+          "zip_matches_individual": true,
+          "passed": true
+        },
+        "x_clamp_front_nut": {
+          "triangles": 340,
+          "degenerate": 0,
+          "nonmanifold_edges": 0,
+          "winding_errors": 0,
+          "bbox_error_mm": 3.051757815342171e-06,
+          "volume_error_fraction": 0.0006164141103263429,
+          "zip_matches_individual": true,
+          "passed": true
+        },
+        "x_stop_rear_body": {
+          "triangles": 988,
+          "degenerate": 0,
+          "nonmanifold_edges": 0,
+          "winding_errors": 0,
+          "bbox_error_mm": 3.051757815342171e-07,
+          "volume_error_fraction": 2.173034383326672e-06,
+          "zip_matches_individual": true,
+          "passed": true
+        },
+        "x_stop_rear_mount_bolt": {
+          "triangles": 336,
+          "degenerate": 0,
+          "nonmanifold_edges": 0,
+          "winding_errors": 0,
+          "bbox_error_mm": 6.137695329755388e-07,
+          "volume_error_fraction": 0.0006965678283252552,
+          "zip_matches_individual": true,
+          "passed": true
+        },
+        "x_stop_rear_washer": {
+          "triangles": 632,
+          "degenerate": 0,
+          "nonmanifold_edges": 0,
+          "winding_errors": 0,
+          "bbox_error_mm": 0.00553131103515625,
+          "volume_error_fraction": 0.0010538377276336475,
+          "zip_matches_individual": true,
+          "passed": true
+        },
+        "x_stop_rear_nut": {
+          "triangles": 340,
+          "degenerate": 0,
+          "nonmanifold_edges": 0,
+          "winding_errors": 0,
+          "bbox_error_mm": 3.051757815342171e-06,
+          "volume_error_fraction": 0.0006163410631274105,
+          "zip_matches_individual": true,
+          "passed": true
+        },
+        "x_clamp_rear_body": {
+          "triangles": 1308,
+          "degenerate": 0,
+          "nonmanifold_edges": 0,
+          "winding_errors": 0,
+          "bbox_error_mm": 3.051757815342171e-07,
+          "volume_error_fraction": 2.0103391839525064e-05,
+          "zip_matches_individual": true,
+          "passed": true
+        },
+        "x_clamp_rear_pad": {
+          "triangles": 312,
+          "degenerate": 0,
+          "nonmanifold_edges": 0,
+          "winding_errors": 0,
+          "bbox_error_mm": 0.00632476806640625,
+          "volume_error_fraction": 0.0010538871515038456,
+          "zip_matches_individual": true,
+          "passed": true
+        },
+        "x_clamp_rear_lead_screw": {
+          "triangles": 312,
+          "degenerate": 0,
+          "nonmanifold_edges": 0,
+          "winding_errors": 0,
+          "bbox_error_mm": 0.00237274169921875,
+          "volume_error_fraction": 0.0010538903763278598,
+          "zip_matches_individual": true,
+          "passed": true
+        },
+        "x_clamp_rear_hand_knob": {
+          "triangles": 2084,
+          "degenerate": 0,
+          "nonmanifold_edges": 0,
+          "winding_errors": 0,
+          "bbox_error_mm": 0.001117706298828125,
+          "volume_error_fraction": 0.00011858385942502266,
+          "zip_matches_individual": true,
+          "passed": true
+        },
+        "x_clamp_rear_mount_bolt": {
+          "triangles": 336,
+          "degenerate": 0,
+          "nonmanifold_edges": 0,
+          "winding_errors": 0,
+          "bbox_error_mm": 6.137695294228251e-07,
+          "volume_error_fraction": 0.0006966934945677778,
+          "zip_matches_individual": true,
+          "passed": true
+        },
+        "x_clamp_rear_washer": {
+          "triangles": 632,
+          "degenerate": 0,
+          "nonmanifold_edges": 0,
+          "winding_errors": 0,
+          "bbox_error_mm": 0.00553131103515625,
+          "volume_error_fraction": 0.0010538475540518618,
+          "zip_matches_individual": true,
+          "passed": true
+        },
+        "x_clamp_rear_nut": {
+          "triangles": 340,
+          "degenerate": 0,
+          "nonmanifold_edges": 0,
+          "winding_errors": 0,
+          "bbox_error_mm": 3.051757815342171e-06,
+          "volume_error_fraction": 0.0006160340201234058,
+          "zip_matches_individual": true,
+          "passed": true
+        },
+        "y_stop_body": {
+          "triangles": 988,
+          "degenerate": 0,
+          "nonmanifold_edges": 0,
+          "winding_errors": 0,
+          "bbox_error_mm": 0.0,
+          "volume_error_fraction": 2.1728199550309724e-06,
+          "zip_matches_individual": true,
+          "passed": true
+        },
+        "y_stop_mount_bolt": {
+          "triangles": 336,
+          "degenerate": 0,
+          "nonmanifold_edges": 0,
+          "winding_errors": 0,
+          "bbox_error_mm": 3.085937496649649e-07,
+          "volume_error_fraction": 0.0006966055480330079,
+          "zip_matches_individual": true,
+          "passed": true
+        },
+        "y_stop_washer": {
+          "triangles": 632,
+          "degenerate": 0,
+          "nonmanifold_edges": 0,
+          "winding_errors": 0,
+          "bbox_error_mm": 0.00553131103515625,
+          "volume_error_fraction": 0.00105390149875289,
+          "zip_matches_individual": true,
+          "passed": true
+        },
+        "y_stop_nut": {
+          "triangles": 340,
+          "degenerate": 0,
+          "nonmanifold_edges": 0,
+          "winding_errors": 0,
+          "bbox_error_mm": 3.051757815342171e-06,
+          "volume_error_fraction": 0.0006165671291276734,
+          "zip_matches_individual": true,
+          "passed": true
+        },
+        "y_clamp_body": {
+          "triangles": 1308,
+          "degenerate": 0,
+          "nonmanifold_edges": 0,
+          "winding_errors": 0,
+          "bbox_error_mm": 0.0,
+          "volume_error_fraction": 2.0105864710151808e-05,
+          "zip_matches_individual": true,
+          "passed": true
+        },
+        "y_clamp_pad": {
+          "triangles": 312,
+          "degenerate": 0,
+          "nonmanifold_edges": 0,
+          "winding_errors": 0,
+          "bbox_error_mm": 0.00632476806640625,
+          "volume_error_fraction": 0.0010539012219072874,
+          "zip_matches_individual": true,
+          "passed": true
+        },
+        "y_clamp_lead_screw": {
+          "triangles": 312,
+          "degenerate": 0,
+          "nonmanifold_edges": 0,
+          "winding_errors": 0,
+          "bbox_error_mm": 0.00237274169921875,
+          "volume_error_fraction": 0.0010539474375855667,
+          "zip_matches_individual": true,
+          "passed": true
+        },
+        "y_clamp_hand_knob": {
+          "triangles": 2084,
+          "degenerate": 0,
+          "nonmanifold_edges": 0,
+          "winding_errors": 0,
+          "bbox_error_mm": 0.001117706298828125,
+          "volume_error_fraction": 0.00011857387387782277,
+          "zip_matches_individual": true,
+          "passed": true
+        },
+        "y_clamp_mount_bolt": {
+          "triangles": 336,
+          "degenerate": 0,
+          "nonmanifold_edges": 0,
+          "winding_errors": 0,
+          "bbox_error_mm": 3.0859375144132173e-07,
+          "volume_error_fraction": 0.0006966167303503647,
+          "zip_matches_individual": true,
+          "passed": true
+        },
+        "y_clamp_washer": {
+          "triangles": 632,
+          "degenerate": 0,
+          "nonmanifold_edges": 0,
+          "winding_errors": 0,
+          "bbox_error_mm": 0.00553131103515625,
+          "volume_error_fraction": 0.0010538072654424403,
+          "zip_matches_individual": true,
+          "passed": true
+        },
+        "y_clamp_nut": {
+          "triangles": 340,
+          "degenerate": 0,
+          "nonmanifold_edges": 0,
+          "winding_errors": 0,
+          "bbox_error_mm": 3.051757815342171e-06,
+          "volume_error_fraction": 0.0006161830527681269,
+          "zip_matches_individual": true,
+          "passed": true
+        },
+        "foot_1": {
+          "triangles": 628,
+          "degenerate": 0,
+          "nonmanifold_edges": 0,
+          "winding_errors": 0,
+          "bbox_error_mm": 0.010284423828125,
+          "volume_error_fraction": 0.0010539891974959356,
+          "zip_matches_individual": true,
+          "passed": true
+        },
+        "foot_1_screw": {
+          "triangles": 628,
+          "degenerate": 0,
+          "nonmanifold_edges": 0,
+          "winding_errors": 0,
+          "bbox_error_mm": 0.0036331176757755657,
+          "volume_error_fraction": 0.0010538104279956154,
+          "zip_matches_individual": true,
+          "passed": true
+        },
+        "foot_2": {
+          "triangles": 628,
+          "degenerate": 0,
+          "nonmanifold_edges": 0,
+          "winding_errors": 0,
+          "bbox_error_mm": 0.01027679443359375,
+          "volume_error_fraction": 0.0010539662666988279,
+          "zip_matches_individual": true,
+          "passed": true
+        },
+        "foot_2_screw": {
+          "triangles": 628,
+          "degenerate": 0,
+          "nonmanifold_edges": 0,
+          "winding_errors": 0,
+          "bbox_error_mm": 0.0036331176757755657,
+          "volume_error_fraction": 0.0010538104280043317,
+          "zip_matches_individual": true,
+          "passed": true
+        },
+        "foot_3": {
+          "triangles": 628,
+          "degenerate": 0,
+          "nonmanifold_edges": 0,
+          "winding_errors": 0,
+          "bbox_error_mm": 0.010284423828125,
+          "volume_error_fraction": 0.0010539891974959356,
+          "zip_matches_individual": true,
+          "passed": true
+        },
+        "foot_3_screw": {
+          "triangles": 628,
+          "degenerate": 0,
+          "nonmanifold_edges": 0,
+          "winding_errors": 0,
+          "bbox_error_mm": 0.0036331176757755657,
+          "volume_error_fraction": 0.0010538104279956154,
+          "zip_matches_individual": true,
+          "passed": true
+        },
+        "foot_4": {
+          "triangles": 628,
+          "degenerate": 0,
+          "nonmanifold_edges": 0,
+          "winding_errors": 0,
+          "bbox_error_mm": 0.01027679443359375,
+          "volume_error_fraction": 0.0010539662666988279,
+          "zip_matches_individual": true,
+          "passed": true
+        },
+        "foot_4_screw": {
+          "triangles": 628,
+          "degenerate": 0,
+          "nonmanifold_edges": 0,
+          "winding_errors": 0,
+          "bbox_error_mm": 0.0036331176757755657,
+          "volume_error_fraction": 0.0010538104280049855,
+          "zip_matches_individual": true,
+          "passed": true
+        }
+      },
+      "glb": {
+        "base": {
+          "triangles": 3604,
+          "bbox_error_mm": 1.4901161193847656e-06,
+          "degenerate": 0,
+          "finite": true,
+          "passed": true
+        },
+        "x_stop_front_body": {
+          "triangles": 988,
+          "bbox_error_mm": 1.7881393432617188e-06,
+          "degenerate": 0,
+          "finite": true,
+          "passed": true
+        },
+        "x_stop_front_mount_bolt": {
+          "triangles": 336,
+          "bbox_error_mm": 3.039836883544922e-06,
+          "degenerate": 0,
+          "finite": true,
+          "passed": true
+        },
+        "x_stop_front_washer": {
+          "triangles": 632,
+          "bbox_error_mm": 0.005534946918487549,
+          "degenerate": 0,
+          "finite": true,
+          "passed": true
+        },
+        "x_stop_front_nut": {
+          "triangles": 340,
+          "bbox_error_mm": 1.919269564609749e-06,
+          "degenerate": 0,
+          "finite": true,
+          "passed": true
+        },
+        "x_clamp_front_body": {
+          "triangles": 1308,
+          "bbox_error_mm": 1.6689300537109375e-06,
+          "degenerate": 0,
+          "finite": true,
+          "passed": true
+        },
+        "x_clamp_front_pad": {
+          "triangles": 312,
+          "bbox_error_mm": 0.006325587630271912,
+          "degenerate": 0,
+          "finite": true,
+          "passed": true
+        },
+        "x_clamp_front_lead_screw": {
+          "triangles": 312,
+          "bbox_error_mm": 0.0023720115423202515,
+          "degenerate": 0,
+          "finite": true,
+          "passed": true
+        },
+        "x_clamp_front_hand_knob": {
+          "triangles": 2084,
+          "bbox_error_mm": 0.0011190026998519897,
+          "degenerate": 0,
+          "finite": true,
+          "passed": true
+        },
+        "x_clamp_front_mount_bolt": {
+          "triangles": 336,
+          "bbox_error_mm": 2.9802322387695312e-06,
+          "degenerate": 0,
+          "finite": true,
+          "passed": true
+        },
+        "x_clamp_front_washer": {
+          "triangles": 632,
+          "bbox_error_mm": 0.00553053617477417,
+          "degenerate": 0,
+          "finite": true,
+          "passed": true
+        },
+        "x_clamp_front_nut": {
+          "triangles": 340,
+          "bbox_error_mm": 1.8596649198343584e-06,
+          "degenerate": 0,
+          "finite": true,
+          "passed": true
+        },
+        "x_stop_rear_body": {
+          "triangles": 988,
+          "bbox_error_mm": 1.7881393432617188e-06,
+          "degenerate": 0,
+          "finite": true,
+          "passed": true
+        },
+        "x_stop_rear_mount_bolt": {
+          "triangles": 336,
+          "bbox_error_mm": 3.039836883544922e-06,
+          "degenerate": 0,
+          "finite": true,
+          "passed": true
+        },
+        "x_stop_rear_washer": {
+          "triangles": 632,
+          "bbox_error_mm": 0.005534946918487549,
+          "degenerate": 0,
+          "finite": true,
+          "passed": true
+        },
+        "x_stop_rear_nut": {
+          "triangles": 340,
+          "bbox_error_mm": 1.919269564609749e-06,
+          "degenerate": 0,
+          "finite": true,
+          "passed": true
+        },
+        "x_clamp_rear_body": {
+          "triangles": 1308,
+          "bbox_error_mm": 1.6689300537109375e-06,
+          "degenerate": 0,
+          "finite": true,
+          "passed": true
+        },
+        "x_clamp_rear_pad": {
+          "triangles": 312,
+          "bbox_error_mm": 0.006325587630271912,
+          "degenerate": 0,
+          "finite": true,
+          "passed": true
+        },
+        "x_clamp_rear_lead_screw": {
+          "triangles": 312,
+          "bbox_error_mm": 0.0023720115423202515,
+          "degenerate": 0,
+          "finite": true,
+          "passed": true
+        },
+        "x_clamp_rear_hand_knob": {
+          "triangles": 2084,
+          "bbox_error_mm": 0.0011190026998519897,
+          "degenerate": 0,
+          "finite": true,
+          "passed": true
+        },
+        "x_clamp_rear_mount_bolt": {
+          "triangles": 336,
+          "bbox_error_mm": 2.9802322387695312e-06,
+          "degenerate": 0,
+          "finite": true,
+          "passed": true
+        },
+        "x_clamp_rear_washer": {
+          "triangles": 632,
+          "bbox_error_mm": 0.00553053617477417,
+          "degenerate": 0,
+          "finite": true,
+          "passed": true
+        },
+        "x_clamp_rear_nut": {
+          "triangles": 340,
+          "bbox_error_mm": 1.8596649198343584e-06,
+          "degenerate": 0,
+          "finite": true,
+          "passed": true
+        },
+        "y_stop_body": {
+          "triangles": 988,
+          "bbox_error_mm": 1.7881393432617188e-06,
+          "degenerate": 0,
+          "finite": true,
+          "passed": true
+        },
+        "y_stop_mount_bolt": {
+          "triangles": 336,
+          "bbox_error_mm": 3.159046173095703e-06,
+          "degenerate": 0,
+          "finite": true,
+          "passed": true
+        },
+        "y_stop_washer": {
+          "triangles": 632,
+          "bbox_error_mm": 0.005534827709197998,
+          "degenerate": 0,
+          "finite": true,
+          "passed": true
+        },
+        "y_stop_nut": {
+          "triangles": 340,
+          "bbox_error_mm": 1.6868114443013837e-06,
+          "degenerate": 0,
+          "finite": true,
+          "passed": true
+        },
+        "y_clamp_body": {
+          "triangles": 1308,
+          "bbox_error_mm": 1.7881393432617188e-06,
+          "degenerate": 0,
+          "finite": true,
+          "passed": true
+        },
+        "y_clamp_pad": {
+          "triangles": 312,
+          "bbox_error_mm": 0.006325587630271912,
+          "degenerate": 0,
+          "finite": true,
+          "passed": true
+        },
+        "y_clamp_lead_screw": {
+          "triangles": 312,
+          "bbox_error_mm": 0.0023720115423202515,
+          "degenerate": 0,
+          "finite": true,
+          "passed": true
+        },
+        "y_clamp_hand_knob": {
+          "triangles": 2084,
+          "bbox_error_mm": 0.0011190026998519897,
+          "degenerate": 0,
+          "finite": true,
+          "passed": true
+        },
+        "y_clamp_mount_bolt": {
+          "triangles": 336,
+          "bbox_error_mm": 3.0994415283203125e-06,
+          "degenerate": 0,
+          "finite": true,
+          "passed": true
+        },
+        "y_clamp_washer": {
+          "triangles": 632,
+          "bbox_error_mm": 0.005530655384063721,
+          "degenerate": 0,
+          "finite": true,
+          "passed": true
+        },
+        "y_clamp_nut": {
+          "triangles": 340,
+          "bbox_error_mm": 1.9788742093851397e-06,
+          "degenerate": 0,
+          "finite": true,
+          "passed": true
+        },
+        "foot_1": {
+          "triangles": 628,
+          "bbox_error_mm": 0.010274410247802734,
+          "degenerate": 0,
+          "finite": true,
+          "passed": true
+        },
+        "foot_1_screw": {
+          "triangles": 628,
+          "bbox_error_mm": 0.0036365747451725383,
+          "degenerate": 0,
+          "finite": true,
+          "passed": true
+        },
+        "foot_2": {
+          "triangles": 628,
+          "bbox_error_mm": 0.010281205177307129,
+          "degenerate": 0,
+          "finite": true,
+          "passed": true
+        },
+        "foot_2_screw": {
+          "triangles": 628,
+          "bbox_error_mm": 0.003635919094080009,
+          "degenerate": 0,
+          "finite": true,
+          "passed": true
+        },
+        "foot_3": {
+          "triangles": 628,
+          "bbox_error_mm": 0.010274410247802734,
+          "degenerate": 0,
+          "finite": true,
+          "passed": true
+        },
+        "foot_3_screw": {
+          "triangles": 628,
+          "bbox_error_mm": 0.0036365747451725383,
+          "degenerate": 0,
+          "finite": true,
+          "passed": true
+        },
+        "foot_4": {
+          "triangles": 628,
+          "bbox_error_mm": 0.010281205177307129,
+          "degenerate": 0,
+          "finite": true,
+          "passed": true
+        },
+        "foot_4_screw": {
+          "triangles": 628,
+          "bbox_error_mm": 0.003635919094080009,
+          "degenerate": 0,
+          "finite": true,
+          "passed": true
+        }
+      },
+      "triangle_count": 31488,
+      "passed": true
+    },
+    "studio": {
+      "stl": {
+        "base": {
+          "triangles": 3604,
+          "degenerate": 0,
+          "nonmanifold_edges": 0,
+          "winding_errors": 0,
+          "bbox_error_mm": 0.0,
+          "volume_error_fraction": 2.1917333142171175e-06,
+          "zip_matches_individual": true,
+          "passed": true
+        },
+        "x_stop_front_body": {
+          "triangles": 988,
+          "degenerate": 0,
+          "nonmanifold_edges": 0,
+          "winding_errors": 0,
+          "bbox_error_mm": 3.051757815342171e-07,
+          "volume_error_fraction": 2.1698441892468848e-06,
+          "zip_matches_individual": true,
+          "passed": true
+        },
+        "x_stop_front_mount_bolt": {
+          "triangles": 336,
+          "degenerate": 0,
+          "nonmanifold_edges": 0,
+          "winding_errors": 0,
+          "bbox_error_mm": 6.137695294228251e-07,
+          "volume_error_fraction": 0.000712799937747066,
+          "zip_matches_individual": true,
+          "passed": true
+        },
+        "x_stop_front_washer": {
+          "triangles": 632,
+          "degenerate": 0,
+          "nonmanifold_edges": 0,
+          "winding_errors": 0,
+          "bbox_error_mm": 0.00553131103515625,
+          "volume_error_fraction": 0.0010538967394397088,
+          "zip_matches_individual": true,
+          "passed": true
+        },
+        "x_stop_front_nut": {
+          "triangles": 340,
+          "degenerate": 0,
+          "nonmanifold_edges": 0,
+          "winding_errors": 0,
+          "bbox_error_mm": 3.051757815342171e-06,
+          "volume_error_fraction": 0.0006160340201234058,
+          "zip_matches_individual": true,
+          "passed": true
+        },
+        "x_clamp_front_body": {
+          "triangles": 1308,
+          "degenerate": 0,
+          "nonmanifold_edges": 0,
+          "winding_errors": 0,
+          "bbox_error_mm": 3.051757815342171e-07,
+          "volume_error_fraction": 2.0097182435941822e-05,
+          "zip_matches_individual": true,
+          "passed": true
+        },
+        "x_clamp_front_pad": {
+          "triangles": 312,
+          "degenerate": 0,
+          "nonmanifold_edges": 0,
+          "winding_errors": 0,
+          "bbox_error_mm": 0.00632476806640625,
+          "volume_error_fraction": 0.0010539182599686365,
+          "zip_matches_individual": true,
+          "passed": true
+        },
+        "x_clamp_front_lead_screw": {
+          "triangles": 312,
+          "degenerate": 0,
+          "nonmanifold_edges": 0,
+          "winding_errors": 0,
+          "bbox_error_mm": 0.00237274169921875,
+          "volume_error_fraction": 0.0010540931215149221,
+          "zip_matches_individual": true,
+          "passed": true
+        },
+        "x_clamp_front_hand_knob": {
+          "triangles": 2084,
+          "degenerate": 0,
+          "nonmanifold_edges": 0,
+          "winding_errors": 0,
+          "bbox_error_mm": 0.001117706298828125,
+          "volume_error_fraction": 0.00011856359612791623,
+          "zip_matches_individual": true,
+          "passed": true
+        },
+        "x_clamp_front_mount_bolt": {
+          "triangles": 336,
+          "degenerate": 0,
+          "nonmanifold_edges": 0,
+          "winding_errors": 0,
+          "bbox_error_mm": 6.137695329755388e-07,
+          "volume_error_fraction": 0.0007126213096510339,
+          "zip_matches_individual": true,
+          "passed": true
+        },
+        "x_clamp_front_washer": {
+          "triangles": 632,
+          "degenerate": 0,
+          "nonmanifold_edges": 0,
+          "winding_errors": 0,
+          "bbox_error_mm": 0.00553131103515625,
+          "volume_error_fraction": 0.0010539556563203848,
+          "zip_matches_individual": true,
+          "passed": true
+        },
+        "x_clamp_front_nut": {
+          "triangles": 340,
+          "degenerate": 0,
+          "nonmanifold_edges": 0,
+          "winding_errors": 0,
+          "bbox_error_mm": 3.051757815342171e-06,
+          "volume_error_fraction": 0.0006179130111872738,
+          "zip_matches_individual": true,
+          "passed": true
+        },
+        "x_stop_rear_body": {
+          "triangles": 988,
+          "degenerate": 0,
+          "nonmanifold_edges": 0,
+          "winding_errors": 0,
+          "bbox_error_mm": 3.051757815342171e-07,
+          "volume_error_fraction": 2.1698441892468848e-06,
+          "zip_matches_individual": true,
+          "passed": true
+        },
+        "x_stop_rear_mount_bolt": {
+          "triangles": 336,
+          "degenerate": 0,
+          "nonmanifold_edges": 0,
+          "winding_errors": 0,
+          "bbox_error_mm": 6.137695294228251e-07,
+          "volume_error_fraction": 0.000712799937747066,
+          "zip_matches_individual": true,
+          "passed": true
+        },
+        "x_stop_rear_washer": {
+          "triangles": 632,
+          "degenerate": 0,
+          "nonmanifold_edges": 0,
+          "winding_errors": 0,
+          "bbox_error_mm": 0.00553131103515625,
+          "volume_error_fraction": 0.0010538967394397088,
+          "zip_matches_individual": true,
+          "passed": true
+        },
+        "x_stop_rear_nut": {
+          "triangles": 340,
+          "degenerate": 0,
+          "nonmanifold_edges": 0,
+          "winding_errors": 0,
+          "bbox_error_mm": 3.051757815342171e-06,
+          "volume_error_fraction": 0.0006160340201234058,
+          "zip_matches_individual": true,
+          "passed": true
+        },
+        "x_clamp_rear_body": {
+          "triangles": 1308,
+          "degenerate": 0,
+          "nonmanifold_edges": 0,
+          "winding_errors": 0,
+          "bbox_error_mm": 3.051757815342171e-07,
+          "volume_error_fraction": 2.009640293258752e-05,
+          "zip_matches_individual": true,
+          "passed": true
+        },
+        "x_clamp_rear_pad": {
+          "triangles": 312,
+          "degenerate": 0,
+          "nonmanifold_edges": 0,
+          "winding_errors": 0,
+          "bbox_error_mm": 0.00632476806640625,
+          "volume_error_fraction": 0.0010539182599686365,
+          "zip_matches_individual": true,
+          "passed": true
+        },
+        "x_clamp_rear_lead_screw": {
+          "triangles": 312,
+          "degenerate": 0,
+          "nonmanifold_edges": 0,
+          "winding_errors": 0,
+          "bbox_error_mm": 0.00237274169921875,
+          "volume_error_fraction": 0.0010540931215149221,
+          "zip_matches_individual": true,
+          "passed": true
+        },
+        "x_clamp_rear_hand_knob": {
+          "triangles": 2084,
+          "degenerate": 0,
+          "nonmanifold_edges": 0,
+          "winding_errors": 0,
+          "bbox_error_mm": 0.001117706298828125,
+          "volume_error_fraction": 0.00011856359612769797,
+          "zip_matches_individual": true,
+          "passed": true
+        },
+        "x_clamp_rear_mount_bolt": {
+          "triangles": 336,
+          "degenerate": 0,
+          "nonmanifold_edges": 0,
+          "winding_errors": 0,
+          "bbox_error_mm": 6.137695294228251e-07,
+          "volume_error_fraction": 0.0007127498783142165,
+          "zip_matches_individual": true,
+          "passed": true
+        },
+        "x_clamp_rear_washer": {
+          "triangles": 632,
+          "degenerate": 0,
+          "nonmanifold_edges": 0,
+          "winding_errors": 0,
+          "bbox_error_mm": 0.00553131103515625,
+          "volume_error_fraction": 0.0010539654826778276,
+          "zip_matches_individual": true,
+          "passed": true
+        },
+        "x_clamp_rear_nut": {
+          "triangles": 340,
+          "degenerate": 0,
+          "nonmanifold_edges": 0,
+          "winding_errors": 0,
+          "bbox_error_mm": 3.051757815342171e-06,
+          "volume_error_fraction": 0.0006176059684566007,
+          "zip_matches_individual": true,
+          "passed": true
+        },
+        "y_stop_body": {
+          "triangles": 988,
+          "degenerate": 0,
+          "nonmanifold_edges": 0,
+          "winding_errors": 0,
+          "bbox_error_mm": 0.0,
+          "volume_error_fraction": 2.1719296027066854e-06,
+          "zip_matches_individual": true,
+          "passed": true
+        },
+        "y_stop_mount_bolt": {
+          "triangles": 336,
+          "degenerate": 0,
+          "nonmanifold_edges": 0,
+          "winding_errors": 0,
+          "bbox_error_mm": 3.085937496649649e-07,
+          "volume_error_fraction": 0.0007127099579054821,
+          "zip_matches_individual": true,
+          "passed": true
+        },
+        "y_stop_washer": {
+          "triangles": 632,
+          "degenerate": 0,
+          "nonmanifold_edges": 0,
+          "winding_errors": 0,
+          "bbox_error_mm": 0.00553131103515625,
+          "volume_error_fraction": 0.001053818071378811,
+          "zip_matches_individual": true,
+          "passed": true
+        },
+        "y_stop_nut": {
+          "triangles": 340,
+          "degenerate": 0,
+          "nonmanifold_edges": 0,
+          "winding_errors": 0,
+          "bbox_error_mm": 3.051757815342171e-06,
+          "volume_error_fraction": 0.0006161782410508654,
+          "zip_matches_individual": true,
+          "passed": true
+        },
+        "y_clamp_body": {
+          "triangles": 1308,
+          "degenerate": 0,
+          "nonmanifold_edges": 0,
+          "winding_errors": 0,
+          "bbox_error_mm": 0.0,
+          "volume_error_fraction": 2.0105014045528573e-05,
+          "zip_matches_individual": true,
+          "passed": true
+        },
+        "y_clamp_pad": {
+          "triangles": 312,
+          "degenerate": 0,
+          "nonmanifold_edges": 0,
+          "winding_errors": 0,
+          "bbox_error_mm": 0.00632476806640625,
+          "volume_error_fraction": 0.0010539024188212021,
+          "zip_matches_individual": true,
+          "passed": true
+        },
+        "y_clamp_lead_screw": {
+          "triangles": 312,
+          "degenerate": 0,
+          "nonmanifold_edges": 0,
+          "winding_errors": 0,
+          "bbox_error_mm": 0.00237274169921875,
+          "volume_error_fraction": 0.0010539600788786658,
+          "zip_matches_individual": true,
+          "passed": true
+        },
+        "y_clamp_hand_knob": {
+          "triangles": 2084,
+          "degenerate": 0,
+          "nonmanifold_edges": 0,
+          "winding_errors": 0,
+          "bbox_error_mm": 0.001117706298828125,
+          "volume_error_fraction": 0.00011857338725962921,
+          "zip_matches_individual": true,
+          "passed": true
+        },
+        "y_clamp_mount_bolt": {
+          "triangles": 336,
+          "degenerate": 0,
+          "nonmanifold_edges": 0,
+          "winding_errors": 0,
+          "bbox_error_mm": 3.0859375144132173e-07,
+          "volume_error_fraction": 0.00071272139875571,
+          "zip_matches_individual": true,
+          "passed": true
+        },
+        "y_clamp_washer": {
+          "triangles": 632,
+          "degenerate": 0,
+          "nonmanifold_edges": 0,
+          "winding_errors": 0,
+          "bbox_error_mm": 0.00553131103515625,
+          "volume_error_fraction": 0.0010538072654424403,
+          "zip_matches_individual": true,
+          "passed": true
+        },
+        "y_clamp_nut": {
+          "triangles": 340,
+          "degenerate": 0,
+          "nonmanifold_edges": 0,
+          "winding_errors": 0,
+          "bbox_error_mm": 3.051757815342171e-06,
+          "volume_error_fraction": 0.0006161830527681269,
+          "zip_matches_individual": true,
+          "passed": true
+        },
+        "foot_1": {
+          "triangles": 628,
+          "degenerate": 0,
+          "nonmanifold_edges": 0,
+          "winding_errors": 0,
+          "bbox_error_mm": 0.010284423828125,
+          "volume_error_fraction": 0.001054062407279288,
+          "zip_matches_individual": true,
+          "passed": true
+        },
+        "foot_1_screw": {
+          "triangles": 628,
+          "degenerate": 0,
+          "nonmanifold_edges": 0,
+          "winding_errors": 0,
+          "bbox_error_mm": 0.0036407470703068157,
+          "volume_error_fraction": 0.001053718457388118,
+          "zip_matches_individual": true,
+          "passed": true
+        },
+        "foot_2": {
+          "triangles": 628,
+          "degenerate": 0,
+          "nonmanifold_edges": 0,
+          "winding_errors": 0,
+          "bbox_error_mm": 0.010284423828125,
+          "volume_error_fraction": 0.001054062407279288,
+          "zip_matches_individual": true,
+          "passed": true
+        },
+        "foot_2_screw": {
+          "triangles": 628,
+          "degenerate": 0,
+          "nonmanifold_edges": 0,
+          "winding_errors": 0,
+          "bbox_error_mm": 0.0036407470703068157,
+          "volume_error_fraction": 0.0010537184573342123,
+          "zip_matches_individual": true,
+          "passed": true
+        },
+        "foot_3": {
+          "triangles": 628,
+          "degenerate": 0,
+          "nonmanifold_edges": 0,
+          "winding_errors": 0,
+          "bbox_error_mm": 0.010284423828125,
+          "volume_error_fraction": 0.001054062407279288,
+          "zip_matches_individual": true,
+          "passed": true
+        },
+        "foot_3_screw": {
+          "triangles": 628,
+          "degenerate": 0,
+          "nonmanifold_edges": 0,
+          "winding_errors": 0,
+          "bbox_error_mm": 0.0036407470703068157,
+          "volume_error_fraction": 0.0010537184573871047,
+          "zip_matches_individual": true,
+          "passed": true
+        },
+        "foot_4": {
+          "triangles": 628,
+          "degenerate": 0,
+          "nonmanifold_edges": 0,
+          "winding_errors": 0,
+          "bbox_error_mm": 0.010284423828125,
+          "volume_error_fraction": 0.001054062407279288,
+          "zip_matches_individual": true,
+          "passed": true
+        },
+        "foot_4_screw": {
+          "triangles": 628,
+          "degenerate": 0,
+          "nonmanifold_edges": 0,
+          "winding_errors": 0,
+          "bbox_error_mm": 0.0036407470703068157,
+          "volume_error_fraction": 0.001053718457336239,
+          "zip_matches_individual": true,
+          "passed": true
+        }
+      },
+      "glb": {
+        "base": {
+          "triangles": 3604,
+          "bbox_error_mm": 7.152557373046875e-06,
+          "degenerate": 0,
+          "finite": true,
+          "passed": true
+        },
+        "x_stop_front_body": {
+          "triangles": 988,
+          "bbox_error_mm": 2.0265579223632812e-06,
+          "degenerate": 0,
+          "finite": true,
+          "passed": true
+        },
+        "x_stop_front_mount_bolt": {
+          "triangles": 336,
+          "bbox_error_mm": 2.8014183044433594e-06,
+          "degenerate": 0,
+          "finite": true,
+          "passed": true
+        },
+        "x_stop_front_washer": {
+          "triangles": 632,
+          "bbox_error_mm": 0.005537807941436768,
+          "degenerate": 0,
+          "finite": true,
+          "passed": true
+        },
+        "x_stop_front_nut": {
+          "triangles": 340,
+          "bbox_error_mm": 1.6808509855081866e-06,
+          "degenerate": 0,
+          "finite": true,
+          "passed": true
+        },
+        "x_clamp_front_body": {
+          "triangles": 1308,
+          "bbox_error_mm": 3.4570693969726562e-06,
+          "degenerate": 0,
+          "finite": true,
+          "passed": true
+        },
+        "x_clamp_front_pad": {
+          "triangles": 312,
+          "bbox_error_mm": 0.006324052810668945,
+          "degenerate": 0,
+          "finite": true,
+          "passed": true
+        },
+        "x_clamp_front_lead_screw": {
+          "triangles": 312,
+          "bbox_error_mm": 0.002372339367866516,
+          "degenerate": 0,
+          "finite": true,
+          "passed": true
+        },
+        "x_clamp_front_hand_knob": {
+          "triangles": 2084,
+          "bbox_error_mm": 0.0011178255081176758,
+          "degenerate": 0,
+          "finite": true,
+          "passed": true
+        },
+        "x_clamp_front_mount_bolt": {
+          "triangles": 336,
+          "bbox_error_mm": 6.198883056640625e-06,
+          "degenerate": 0,
+          "finite": true,
+          "passed": true
+        },
+        "x_clamp_front_washer": {
+          "triangles": 632,
+          "bbox_error_mm": 0.005533754825592041,
+          "degenerate": 0,
+          "finite": true,
+          "passed": true
+        },
+        "x_clamp_front_nut": {
+          "triangles": 340,
+          "bbox_error_mm": 5.078315737705452e-06,
+          "degenerate": 0,
+          "finite": true,
+          "passed": true
+        },
+        "x_stop_rear_body": {
+          "triangles": 988,
+          "bbox_error_mm": 2.0265579223632812e-06,
+          "degenerate": 0,
+          "finite": true,
+          "passed": true
+        },
+        "x_stop_rear_mount_bolt": {
+          "triangles": 336,
+          "bbox_error_mm": 2.8014183044433594e-06,
+          "degenerate": 0,
+          "finite": true,
+          "passed": true
+        },
+        "x_stop_rear_washer": {
+          "triangles": 632,
+          "bbox_error_mm": 0.005537807941436768,
+          "degenerate": 0,
+          "finite": true,
+          "passed": true
+        },
+        "x_stop_rear_nut": {
+          "triangles": 340,
+          "bbox_error_mm": 1.6808509855081866e-06,
+          "degenerate": 0,
+          "finite": true,
+          "passed": true
+        },
+        "x_clamp_rear_body": {
+          "triangles": 1308,
+          "bbox_error_mm": 3.4570693969726562e-06,
+          "degenerate": 0,
+          "finite": true,
+          "passed": true
+        },
+        "x_clamp_rear_pad": {
+          "triangles": 312,
+          "bbox_error_mm": 0.006324052810668945,
+          "degenerate": 0,
+          "finite": true,
+          "passed": true
+        },
+        "x_clamp_rear_lead_screw": {
+          "triangles": 312,
+          "bbox_error_mm": 0.002372339367866516,
+          "degenerate": 0,
+          "finite": true,
+          "passed": true
+        },
+        "x_clamp_rear_hand_knob": {
+          "triangles": 2084,
+          "bbox_error_mm": 0.0011178255081176758,
+          "degenerate": 0,
+          "finite": true,
+          "passed": true
+        },
+        "x_clamp_rear_mount_bolt": {
+          "triangles": 336,
+          "bbox_error_mm": 6.198883056640625e-06,
+          "degenerate": 0,
+          "finite": true,
+          "passed": true
+        },
+        "x_clamp_rear_washer": {
+          "triangles": 632,
+          "bbox_error_mm": 0.005533754825592041,
+          "degenerate": 0,
+          "finite": true,
+          "passed": true
+        },
+        "x_clamp_rear_nut": {
+          "triangles": 340,
+          "bbox_error_mm": 5.078315737705452e-06,
+          "degenerate": 0,
+          "finite": true,
+          "passed": true
+        },
+        "y_stop_body": {
+          "triangles": 988,
+          "bbox_error_mm": 2.562999725341797e-06,
+          "degenerate": 0,
+          "finite": true,
+          "passed": true
+        },
+        "y_stop_mount_bolt": {
+          "triangles": 336,
+          "bbox_error_mm": 3.337860107421875e-06,
+          "degenerate": 0,
+          "finite": true,
+          "passed": true
+        },
+        "y_stop_washer": {
+          "triangles": 632,
+          "bbox_error_mm": 0.005530893802642822,
+          "degenerate": 0,
+          "finite": true,
+          "passed": true
+        },
+        "y_stop_nut": {
+          "triangles": 340,
+          "bbox_error_mm": 2.217292788486702e-06,
+          "degenerate": 0,
+          "finite": true,
+          "passed": true
+        },
+        "y_clamp_body": {
+          "triangles": 1308,
+          "bbox_error_mm": 3.4570693969726562e-06,
+          "degenerate": 0,
+          "finite": true,
+          "passed": true
+        },
+        "y_clamp_pad": {
+          "triangles": 312,
+          "bbox_error_mm": 0.006324052810668945,
+          "degenerate": 0,
+          "finite": true,
+          "passed": true
+        },
+        "y_clamp_lead_screw": {
+          "triangles": 312,
+          "bbox_error_mm": 0.002372339367866516,
+          "degenerate": 0,
+          "finite": true,
+          "passed": true
+        },
+        "y_clamp_hand_knob": {
+          "triangles": 2084,
+          "bbox_error_mm": 0.0011178255081176758,
+          "degenerate": 0,
+          "finite": true,
+          "passed": true
+        },
+        "y_clamp_mount_bolt": {
+          "triangles": 336,
+          "bbox_error_mm": 2.682209014892578e-06,
+          "degenerate": 0,
+          "finite": true,
+          "passed": true
+        },
+        "y_clamp_washer": {
+          "triangles": 632,
+          "bbox_error_mm": 0.0055332183837890625,
+          "degenerate": 0,
+          "finite": true,
+          "passed": true
+        },
+        "y_clamp_nut": {
+          "triangles": 340,
+          "bbox_error_mm": 3.647804263096077e-06,
+          "degenerate": 0,
+          "finite": true,
+          "passed": true
+        },
+        "foot_1": {
+          "triangles": 628,
+          "bbox_error_mm": 0.010282754898071289,
+          "degenerate": 0,
+          "finite": true,
+          "passed": true
+        },
+        "foot_1_screw": {
+          "triangles": 628,
+          "bbox_error_mm": 0.0036300182342472453,
+          "degenerate": 0,
+          "finite": true,
+          "passed": true
+        },
+        "foot_2": {
+          "triangles": 628,
+          "bbox_error_mm": 0.010272860527038574,
+          "degenerate": 0,
+          "finite": true,
+          "passed": true
+        },
+        "foot_2_screw": {
+          "triangles": 628,
+          "bbox_error_mm": 0.003635025024408378,
+          "degenerate": 0,
+          "finite": true,
+          "passed": true
+        },
+        "foot_3": {
+          "triangles": 628,
+          "bbox_error_mm": 0.010282754898071289,
+          "degenerate": 0,
+          "finite": true,
+          "passed": true
+        },
+        "foot_3_screw": {
+          "triangles": 628,
+          "bbox_error_mm": 0.0036300182342472453,
+          "degenerate": 0,
+          "finite": true,
+          "passed": true
+        },
+        "foot_4": {
+          "triangles": 628,
+          "bbox_error_mm": 0.010272860527038574,
+          "degenerate": 0,
+          "finite": true,
+          "passed": true
+        },
+        "foot_4_screw": {
+          "triangles": 628,
+          "bbox_error_mm": 0.003635025024408378,
+          "degenerate": 0,
+          "finite": true,
+          "passed": true
+        }
+      },
+      "triangle_count": 31488,
+      "passed": true
+    },
+    "wide": {
+      "stl": {
+        "base": {
+          "triangles": 3604,
+          "degenerate": 0,
+          "nonmanifold_edges": 0,
+          "winding_errors": 0,
+          "bbox_error_mm": 0.0,
+          "volume_error_fraction": 1.3778184737595388e-06,
+          "zip_matches_individual": true,
+          "passed": true
+        },
+        "x_stop_front_body": {
+          "triangles": 988,
+          "degenerate": 0,
+          "nonmanifold_edges": 0,
+          "winding_errors": 0,
+          "bbox_error_mm": 9.155273446026513e-07,
+          "volume_error_fraction": 2.162005970922119e-06,
+          "zip_matches_individual": true,
+          "passed": true
+        },
+        "x_stop_front_mount_bolt": {
+          "triangles": 336,
+          "degenerate": 0,
+          "nonmanifold_edges": 0,
+          "winding_errors": 0,
+          "bbox_error_mm": 1.2241210924912593e-06,
+          "volume_error_fraction": 0.0007273488516476353,
+          "zip_matches_individual": true,
+          "passed": true
+        },
+        "x_stop_front_washer": {
+          "triangles": 632,
+          "degenerate": 0,
+          "nonmanifold_edges": 0,
+          "winding_errors": 0,
+          "bbox_error_mm": 0.0055389404296875,
+          "volume_error_fraction": 0.0010543467245383749,
+          "zip_matches_individual": true,
+          "passed": true
+        },
+        "x_stop_front_nut": {
+          "triangles": 340,
+          "degenerate": 0,
+          "nonmanifold_edges": 0,
+          "winding_errors": 0,
+          "bbox_error_mm": 3.0517578011313162e-06,
+          "volume_error_fraction": 0.0006175232159342654,
+          "zip_matches_individual": true,
+          "passed": true
+        },
+        "x_clamp_front_body": {
+          "triangles": 1308,
+          "degenerate": 0,
+          "nonmanifold_edges": 0,
+          "winding_errors": 0,
+          "bbox_error_mm": 9.155273446026513e-07,
+          "volume_error_fraction": 2.0116166239057583e-05,
+          "zip_matches_individual": true,
+          "passed": true
+        },
+        "x_clamp_front_pad": {
+          "triangles": 312,
+          "degenerate": 0,
+          "nonmanifold_edges": 0,
+          "winding_errors": 0,
+          "bbox_error_mm": 0.00632476806640625,
+          "volume_error_fraction": 0.001053903910454304,
+          "zip_matches_individual": true,
+          "passed": true
+        },
+        "x_clamp_front_lead_screw": {
+          "triangles": 312,
+          "degenerate": 0,
+          "nonmanifold_edges": 0,
+          "winding_errors": 0,
+          "bbox_error_mm": 0.00237274169921875,
+          "volume_error_fraction": 0.0010539318539315478,
+          "zip_matches_individual": true,
+          "passed": true
+        },
+        "x_clamp_front_hand_knob": {
+          "triangles": 2084,
+          "degenerate": 0,
+          "nonmanifold_edges": 0,
+          "winding_errors": 0,
+          "bbox_error_mm": 0.001117706298828125,
+          "volume_error_fraction": 0.0001185688784796646,
+          "zip_matches_individual": true,
+          "passed": true
+        },
+        "x_clamp_front_mount_bolt": {
+          "triangles": 336,
+          "degenerate": 0,
+          "nonmanifold_edges": 0,
+          "winding_errors": 0,
+          "bbox_error_mm": 1.2241210924912593e-06,
+          "volume_error_fraction": 0.0007273488516476353,
+          "zip_matches_individual": true,
+          "passed": true
+        },
+        "x_clamp_front_washer": {
+          "triangles": 632,
+          "degenerate": 0,
+          "nonmanifold_edges": 0,
+          "winding_errors": 0,
+          "bbox_error_mm": 0.0055389404296875,
+          "volume_error_fraction": 0.0010543467245383749,
+          "zip_matches_individual": true,
+          "passed": true
+        },
+        "x_clamp_front_nut": {
+          "triangles": 340,
+          "degenerate": 0,
+          "nonmanifold_edges": 0,
+          "winding_errors": 0,
+          "bbox_error_mm": 3.0517578011313162e-06,
+          "volume_error_fraction": 0.0006175232159342654,
+          "zip_matches_individual": true,
+          "passed": true
+        },
+        "x_stop_rear_body": {
+          "triangles": 988,
+          "degenerate": 0,
+          "nonmanifold_edges": 0,
+          "winding_errors": 0,
+          "bbox_error_mm": 9.155273446026513e-07,
+          "volume_error_fraction": 2.162005970922119e-06,
+          "zip_matches_individual": true,
+          "passed": true
+        },
+        "x_stop_rear_mount_bolt": {
+          "triangles": 336,
+          "degenerate": 0,
+          "nonmanifold_edges": 0,
+          "winding_errors": 0,
+          "bbox_error_mm": 1.2241210924912593e-06,
+          "volume_error_fraction": 0.0007273488516476353,
+          "zip_matches_individual": true,
+          "passed": true
+        },
+        "x_stop_rear_washer": {
+          "triangles": 632,
+          "degenerate": 0,
+          "nonmanifold_edges": 0,
+          "winding_errors": 0,
+          "bbox_error_mm": 0.0055389404296875,
+          "volume_error_fraction": 0.0010543467245383749,
+          "zip_matches_individual": true,
+          "passed": true
+        },
+        "x_stop_rear_nut": {
+          "triangles": 340,
+          "degenerate": 0,
+          "nonmanifold_edges": 0,
+          "winding_errors": 0,
+          "bbox_error_mm": 3.0517578011313162e-06,
+          "volume_error_fraction": 0.0006175232159342654,
+          "zip_matches_individual": true,
+          "passed": true
+        },
+        "x_clamp_rear_body": {
+          "triangles": 1308,
+          "degenerate": 0,
+          "nonmanifold_edges": 0,
+          "winding_errors": 0,
+          "bbox_error_mm": 9.155273446026513e-07,
+          "volume_error_fraction": 2.011747704838417e-05,
+          "zip_matches_individual": true,
+          "passed": true
+        },
+        "x_clamp_rear_pad": {
+          "triangles": 312,
+          "degenerate": 0,
+          "nonmanifold_edges": 0,
+          "winding_errors": 0,
+          "bbox_error_mm": 0.00632476806640625,
+          "volume_error_fraction": 0.001053903910454304,
+          "zip_matches_individual": true,
+          "passed": true
+        },
+        "x_clamp_rear_lead_screw": {
+          "triangles": 312,
+          "degenerate": 0,
+          "nonmanifold_edges": 0,
+          "winding_errors": 0,
+          "bbox_error_mm": 0.00237274169921875,
+          "volume_error_fraction": 0.0010539318539315478,
+          "zip_matches_individual": true,
+          "passed": true
+        },
+        "x_clamp_rear_hand_knob": {
+          "triangles": 2084,
+          "degenerate": 0,
+          "nonmanifold_edges": 0,
+          "winding_errors": 0,
+          "bbox_error_mm": 0.001117706298828125,
+          "volume_error_fraction": 0.00011856887848031938,
+          "zip_matches_individual": true,
+          "passed": true
+        },
+        "x_clamp_rear_mount_bolt": {
+          "triangles": 336,
+          "degenerate": 0,
+          "nonmanifold_edges": 0,
+          "winding_errors": 0,
+          "bbox_error_mm": 1.2241210924912593e-06,
+          "volume_error_fraction": 0.000727336753311165,
+          "zip_matches_individual": true,
+          "passed": true
+        },
+        "x_clamp_rear_washer": {
+          "triangles": 632,
+          "degenerate": 0,
+          "nonmanifold_edges": 0,
+          "winding_errors": 0,
+          "bbox_error_mm": 0.0055389404296875,
+          "volume_error_fraction": 0.0010543269511309062,
+          "zip_matches_individual": true,
+          "passed": true
+        },
+        "x_clamp_rear_nut": {
+          "triangles": 340,
+          "degenerate": 0,
+          "nonmanifold_edges": 0,
+          "winding_errors": 0,
+          "bbox_error_mm": 3.752441401161377e-06,
+          "volume_error_fraction": 0.000617001142104746,
+          "zip_matches_individual": true,
+          "passed": true
+        },
+        "y_stop_body": {
+          "triangles": 988,
+          "degenerate": 0,
+          "nonmanifold_edges": 0,
+          "winding_errors": 0,
+          "bbox_error_mm": 0.0,
+          "volume_error_fraction": 2.171784842065363e-06,
+          "zip_matches_individual": true,
+          "passed": true
+        },
+        "y_stop_mount_bolt": {
+          "triangles": 336,
+          "degenerate": 0,
+          "nonmanifold_edges": 0,
+          "winding_errors": 0,
+          "bbox_error_mm": 3.085937496649649e-07,
+          "volume_error_fraction": 0.0007274255468893714,
+          "zip_matches_individual": true,
+          "passed": true
+        },
+        "y_stop_washer": {
+          "triangles": 632,
+          "degenerate": 0,
+          "nonmanifold_edges": 0,
+          "winding_errors": 0,
+          "bbox_error_mm": 0.00553131103515625,
+          "volume_error_fraction": 0.001053818071378811,
+          "zip_matches_individual": true,
+          "passed": true
+        },
+        "y_stop_nut": {
+          "triangles": 340,
+          "degenerate": 0,
+          "nonmanifold_edges": 0,
+          "winding_errors": 0,
+          "bbox_error_mm": 3.051757815342171e-06,
+          "volume_error_fraction": 0.000616178241051506,
+          "zip_matches_individual": true,
+          "passed": true
+        },
+        "y_clamp_body": {
+          "triangles": 1308,
+          "degenerate": 0,
+          "nonmanifold_edges": 0,
+          "winding_errors": 0,
+          "bbox_error_mm": 0.0,
+          "volume_error_fraction": 2.0097813607524998e-05,
+          "zip_matches_individual": true,
+          "passed": true
+        },
+        "y_clamp_pad": {
+          "triangles": 312,
+          "degenerate": 0,
+          "nonmanifold_edges": 0,
+          "winding_errors": 0,
+          "bbox_error_mm": 0.00632476806640625,
+          "volume_error_fraction": 0.0010539002723231434,
+          "zip_matches_individual": true,
+          "passed": true
+        },
+        "y_clamp_lead_screw": {
+          "triangles": 312,
+          "degenerate": 0,
+          "nonmanifold_edges": 0,
+          "winding_errors": 0,
+          "bbox_error_mm": 0.00237274169921875,
+          "volume_error_fraction": 0.0010539689485710496,
+          "zip_matches_individual": true,
+          "passed": true
+        },
+        "y_clamp_hand_knob": {
+          "triangles": 2084,
+          "degenerate": 0,
+          "nonmanifold_edges": 0,
+          "winding_errors": 0,
+          "bbox_error_mm": 0.001117706298828125,
+          "volume_error_fraction": 0.00011857144240196771,
+          "zip_matches_individual": true,
+          "passed": true
+        },
+        "y_clamp_mount_bolt": {
+          "triangles": 336,
+          "degenerate": 0,
+          "nonmanifold_edges": 0,
+          "winding_errors": 0,
+          "bbox_error_mm": 3.0859375144132173e-07,
+          "volume_error_fraction": 0.0007273861328842744,
+          "zip_matches_individual": true,
+          "passed": true
+        },
+        "y_clamp_washer": {
+          "triangles": 632,
+          "degenerate": 0,
+          "nonmanifold_edges": 0,
+          "winding_errors": 0,
+          "bbox_error_mm": 0.00553131103515625,
+          "volume_error_fraction": 0.001053876008908453,
+          "zip_matches_individual": true,
+          "passed": true
+        },
+        "y_clamp_nut": {
+          "triangles": 340,
+          "degenerate": 0,
+          "nonmanifold_edges": 0,
+          "winding_errors": 0,
+          "bbox_error_mm": 3.051757815342171e-06,
+          "volume_error_fraction": 0.0006177550006229915,
+          "zip_matches_individual": true,
+          "passed": true
+        },
+        "foot_1": {
+          "triangles": 628,
+          "degenerate": 0,
+          "nonmanifold_edges": 0,
+          "winding_errors": 0,
+          "bbox_error_mm": 0.010284423828125,
+          "volume_error_fraction": 0.001053936075751167,
+          "zip_matches_individual": true,
+          "passed": true
+        },
+        "foot_1_screw": {
+          "triangles": 628,
+          "degenerate": 0,
+          "nonmanifold_edges": 0,
+          "winding_errors": 0,
+          "bbox_error_mm": 0.0036407470703068157,
+          "volume_error_fraction": 0.0010530922820264931,
+          "zip_matches_individual": true,
+          "passed": true
+        },
+        "foot_2": {
+          "triangles": 628,
+          "degenerate": 0,
+          "nonmanifold_edges": 0,
+          "winding_errors": 0,
+          "bbox_error_mm": 0.010284423828125,
+          "volume_error_fraction": 0.001053936075751167,
+          "zip_matches_individual": true,
+          "passed": true
+        },
+        "foot_2_screw": {
+          "triangles": 628,
+          "degenerate": 0,
+          "nonmanifold_edges": 0,
+          "winding_errors": 0,
+          "bbox_error_mm": 0.0036407470703068157,
+          "volume_error_fraction": 0.001053092281832553,
+          "zip_matches_individual": true,
+          "passed": true
+        },
+        "foot_3": {
+          "triangles": 628,
+          "degenerate": 0,
+          "nonmanifold_edges": 0,
+          "winding_errors": 0,
+          "bbox_error_mm": 0.010284423828125,
+          "volume_error_fraction": 0.001053936075751167,
+          "zip_matches_individual": true,
+          "passed": true
+        },
+        "foot_3_screw": {
+          "triangles": 628,
+          "degenerate": 0,
+          "nonmanifold_edges": 0,
+          "winding_errors": 0,
+          "bbox_error_mm": 0.0036407470703068157,
+          "volume_error_fraction": 0.0010530922820264931,
+          "zip_matches_individual": true,
+          "passed": true
+        },
+        "foot_4": {
+          "triangles": 628,
+          "degenerate": 0,
+          "nonmanifold_edges": 0,
+          "winding_errors": 0,
+          "bbox_error_mm": 0.010284423828125,
+          "volume_error_fraction": 0.001053936075751167,
+          "zip_matches_individual": true,
+          "passed": true
+        },
+        "foot_4_screw": {
+          "triangles": 628,
+          "degenerate": 0,
+          "nonmanifold_edges": 0,
+          "winding_errors": 0,
+          "bbox_error_mm": 0.0036407470703068157,
+          "volume_error_fraction": 0.001053092281832553,
+          "zip_matches_individual": true,
+          "passed": true
+        }
+      },
+      "glb": {
+        "base": {
+          "triangles": 3604,
+          "bbox_error_mm": 4.172325134277344e-06,
+          "degenerate": 0,
+          "finite": true,
+          "passed": true
+        },
+        "x_stop_front_body": {
+          "triangles": 988,
+          "bbox_error_mm": 6.794929504394531e-06,
+          "degenerate": 0,
+          "finite": true,
+          "passed": true
+        },
+        "x_stop_front_mount_bolt": {
+          "triangles": 336,
+          "bbox_error_mm": 1.6689300537109375e-06,
+          "degenerate": 0,
+          "finite": true,
+          "passed": true
+        },
+        "x_stop_front_washer": {
+          "triangles": 632,
+          "bbox_error_mm": 0.005536675453186035,
+          "degenerate": 0,
+          "finite": true,
+          "passed": true
+        },
+        "x_stop_front_nut": {
+          "triangles": 340,
+          "bbox_error_mm": 1.9476127590678516e-06,
+          "degenerate": 0,
+          "finite": true,
+          "passed": true
+        },
+        "x_clamp_front_body": {
+          "triangles": 1308,
+          "bbox_error_mm": 5.7220458984375e-06,
+          "degenerate": 0,
+          "finite": true,
+          "passed": true
+        },
+        "x_clamp_front_pad": {
+          "triangles": 312,
+          "bbox_error_mm": 0.00632438063621521,
+          "degenerate": 0,
+          "finite": true,
+          "passed": true
+        },
+        "x_clamp_front_lead_screw": {
+          "triangles": 312,
+          "bbox_error_mm": 0.00237080454826355,
+          "degenerate": 0,
+          "finite": true,
+          "passed": true
+        },
+        "x_clamp_front_hand_knob": {
+          "triangles": 2084,
+          "bbox_error_mm": 0.001117795705795288,
+          "degenerate": 0,
+          "finite": true,
+          "passed": true
+        },
+        "x_clamp_front_mount_bolt": {
+          "triangles": 336,
+          "bbox_error_mm": 3.933906555175781e-06,
+          "degenerate": 0,
+          "finite": true,
+          "passed": true
+        },
+        "x_clamp_front_washer": {
+          "triangles": 632,
+          "bbox_error_mm": 0.0055389404296875,
+          "degenerate": 0,
+          "finite": true,
+          "passed": true
+        },
+        "x_clamp_front_nut": {
+          "triangles": 340,
+          "bbox_error_mm": 2.8133392220297537e-06,
+          "degenerate": 0,
+          "finite": true,
+          "passed": true
+        },
+        "x_stop_rear_body": {
+          "triangles": 988,
+          "bbox_error_mm": 6.794929504394531e-06,
+          "degenerate": 0,
+          "finite": true,
+          "passed": true
+        },
+        "x_stop_rear_mount_bolt": {
+          "triangles": 336,
+          "bbox_error_mm": 1.6689300537109375e-06,
+          "degenerate": 0,
+          "finite": true,
+          "passed": true
+        },
+        "x_stop_rear_washer": {
+          "triangles": 632,
+          "bbox_error_mm": 0.005536675453186035,
+          "degenerate": 0,
+          "finite": true,
+          "passed": true
+        },
+        "x_stop_rear_nut": {
+          "triangles": 340,
+          "bbox_error_mm": 1.9476127590678516e-06,
+          "degenerate": 0,
+          "finite": true,
+          "passed": true
+        },
+        "x_clamp_rear_body": {
+          "triangles": 1308,
+          "bbox_error_mm": 5.7220458984375e-06,
+          "degenerate": 0,
+          "finite": true,
+          "passed": true
+        },
+        "x_clamp_rear_pad": {
+          "triangles": 312,
+          "bbox_error_mm": 0.00632438063621521,
+          "degenerate": 0,
+          "finite": true,
+          "passed": true
+        },
+        "x_clamp_rear_lead_screw": {
+          "triangles": 312,
+          "bbox_error_mm": 0.00237080454826355,
+          "degenerate": 0,
+          "finite": true,
+          "passed": true
+        },
+        "x_clamp_rear_hand_knob": {
+          "triangles": 2084,
+          "bbox_error_mm": 0.001117795705795288,
+          "degenerate": 0,
+          "finite": true,
+          "passed": true
+        },
+        "x_clamp_rear_mount_bolt": {
+          "triangles": 336,
+          "bbox_error_mm": 3.933906555175781e-06,
+          "degenerate": 0,
+          "finite": true,
+          "passed": true
+        },
+        "x_clamp_rear_washer": {
+          "triangles": 632,
+          "bbox_error_mm": 0.0055389404296875,
+          "degenerate": 0,
+          "finite": true,
+          "passed": true
+        },
+        "x_clamp_rear_nut": {
+          "triangles": 340,
+          "bbox_error_mm": 2.8133392220297537e-06,
+          "degenerate": 0,
+          "finite": true,
+          "passed": true
+        },
+        "y_stop_body": {
+          "triangles": 988,
+          "bbox_error_mm": 2.9206275939941406e-06,
+          "degenerate": 0,
+          "finite": true,
+          "passed": true
+        },
+        "y_stop_mount_bolt": {
+          "triangles": 336,
+          "bbox_error_mm": 3.5762786865234375e-06,
+          "degenerate": 0,
+          "finite": true,
+          "passed": true
+        },
+        "y_stop_washer": {
+          "triangles": 632,
+          "bbox_error_mm": 0.00553441047668457,
+          "degenerate": 0,
+          "finite": true,
+          "passed": true
+        },
+        "y_stop_nut": {
+          "triangles": 340,
+          "bbox_error_mm": 2.4557113675882647e-06,
+          "degenerate": 0,
+          "finite": true,
+          "passed": true
+        },
+        "y_clamp_body": {
+          "triangles": 1308,
+          "bbox_error_mm": 3.4570693969726562e-06,
+          "degenerate": 0,
+          "finite": true,
+          "passed": true
+        },
+        "y_clamp_pad": {
+          "triangles": 312,
+          "bbox_error_mm": 0.00632438063621521,
+          "degenerate": 0,
+          "finite": true,
+          "passed": true
+        },
+        "y_clamp_lead_screw": {
+          "triangles": 312,
+          "bbox_error_mm": 0.00237080454826355,
+          "degenerate": 0,
+          "finite": true,
+          "passed": true
+        },
+        "y_clamp_hand_knob": {
+          "triangles": 2084,
+          "bbox_error_mm": 0.001117795705795288,
+          "degenerate": 0,
+          "finite": true,
+          "passed": true
+        },
+        "y_clamp_mount_bolt": {
+          "triangles": 336,
+          "bbox_error_mm": 6.198883056640625e-06,
+          "degenerate": 0,
+          "finite": true,
+          "passed": true
+        },
+        "y_clamp_washer": {
+          "triangles": 632,
+          "bbox_error_mm": 0.005533754825592041,
+          "degenerate": 0,
+          "finite": true,
+          "passed": true
+        },
+        "y_clamp_nut": {
+          "triangles": 340,
+          "bbox_error_mm": 5.078315737705452e-06,
+          "degenerate": 0,
+          "finite": true,
+          "passed": true
+        },
+        "foot_1": {
+          "triangles": 628,
+          "bbox_error_mm": 0.010270833969116211,
+          "degenerate": 0,
+          "finite": true,
+          "passed": true
+        },
+        "foot_1_screw": {
+          "triangles": 628,
+          "bbox_error_mm": 0.003632998466486015,
+          "degenerate": 0,
+          "finite": true,
+          "passed": true
+        },
+        "foot_2": {
+          "triangles": 628,
+          "bbox_error_mm": 0.010284781455993652,
+          "degenerate": 0,
+          "finite": true,
+          "passed": true
+        },
+        "foot_2_screw": {
+          "triangles": 628,
+          "bbox_error_mm": 0.0036320447921696086,
+          "degenerate": 0,
+          "finite": true,
+          "passed": true
+        },
+        "foot_3": {
+          "triangles": 628,
+          "bbox_error_mm": 0.010270833969116211,
+          "degenerate": 0,
+          "finite": true,
+          "passed": true
+        },
+        "foot_3_screw": {
+          "triangles": 628,
+          "bbox_error_mm": 0.003632998466486015,
+          "degenerate": 0,
+          "finite": true,
+          "passed": true
+        },
+        "foot_4": {
+          "triangles": 628,
+          "bbox_error_mm": 0.010284781455993652,
+          "degenerate": 0,
+          "finite": true,
+          "passed": true
+        },
+        "foot_4_screw": {
+          "triangles": 628,
+          "bbox_error_mm": 0.0036320447921696086,
+          "degenerate": 0,
+          "finite": true,
+          "passed": true
+        }
+      },
+      "triangle_count": 31488,
+      "passed": true
+    }
+  },
+  "all_pass": true
+}

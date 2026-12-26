@@ -1,0 +1,662 @@
+{
+  "engine": "Real headless Chromium; local HTTP /portfolio/ project prefix; software/headless desktop environment, simulated viewports not a physical device; uncompressed HTTP transfer size (network timings local only).",
+  "passed": 113,
+  "total": 113,
+  "checks": [
+    {
+      "name": "entry point responds HTTP 200",
+      "ok": true
+    },
+    {
+      "name": "desktop initial no page overflow",
+      "ok": true,
+      "detail": {
+        "width": 1440,
+        "scrollWidth": 1440
+      }
+    },
+    {
+      "name": "15 source orders",
+      "ok": true,
+      "detail": 15
+    },
+    {
+      "name": "open count 11",
+      "ok": true,
+      "detail": "Открытые заказы\n11\nиз 15\n27% завершено"
+    },
+    {
+      "name": "completion fraction 27%",
+      "ok": true,
+      "detail": "Открытые заказы\n11\nиз 15\n27% завершено"
+    },
+    {
+      "name": "late count 2",
+      "ok": true,
+      "detail": "2"
+    },
+    {
+      "name": "blocked count 3",
+      "ok": true,
+      "detail": "3"
+    },
+    {
+      "name": "slash shortcut focuses search",
+      "ok": true
+    },
+    {
+      "name": "search by order ID",
+      "ok": true,
+      "detail": 1
+    },
+    {
+      "name": "combined owner+priority filters",
+      "ok": true,
+      "detail": 2
+    },
+    {
+      "name": "reset filters restores all",
+      "ok": true,
+      "detail": 15
+    },
+    {
+      "name": "blocked metric applies real filter",
+      "ok": true,
+      "detail": 3
+    },
+    {
+      "name": "blocked stage disabled",
+      "ok": true
+    },
+    {
+      "name": "dependency explanation visible",
+      "ok": true,
+      "detail": "Сначала завершите: OP-1033 «Образцы покрытий A/B»."
+    },
+    {
+      "name": "dialog restores keyboard focus to order",
+      "ok": true
+    },
+    {
+      "name": "prerequisite completes",
+      "ok": true,
+      "detail": "OP-1033: Готово"
+    },
+    {
+      "name": "prerequisite moved to done lane",
+      "ok": true,
+      "detail": 1
+    },
+    {
+      "name": "dependent visually unblocked",
+      "ok": true,
+      "detail": "Связи готовы · 1"
+    },
+    {
+      "name": "dependent becomes startable",
+      "ok": true
+    },
+    {
+      "name": "dependent starts",
+      "ok": true,
+      "detail": 1
+    },
+    {
+      "name": "reopening prerequisite prevented",
+      "ok": true
+    },
+    {
+      "name": "reverse dependency explained",
+      "ok": true,
+      "detail": "Зависимый заказ уже запущен. Сначала верните его в план."
+    },
+    {
+      "name": "reverse path re-blocks",
+      "ok": true,
+      "detail": "Ждёт OP-1033"
+    },
+    {
+      "name": "actual pointer drag/drop moves adjacent",
+      "ok": true,
+      "detail": 1
+    },
+    {
+      "name": "actual pointer drag cannot skip status",
+      "ok": true,
+      "detail": 1
+    },
+    {
+      "name": "new order saved in planned lane",
+      "ok": true,
+      "detail": 1
+    },
+    {
+      "name": "board reflects creation",
+      "ok": true,
+      "detail": 16
+    },
+    {
+      "name": "dirty form blocks transition",
+      "ok": true
+    },
+    {
+      "name": "edited order saved",
+      "ok": true,
+      "detail": "Заказ сохранён."
+    },
+    {
+      "name": "Escape prompts before losing unsaved edit",
+      "ok": true
+    },
+    {
+      "name": "cancel keeps dirty form",
+      "ok": true
+    },
+    {
+      "name": "confirmed discard closes order",
+      "ok": true
+    },
+    {
+      "name": "saved title retained",
+      "ok": true,
+      "detail": "Комплект / новая версия"
+    },
+    {
+      "name": "UI rejects indirect cycle",
+      "ok": true,
+      "detail": "Циклическая зависимость у OP-1042"
+    },
+    {
+      "name": "registry agrees with board",
+      "ok": true,
+      "detail": 16
+    },
+    {
+      "name": "registry desktop no page overflow",
+      "ok": true,
+      "detail": {
+        "width": 1440,
+        "scrollWidth": 1440
+      }
+    },
+    {
+      "name": "analytics view rendered",
+      "ok": true
+    },
+    {
+      "name": "analytics reflects 4/16 done",
+      "ok": true,
+      "detail": "25%\nготово"
+    },
+    {
+      "name": "analytics desktop no page overflow",
+      "ok": true,
+      "detail": {
+        "width": 1440,
+        "scrollWidth": 1440
+      }
+    },
+    {
+      "name": "deep view preserved via hash",
+      "ok": true
+    },
+    {
+      "name": "local storage survived reload",
+      "ok": true,
+      "detail": "25%\nготово"
+    },
+    {
+      "name": "data modal visible",
+      "ok": true
+    },
+    {
+      "name": "JSON actual download contains edited records",
+      "ok": true
+    },
+    {
+      "name": "CSV actual download contains 16 records",
+      "ok": true
+    },
+    {
+      "name": "invalid JSON never offers replacing data",
+      "ok": true
+    },
+    {
+      "name": "valid preview shows count",
+      "ok": true,
+      "detail": "Файл проверен: 16 заказов, 12 открыто, 4 заблокировано. Срез 21 дек.."
+    },
+    {
+      "name": "replacement requires confirmation",
+      "ok": true
+    },
+    {
+      "name": "cancel import keeps workspace",
+      "ok": true
+    },
+    {
+      "name": "imported HTML is literal text",
+      "ok": true,
+      "detail": "<img src=nope onerror=window.bad=1>"
+    },
+    {
+      "name": "no malicious image node or script execution",
+      "ok": true
+    },
+    {
+      "name": "imported copy persisted",
+      "ok": true,
+      "detail": "<img src=nope onerror=window.bad=1>"
+    },
+    {
+      "name": "leaf delete succeeds",
+      "ok": true,
+      "detail": 0
+    },
+    {
+      "name": "reset cancel keeps modal and current state",
+      "ok": true
+    },
+    {
+      "name": "reset restores exact fixture",
+      "ok": true,
+      "detail": 15
+    },
+    {
+      "name": "demo label remains after reset",
+      "ok": true
+    },
+    {
+      "name": "board 320px no page overflow",
+      "ok": true,
+      "detail": {
+        "width": 320,
+        "scrollWidth": 320
+      }
+    },
+    {
+      "name": "board 320px initial count",
+      "ok": true,
+      "detail": 15
+    },
+    {
+      "name": "compact filter group 320px",
+      "ok": true
+    },
+    {
+      "name": "filter drawer is discoverable 320px",
+      "ok": true
+    },
+    {
+      "name": "mobile filter action 320px",
+      "ok": true,
+      "detail": 2
+    },
+    {
+      "name": "order drawer 320px no dialog overflow",
+      "ok": true,
+      "detail": {
+        "width": 319,
+        "scrollWidth": 319
+      }
+    },
+    {
+      "name": "blocked transition visible 320px",
+      "ok": true
+    },
+    {
+      "name": "registry 320px no page overflow",
+      "ok": true,
+      "detail": {
+        "width": 320,
+        "scrollWidth": 320
+      }
+    },
+    {
+      "name": "registry 320px count",
+      "ok": true,
+      "detail": 15
+    },
+    {
+      "name": "analytics 320px no page overflow",
+      "ok": true,
+      "detail": {
+        "width": 320,
+        "scrollWidth": 320
+      }
+    },
+    {
+      "name": "data control labelled 320px",
+      "ok": true
+    },
+    {
+      "name": "data modal 320px visible",
+      "ok": true
+    },
+    {
+      "name": "data modal 320px no dialog overflow",
+      "ok": true,
+      "detail": {
+        "width": 294,
+        "scrollWidth": 294
+      }
+    },
+    {
+      "name": "board 390px no page overflow",
+      "ok": true,
+      "detail": {
+        "width": 390,
+        "scrollWidth": 390
+      }
+    },
+    {
+      "name": "board 390px initial count",
+      "ok": true,
+      "detail": 15
+    },
+    {
+      "name": "compact filter group 390px",
+      "ok": true
+    },
+    {
+      "name": "filter drawer is discoverable 390px",
+      "ok": true
+    },
+    {
+      "name": "mobile filter action 390px",
+      "ok": true,
+      "detail": 2
+    },
+    {
+      "name": "order drawer 390px no dialog overflow",
+      "ok": true,
+      "detail": {
+        "width": 389,
+        "scrollWidth": 389
+      }
+    },
+    {
+      "name": "blocked transition visible 390px",
+      "ok": true
+    },
+    {
+      "name": "registry 390px no page overflow",
+      "ok": true,
+      "detail": {
+        "width": 390,
+        "scrollWidth": 390
+      }
+    },
+    {
+      "name": "registry 390px count",
+      "ok": true,
+      "detail": 15
+    },
+    {
+      "name": "analytics 390px no page overflow",
+      "ok": true,
+      "detail": {
+        "width": 390,
+        "scrollWidth": 390
+      }
+    },
+    {
+      "name": "data control labelled 390px",
+      "ok": true
+    },
+    {
+      "name": "data modal 390px visible",
+      "ok": true
+    },
+    {
+      "name": "data modal 390px no dialog overflow",
+      "ok": true,
+      "detail": {
+        "width": 364,
+        "scrollWidth": 364
+      }
+    },
+    {
+      "name": "touch completion unblocks dependent",
+      "ok": true,
+      "detail": "Связи готовы · 1"
+    },
+    {
+      "name": "touch dependent starts",
+      "ok": true,
+      "detail": 1
+    },
+    {
+      "name": "touch JSON export preserves dependent status",
+      "ok": true
+    },
+    {
+      "name": "board 768px no page overflow",
+      "ok": true,
+      "detail": {
+        "width": 768,
+        "scrollWidth": 768
+      }
+    },
+    {
+      "name": "board 768px initial count",
+      "ok": true,
+      "detail": 15
+    },
+    {
+      "name": "order drawer 768px no dialog overflow",
+      "ok": true,
+      "detail": {
+        "width": 489,
+        "scrollWidth": 489
+      }
+    },
+    {
+      "name": "blocked transition visible 768px",
+      "ok": true
+    },
+    {
+      "name": "registry 768px no page overflow",
+      "ok": true,
+      "detail": {
+        "width": 768,
+        "scrollWidth": 768
+      }
+    },
+    {
+      "name": "registry 768px count",
+      "ok": true,
+      "detail": 15
+    },
+    {
+      "name": "analytics 768px no page overflow",
+      "ok": true,
+      "detail": {
+        "width": 768,
+        "scrollWidth": 768
+      }
+    },
+    {
+      "name": "data control labelled 768px",
+      "ok": true
+    },
+    {
+      "name": "data modal 768px visible",
+      "ok": true
+    },
+    {
+      "name": "data modal 768px no dialog overflow",
+      "ok": true,
+      "detail": {
+        "width": 438,
+        "scrollWidth": 438
+      }
+    },
+    {
+      "name": "board 1024px no page overflow",
+      "ok": true,
+      "detail": {
+        "width": 1024,
+        "scrollWidth": 1024
+      }
+    },
+    {
+      "name": "board 1024px initial count",
+      "ok": true,
+      "detail": 15
+    },
+    {
+      "name": "order drawer 1024px no dialog overflow",
+      "ok": true,
+      "detail": {
+        "width": 489,
+        "scrollWidth": 489
+      }
+    },
+    {
+      "name": "blocked transition visible 1024px",
+      "ok": true
+    },
+    {
+      "name": "registry 1024px no page overflow",
+      "ok": true,
+      "detail": {
+        "width": 1024,
+        "scrollWidth": 1024
+      }
+    },
+    {
+      "name": "registry 1024px count",
+      "ok": true,
+      "detail": 15
+    },
+    {
+      "name": "analytics 1024px no page overflow",
+      "ok": true,
+      "detail": {
+        "width": 1024,
+        "scrollWidth": 1024
+      }
+    },
+    {
+      "name": "data modal 1024px visible",
+      "ok": true
+    },
+    {
+      "name": "data modal 1024px no dialog overflow",
+      "ok": true,
+      "detail": {
+        "width": 438,
+        "scrollWidth": 438
+      }
+    },
+    {
+      "name": "board 1280px no page overflow",
+      "ok": true,
+      "detail": {
+        "width": 1280,
+        "scrollWidth": 1280
+      }
+    },
+    {
+      "name": "board 1280px initial count",
+      "ok": true,
+      "detail": 15
+    },
+    {
+      "name": "order drawer 1280px no dialog overflow",
+      "ok": true,
+      "detail": {
+        "width": 489,
+        "scrollWidth": 489
+      }
+    },
+    {
+      "name": "blocked transition visible 1280px",
+      "ok": true
+    },
+    {
+      "name": "registry 1280px no page overflow",
+      "ok": true,
+      "detail": {
+        "width": 1280,
+        "scrollWidth": 1280
+      }
+    },
+    {
+      "name": "registry 1280px count",
+      "ok": true,
+      "detail": 15
+    },
+    {
+      "name": "analytics 1280px no page overflow",
+      "ok": true,
+      "detail": {
+        "width": 1280,
+        "scrollWidth": 1280
+      }
+    },
+    {
+      "name": "data modal 1280px visible",
+      "ok": true
+    },
+    {
+      "name": "data modal 1280px no dialog overflow",
+      "ok": true,
+      "detail": {
+        "width": 438,
+        "scrollWidth": 438
+      }
+    },
+    {
+      "name": "no page errors, console errors, failed or external requests",
+      "ok": true,
+      "detail": []
+    }
+  ],
+  "metrics": [
+    {
+      "viewport": 1440,
+      "resourceBytes": 172372,
+      "resources": 8,
+      "documentBytes": 11327,
+      "dclMs": 560
+    },
+    {
+      "viewport": 320,
+      "resourceBytes": 172372,
+      "resources": 8,
+      "documentBytes": 11327,
+      "dclMs": 138
+    },
+    {
+      "viewport": 390,
+      "resourceBytes": 172372,
+      "resources": 8,
+      "documentBytes": 11327,
+      "dclMs": 167
+    },
+    {
+      "viewport": 768,
+      "resourceBytes": 172372,
+      "resources": 8,
+      "documentBytes": 11327,
+      "dclMs": 174
+    },
+    {
+      "viewport": 1024,
+      "resourceBytes": 172372,
+      "resources": 8,
+      "documentBytes": 11327,
+      "dclMs": 142
+    },
+    {
+      "viewport": 1280,
+      "resourceBytes": 172372,
+      "resources": 8,
+      "documentBytes": 11327,
+      "dclMs": 316
+    }
+  ],
+  "issues": []
+}

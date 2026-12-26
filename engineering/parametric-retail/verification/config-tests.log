@@ -1,0 +1,22 @@
+PASS valid
+PASS envelope
+PASS shelf heights
+PASS last slot
+PASS parse valid
+PASS parse invalid decimals
+PASS parse invalid text
+PASS name: invalid ../tmp
+PASS frame_width_mm: invalid 345
+PASS frame_depth_mm: invalid 900
+PASS height_mm: invalid 800
+PASS height_mm: invalid NaN
+PASS pitch_mm: invalid 10
+PASS shelf_slots: invalid 2,1
+PASS shelf_slots: invalid 1,1
+PASS shelf_slots: invalid -1,5
+PASS shelf_slots: invalid 1,2
+PASS shelf_slots: invalid 1,100
+PASS finish: invalid wrong
+PASS numeric subset
+PASS unexpected property
+21 tests passed

@@ -1,0 +1,15 @@
+{
+  "name": "gallery",
+  "frame_width_mm": 1160,
+  "frame_depth_mm": 480,
+  "height_mm": 1790,
+  "pitch_mm": 90,
+  "shelf_slots": [
+    0,
+    4,
+    8,
+    12,
+    15
+  ],
+  "finish": "moss"
+}

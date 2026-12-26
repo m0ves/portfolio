@@ -1,0 +1,43 @@
+﻿Part ID,Kind,Assembly group,Proposed material,CAD volume mm3
+base,base,base,"Aluminium, anodised finish (concept)",1240145.404645
+x_stop_front_body,stop,x_stop_front,Aluminium (concept),14861.489737
+x_stop_front_mount_bolt,bolt,x_stop_front,"Steel M6 nominal, smooth envelope",1254.179424
+x_stop_front_washer,washer,x_stop_front,Steel,179.589144
+x_stop_front_nut,nut,x_stop_front,"Steel M6 nominal, smooth envelope",266.195215
+x_clamp_front_body,clamp,x_clamp_front,Aluminium (concept),19585.841535
+x_clamp_front_pad,pad,x_clamp_front,Elastomer contact pad,1005.309649
+x_clamp_front_lead_screw,shaft,x_clamp_front,"Steel, nominal smooth envelope",1498.539696
+x_clamp_front_hand_knob,knob,x_clamp_front,"Polymer, grooved hand knob",4167.053224
+x_clamp_front_mount_bolt,bolt,x_clamp_front,"Steel M6 nominal, smooth envelope",1254.179424
+x_clamp_front_washer,washer,x_clamp_front,Steel,179.589144
+x_clamp_front_nut,nut,x_clamp_front,"Steel M6 nominal, smooth envelope",266.195215
+x_stop_rear_body,stop,x_stop_rear,Aluminium (concept),14861.489737
+x_stop_rear_mount_bolt,bolt,x_stop_rear,"Steel M6 nominal, smooth envelope",1254.179424
+x_stop_rear_washer,washer,x_stop_rear,Steel,179.589144
+x_stop_rear_nut,nut,x_stop_rear,"Steel M6 nominal, smooth envelope",266.195215
+x_clamp_rear_body,clamp,x_clamp_rear,Aluminium (concept),19585.841535
+x_clamp_rear_pad,pad,x_clamp_rear,Elastomer contact pad,1005.309649
+x_clamp_rear_lead_screw,shaft,x_clamp_rear,"Steel, nominal smooth envelope",1498.539696
+x_clamp_rear_hand_knob,knob,x_clamp_rear,"Polymer, grooved hand knob",4167.053224
+x_clamp_rear_mount_bolt,bolt,x_clamp_rear,"Steel M6 nominal, smooth envelope",1254.179424
+x_clamp_rear_washer,washer,x_clamp_rear,Steel,179.589144
+x_clamp_rear_nut,nut,x_clamp_rear,"Steel M6 nominal, smooth envelope",266.195215
+y_stop_body,stop,y_stop,Aluminium (concept),14861.489737
+y_stop_mount_bolt,bolt,y_stop,"Steel M6 nominal, smooth envelope",1254.179424
+y_stop_washer,washer,y_stop,Steel,179.589144
+y_stop_nut,nut,y_stop,"Steel M6 nominal, smooth envelope",266.195215
+y_clamp_body,clamp,y_clamp,Aluminium (concept),19585.841535
+y_clamp_pad,pad,y_clamp,Elastomer contact pad,1005.309649
+y_clamp_lead_screw,shaft,y_clamp,"Steel, nominal smooth envelope",1498.539696
+y_clamp_hand_knob,knob,y_clamp,"Polymer, grooved hand knob",4167.053224
+y_clamp_mount_bolt,bolt,y_clamp,"Steel M6 nominal, smooth envelope",1254.179424
+y_clamp_washer,washer,y_clamp,Steel,179.589144
+y_clamp_nut,nut,y_clamp,"Steel M6 nominal, smooth envelope",266.195215
+foot_1,foot,foot_1,Elastomer support,8309.358631
+foot_1_screw,footbolt,foot_1,"Steel M5 nominal, smooth envelope",560.9942
+foot_2,foot,foot_2,Elastomer support,8309.358631
+foot_2_screw,footbolt,foot_2,"Steel M5 nominal, smooth envelope",560.9942
+foot_3,foot,foot_3,Elastomer support,8309.358631
+foot_3_screw,footbolt,foot_3,"Steel M5 nominal, smooth envelope",560.9942
+foot_4,foot,foot_4,Elastomer support,8309.358631
+foot_4_screw,footbolt,foot_4,"Steel M5 nominal, smooth envelope",560.9942

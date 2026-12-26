@@ -1,0 +1,323 @@
+{
+  "cases": {
+    "compact": {
+      "unique": 11,
+      "quantity": 42,
+      "results": {
+        "base": {
+          "quantity": 1,
+          "minimum_origin_error_mm": 0.0,
+          "max_extent_error_mm": 0.0,
+          "volume_error_fraction": 3.678643011368279e-06,
+          "nonmanifold": 0,
+          "winding_errors": 0,
+          "passed": true
+        },
+        "stop": {
+          "quantity": 3,
+          "minimum_origin_error_mm": 0.0,
+          "max_extent_error_mm": 0.0,
+          "volume_error_fraction": 2.169200363368721e-06,
+          "nonmanifold": 0,
+          "winding_errors": 0,
+          "passed": true
+        },
+        "bolt": {
+          "quantity": 6,
+          "minimum_origin_error_mm": 0.0,
+          "max_extent_error_mm": 6.171875028826435e-07,
+          "volume_error_fraction": 0.0006967095859583406,
+          "nonmanifold": 0,
+          "winding_errors": 0,
+          "passed": true
+        },
+        "washer": {
+          "quantity": 6,
+          "minimum_origin_error_mm": 0.005534219555556774,
+          "max_extent_error_mm": 0.005534219555556774,
+          "volume_error_fraction": 0.001053940421619469,
+          "nonmanifold": 0,
+          "winding_errors": 0,
+          "passed": true
+        },
+        "nut": {
+          "quantity": 6,
+          "minimum_origin_error_mm": 0.0,
+          "max_extent_error_mm": 7.528686509772342e-07,
+          "volume_error_fraction": 0.0006170509654013208,
+          "nonmanifold": 0,
+          "winding_errors": 0,
+          "passed": true
+        },
+        "clamp": {
+          "quantity": 3,
+          "minimum_origin_error_mm": 0.0,
+          "max_extent_error_mm": 0.0,
+          "volume_error_fraction": 2.0106405675996278e-05,
+          "nonmanifold": 0,
+          "winding_errors": 0,
+          "passed": true
+        },
+        "pad": {
+          "quantity": 3,
+          "minimum_origin_error_mm": 0.006324822083115578,
+          "max_extent_error_mm": 0.006324822083115578,
+          "volume_error_fraction": 0.0010539370325776264,
+          "nonmanifold": 0,
+          "winding_errors": 0,
+          "passed": true
+        },
+        "shaft": {
+          "quantity": 3,
+          "minimum_origin_error_mm": 0.0023718082811683416,
+          "max_extent_error_mm": 0.0023718082811683416,
+          "volume_error_fraction": 0.0010539355032900966,
+          "nonmanifold": 0,
+          "winding_errors": 0,
+          "passed": true
+        },
+        "knob": {
+          "quantity": 3,
+          "minimum_origin_error_mm": 0.0011182688176631927,
+          "max_extent_error_mm": 0.0022359751164913177,
+          "volume_error_fraction": 0.00011857851008756427,
+          "nonmanifold": 0,
+          "winding_errors": 0,
+          "passed": true
+        },
+        "foot": {
+          "quantity": 4,
+          "minimum_origin_error_mm": 0.01027783565223217,
+          "max_extent_error_mm": 0.01027783565223217,
+          "volume_error_fraction": 0.0010539489912728755,
+          "nonmanifold": 0,
+          "winding_errors": 0,
+          "passed": true
+        },
+        "footbolt": {
+          "quantity": 4,
+          "minimum_origin_error_mm": 0.003636772744357586,
+          "max_extent_error_mm": 0.0036369634792094985,
+          "volume_error_fraction": 0.0010539686515521284,
+          "nonmanifold": 0,
+          "winding_errors": 0,
+          "passed": true
+        }
+      },
+      "passed": true
+    },
+    "studio": {
+      "unique": 11,
+      "quantity": 42,
+      "results": {
+        "base": {
+          "quantity": 1,
+          "minimum_origin_error_mm": 0.0,
+          "max_extent_error_mm": 0.0,
+          "volume_error_fraction": 2.177213379182395e-06,
+          "nonmanifold": 0,
+          "winding_errors": 0,
+          "passed": true
+        },
+        "stop": {
+          "quantity": 3,
+          "minimum_origin_error_mm": 0.0,
+          "max_extent_error_mm": 0.0,
+          "volume_error_fraction": 2.169200363368721e-06,
+          "nonmanifold": 0,
+          "winding_errors": 0,
+          "passed": true
+        },
+        "bolt": {
+          "quantity": 6,
+          "minimum_origin_error_mm": 0.0,
+          "max_extent_error_mm": 6.171874957772161e-07,
+          "volume_error_fraction": 0.0007128164011676651,
+          "nonmanifold": 0,
+          "winding_errors": 0,
+          "passed": true
+        },
+        "washer": {
+          "quantity": 6,
+          "minimum_origin_error_mm": 0.005534219555556774,
+          "max_extent_error_mm": 0.005534219555556774,
+          "volume_error_fraction": 0.001053940421619469,
+          "nonmanifold": 0,
+          "winding_errors": 0,
+          "passed": true
+        },
+        "nut": {
+          "quantity": 6,
+          "minimum_origin_error_mm": 0.0,
+          "max_extent_error_mm": 7.528686580826616e-07,
+          "volume_error_fraction": 0.0006170509654015343,
+          "nonmanifold": 0,
+          "winding_errors": 0,
+          "passed": true
+        },
+        "clamp": {
+          "quantity": 3,
+          "minimum_origin_error_mm": 0.0,
+          "max_extent_error_mm": 0.0,
+          "volume_error_fraction": 2.0106405675996278e-05,
+          "nonmanifold": 0,
+          "winding_errors": 0,
+          "passed": true
+        },
+        "pad": {
+          "quantity": 3,
+          "minimum_origin_error_mm": 0.006324822083115578,
+          "max_extent_error_mm": 0.006324822083115578,
+          "volume_error_fraction": 0.0010539370325776264,
+          "nonmanifold": 0,
+          "winding_errors": 0,
+          "passed": true
+        },
+        "shaft": {
+          "quantity": 3,
+          "minimum_origin_error_mm": 0.0023718082811683416,
+          "max_extent_error_mm": 0.0023718082811683416,
+          "volume_error_fraction": 0.0010539355032900966,
+          "nonmanifold": 0,
+          "winding_errors": 0,
+          "passed": true
+        },
+        "knob": {
+          "quantity": 3,
+          "minimum_origin_error_mm": 0.0011182688176631927,
+          "max_extent_error_mm": 0.0022359751164913177,
+          "volume_error_fraction": 0.00011857851008756427,
+          "nonmanifold": 0,
+          "winding_errors": 0,
+          "passed": true
+        },
+        "foot": {
+          "quantity": 4,
+          "minimum_origin_error_mm": 0.01027783565223217,
+          "max_extent_error_mm": 0.01027783565223217,
+          "volume_error_fraction": 0.0010539489912728755,
+          "nonmanifold": 0,
+          "winding_errors": 0,
+          "passed": true
+        },
+        "footbolt": {
+          "quantity": 4,
+          "minimum_origin_error_mm": 0.003636772744357586,
+          "max_extent_error_mm": 0.0036369634792094985,
+          "volume_error_fraction": 0.0010539661598405075,
+          "nonmanifold": 0,
+          "winding_errors": 0,
+          "passed": true
+        }
+      },
+      "passed": true
+    },
+    "wide": {
+      "unique": 11,
+      "quantity": 42,
+      "results": {
+        "base": {
+          "quantity": 1,
+          "minimum_origin_error_mm": 0.0,
+          "max_extent_error_mm": 0.0,
+          "volume_error_fraction": 1.3738093731912798e-06,
+          "nonmanifold": 0,
+          "winding_errors": 0,
+          "passed": true
+        },
+        "stop": {
+          "quantity": 3,
+          "minimum_origin_error_mm": 0.0,
+          "max_extent_error_mm": 7.105427357601002e-15,
+          "volume_error_fraction": 2.169200363368721e-06,
+          "nonmanifold": 0,
+          "winding_errors": 0,
+          "passed": true
+        },
+        "bolt": {
+          "quantity": 6,
+          "minimum_origin_error_mm": 0.0,
+          "max_extent_error_mm": 6.171874957772161e-07,
+          "volume_error_fraction": 0.0007275341879434366,
+          "nonmanifold": 0,
+          "winding_errors": 0,
+          "passed": true
+        },
+        "washer": {
+          "quantity": 6,
+          "minimum_origin_error_mm": 0.005534219555556774,
+          "max_extent_error_mm": 0.005534219555556774,
+          "volume_error_fraction": 0.001053940421619469,
+          "nonmanifold": 0,
+          "winding_errors": 0,
+          "passed": true
+        },
+        "nut": {
+          "quantity": 6,
+          "minimum_origin_error_mm": 0.0,
+          "max_extent_error_mm": 7.528686509772342e-07,
+          "volume_error_fraction": 0.0006170509654017479,
+          "nonmanifold": 0,
+          "winding_errors": 0,
+          "passed": true
+        },
+        "clamp": {
+          "quantity": 3,
+          "minimum_origin_error_mm": 1.4210854715202004e-14,
+          "max_extent_error_mm": 2.1316282072803006e-14,
+          "volume_error_fraction": 2.010640567581053e-05,
+          "nonmanifold": 0,
+          "winding_errors": 0,
+          "passed": true
+        },
+        "pad": {
+          "quantity": 3,
+          "minimum_origin_error_mm": 0.006324822083115578,
+          "max_extent_error_mm": 0.006324822083115578,
+          "volume_error_fraction": 0.0010539370325776264,
+          "nonmanifold": 0,
+          "winding_errors": 0,
+          "passed": true
+        },
+        "shaft": {
+          "quantity": 3,
+          "minimum_origin_error_mm": 0.0023718082811683416,
+          "max_extent_error_mm": 0.0023718082811683416,
+          "volume_error_fraction": 0.0010539355032900966,
+          "nonmanifold": 0,
+          "winding_errors": 0,
+          "passed": true
+        },
+        "knob": {
+          "quantity": 3,
+          "minimum_origin_error_mm": 0.0011182688176631927,
+          "max_extent_error_mm": 0.0022359751164913177,
+          "volume_error_fraction": 0.00011857851008756427,
+          "nonmanifold": 0,
+          "winding_errors": 0,
+          "passed": true
+        },
+        "foot": {
+          "quantity": 4,
+          "minimum_origin_error_mm": 0.01027783565223217,
+          "max_extent_error_mm": 0.01027783565223217,
+          "volume_error_fraction": 0.0010539489912728755,
+          "nonmanifold": 0,
+          "winding_errors": 0,
+          "passed": true
+        },
+        "footbolt": {
+          "quantity": 4,
+          "minimum_origin_error_mm": 0.003636772744357586,
+          "max_extent_error_mm": 0.0036369634792094985,
+          "volume_error_fraction": 0.001053963994149666,
+          "nonmanifold": 0,
+          "winding_errors": 0,
+          "passed": true
+        }
+      },
+      "passed": true
+    }
+  },
+  "all_pass": true
+}
