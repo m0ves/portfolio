@@ -75,8 +75,8 @@ h1, h2, h3, h4 {
 
 /* Герой секция */
 .hero-section {
-    background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), 
-                url('https://images.unsplash.com/photo-1541534741688-6078c6bfb5c5?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2069&q=80');
+    background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)),
+                url('assets/photo-1541534741688-6078c6bfb5c5.webp');
     background-size: cover;
     background-position: center;
     min-height: 100vh;
@@ -184,7 +184,7 @@ section {
     margin-top: 3px;
 }
 
-.feature-item h4 {
+.feature-item h3 {
     font-size: 1.3rem;
     margin-bottom: 5px;
     color: var(--text-light);
@@ -381,7 +381,7 @@ section {
     border: 3px solid var(--accent-color);
 }
 
-.review-author h4 {
+.review-author h3 {
     color: var(--accent-color);
     margin-bottom: 5px;
 }
@@ -428,7 +428,7 @@ section {
     margin-top: 3px;
 }
 
-.contact-item h4 {
+.contact-item h3 {
     color: var(--text-light);
     margin-bottom: 5px;
 }
@@ -490,7 +490,7 @@ section {
     line-height: 1.6;
 }
 
-.footer h4 {
+.footer h2 {
     color: var(--text-light);
     margin-bottom: 20px;
     font-size: 1.3rem;
@@ -545,15 +545,15 @@ section {
     .hero-title {
         font-size: 2.8rem;
     }
-    
+
     .section-title {
         font-size: 2.2rem;
     }
-    
+
     .trainer-card {
         min-width: 280px;
     }
-    
+
     .feature-icon {
         font-size: 1.6rem;
     }
@@ -563,26 +563,26 @@ section {
     .hero-title {
         font-size: 2.2rem;
     }
-    
+
     .section-title {
         font-size: 2rem;
     }
-    
+
     .gallery-btn {
         width: 40px;
         height: 40px;
         font-size: 1rem;
     }
-    
+
     .prev-btn {
         left: 5px;
     }
-    
+
     .next-btn {
         right: 5px;
     }
-    
-    .feature-item h4 {
+
+    .feature-item h3 {
         font-size: 1.2rem;
     }
 }
@@ -591,24 +591,52 @@ section {
     .hero-title {
         font-size: 1.8rem;
     }
-    
+
     .hero-subtitle {
         font-size: 1rem;
     }
-    
+
     .section-title {
         font-size: 1.8rem;
     }
-    
+
     section {
         padding: 60px 0;
     }
-    
+
     .trainer-card {
         min-width: 250px;
     }
-    
+
     .feature-icon {
         font-size: 1.5rem;
     }
 }
+/* Audit refinement: contrast, keyboard, stable mobile cards. */
+:root{--text-gray:#a6b8cf}
+.logo-text{font-family:Oswald,sans-serif}
+.hero-overlay{width:100%}
+.hero-section{min-height:100svh}
+.hero-subtitle{color:#d5dde8}
+.btn-accent,.gallery-btn{color:#13202b;background:#ff864f}
+.btn-accent:hover,.gallery-btn:hover{color:#101922;background:#ff9a67}
+.btn-accent:focus-visible,.gallery-btn:focus-visible{outline-color:#fff!important}
+.trainers-gallery{display:grid;grid-template-columns: minmax(0,1fr) 44px 44px;gap:12px;align-items:end}
+.trainers-container{grid-column:1/-1;width:100%;min-width:0;scroll-snap-type:x mandatory;position:relative;padding-inline:0;scrollbar-width:thin;scrollbar-color:#8194aa #1b263b}
+.trainers-container::-webkit-scrollbar{display:block;height:8px}
+.trainers-container::-webkit-scrollbar-thumb{background:#8194aa;border-radius:4px}
+.trainer-card{flex:0 0 300px;min-width:0;scroll-snap-align:start}
+.gallery-btn{position:static;width:44px;height:44px}
+.prev-btn{grid-column:2;grid-row:2}.next-btn{grid-column:3;grid-row:2}
+.gallery-btn:disabled{opacity:.45}
+.gallery-dots{margin-top:0;gap:6px;flex-wrap:wrap}
+.dot{width:30px;height:30px;border:0;background:transparent;display:grid;place-items:center;transform:none!important}
+.dot::before{content:"";width:12px;height:12px;border-radius:50%;background:#a6b8cf}
+.dot.active{background:transparent}
+.dot.active::before{background:#ff864f}
+.trainer-img img{display:block}
+.form-control.dark-select{min-height:46px;color:#e0e1dd;background:#17283c;border-color:#7890ab}
+.form-control.dark-select::placeholder{color:#b4c3d6;opacity:1}
+.contact-form .demo-muted,.contact-form .form-label{color:#d7e1ef}
+.demo-avatar{color:#ff864f;border-color:#ff864f}
+@media(max-width:576px){.hero-title{font-size:clamp(1.75rem,8vw,2.4rem);line-height:1.18;letter-spacing:1px}.logo-text{font-size:clamp(1.2rem,5.2vw,1.55rem)}.hero-content{padding:24px 12px}.hero-content .btn-accent{white-space:normal;max-width:100%;padding:12px 14px;font-size:.86rem}.section-title{font-size:1.8rem;overflow-wrap:anywhere}.trainer-card{flex-basis:min(300px,100%)}.trainer-img{height:220px}.gallery-dots{margin-top:0}.contact-form{padding:20px 14px}}

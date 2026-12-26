@@ -7,14 +7,17 @@
   <meta name="description" content="Евгений Молдованов: дизайн и разработка сайтов, 3D-модели и рендеры, параметрические CAD-инструменты, автоматизация. Посмотрите работы и расскажите о своей задаче.">
   <meta property="og:title" content="Евгений Молдованов — сайты, 3D и инструменты">
   <meta property="og:description" content="Дизайн, код и инженерные инструменты под вашу задачу. Реальные примеры, открытые исходники и прямой контакт с автором.">
-  <meta property="og:image" content="https://m0ves.github.io/portfolio/assets/camera-studio.webp">
+  <link rel="canonical" href="https://m0ves.github.io/portfolio/">
+  <meta property="og:url" content="https://m0ves.github.io/portfolio/">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://m0ves.github.io/portfolio/assets/camera-studio-960.webp">
   <title>Евгений Молдованов — сайты, 3D и инструменты</title>
   <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
   <link rel="preload" href="shared/fonts/onest.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="shared/common.css?v=428f5ecd6a59136db5df260f">
-  <link rel="stylesheet" href="site.css?v=19550868b7b09876205f7b38">
-  <script src="shared/common.js?v=809642045de72012dabfdc99" defer></script>
-  <script src="site.js?v=a4c9015fe027ee9cacdd2ec0" defer></script>
+  <link rel="stylesheet" href="shared/common.css?v=8b410a61dcf94b93283ddc10">
+  <link rel="stylesheet" href="site.css?v=97f93caf13f5a530f76851bb">
+  <script src="shared/common.js?v=af2dec22994bfca80c3b6ef0" defer></script>
+  <script src="site.js?v=2b21de27d0b3bdb599d6ae09" defer></script>
 </head>
 <body class="home-page" data-category="home">
   <a class="home-skip" href="#services">Перейти к выбору задачи</a>
@@ -25,6 +28,7 @@
     <button class="home-mobile-menu" id="global-menu-open" type="button" aria-haspopup="dialog">Направления <span aria-hidden="true">＋</span></button>
   </header>
 
+  <noscript><nav class="no-js-note" aria-label="Направления портфолио"><a href="web/">Веб-дизайн</a> · <a href="engineering/">Инженерия</a> · <a href="visual/">3D-графика</a> · <a href="automation/">Автоматизация</a> · <a href="#contact">Контакт</a></nav></noscript>
   <main>
     <section class="cover" aria-labelledby="cover-title">
       <div class="cover-topline"><p>Независимая практика</p><a href="#works">Смотреть работы <span aria-hidden="true">↓</span></a></div>
@@ -33,8 +37,8 @@
       <div class="proof-navigation"><span>Из моей практики</span><div><button id="proof-previous" type="button" aria-label="Предыдущая работа">←</button><button id="proof-next" type="button" aria-label="Следующая работа">→</button></div></div>
       <div class="proof-strip" id="proof-strip" tabindex="0" role="region" aria-label="Примеры работ; ленту можно прокрутить">
         <a class="proof-piece proof-web" href="web/?project=forma"><div class="proof-image"><img src="web/forma-configurator/preview.webp" alt="Реальный скриншот 3D-конфигуратора FORMA" width="1000" height="799" fetchpriority="high"><span class="proof-open" aria-hidden="true">↗</span></div><div class="proof-caption"><strong>FORMA / System 01</strong><span>Интерактивный 3D-конфигуратор</span></div></a>
-        <a class="proof-piece proof-cad" href="engineering/"><div class="proof-image"><img src="assets/tall-light.webp" alt="Светлый рендер бака из параметрического генератора" width="1600" height="1000"><span class="proof-open" aria-hidden="true">↗</span></div><div class="proof-caption"><strong>Генератор баков</strong><span>Python → STEP</span></div></a>
-        <a class="proof-piece proof-visual" href="visual/"><div class="proof-image"><img src="assets/camera-studio.webp" alt="FORM 01, авторский предметный 3D-этюд кинокамеры" width="2400" height="1700"><span class="proof-open" aria-hidden="true">↗</span></div><div class="proof-caption"><strong>FORM 01</strong><span>Авторский 3D-этюд</span></div></a>
+        <a class="proof-piece proof-cad" href="engineering/"><div class="proof-image"><img src="assets/tall-light-960.webp" srcset="assets/tall-light-480.webp 480w, assets/tall-light-960.webp 960w, assets/tall-light-1440.webp 1440w" sizes="(max-width:760px) 54vw, (max-width:1400px) 26vw, 460px" loading="lazy" decoding="async" alt="Светлый рендер бака из параметрического генератора" width="1600" height="1000"><span class="proof-open" aria-hidden="true">↗</span></div><div class="proof-caption"><strong>Генератор баков</strong><span>Python → STEP</span></div></a>
+        <a class="proof-piece proof-visual" href="visual/"><div class="proof-image"><img src="assets/camera-studio-960.webp" srcset="assets/camera-studio-480.webp 480w, assets/camera-studio-960.webp 960w, assets/camera-studio-1440.webp 1440w" sizes="(max-width:760px) 61vw, (max-width:1400px) 30vw, 520px" loading="lazy" decoding="async" alt="FORM 01, авторский предметный 3D-этюд кинокамеры" width="2400" height="1700"><span class="proof-open" aria-hidden="true">↗</span></div><div class="proof-caption"><strong>FORM 01</strong><span>Авторский 3D-этюд</span></div></a>
       </div>
     </section>
 
@@ -61,14 +65,14 @@
             </div>
           </div>
           <div class="service-work-caption"><div><strong id="service-work-title">FORMA / System 01</strong><span id="service-work-status">Демонстрационный 3D-конфигуратор</span></div><a id="service-work-link" href="web/?project=forma">Открыть работу <span aria-hidden="true">↗</span></a></div>
-          <p class="service-proof" id="service-proof">В галерее — девять веб-демо и три авторские версии портфолио.</p>
+          <p class="service-proof" id="service-proof">В галерее — девять веб-демо: сайты, конфигураторы и веб-инструменты; ещё три авторских эксперимента.</p>
         </div>
         <div class="service-description">
           <p class="service-overline" id="service-overline">Дизайн + разработка</p>
           <h3 id="service-title">Сайт, который удобно
 показать клиенту.</h3>
-          <p class="service-lead" id="service-description">Лендинг, портфолио или сайт с несколькими разделами. Начнём со структуры и визуального решения, затем соберём адаптивные страницы.</p>
-          <dl class="service-delivery"><div><dt>Что получите</dt><dd id="service-result">Дизайн, работающие страницы и исходный код.</dd></div><div><dt>С чего начать</dt><dd id="service-input">Расскажите о задаче, покажите материалы и пару сайтов, которые вам нравятся.</dd></div></dl>
+          <p class="service-lead" id="service-description">Лендинг, интерактивный каталог, 3D-конфигуратор или прототип внутреннего веб-инструмента. Начнём со сценария и структуры, затем соберём адаптивный интерфейс.</p>
+          <dl class="service-delivery"><div><dt>Что получите</dt><dd id="service-result">Адаптивный интерфейс, согласованные сценарии и исходный код.</dd></div><div><dt>С чего начать</dt><dd id="service-input">Расскажите о задаче, покажите материалы и пару сайтов, которые вам нравятся.</dd></div></dl>
           <a class="service-section-link" id="service-section-link" href="web/">Смотреть веб-портфолио <span aria-hidden="true">↗</span></a>
           <div class="service-actions"><a class="primary-link" id="service-contact" href="#contact">Обсудить сайт <span aria-hidden="true">↗</span></a><button type="button" class="text-button" id="service-brief" data-brief="Веб-дизайн">Составить короткий бриф</button></div>
         </div>
@@ -100,8 +104,8 @@
           <a href="web/experiments/orbital/" class="archive-work"><strong>Orbital</strong><span>Авторский эксперимент</span><i aria-hidden="true">↗</i></a>
         </div></div>
         <div class="case-notes">
-          <article class="case-note case-note-cad"><a class="case-note-image" href="engineering/"><img src="assets/wide-light.webp" alt="Широкий бак: второй вариант, построенный тем же Python-скриптом" width="1600" height="1000" loading="lazy"></a><div class="case-note-copy"><p class="case-kind">CAD / ПРОВЕРЯЕМЫЙ КЕЙС</p><h3><a href="engineering/">Один скрипт.<br>Два разных бака. <span aria-hidden="true">↗</span></a></h3><p>Два JSON → два STEP. Изменяются габариты, стенка и положение фланца.</p><p class="case-evidence">Геометрия проверена во FreeCAD. Импорт STEP в КОМПАС‑3D проверен автором.</p><p class="case-evidence">Новые генераторы: <a href="engineering/parametric-enclosure/">корпус электроники ↗</a> · <a href="engineering/parametric-workshop/">органайзер мастерской ↗</a> · <a href="engineering/parametric-fixture/">сборочный кондуктор ↗</a> · <a href="engineering/parametric-retail/">витрина ↗</a></p></div></article>
-          <article class="case-note case-note-visual"><a class="case-note-image" href="visual/"><img src="assets/camera-studio.webp" alt="Кинокамера FORM 01 в авторской студийной 3D-сцене" width="2400" height="1700" loading="lazy"></a><div class="case-note-copy"><p class="case-kind">3D / АВТОРСКИЙ ЭТЮД</p><h3><a href="visual/">FORM 01 <span aria-hidden="true">↗</span></a></h3><p>Предметная модель, материалы и студийный свет. Можно рассмотреть рендер и повращать модель.</p></div></article>
+          <article class="case-note case-note-cad"><a class="case-note-image" href="engineering/"><img src="assets/wide-light-960.webp" srcset="assets/wide-light-480.webp 480w, assets/wide-light-960.webp 960w, assets/wide-light-1440.webp 1440w" sizes="(max-width:420px) 100vw, (max-width:760px) 43vw, 370px" decoding="async" alt="Широкий бак: второй вариант, построенный тем же Python-скриптом" width="1600" height="1000" loading="lazy"></a><div class="case-note-copy"><p class="case-kind">CAD / ПРОВЕРЯЕМЫЙ КЕЙС</p><h3><a href="engineering/">Один скрипт.<br>Два разных бака. <span aria-hidden="true">↗</span></a></h3><p>Два JSON → два STEP. Изменяются габариты, стенка и положение фланца.</p><p class="case-evidence">Геометрия проверена во FreeCAD. Импорт STEP в КОМПАС‑3D проверен автором.</p><p class="case-evidence">Новые генераторы: <a href="engineering/parametric-enclosure/">корпус электроники ↗</a> · <a href="engineering/parametric-workshop/">органайзер мастерской ↗</a> · <a href="engineering/parametric-fixture/">сборочный кондуктор ↗</a> · <a href="engineering/parametric-retail/">витрина ↗</a></p></div></article>
+          <article class="case-note case-note-visual"><a class="case-note-image" href="visual/"><img src="assets/camera-studio-960.webp" srcset="assets/camera-studio-480.webp 480w, assets/camera-studio-960.webp 960w, assets/camera-studio-1440.webp 1440w" sizes="(max-width:420px) 100vw, (max-width:760px) 43vw, 370px" decoding="async" alt="Кинокамера FORM 01 в авторской студийной 3D-сцене" width="2400" height="1700" loading="lazy"></a><div class="case-note-copy"><p class="case-kind">3D / АВТОРСКИЙ ЭТЮД</p><h3><a href="visual/">FORM 01 <span aria-hidden="true">↗</span></a></h3><p>Предметная модель, материалы и студийный свет. Можно рассмотреть рендер и повращать модель.</p></div></article>
         </div>
       </div>
     </section>

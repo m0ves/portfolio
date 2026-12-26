@@ -1,0 +1,36 @@
+name: Portfolio browser audit
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - name: Install test-only browser dependencies
+        run: |
+          python -m pip install playwright==1.62.0
+          python -m playwright install --with-deps chromium
+          npm install --prefix "$RUNNER_TEMP/portfolio-audit" --ignore-scripts --no-audit --no-fund axe-core@4.10.3
+          echo "CHROMIUM_EXECUTABLE=$(python -c 'from playwright.sync_api import sync_playwright; p=sync_playwright().start(); print(p.chromium.executable_path); p.stop()')" >> "$GITHUB_ENV"
+      - name: Check shell interactions, including 3D failure and retry
+        run: python build-tools/test-shell-behavior.py --browser "$CHROMIUM_EXECUTABLE" --out "$RUNNER_TEMP/audit/shell-behavior.json"
+      - name: Verify actual versioned imports and WebGL
+        run: python build-tools/test-versioned-modules.py --browser "$CHROMIUM_EXECUTABLE" --out "$RUNNER_TEMP/audit/versioned-modules.json"
+      - name: Audit every public page
+        run: |
+          python build-tools/audit-public-pages.py --browser "$CHROMIUM_EXECUTABLE" --axe "$RUNNER_TEMP/portfolio-audit/node_modules/axe-core/axe.min.js" --out "$RUNNER_TEMP/audit/pages" --strict
+      - name: Upload reports
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: portfolio-browser-audit
+          path: ${{ runner.temp }}/audit

@@ -5,8 +5,10 @@
   <title>Робототехника — Евгений Молдованов</title>
   <meta name="description" content="Интерактивная лаборатория кинематики: управляйте двухзвенным манипулятором, проверяйте рабочую область и экспортируйте SVG-траекторию. Концепты робототехнических проектов.">
   <meta name="theme-color" content="#f6f5f0"><link rel="icon" href="../assets/mark.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="../shared/common.css?v=428f5ecd6a59136db5df260f"><link rel="stylesheet" href="style.css?v=8f16bd7cc4ff23bcc1374691">
-  <script src="../shared/common.js?v=809642045de72012dabfdc99" defer></script><script type="module" src="app.js?v=4d9818a9253e3ba10e76cdef"></script>
+  <link rel="stylesheet" href="../shared/common.css?v=8b410a61dcf94b93283ddc10"><link rel="stylesheet" href="style.css?v=682f1ac001394a581fb242c2">
+  <!-- Portfolio asset version map -->
+<script type="importmap">{"imports":{"./kinematics.mjs":"./kinematics.mjs?v=c2316b4c314e895c32b08d17"}}</script>
+<script src="../shared/common.js?v=af2dec22994bfca80c3b6ef0" defer></script><script type="module" src="app.js?v=2009d58b5399bd6c68840ec8"></script>
 </head>
 <body class="robotics-page" data-category="robotics">
   <header id="global-nav"></header>
@@ -50,9 +52,9 @@
           </svg>
           <div class="r-plane-foot"><span>ПЕРЕТАЩИТЕ ПЕРЕКРЕСТИЕ</span><button id="r-reset" class="r-text-button">Сбросить ↺</button></div>
         </div>
-        <aside class="r-controls" aria-label="Управление кинематикой">
+        <section class="r-controls" aria-label="Управление кинематикой">
           <div class="r-controls-heading"><span>ПУЛЬТ</span><span id="r-status" class="r-reachable" role="status">Цель достижима</span></div>
-          <fieldset class="r-inputs"><legend>Координаты цели, мм</legend><label>X <input id="r-x" type="number" min="-350" max="350" step="1" value="180" inputmode="decimal"></label><label>Y <input id="r-y" type="number" min="-350" max="350" step="1" value="110" inputmode="decimal"></label></fieldset>
+          <fieldset class="r-inputs"><legend>Координаты цели, мм</legend><label>X <input id="r-x" aria-describedby="r-input-error" type="number" min="-350" max="350" step="1" value="180" inputmode="decimal"></label><label>Y <input id="r-y" aria-describedby="r-input-error" type="number" min="-350" max="350" step="1" value="110" inputmode="decimal"></label><p class="r-input-error" id="r-input-error" role="status">Целые числа от −350 до 350 мм.</p></fieldset>
           <div class="r-angles"><div><span>Плечо · θ₁</span><output id="r-angle1">0,0°</output></div><div><span>Локоть · θ₂</span><output id="r-angle2">0,0°</output></div></div>
           <div class="r-elbow-choice"><span>Ветвь решения</span><div role="group" aria-label="Положение локтя"><button data-elbow="1" aria-pressed="true">Локоть +</button><button data-elbow="-1" aria-pressed="false">Локоть −</button></div></div>
           <div class="r-path-choice"><span>Траектория инструмента</span><div role="group" aria-label="Форма траектории"><button data-path="circle" aria-pressed="true" aria-label="Окружность"><span aria-hidden="true">○</span>Круг</button><button data-path="square" aria-pressed="false" aria-label="Квадрат"><span aria-hidden="true">□</span>Квадрат</button><button data-path="monogram" aria-pressed="false" aria-label="Буква М"><span aria-hidden="true">М</span>Буква</button></div></div>
@@ -61,7 +63,7 @@
           <div class="r-progress"><span id="r-progress-fill"></span></div>
           <button class="r-export" id="r-export">Экспорт траектории <span>SVG ↗</span></button>
           <p class="r-control-note" id="r-control-note">Два звена, две ветви решения. Обе приводят инструмент в одну точку.</p>
-        </aside>
+        </section>
       </div>
       <div class="r-lab-bottom"><p>Координата → обратная кинематика → угол → движение.</p><span>ДЕМОНСТРАЦИЯ В БРАУЗЕРЕ</span></div>
     </section>

@@ -5,8 +5,10 @@
   <title>Робототехника — Евгений Молдованов</title>
   <meta name="description" content="Интерактивная лаборатория кинематики: управляйте двухзвенным манипулятором, проверяйте рабочую область и экспортируйте SVG-траекторию. Концепты робототехнических проектов.">
   <meta name="theme-color" content="#f6f5f0"><link rel="icon" href="../../../../assets/mark.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="../shared/common.css"><link rel="stylesheet" href="style.css">
-  <script src="../shared/common.js" defer></script><script type="module" src="app.js"></script>
+  <link rel="stylesheet" href="../shared/common.css?v=2679f1f38af4aa638aa15fcb"><link rel="stylesheet" href="style.css?v=8f16bd7cc4ff23bcc1374691">
+  <!-- Portfolio asset version map -->
+<script type="importmap">{"imports":{"./kinematics.mjs":"./kinematics.mjs?v=c2316b4c314e895c32b08d17"}}</script>
+<script src="../shared/common.js?v=e573ec746b01809205f3b20f" defer></script><script type="module" src="app.js?v=4d9818a9253e3ba10e76cdef"></script>
 </head>
 <body class="robotics-page" data-category="robotics">
   <header id="global-nav"></header>
@@ -50,7 +52,7 @@
           </svg>
           <div class="r-plane-foot"><span>ПЕРЕТАЩИТЕ ПЕРЕКРЕСТИЕ</span><button id="r-reset" class="r-text-button">Сбросить ↺</button></div>
         </div>
-        <aside class="r-controls" aria-label="Управление кинематикой">
+        <section class="r-controls" aria-label="Управление кинематикой">
           <div class="r-controls-heading"><span>ПУЛЬТ</span><span id="r-status" class="r-reachable" role="status">Цель достижима</span></div>
           <fieldset class="r-inputs"><legend>Координаты цели, мм</legend><label>X <input id="r-x" type="number" min="-350" max="350" step="1" value="180" inputmode="decimal"></label><label>Y <input id="r-y" type="number" min="-350" max="350" step="1" value="110" inputmode="decimal"></label></fieldset>
           <div class="r-angles"><div><span>Плечо · θ₁</span><output id="r-angle1">0,0°</output></div><div><span>Локоть · θ₂</span><output id="r-angle2">0,0°</output></div></div>
@@ -61,7 +63,7 @@
           <div class="r-progress"><span id="r-progress-fill"></span></div>
           <button class="r-export" id="r-export">Экспорт траектории <span>SVG ↗</span></button>
           <p class="r-control-note" id="r-control-note">Два звена, две ветви решения. Обе приводят инструмент в одну точку.</p>
-        </aside>
+        </section>
       </div>
       <div class="r-lab-bottom"><p>Координата → обратная кинематика → угол → движение.</p><span>ДЕМОНСТРАЦИЯ В БРАУЗЕРЕ</span></div>
     </section>

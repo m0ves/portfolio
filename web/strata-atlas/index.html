@@ -7,10 +7,12 @@
   <meta name="description" content="STRATA ATLAS — авторский интерактивный концепт архитектурной витрины. Исследуйте фасад и планировки, сравните три пространства.">
   <title>STRATA / Atlas — архитектура в пространстве</title>
   <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="styles.css">
-  <link rel="modulepreload" href="src/data.mjs">
-  <link rel="modulepreload" href="src/state.mjs">
-  <script type="module" src="src/main.mjs"></script>
+  <link rel="stylesheet" href="styles.css?v=428cb440e5db72207a5c9be7">
+  <!-- Portfolio asset version map -->
+<script type="importmap">{"imports":{"./src/data.mjs":"./src/data.mjs?v=38fefcc6fdce9bf9ad213da1","./src/scene.mjs":"./src/scene.mjs?v=8824a77a788ed2f716cab13c","./src/state.mjs":"./src/state.mjs?v=72084ce172c272a592c5507d"}}</script>
+<link rel="modulepreload" href="src/data.mjs?v=38fefcc6fdce9bf9ad213da1">
+  <link rel="modulepreload" href="src/state.mjs?v=72084ce172c272a592c5507d">
+  <script type="module" src="src/main.mjs?v=cb3b8eadeeceb5e189ddd9f7"></script>
 </head>
 <body>
   <a class="skip" href="#explorer">К планировкам</a>
@@ -47,7 +49,7 @@
       </div>
       <div class="explorer-grid">
         <div class="model-column">
-          <div class="toolbar" aria-label="Режим модели">
+          <div class="toolbar" role="group" aria-label="Режим модели">
             <div class="segmented" id="view-modes">
               <button type="button" class="mode active" data-mode="building" aria-pressed="true">Объём</button>
               <button type="button" class="mode" data-mode="floor" aria-pressed="false">Разрез</button>
@@ -61,24 +63,24 @@
             <div class="plan-fallback" id="plan-fallback" hidden></div>
             <div id="canvas-host" class="canvas-host" aria-hidden="true"></div>
             <div class="figure-label" aria-hidden="true"><span id="figure-mode">AXO / 01</span><span>STRATA — 03</span></div>
-            <div class="view-actions" aria-label="Управление видом">
+            <div class="view-actions" role="group" aria-label="Управление видом">
               <button type="button" id="zoom-in" aria-label="Приблизить" title="Приблизить">+</button>
               <button type="button" id="zoom-out" aria-label="Отдалить" title="Отдалить">−</button>
               <button type="button" id="reset-view" aria-label="Сбросить ракурс" title="Сбросить ракурс"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10a8 8 0 1 1 2.5 8M4 10V4m0 6h6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
             </div>
-            <div class="compass" aria-hidden="true"><span>N</span><svg viewBox="0 0 30 30"><path d="M15 3 21 23 15 19 9 23Z" fill="currentColor"/></svg></div>
+            <div class="rotate-actions" id="rotate-actions" role="group" aria-label="Поворот модели" hidden><button type="button" id="rotate-left" aria-label="Повернуть влево" title="Повернуть влево">↶</button><button type="button" id="rotate-right" aria-label="Повернуть вправо" title="Повернуть вправо">↷</button></div><div class="compass" aria-hidden="true"><span>N</span><svg viewBox="0 0 30 30"><path d="M15 3 21 23 15 19 9 23Z" fill="currentColor"/></svg></div>
           </div>
-          <div class="model-foot"><span id="model-hint">Перетаскивайте горизонтально, чтобы повернуть модель.</span><span>Концептуальная геометрия · метры</span></div>
+          <div class="model-foot"><span id="model-hint">Перетаскивайте горизонтально, чтобы повернуть модель.</span><span>Концептуальная геометрия · метры</span><button type="button" id="share-view" title="Копировать ссылку с выбранным этажом, комнатой и режимом">Ссылка на вид ↗</button></div><label id="share-fallback" class="share-fallback" hidden>Скопируйте ссылку вручную<input type="url" readonly id="share-url"></label>
         </div>
-        <aside class="inspector" aria-label="Выбор этажа и помещения">
+        <section class="inspector" aria-label="Выбор этажа и помещения">
           <div class="inspector-head"><span class="eyebrow inverse">Уровень / Residence</span><span id="floor-counter" class="serial">01</span></div>
-          <div id="floors" class="floor-options" aria-label="Этажи"></div>
+          <div id="floors" class="floor-options" role="group" aria-label="Этажи"></div>
           <div class="unit-summary"><div><p id="unit-title" class="unit-title">01 / Garden</p><p id="unit-description" class="subtle"></p></div><div class="unit-area"><span id="unit-area">—</span><span>м²</span></div></div>
           <div class="room-header"><span>Помещения</span><span>м²</span></div>
-          <div class="room-list" id="rooms" aria-label="Помещения"></div>
-          <div class="room-detail" id="room-detail" aria-live="polite"></div>
+          <div class="room-list" id="rooms" role="group" aria-label="Помещения"></div>
+          <div class="room-detail" id="room-detail" aria-live="polite"></div><p class="area-note">Площади округлены отдельно до 0,1 м². Итог рассчитан по исходным значениям.</p>
           <button type="button" class="solid-action" id="add-current"><span>В подборку</span><span aria-hidden="true">＋</span></button>
-        </aside>
+        </section>
       </div>
       <noscript><p class="noscript-note">Включите JavaScript для переключения этажей, выбора помещений и формирования подборки. Статический вид дома доступен выше.</p></noscript>
     </section>
@@ -88,7 +90,7 @@
         <p>Три самостоятельные планировки. Сравните площадь, число спален и расположение, а затем сохраните краткую подборку.</p>
       </div>
       <div class="res-controls">
-        <div id="filters" class="filters" aria-label="Фильтр по спальням">
+        <div id="filters" class="filters" role="group" aria-label="Фильтр по спальням">
           <button type="button" data-filter="all" aria-pressed="true">Все</button>
           <button type="button" data-filter="1" aria-pressed="false">1 спальня</button>
           <button type="button" data-filter="2" aria-pressed="false">2 спальни</button>
@@ -96,8 +98,8 @@
         <span id="result-count" class="result-count" role="status">3 резиденции</span>
       </div>
       <div class="res-grid" id="res-grid"></div>
-      <div class="selection-tray" id="selection" aria-labelledby="selection-title">
-        <div><p class="eyebrow">Локальная подборка</p><h3 id="selection-title">Ваш атлас <span id="selection-count">0</span></h3><p id="selection-help">Сохраните интересующие вас варианты. Ничего не отправляется за пределы браузера.</p></div>
+      <div class="selection-tray" id="selection" role="region" aria-labelledby="selection-title">
+        <div><p class="eyebrow">Локальная подборка</p><h3 id="selection-title">Ваш атлас <span id="selection-count">0</span></h3><p id="selection-help">Сохраните интересующие вас варианты. Ничего не отправляется за пределы браузера.</p><p id="selection-status" role="status" hidden></p></div>
         <div id="selection-items" class="selection-items"></div>
         <button type="button" id="download" class="download" disabled>Скачать бриф <span aria-hidden="true">↗</span></button>
       </div>

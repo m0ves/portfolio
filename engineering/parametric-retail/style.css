@@ -17,3 +17,6 @@
  .sidebar-title{margin-bottom:10px}
  .facts{margin:11px 0}
 }
+
+/* Selected part also accessible from a keyboard; stronger visible badge background. */
+.part-filter{grid-column:1/-1}.part-filter select{width:100%;min-height:44px}.editor-state{font-size:12px;line-height:1.55;color:var(--muted)}.parameters [aria-invalid=true]{border:2px solid #8e3422}.serial{background:#f9f6eced;text-shadow:none;border-radius:2px}

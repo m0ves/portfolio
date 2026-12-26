@@ -111,7 +111,7 @@ try:
         verify('share URL reconstructs exact selected configuration',cfg(p)['product']=='vesper' and price(p)==36200 and cfg(p)['brightness']==0)
         p.locator('#clear-compare').click();verify('clear comparisons',p.locator('.comparison-card').count()==0)
         choose(p,'product','mira');live(p)
-        d=diag(p);verify('real Mira geometry, size, draws',d['diameterMm']=='300' and d['heightMm']=='470' and int(d['drawCalls'])>5 and int(d['triangles'])>10000)
+        d=diag(p);verify('real Mira geometry, size, draws',d['diameterMm']=='300' and d['heightMm']=='470' and int(d['drawCalls'])>5 and int(d['meshTriangles'])==11136 and int(d['triangles'])>=11136)
         h=hashcanvas(p);screenshot(p,'desktop-live.png')
         p.wait_for_timeout(600);before_idle=int(diag(p)['drawCount']);p.wait_for_timeout(600)
         verify('render on demand; no idle frame loop',int(diag(p)['drawCount'])==before_idle)
@@ -156,7 +156,7 @@ try:
             mp.locator('#open-spec').click();verify(f'mobile {w}px dialog fits',mp.locator('#spec-dialog').bounding_box()['width']<=w)
             screenshot(mp,f'mobile-{w}-dialog.png');mp.locator('#close-spec').click()
             if w==390:
-                live(mp);mp.wait_for_function("document.querySelector('#canvas-host').dataset.heightMm==='1660'");verify('mobile WebGL actually draws and layout remains within viewport',int(diag(mp)['triangles'])>10000 and overflow(mp)==0)
+                live(mp);mp.wait_for_function("document.querySelector('#canvas-host').dataset.heightMm==='1660'");verify('mobile WebGL actually draws and layout remains within viewport',int(diag(mp)['meshTriangles'])==8640 and int(diag(mp)['triangles'])>=8640 and overflow(mp)==0)
                 screenshot(mp,'mobile-390-live.png');choose(mp,'shade','chalk');scroll_stage(mp);mp.wait_for_function("document.querySelector('#canvas-host').dataset.shade==='chalk'");verify('mobile live material change',diag(mp)['shade']=='chalk')
             verify(f'mobile {w}px no page errors or HTTP failures',not [v for v in mlogs if v[0]=='pageerror'] and not [x for x in mresp if x[0]>=400])
             mob.close()

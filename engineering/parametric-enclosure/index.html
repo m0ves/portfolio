@@ -6,9 +6,9 @@
   <meta name="color-scheme" content="light">
   <meta name="description" content="BenchCase: параметрический генератор модульных лабораторных корпусов. Три геометрии, сборки STEP, исходный скрипт и интерактивный разбор.">
   <title>BenchCase / Параметрический CAD — m0ves</title>
-  <link rel="stylesheet" href="style.css">
-  <script type="importmap">{"imports":{"three":"../../assets/vendor/three/build/three.module.js","three/addons/":"../../assets/vendor/three/addons/"}}</script>
-  <script type="module" src="app.js"></script>
+  <link rel="stylesheet" href="style.css?v=cb74aa4d3d4f357de1e5db95">
+  <script type="importmap">{"imports":{"./case-data.js":"./case-data.js?v=4af0888a9f90adc7a992ed98","./viewer.js":"./viewer.js?v=5bf1058c89aac8d4213c699a","three":"../../assets/vendor/three/build/three.module.js","three/addons/":"../../assets/vendor/three/addons/"}}</script>
+  <script type="module" src="app.js?v=299b7d60250f29de2235668b"></script>
 </head>
 <body>
   <header class="topbar wrap">
@@ -41,14 +41,14 @@
           <div id="loading" class="loading" hidden>Загрузка сетки CAD…</div>
           <div class="visual-foot">
             <span class="model-badge" id="model-size">240 × 180 × 78 мм</span>
-            <button type="button" class="button viewer-button" id="toggle-3d" aria-expanded="false">Открыть 3D <span aria-hidden="true">↗</span></button>
+            <button type="button" class="button viewer-button" id="toggle-3d" aria-controls="viewport" aria-expanded="false">Открыть 3D <span aria-hidden="true">↗</span></button>
           </div>
         </div>
         <div id="viewer-controls" class="viewer-controls" hidden>
           <div class="views" aria-label="Ракурс">
-            <button type="button" data-view="iso">Изометрия</button>
-            <button type="button" data-view="front">Спереди</button>
-            <button type="button" data-view="rear">Сзади</button>
+            <button type="button" data-view="iso" aria-pressed="true">Изометрия</button>
+            <button type="button" data-view="front" aria-pressed="false">Спереди</button>
+            <button type="button" data-view="rear" aria-pressed="false">Сзади</button>
           </div>
           <label class="explode"><span>Разборка</span><input id="explode" type="range" min="0" max="100" step="1" value="0" aria-label="Степень разнесения деталей"><output id="explode-value" for="explode">0%</output></label>
         </div>

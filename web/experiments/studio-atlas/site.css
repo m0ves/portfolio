@@ -362,3 +362,6 @@ html[data-view=atlas] .scene-tag{font-size:8px}
 @media(min-width:901px){html[data-view=studio] .visual-frame.is-interactive{left:323px;right:0}.spec-list>div,.spec-list dd,.text-link,.spec-actions>.text-link{font-size:14px}.input-grid label{font-size:14px}}
 @media(min-width:1181px){html[data-view=atlas] .spec-list>div,html[data-view=atlas] .spec-list dd{font-size:14px}}
 @media(min-width:681px) and (max-width:900px){html[data-view=studio] .visual-frame.is-interactive{left:235px;right:0}}
+
+/* Narrow viewport containment, preserving the archived composition. */
+@media(max-width:360px){html:not([data-view=atlas]) .visual-frame,html:not([data-view=atlas]) body[data-section=engineering] .visual-frame{margin-inline:-15px;max-width:100vw}}

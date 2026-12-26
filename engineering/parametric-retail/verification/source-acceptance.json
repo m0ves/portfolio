@@ -1,7 +1,20 @@
 {
-  "source_zip_sha256": "d85e43a54110210076fb0ab92e68b78a0846657f877553f1976514912fd7bd5f",
-  "source_zip_bytes": 26251,
+  "source_zip_sha256": "afdebfad4dccee2f8977ffc10e07bb9c9b53a2fe3e621b26a54f6a42cfb98495",
+  "source_zip_bytes": 32491,
   "fresh_extract": true,
+  "configuration": {
+    "name": "acceptance",
+    "frame_width_mm": 777,
+    "frame_depth_mm": 413,
+    "height_mm": 1298,
+    "pitch_mm": 72,
+    "shelf_slots": [
+      1,
+      5,
+      10
+    ],
+    "finish": "pearl"
+  },
   "noncatalog_config": {
     "name": "acceptance",
     "frame_width_mm": 777,
@@ -15,6 +28,37 @@
     ],
     "finish": "pearl"
   },
+  "generated_files": {
+    "verification.json": {
+      "bytes": 66151,
+      "sha256": "c7bd56c856eb6d3542836de40c91eca147e608869060acd61ef0fc1e122c55c6"
+    },
+    "parts.zip": {
+      "bytes": 277692,
+      "sha256": "34df8895bfa2def1ed2abbbbd61201f3e5da6874ef315acb9b074cfede62404d"
+    },
+    "bom.csv": {
+      "bytes": 1946,
+      "sha256": "cd43a34ac006e4cc0d767af999916f9d0513dfc860c858c6cbeea48b0b89eccf"
+    },
+    "config.json": {
+      "bytes": 182,
+      "sha256": "a6b6ab6703cff1936ad9347f0af20d91e650d6cfbdfac23b46e4663a763cc3b1"
+    },
+    "scene.json": {
+      "bytes": 17164,
+      "sha256": "1ae6e31a257c11d89b60c5f31a232f0f2fcacfa61e316fe15075180167872b15"
+    },
+    "assembly.glb": {
+      "bytes": 760212,
+      "sha256": "1d0eca20a4178877af857c58ec59953ac3eefa8576f9318249b982848f153350"
+    },
+    "assembly.step": {
+      "bytes": 4447298,
+      "sha256": "cdde1531357c41c01276e2956c0ad68686d1aff8560c662746296342cd01d271"
+    }
+  },
+  "source_files_exact": true,
   "solid_count": 101,
   "envelope_mm": [
     851.0,
@@ -39,31 +83,7 @@
     "unique_meshes": 26,
     "glb_bytes": 760212
   },
-  "generated_files": {
-    "parts.zip": {
-      "bytes": 277692,
-      "sha256": "b26436118d128ed8d96f6187730f332287de167402b0bb06107bb710d6fb6166"
-    },
-    "assembly.step": {
-      "bytes": 4447298,
-      "sha256": "d4529ebe197481fdacb3ce1936803580d1f24780a177e4a6f3580515a82966c6"
-    },
-    "bom.csv": {
-      "bytes": 1946,
-      "sha256": "cd43a34ac006e4cc0d767af999916f9d0513dfc860c858c6cbeea48b0b89eccf"
-    },
-    "config.json": {
-      "bytes": 182,
-      "sha256": "a6b6ab6703cff1936ad9347f0af20d91e650d6cfbdfac23b46e4663a763cc3b1"
-    },
-    "verification.json": {
-      "bytes": 66151,
-      "sha256": "efd9ac71051d717bf73bc76bf45ced01c2f985f50192a9b783fa3bce8588ca43"
-    },
-    "assembly.glb": {
-      "bytes": 760212,
-      "sha256": "1d0eca20a4178877af857c58ec59953ac3eefa8576f9318249b982848f153350"
-    }
-  },
+  "scene_verified": true,
+  "passed": true,
   "pass": true
 }

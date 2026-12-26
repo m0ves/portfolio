@@ -1,0 +1,48 @@
+{
+  "cases": {
+    "atelier": {
+      "nodes": 120,
+      "actual_meshes": 32,
+      "sum_triangles": 81896,
+      "max_bbox_error_mm": 0.02000019699346467,
+      "max_volume_error_fraction": 0.0033353033945117553,
+      "max_normal_error": 1.2336271915103225e-07,
+      "nonmanifold_edges": 0,
+      "winding_errors": 0,
+      "degenerate_triangles": 0,
+      "scene_match": true,
+      "failed_parts": [],
+      "pass_": true
+    },
+    "compact": {
+      "nodes": 101,
+      "actual_meshes": 26,
+      "sum_triangles": 63756,
+      "max_bbox_error_mm": 0.02000019699346467,
+      "max_volume_error_fraction": 0.0033353033945117553,
+      "max_normal_error": 1.2336271915103225e-07,
+      "nonmanifold_edges": 0,
+      "winding_errors": 0,
+      "degenerate_triangles": 0,
+      "scene_match": true,
+      "failed_parts": [],
+      "pass_": true
+    },
+    "gallery": {
+      "nodes": 139,
+      "actual_meshes": 32,
+      "sum_triangles": 95620,
+      "max_bbox_error_mm": 0.020000196993350983,
+      "max_volume_error_fraction": 0.003335303394514443,
+      "max_normal_error": 1.2336271915103225e-07,
+      "nonmanifold_edges": 0,
+      "winding_errors": 0,
+      "degenerate_triangles": 0,
+      "scene_match": true,
+      "failed_parts": [],
+      "pass_": true
+    }
+  },
+  "all_pass": true,
+  "limitations": "GLB mesh numeric checks: signed volume, seam-weld topology, finite unit normals and world bounds; not full B-rep surface-distance certification."
+}

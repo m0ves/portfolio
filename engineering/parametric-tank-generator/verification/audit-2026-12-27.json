@@ -1,0 +1,753 @@
+{
+  "audit_date_local": "2026-12-27",
+  "baseline_revision": "cf87ba036ffa41807e4e7739542ce9ad531962b1",
+  "scope": "Civilian CAD demonstration only. No physical load, fabrication, pressure or KOMPAS native certification.",
+  "unit_tests": {
+    "passed": 18,
+    "total": 18,
+    "test_names": [
+      "test_failed_roundtrip_never_publishes_files (test_generate.ActualCAD.test_failed_roundtrip_never_publishes_files)",
+      "test_new_radius_boundary (test_generate.ActualCAD.test_new_radius_boundary)",
+      "test_no_overwrite_and_alias (test_generate.ActualCAD.test_no_overwrite_and_alias)",
+      "test_real_new_cli_step (test_generate.ActualCAD.test_real_new_cli_step)",
+      "test_side_cap_real_bore (test_generate.ActualCAD.test_side_cap_real_bore)",
+      "test_curve_cap_previously_blocked (test_generate.InputContract.test_curve_cap_previously_blocked)",
+      "test_numeric_bool (test_generate.InputContract.test_numeric_bool)",
+      "test_numeric_huge_integer (test_generate.InputContract.test_numeric_huge_integer)",
+      "test_numeric_nonfinite (test_generate.InputContract.test_numeric_nonfinite)",
+      "test_radius_that_failed_occt_now_rejected (test_generate.InputContract.test_radius_that_failed_occt_now_rejected)",
+      "test_top_extra_key (test_generate.InputContract.test_top_extra_key)",
+      "test_top_huge_integer (test_generate.InputContract.test_top_huge_integer)",
+      "test_top_missing_size (test_generate.InputContract.test_top_missing_size)",
+      "test_top_nonobject (test_generate.InputContract.test_top_nonobject)",
+      "test_top_unhashable_kind (test_generate.InputContract.test_top_unhashable_kind)",
+      "test_top_wrong_type (test_generate.InputContract.test_top_wrong_type)",
+      "test_unknown_root_field (test_generate.InputContract.test_unknown_root_field)",
+      "test_valid_documented_examples (test_generate.InputContract.test_valid_documented_examples)"
+    ]
+  },
+  "published_examples_unchanged": {
+    "engineering/parametric-tank-generator/assets/comparison.jpg": {
+      "sha256": "bcc04287e6a572465740e0c750e946c64712dd43eeda40141f2dc2a95aae4898",
+      "bytes": 366440,
+      "same_as_baseline": true
+    },
+    "engineering/parametric-tank-generator/examples/step/tall.check.json": {
+      "sha256": "488ae6a5c709fb48a2c8e14ea81a9aa045b7ffe04a3602247a309bb42b799e5b",
+      "bytes": 213,
+      "same_as_baseline": true
+    },
+    "engineering/parametric-tank-generator/examples/step/tall.step": {
+      "sha256": "5fa05a9cda8bf99d4f316f697d9e7be36d4aefae892ad0f836117831ceef8176",
+      "bytes": 2194576,
+      "same_as_baseline": true
+    },
+    "engineering/parametric-tank-generator/examples/step/wide.check.json": {
+      "sha256": "f0d358f4f6361d182c4e41e0dbe661b1b91e26daae2cef47138606dfc89f20f8",
+      "bytes": 210,
+      "same_as_baseline": true
+    },
+    "engineering/parametric-tank-generator/examples/step/wide.step": {
+      "sha256": "e167f7cfed3a35cfc8736edededbcbdba97e10342251c5480749211507b1a2bc",
+      "bytes": 2023637,
+      "same_as_baseline": true
+    },
+    "engineering/parametric-tank-generator/examples/tall.json": {
+      "sha256": "a121a82147ab07439374f1e28a2956a759f82b54cdd654075f2c243dc8500376",
+      "bytes": 556,
+      "same_as_baseline": true
+    },
+    "engineering/parametric-tank-generator/examples/wide.json": {
+      "sha256": "79fcf151f21202500a1b5638f71f12b1e483371208045a8b75cbb141dc118f2b",
+      "bytes": 401,
+      "same_as_baseline": true
+    },
+    "assets/tall.glb": {
+      "sha256": "a7e68789d21b369bf1da10a2796bc3b00e5e4ef75ec4aaee0acc4e0c335250ad",
+      "bytes": 1451004,
+      "same_as_baseline": true
+    },
+    "assets/wide.glb": {
+      "sha256": "6d7456621fbd6bb354833dcf5253779f1efc89fb345d657287e05288285041e2",
+      "bytes": 1241532,
+      "same_as_baseline": true
+    }
+  },
+  "current_generator_sha256": "97aa42c403625e47b0d81138c64b8bac9c1acec8335f37eb39dc536997ce6a4a",
+  "independent_STEP_import": {
+    "tall": {
+      "filename": "examples/step/tall.step",
+      "sha256": "5fa05a9cda8bf99d4f316f697d9e7be36d4aefae892ad0f836117831ceef8176",
+      "expected_solids": 102,
+      "solids": 102,
+      "valid": true,
+      "pair_count": 5151,
+      "boolean_candidates": 20,
+      "max_overlap_mm3": 0.0,
+      "clashes": [],
+      "bbox_mm": [
+        -372.0,
+        -206.5,
+        -22.0,
+        380.0,
+        206.5,
+        518.1
+      ],
+      "volume_delta_mm3": 0.0003350786864757538,
+      "shell_measured_body_mm": [
+        740.0,
+        345.0,
+        470.0
+      ],
+      "pass": true
+    },
+    "wide": {
+      "filename": "examples/step/wide.step",
+      "sha256": "e167f7cfed3a35cfc8736edededbcbdba97e10342251c5480749211507b1a2bc",
+      "expected_solids": 97,
+      "solids": 97,
+      "valid": true,
+      "pair_count": 4656,
+      "boolean_candidates": 24,
+      "max_overlap_mm3": 0.0,
+      "clashes": [],
+      "bbox_mm": [
+        -442.0,
+        -284.0,
+        -22.0,
+        442.0,
+        284.0,
+        293.1
+      ],
+      "volume_delta_mm3": 0.0002115117385983467,
+      "shell_measured_body_mm": [
+        880.0,
+        500.0,
+        245.0
+      ],
+      "pass": true
+    }
+  },
+  "boundary_after": {
+    "tank_tall": {
+      "success": true,
+      "result": {
+        "solids": 102,
+        "body_mm": [
+          740.0,
+          345.0,
+          470.0
+        ],
+        "pairs_tested": 20,
+        "collisions": [],
+        "total_volume_mm3": 5944995.783,
+        "shell_opening_probes": [
+          {
+            "opening": "top-01-lid",
+            "residual_mm3": 0.0,
+            "pass": true
+          },
+          {
+            "opening": "top-02-port",
+            "residual_mm3": 0.0,
+            "pass": true
+          },
+          {
+            "opening": "top-03-port",
+            "residual_mm3": 0.0,
+            "pass": true
+          },
+          {
+            "opening": "top-04-tower",
+            "residual_mm3": 0.0,
+            "pass": true
+          },
+          {
+            "opening": "top-05-port",
+            "residual_mm3": 0.0,
+            "pass": true
+          },
+          {
+            "opening": "top-06-port",
+            "residual_mm3": 0.0,
+            "pass": true
+          },
+          {
+            "opening": "top-07-cap",
+            "residual_mm3": 0.0,
+            "pass": true
+          },
+          {
+            "opening": "top-08-port",
+            "residual_mm3": 0.0,
+            "pass": true
+          },
+          {
+            "opening": "top-09-port",
+            "residual_mm3": 0.0,
+            "pass": true
+          },
+          {
+            "opening": "top-10-lid",
+            "residual_mm3": 0.0,
+            "pass": true
+          }
+        ],
+        "scope": "Demonstration geometry only; no pressure or manufacturing certification."
+      }
+    },
+    "tank_wide": {
+      "success": true,
+      "result": {
+        "solids": 97,
+        "body_mm": [
+          880.0,
+          500.0,
+          245.0
+        ],
+        "pairs_tested": 24,
+        "collisions": [],
+        "total_volume_mm3": 7637145.51,
+        "shell_opening_probes": [
+          {
+            "opening": "top-01-tower",
+            "residual_mm3": 0.0,
+            "pass": true
+          },
+          {
+            "opening": "top-02-lid",
+            "residual_mm3": 0.0,
+            "pass": true
+          },
+          {
+            "opening": "top-03-flange",
+            "residual_mm3": 0.0,
+            "pass": true
+          },
+          {
+            "opening": "top-04-cap",
+            "residual_mm3": 0.0,
+            "pass": true
+          },
+          {
+            "opening": "top-05-port",
+            "residual_mm3": 0.0,
+            "pass": true
+          },
+          {
+            "opening": "top-06-port",
+            "residual_mm3": 0.0,
+            "pass": true
+          }
+        ],
+        "scope": "Demonstration geometry only; no pressure or manufacturing certification."
+      }
+    },
+    "tank_small_radius": {
+      "success": false,
+      "exception": "ValueError",
+      "message": "corner_radius: число от 11 до 63"
+    },
+    "tank_side_cap_curved_bore": {
+      "success": false,
+      "exception": "ValueError",
+      "message": "side_cap: посадочная окружность должна целиком лежать на плоской боковине"
+    },
+    "tank_side_cap_flat_bore": {
+      "success": true,
+      "result": {
+        "solids": 20,
+        "body_mm": [
+          515.0,
+          300.0,
+          320.0
+        ],
+        "pairs_tested": 4,
+        "collisions": [],
+        "total_volume_mm3": 3004641.637,
+        "shell_opening_probes": [
+          {
+            "opening": "side-cap",
+            "residual_mm3": 0.0,
+            "pass": true
+          }
+        ],
+        "scope": "Demonstration geometry only; no pressure or manufacturing certification.",
+        "side_bore_obstruction_mm3": 0.0
+      }
+    },
+    "tank_unknown_field": {
+      "success": false,
+      "exception": "ValueError",
+      "message": "JSON: обязательные размеры и только документированные ключи"
+    },
+    "tank_extreme_int": {
+      "success": false,
+      "exception": "ValueError",
+      "message": "length: число от 420 до 5000"
+    },
+    "tank_nonsensical_top": {
+      "success": false,
+      "exception": "ValueError",
+      "message": "top: массив из не более 24 верхних узлов"
+    }
+  },
+  "deterministic_geometry_variation": {
+    "seed": 8261227,
+    "cases": [
+      {
+        "input": {
+          "length": 818.512,
+          "width": 246.408,
+          "height": 325.649,
+          "wall": 7.432,
+          "corner_radius": 37.507,
+          "mounts": false,
+          "trim_rings": false,
+          "end_plug": true,
+          "top": [
+            {
+              "kind": "port",
+              "u": 0.5,
+              "y": 0,
+              "size": 10
+            }
+          ]
+        },
+        "precheck_accepted": true,
+        "computed": {
+          "passed": true,
+          "solids": 13,
+          "pairs_checked": 4,
+          "opening_probes": 1
+        },
+        "seconds": 0.429
+      },
+      {
+        "input": {
+          "length": 512.776,
+          "width": 466.701,
+          "height": 279.716,
+          "wall": 4.18,
+          "corner_radius": 14.422,
+          "mounts": true,
+          "trim_rings": true,
+          "end_plug": false,
+          "top": [
+            {
+              "kind": "lid",
+              "u": 0.5,
+              "y": 0,
+              "size": 24
+            }
+          ],
+          "side_cap": true
+        },
+        "precheck_accepted": true,
+        "computed": {
+          "passed": true,
+          "solids": 46,
+          "pairs_checked": 20,
+          "opening_probes": 2
+        },
+        "seconds": 0.858
+      },
+      {
+        "input": {
+          "length": 549.452,
+          "width": 354.179,
+          "height": 305.183,
+          "wall": 3.305,
+          "corner_radius": 68.165,
+          "mounts": false,
+          "trim_rings": true,
+          "end_plug": false,
+          "top": [
+            {
+              "kind": "flange",
+              "u": 0.5,
+              "y": 0,
+              "size": 24
+            }
+          ]
+        },
+        "precheck_accepted": true,
+        "computed": {
+          "passed": true,
+          "solids": 26,
+          "pairs_checked": 18,
+          "opening_probes": 1
+        },
+        "seconds": 0.631
+      },
+      {
+        "input": {
+          "length": 910.976,
+          "width": 441.636,
+          "height": 264.678,
+          "wall": 5.761,
+          "corner_radius": 112.133,
+          "mounts": true,
+          "trim_rings": false,
+          "end_plug": false,
+          "top": [
+            {
+              "kind": "cap",
+              "u": 0.5,
+              "y": 0,
+              "size": 24
+            }
+          ]
+        },
+        "precheck_accepted": true,
+        "computed": {
+          "passed": true,
+          "solids": 42,
+          "pairs_checked": 14,
+          "opening_probes": 1
+        },
+        "seconds": 0.521
+      },
+      {
+        "input": {
+          "length": 733.034,
+          "width": 335.358,
+          "height": 422.674,
+          "wall": 1.285,
+          "corner_radius": 154.209,
+          "mounts": false,
+          "trim_rings": true,
+          "end_plug": true,
+          "top": []
+        },
+        "precheck_accepted": true,
+        "computed": {
+          "passed": true,
+          "solids": 13,
+          "pairs_checked": 10,
+          "opening_probes": 0
+        },
+        "seconds": 0.564
+      },
+      {
+        "input": {
+          "length": 848.938,
+          "width": 307.094,
+          "height": 472.958,
+          "wall": 3.818,
+          "corner_radius": 123.193,
+          "mounts": true,
+          "trim_rings": true,
+          "end_plug": false,
+          "top": [
+            {
+              "kind": "port",
+              "u": 0.5,
+              "y": 0,
+              "size": 10
+            }
+          ]
+        },
+        "precheck_accepted": true,
+        "computed": {
+          "passed": true,
+          "solids": 29,
+          "pairs_checked": 20,
+          "opening_probes": 1
+        },
+        "seconds": 0.578
+      },
+      {
+        "input": {
+          "length": 698.186,
+          "width": 377.968,
+          "height": 228.924,
+          "wall": 4.142,
+          "corner_radius": 20.85,
+          "mounts": false,
+          "trim_rings": false,
+          "end_plug": false,
+          "top": [
+            {
+              "kind": "lid",
+              "u": 0.5,
+              "y": 0,
+              "size": 24
+            }
+          ]
+        },
+        "precheck_accepted": true,
+        "computed": {
+          "passed": true,
+          "solids": 19,
+          "pairs_checked": 4,
+          "opening_probes": 1
+        },
+        "seconds": 0.331
+      },
+      {
+        "input": {
+          "length": 718.362,
+          "width": 583.778,
+          "height": 359.539,
+          "wall": 5.632,
+          "corner_radius": 44.433,
+          "mounts": true,
+          "trim_rings": true,
+          "end_plug": false,
+          "top": [
+            {
+              "kind": "flange",
+              "u": 0.5,
+              "y": 0,
+              "size": 24
+            }
+          ]
+        },
+        "precheck_accepted": true,
+        "computed": {
+          "passed": true,
+          "solids": 42,
+          "pairs_checked": 28,
+          "opening_probes": 1
+        },
+        "seconds": 0.746
+      },
+      {
+        "input": {
+          "length": 495.718,
+          "width": 475.516,
+          "height": 288.304,
+          "wall": 5.368,
+          "corner_radius": 69.866,
+          "mounts": false,
+          "trim_rings": true,
+          "end_plug": true,
+          "top": [
+            {
+              "kind": "cap",
+              "u": 0.5,
+              "y": 0,
+              "size": 24
+            }
+          ]
+        },
+        "precheck_accepted": true,
+        "computed": {
+          "passed": true,
+          "solids": 30,
+          "pairs_checked": 10,
+          "opening_probes": 1
+        },
+        "seconds": 0.538
+      },
+      {
+        "input": {
+          "length": 457.809,
+          "width": 372.71,
+          "height": 342.695,
+          "wall": 4.441,
+          "corner_radius": 110.053,
+          "mounts": true,
+          "trim_rings": false,
+          "end_plug": false,
+          "top": [
+            {
+              "kind": "tower",
+              "u": 0.5,
+              "y": 0,
+              "size": 24
+            }
+          ]
+        },
+        "precheck_accepted": true,
+        "computed": {
+          "passed": true,
+          "solids": 49,
+          "pairs_checked": 16,
+          "opening_probes": 1
+        },
+        "seconds": 0.39
+      }
+    ],
+    "accepted_and_passed": 10
+  },
+  "source_package_retest": {
+    "source_zip_sha256": "30ba16e65198b8c5f4bed59a5356e085eddad40aa805cade05b1a165c24e0c95",
+    "members": [
+      "generate.py",
+      "requirements.txt",
+      "QUICKSTART.md",
+      "tests/test_generate.py",
+      "examples/tall.json",
+      "examples/wide.json"
+    ],
+    "members_match_checkout": true,
+    "configuration": {
+      "length": 567,
+      "width": 312,
+      "height": 350,
+      "corner_radius": 25,
+      "wall": 3.7,
+      "top": [
+        {
+          "kind": "port",
+          "u": 0.42,
+          "y": 0,
+          "size": 16
+        },
+        {
+          "kind": "lid",
+          "u": 0.7,
+          "y": 0,
+          "size": 35
+        }
+      ],
+      "side_cap": true,
+      "mounts": true,
+      "trim_rings": true
+    },
+    "exit_code": 0,
+    "step_sha256": "da354e9941b97a8a25e9c6da0e35c33f5991fdd927ec2b3626bd93b3c2534045",
+    "solid_count": 48,
+    "output_files": {
+      "changed.check.json": 713,
+      "changed.step": 1298955,
+      "mesh.json": 771200
+    },
+    "step_reimport": {
+      "step_reopened_valid": 48,
+      "step_volume_delta_mm3": 0.0002,
+      "step_max_body_volume_delta_mm3": 6.239861249923706e-08,
+      "step_max_body_bbox_delta_mm": 7.781864042044617e-11
+    },
+    "passed": true,
+    "shell_opening_probes": [
+      {
+        "opening": "top-01-port",
+        "residual_mm3": 0.0,
+        "pass": true
+      },
+      {
+        "opening": "top-02-lid",
+        "residual_mm3": 0.0,
+        "pass": true
+      },
+      {
+        "opening": "side-cap",
+        "residual_mm3": 0.0,
+        "pass": true
+      }
+    ],
+    "independent_FreeCAD": {
+      "expected": 48,
+      "solids": 48,
+      "all_valid": true,
+      "candidate_pairs": 20,
+      "max_overlap_mm3": 0.0,
+      "clashes": [],
+      "full_bbox_mm": [
+        -285.5,
+        -190.0,
+        -22.0,
+        285.5,
+        190.0,
+        362.1
+      ],
+      "step_sha256": "da354e9941b97a8a25e9c6da0e35c33f5991fdd927ec2b3626bd93b3c2534045",
+      "pass": true,
+      "FreeCAD": [
+        "1",
+        "0",
+        "0",
+        "",
+        "https://code.launchpad.net/~vcs-imports/freecad/trunk",
+        "2026/08/25 11:49:11"
+      ]
+    }
+  },
+  "geometry_before": {
+    "small_R7": "StdFail_NotDone (BRep_API) during build",
+    "wrong_top_object": "accepted silently",
+    "unknown_root_field": "accepted silently",
+    "huge_integer": "OverflowError",
+    "side_cap_curved_shell": {
+      "configuration": {
+        "length": 420,
+        "width": 200,
+        "height": 150,
+        "corner_radius": 61,
+        "wall": 3,
+        "side_cap": true,
+        "trim_rings": true,
+        "top": []
+      },
+      "old_verify_passed": true,
+      "solid_count": 20,
+      "overlap_mm3": 0,
+      "actual_bore_probe_residual_mm3": 2152.8139963833205
+    }
+  },
+  "published_GLB_mapping": {
+    "tall": {
+      "GLB_sha256": "a7e68789d21b369bf1da10a2796bc3b00e5e4ef75ec4aaee0acc4e0c335250ad",
+      "named_meshes": 102,
+      "triangles": 46192,
+      "max_mesh_bbox_error_mm": 0.02640868425370968,
+      "assembly_bbox_mm": [
+        -372.0000088214874,
+        -206.49999380111694,
+        -22.0,
+        379.9999952316284,
+        206.49999380111694,
+        518.100023150444
+      ],
+      "normal_length_max_delta": 1.1920928955078125e-07,
+      "animation_channels": 101,
+      "moving_channels": 101,
+      "animation_start_delta_m": 0,
+      "animation_duration_s": [
+        2.0
+      ],
+      "tower_flange_motion": {
+        "part": "top-04-tower-flange",
+        "delta_m": [
+          0.0,
+          0.14000000059604645,
+          0.0
+        ]
+      },
+      "pass": true
+    },
+    "wide": {
+      "GLB_sha256": "6d7456621fbd6bb354833dcf5253779f1efc89fb345d657287e05288285041e2",
+      "named_meshes": 97,
+      "triangles": 39364,
+      "max_mesh_bbox_error_mm": 0.025960683822631836,
+      "assembly_bbox_mm": [
+        -442.00000166893005,
+        -284.0000092983246,
+        -22.0,
+        442.00000166893005,
+        284.0000092983246,
+        293.0999993085861
+      ],
+      "normal_length_max_delta": 1.1920928955078125e-07,
+      "animation_channels": 96,
+      "moving_channels": 96,
+      "animation_start_delta_m": 0,
+      "animation_duration_s": [
+        2.0
+      ],
+      "tower_flange_motion": {
+        "part": "top-01-tower-flange",
+        "delta_m": [
+          0.0,
+          0.14000000059604645,
+          0.0
+        ]
+      },
+      "pass": true
+    }
+  }
+}

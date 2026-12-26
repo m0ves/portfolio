@@ -19,12 +19,15 @@ export class GridViewer{
     this.renderer.toneMapping=THREE.ACESFilmicToneMapping;
     this.renderer.toneMappingExposure=.95;
     this.renderer.shadowMap.enabled=true;
-    this.renderer.shadowMap.type=THREE.PCFSoftShadowMap;
+    this.renderer.shadowMap.type=THREE.PCFShadowMap;
     this.renderer.setPixelRatio(Math.min(window.devicePixelRatio||1,1.5));
-    this.renderer.domElement.setAttribute('aria-label','Вращаемая CAD-сборка');
+    this.renderer.domElement.setAttribute('aria-label','Вращаемая CAD-сборка, стрелки: вращение, плюс и минус: масштаб, Home: общий вид');
+    this.renderer.domElement.tabIndex=0;
     this.renderer.domElement.style.touchAction='none';
     host.appendChild(this.renderer.domElement);
-    this.renderer.domElement.addEventListener('webglcontextlost',event=>{event.preventDefault();if(!this.disposed)onLost();});
+    this.contextLost=event=>{event.preventDefault();if(!this.disposed)onLost();};
+    this.renderer.domElement.addEventListener('webglcontextlost',this.contextLost);
+    this.keyHandler=e=>this.keyOrbit(e);this.renderer.domElement.addEventListener('keydown',this.keyHandler);
     this.scene.add(new THREE.HemisphereLight(0xfff8e9,0x69716a,2.1));
     [[-1,2,1.2,2.0],[1,1,-1,1.0],[1.3,1.8,1.4,.35]].forEach(([x,y,z,power],i)=>{
       const light=new THREE.DirectionalLight(0xffffff,power);light.position.set(x,y,z);this.scene.add(light);
@@ -87,9 +90,9 @@ export class GridViewer{
     const center=box.getCenter(new THREE.Vector3());
     const size=box.getSize(new THREE.Vector3());
     const radius=size.length()/2;
-    const fov=THREE.MathUtils.degToRad(this.camera.fov);
-    const factor=Math.max(1,1/Math.max(.5,this.camera.aspect));
-    const distance=radius/Math.sin(fov/2)*.98*factor;
+    const halfY=THREE.MathUtils.degToRad(this.camera.fov/2);
+    const halfX=Math.atan(Math.tan(halfY)*this.camera.aspect);
+    const distance=radius/Math.sin(Math.min(halfX,halfY))*1.10;
     this.camera.position.copy(center).addScaledVector(direction.clone().normalize(),distance);
     this.controls.target.copy(center);
     this.controls.minDistance=radius*.48;
@@ -108,14 +111,30 @@ export class GridViewer{
         mesh.position.z+=(38+(part.type==='divider'?30:0))*t;
       }
     });
-    this.model.updateMatrixWorld(true); this.draw();
+    this.model.updateMatrixWorld(true);
+    this.frame(this.camera.position.clone().sub(this.controls.target));
+  }
+  keyOrbit(e){
+    if(this.disposed||!this.model)return;
+    const orbit=new THREE.Spherical().setFromVector3(this.camera.position.clone().sub(this.controls.target));
+    const a=THREE.MathUtils.degToRad(10);
+    if(e.key==='ArrowLeft')orbit.theta-=a;else if(e.key==='ArrowRight')orbit.theta+=a;
+    else if(e.key==='ArrowUp')orbit.phi-=a;else if(e.key==='ArrowDown')orbit.phi+=a;
+    else if(e.key==='+'||e.key==='=')orbit.radius*=.9;else if(e.key==='-')orbit.radius*=1.1;
+    else if(e.key==='Home'){e.preventDefault();this.iso();return;}else return;
+    e.preventDefault();orbit.phi=THREE.MathUtils.clamp(orbit.phi,.05,Math.PI*.94);
+    orbit.radius=THREE.MathUtils.clamp(orbit.radius,this.controls.minDistance,this.controls.maxDistance);
+    this.camera.position.copy(this.controls.target).add(new THREE.Vector3().setFromSpherical(orbit));this.controls.update();this.draw();
   }
   dispose(){
     if(this.disposed)return;
     this.disposed=true;this.rev++;
     this.resizeObserver.disconnect();document.removeEventListener('visibilitychange',this.visibility);
+    this.renderer.domElement.removeEventListener('webglcontextlost',this.contextLost);
+    this.renderer.domElement.removeEventListener('keydown',this.keyHandler);
     this.controls.dispose();release(this.model);release(this.ground);
-    this.scene.traverse(o=>{if(o.shadow)o.shadow.dispose();});this.renderer.dispose();
+    this.scene.traverse(o=>{if(o.shadow)o.shadow.dispose();});
+    const context=this.renderer.getContext();this.renderer.dispose();if(!context.isContextLost())this.renderer.forceContextLoss();
     this.renderer.domElement.remove();
   }
 }

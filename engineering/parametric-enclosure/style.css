@@ -1,5 +1,5 @@
 @font-face{font-family:Onest;src:url("../../shared/fonts/onest.woff2") format("woff2");font-weight:100 900;font-style:normal;font-display:swap}
-:root{--ink:#172120;--muted:#52605c;--paper:#f6f5f0;--line:#cbd1cb;--panel:#e7ebe5;--accent:#bc542d;--dark:#172c29;--white:#fff}
+:root{--ink:#172120;--muted:#52605c;--paper:#f6f5f0;--line:#cbd1cb;--panel:#e7ebe5;--accent:#a74625;--dark:#172c29;--white:#fff}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
 body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.53 Onest,Arial,sans-serif}
@@ -111,3 +111,5 @@ pre{white-space:pre-wrap;overflow-wrap:anywhere;line-height:1.6;border:1px solid
 @media(max-width:980px){.hero{grid-template-columns:1fr;gap:32px}.hero h1{font-size:clamp(58px,12vw,90px)}.hero-copy{max-width:64ch}.section-heading{gap:15px;grid-template-columns:1fr}.section-heading .eyebrow{margin:0}.detail-grid{grid-template-columns:1fr 1fr;gap:20px}.band>div{padding:18px 14px}.band .micro{letter-spacing:.05em}}
 @media(max-width:620px){.wrap{padding-inline:16px}.topbar{height:60px;gap:14px}.back{font-size:12px}.navlink{display:none}.hero{padding-block:32px 26px}.lead{font-size:15px;margin-block:19px}.visual-toolbar{padding:10px 12px}.micro{font-size:10px}.visual-label{font-size:11px}.visual-foot{bottom:8px;left:8px;right:8px}.model-badge{font-size:10px;padding:7px 8px}.viewer-button{min-height:44px;font-size:12px;padding:8px 9px;gap:8px}.variants button{min-height:80px;padding:11px 10px}.variants small{font-size:9px}.status{padding:10px 12px}.viewer-controls{padding:10px 12px;gap:8px}.band{grid-template-columns:repeat(2,minmax(0,1fr))}.band>div:nth-child(2){border-right:0}.band>div:nth-child(-n+2){border-bottom:1px solid var(--line)}.band strong{font-size:35px}.section{padding:40px 0}.section-heading{margin-bottom:20px}.section-heading h2{font-size:34px}.detail-grid,.data-grid,.source-grid{grid-template-columns:1fr}.data-grid{gap:16px}.source-links{max-width:none;justify-self:stretch}.footer{flex-wrap:wrap}.footer>span{order:3;flex:0 0 100%}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important;animation:none!important}}
+
+.views button[aria-pressed=true]{background:var(--dark);color:var(--white)}

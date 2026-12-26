@@ -2,7 +2,8 @@
 (() => {
   const $ = selector => document.querySelector(selector);
   const canvas = $('#orbit-canvas');
-  const context = canvas.getContext('2d');
+  let context;
+  try {context = canvas.getContext('2d');} catch {context=null;}
   const screen = $('#scene-screen');
   const range = $('#timeline-scrubber');
   const motionPreference = matchMedia('(prefers-reduced-motion: reduce)');
@@ -77,7 +78,7 @@
   document.querySelectorAll('[data-scene-view]').forEach(button=>button.addEventListener('click',()=>setView(button.dataset.sceneView)));
   Object.keys(state.layers).forEach(name=>$('#layer-'+name).addEventListener('change',event=>{state.layers[name]=event.target.checked;updateInterface();draw();}));
   screen.addEventListener('keydown',event=>{if(event.key===' '){event.preventDefault();setPlaying(!state.playing);}if(event.key==='ArrowRight'||event.key==='ArrowLeft'){event.preventDefault();setPlaying(false);setTime(state.time+(event.key==='ArrowRight'?.2:-.2));}});
-  $('#export-frame').addEventListener('click',()=>{if(!context)return;canvas.toBlob(blob=>{if(blob){download(blob,`motion-study-frame-${state.time.toFixed(2)}.png`);$('#media-announcement').textContent='Кадр анимации подготовлен. Титры интерфейса в файл не входят.';}},'image/png');});
+  $('#export-frame').addEventListener('click',()=>{if(!context)return;const captureTime=state.time;canvas.toBlob(blob=>{if(blob){download(blob,`motion-study-frame-${captureTime.toFixed(2)}.png`);$('#media-announcement').textContent='Кадр анимации подготовлен. Титры интерфейса в файл не входят.';}else{$('#media-announcement').textContent='Не удалось сформировать кадр. План демонстрации доступен в JSON.';}},'image/png');});
   $('#export-plan').addEventListener('click',()=>{const data={project:'Motion Study / Adaptive Editor',status:'Монтажный прототип',duration_seconds:40,chapters,preview:{time_seconds:Number(state.time.toFixed(2)),view:state.view,layers:{...state.layers}},scene:{description:'Схематическая орбита; размеры условные',animation_period_seconds:24,eccentricity:.34}};download(new Blob([JSON.stringify(data,null,2)+'\n'],{type:'application/json;charset=utf-8'}),'motion-study-editor-plan.json');$('#media-announcement').textContent='План демонстрации подготовлен в JSON.';});
   document.addEventListener('visibilitychange',()=>{if(document.hidden)setPlaying(false);});
   motionPreference.addEventListener('change',()=>{if(motionPreference.matches)setPlaying(false);});

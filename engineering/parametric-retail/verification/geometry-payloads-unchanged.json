@@ -1,0 +1,15 @@
+{
+  "base_commit": "cf87ba036ffa41807e4e7739542ce9ad531962b1",
+  "sha256": {
+    "examples/gallery/parts.zip": "6f3e489aab40c374cd4a57fe0fbcfa7bb3437c56e748f1a53116cc12d43d3829",
+    "examples/gallery/assembly.step": "22168d389ec0bd8f6a0f2845be830908507e84001c333858ca457590dd3f90b7",
+    "examples/gallery/assembly.glb": "25c15ed3d04e92f04608af9335f359840c995e7c232be9de96a6988a0ce2d61a",
+    "examples/compact/parts.zip": "a7e0ba919c3a2f35971f101a009e0eac73ff1d9e7e77165db9bf14d8c25f7782",
+    "examples/compact/assembly.step": "f76044f46fb4e5f2c8d048df4bd42732deb99eaf27ec07ce104ae8f6e599996e",
+    "examples/compact/assembly.glb": "3bf120906d387e365e3be7e1938cee605699a86dbdc65c2d85b284b4da9bdbb0",
+    "examples/atelier/parts.zip": "9fc9dc30177c472c793510b1d06ea645d456b0bd2c10eef06df4b89de1123d8b",
+    "examples/atelier/assembly.step": "a1982342b83ef2bb3a36b143928cf93ff0692a57764c2520a106ea6b6903b25a",
+    "examples/atelier/assembly.glb": "4cbe4f7713fbe8a3fa50749c92724cd08394fc752fb6588ca044edd516dfad49"
+  },
+  "all_match_base_git_blobs": true
+}

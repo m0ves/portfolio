@@ -7,7 +7,7 @@ import argparse,functools,threading,os,tempfile,json,time
 from playwright.sync_api import sync_playwright
 from PIL import Image,ImageStat,ImageChops
 root=Path(__file__).resolve().parents[1]
-ap=argparse.ArgumentParser();ap.add_argument("--vendor-root",type=Path,required=True);ap.add_argument("--browser",default=os.getenv("CHROMIUM_EXECUTABLE","/tmp/chromium"));ap.add_argument("--proof-dir",type=Path,default=root/"verification"/"screens");args=ap.parse_args()
+ap=argparse.ArgumentParser();ap.add_argument("--vendor-root",type=Path,required=True);ap.add_argument("--browser",default=os.getenv("CHROMIUM_EXECUTABLE","/tmp/chromium"));ap.add_argument("--proof-dir",type=Path,default=Path(tempfile.mkdtemp(prefix="align-browser-")));args=ap.parse_args()
 args.proof_dir.mkdir(exist_ok=True,parents=True)
 checks=[];metrics={};errors=[];failures=[];external=[]
 def check(name,condition,detail=None):

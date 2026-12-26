@@ -1,5 +1,7 @@
 {
-  "passed": true,
+  "source_zip_sha256": "14c987ea435c630e1fdc6c5c0c44156ad28ee3d0611f5a88bf361938ec86a143",
+  "source_zip_bytes": 29331,
+  "fresh_extract": true,
   "configuration": {
     "name": "archive_custom",
     "base_width_mm": 379,
@@ -10,8 +12,79 @@
     "work_height_mm": 35,
     "reach_mm": 29
   },
+  "noncatalog_config": {
+    "name": "archive_custom",
+    "base_width_mm": 379,
+    "base_depth_mm": 270,
+    "base_thickness_mm": 13,
+    "work_width_mm": 181,
+    "work_depth_mm": 128,
+    "work_height_mm": 35,
+    "reach_mm": 29
+  },
+  "generated_files": {
+    "unique-parts.zip": {
+      "bytes": 109090,
+      "sha256": "09e412a65dc4a9e1a7986617085e3917d755f5e4ea433af42f5b86355e46730d"
+    },
+    "verification.json": {
+      "bytes": 6473,
+      "sha256": "2afbc5fbf8ad2d3a9151e9a9a68ec835d36d36c00ea41a6c5cb0323b8995d8f4"
+    },
+    "bom.csv": {
+      "bytes": 3063,
+      "sha256": "089449975e5d1c4b3fc4e445d597a6e16fb6bfdd59b07dc38077bd284935f8a6"
+    },
+    "parameters.json": {
+      "bytes": 209,
+      "sha256": "a9c4b130e1f3655faef4a9d5cf83282b6aeae205ed06f91ef7a4828ff1ee5ceb"
+    },
+    "manifest.json": {
+      "bytes": 12733,
+      "sha256": "39e6cc91d35c42e07c95519e70ee02cad0eb355688719baa977ebdd5af85c219"
+    },
+    "assembly.glb": {
+      "bytes": 1181772,
+      "sha256": "7263539e3facc389a7fcd594d7e497b1f99a3536faa854762ca82900ff20fbb0"
+    },
+    "parts.zip": {
+      "bytes": 317861,
+      "sha256": "a45578c6be7664430826b526b86cf6c8cb7be4c906e6573c401bed1aafb9d06c"
+    },
+    "assembly.step": {
+      "bytes": 1588672,
+      "sha256": "e536930026ec3212136dfe1c2fd99b44ca7ad5020e7d4382c68f6885c92633e7"
+    }
+  },
+  "source_files_exact": true,
+  "passed": true,
   "solids": 42,
   "step_bytes": 1588672,
   "triangles": 31488,
-  "note": "Ran extracted source archive in new temporary folder."
+  "simultaneous_release": [
+    {
+      "open_mm": 0,
+      "pair_checks": 342,
+      "boolean_candidates": 3,
+      "max_overlap_mm3": 0,
+      "overlaps": [],
+      "passed": true
+    },
+    {
+      "open_mm": 4,
+      "pair_checks": 342,
+      "boolean_candidates": 3,
+      "max_overlap_mm3": 0,
+      "overlaps": [],
+      "passed": true
+    },
+    {
+      "open_mm": 8,
+      "pair_checks": 342,
+      "boolean_candidates": 6,
+      "max_overlap_mm3": 0,
+      "overlaps": [],
+      "passed": true
+    }
+  ]
 }

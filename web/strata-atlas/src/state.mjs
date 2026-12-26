@@ -1,7 +1,23 @@
 import {LEVELS,levelOf,roomOf} from "./data.mjs";
 const valid=id=>LEVELS.some(l=>l.id===id);
-export function initialState(saved=[]){
- return {level:LEVELS[0].id,room:LEVELS[0].rooms[0].id,mode:"building",filter:"all",selection:[...new Set(Array.isArray(saved)?saved.filter(valid):[])]};
+export const cleanSelection=saved=>[...new Set(Array.isArray(saved)?saved.filter(valid):[])];
+// The view is shareable, but the user's selection deliberately stays local.
+export function viewFromQuery(state,search=""){
+ const params=new URLSearchParams(search),level=valid(params.get("level"))?params.get("level"):LEVELS[0].id;
+ const l=levelOf(level),room=l.rooms.some(r=>r.id===params.get("room"))?params.get("room"):l.rooms[0].id;
+ const mode=["building","floor"].includes(params.get("mode"))?params.get("mode"):"building";
+ const filter=["all","1","2"].includes(params.get("bedrooms"))?params.get("bedrooms"):"all";
+ return {...state,level,room,mode,filter};
+}
+export function viewQuery(state,search=""){
+ const params=new URLSearchParams(search),defaults=viewFromQuery(state,"");
+ for(const [key,value,defaultValue] of [["level",state.level,defaults.level],["room",state.room,defaults.room],["mode",state.mode,defaults.mode],["bedrooms",state.filter,defaults.filter]]){
+  if(value===defaultValue)params.delete(key);else params.set(key,value);
+ }
+ return params.toString();
+}
+export function initialState(saved=[],search=""){
+ return viewFromQuery({selection:cleanSelection(saved)},search);
 }
 export function reduce(state,event){
  switch(event.type){

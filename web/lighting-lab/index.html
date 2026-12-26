@@ -8,8 +8,10 @@
   <title>LUMEN — Световая мастерская, коллекция 01</title>
   <link rel="icon" type="image/svg+xml" href="mark.svg">
   <link rel="preload" href="../../shared/fonts/onest.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="style.css">
-  <script type="module" src="app.mjs"></script>
+  <link rel="stylesheet" href="style.css?v=99c82af2077eac141516d8e3">
+  <!-- Portfolio asset version map -->
+<script type="importmap">{"imports":{"./diagram.mjs":"./diagram.mjs?v=c3fc93fb54262cff7bcbb06e","./domain.mjs":"./domain.mjs?v=9e6df7756770346f80c01ae8","./scene.mjs":"./scene.mjs?v=f0d2dfb42001a1476e1f7e0e"}}</script>
+<script type="module" src="app.mjs?v=8156dd2d18656d827620e555"></script>
 </head>
 <body>
   <a class="skip" href="#lab">Перейти к подбору светильника</a>
@@ -40,18 +42,18 @@
         <p>От чтения в одиночестве до общего стола. Выберите предмет, затем свои пропорции, поверхность и температуру света.</p>
       </div>
       <div id="product-grid" class="product-grid" role="list">
-        <article class="product-card" role="listitem">
+        <div class="product-card" role="listitem">
           <div class="image-wrap"><img src="assets/mira.webp" width="900" height="760" alt="Mira — светильник с куполообразным плафоном и латунным основанием" loading="lazy"><span>01 / TABLE</span></div>
-          <div class="product-detail"><div><h3>Mira</h3><span>Настольный</span></div><strong>от 24 500 ₽</strong></div><button data-product="mira" type="button" class="product-button">Настроить <span>↗</span></button>
-        </article>
-        <article class="product-card" role="listitem">
+          <div class="product-detail"><div><h3>Mira</h3><span>Настольный</span></div><strong data-starting-price="mira">от 24 500 ₽</strong></div><button data-product="mira" type="button" class="product-button" aria-label="Настроить Mira">Настроить <span aria-hidden="true">↗</span></button>
+        </div>
+        <div class="product-card" role="listitem">
           <div class="image-wrap"><img src="assets/vesper.webp" width="900" height="760" alt="Vesper — подвесной светильник с широким матовым отражателем" loading="lazy"><span>02 / PENDANT</span></div>
-          <div class="product-detail"><div><h3>Vesper</h3><span>Подвесной</span></div><strong>от 31 800 ₽</strong></div><button data-product="vesper" type="button" class="product-button">Настроить <span>↗</span></button>
-        </article>
-        <article class="product-card" role="listitem">
+          <div class="product-detail"><div><h3>Vesper</h3><span>Подвесной</span></div><strong data-starting-price="vesper">от 31 800 ₽</strong></div><button data-product="vesper" type="button" class="product-button" aria-label="Настроить Vesper">Настроить <span aria-hidden="true">↗</span></button>
+        </div>
+        <div class="product-card" role="listitem">
           <div class="image-wrap"><img src="assets/terra.webp" width="900" height="760" alt="Terra — высокий оливковый напольный светильник с раскрытым конусом" loading="lazy"><span>03 / FLOOR</span></div>
-          <div class="product-detail"><div><h3>Terra</h3><span>Напольный</span></div><strong>от 45 900 ₽</strong></div><button data-product="terra" type="button" class="product-button">Настроить <span>↗</span></button>
-        </article>
+          <div class="product-detail"><div><h3>Terra</h3><span>Напольный</span></div><strong data-starting-price="terra">от 45 900 ₽</strong></div><button data-product="terra" type="button" class="product-button" aria-label="Настроить Terra">Настроить <span aria-hidden="true">↗</span></button>
+        </div>
       </div>
     </section>
 
@@ -70,11 +72,11 @@
                 <div id="fallback" hidden></div>
                 <div id="canvas-host" hidden></div>
               </div>
-              <div class="viewbar" aria-label="Настройки просмотра">
-                <button id="activate-3d" type="button" aria-pressed="false">◎ <span>3D-модель</span></button>
+              <div class="viewbar" role="group" aria-label="Настройки просмотра">
+                <button id="activate-3d" type="button" aria-pressed="false" title="Включить интерактивную модель"><span aria-hidden="true" class="activation-icon">◎</span> <span>3D-модель</span></button>
                 <button id="view-orbit" data-view="orbit" aria-label="Перспектива" aria-pressed="true" disabled type="button">◈</button>
                 <button id="view-front" data-view="front" aria-label="Вид спереди" aria-pressed="false" disabled type="button">□</button>
-                <button id="view-under" data-view="under" aria-label="Вид снизу" aria-pressed="false" disabled type="button">▽</button>
+                <button id="view-under" data-view="under" aria-label="Низкий ракурс" title="Низкий ракурс" aria-pressed="false" disabled type="button">▽</button>
                 <button id="zoom-out" aria-label="Отдалить" disabled type="button">−</button>
                 <button id="zoom-in" aria-label="Приблизить" disabled type="button">+</button>
               </div>
@@ -101,7 +103,7 @@
               <fieldset><legend>03. Плафон <output id="shade-label">Глина</output></legend><div class="swatches" id="shade-choices"></div></fieldset>
               <fieldset><legend>04. Металл <output id="metal-label">Матовая латунь</output></legend><div class="swatches metal-swatches" id="metal-choices"></div></fieldset>
               <fieldset><legend>05. Температура, K <output id="kelvin-label">Тёплый</output></legend><div class="segments temps" id="light-choices"></div><div class="light-gradient" aria-hidden="true"></div></fieldset>
-              <fieldset class="brightness-field"><legend>06. Яркость <output id="brightness-label" for="brightness">75%</output></legend><input type="range" min="0" max="100" step="1" value="75" id="brightness" aria-label="Яркость"><div class="range-label"><span>Выкл.</span><span>100%</span></div></fieldset>
+              <fieldset class="brightness-field"><legend>06. Яркость <output id="brightness-label" for="brightness">75%</output></legend><input type="range" min="0" max="100" step="1" value="75" id="brightness" aria-label="Яркость" aria-valuetext="75%"><div class="range-label"><span>Выкл.</span><span>100%</span></div></fieldset>
             </form>
             <a class="mobile-model" href="#stage">К модели ↑</a>
             <div class="estimate"><div><p class="micro">РАСЧЁТНАЯ СТОИМОСТЬ</p><strong id="estimate" aria-live="polite">—</strong><small>Демо-цена без оплаты и заказа.</small></div><button type="button" id="open-spec" class="primary">Спецификация <span>↗</span></button></div>
@@ -110,6 +112,8 @@
             </div>
             <div class="share-field" id="share-field" hidden><label for="share-url">Ссылка на конфигурацию</label><input id="share-url" readonly></div>
             <div id="feedback" role="status" aria-live="polite"></div>
+            <button type="button" class="secondary" id="catalog-retry" hidden>Повторить загрузку ↻</button>
+            <p class="fineprint" id="storage-notice" hidden>Локальное сохранение в браузере недоступно; для восстановления скачайте спецификацию JSON.</p>
             <noscript><p class="fineprint">Для выбора параметров нужен JavaScript. Каталог остаётся доступен.</p></noscript>
           </section>
         </div>
@@ -118,7 +122,7 @@
 
     <section class="wrap compare-section" id="compare" aria-labelledby="compare-title">
       <div class="section-head"><div><p class="eyebrow">03 / ВЫБОР</p><h2 id="compare-title">Сохраните <em>варианты.</em></h2></div><p>Сравните до трёх собранных конфигураций. Изменения в лаборатории не затрагивают сохранённые варианты.</p></div>
-      <div class="compare-toolbar"><span id="compare-status" class="micro">0 ИЗ 3 ВАРИАНТОВ</span><button type="button" id="clear-compare" class="text-btn" disabled>Очистить</button></div>
+      <div class="compare-toolbar"><span id="compare-status" class="micro" aria-live="polite">0 ИЗ 3 ВАРИАНТОВ</span><button type="button" id="clear-compare" class="text-btn" disabled>Очистить</button></div>
       <div id="compare-grid" class="compare-grid"></div>
       <template id="empty-template"><div class="comparison-empty"><span>+</span><strong>Новый вариант</strong><p>Соберите конфигурацию в лаборатории, затем добавьте её в сравнение.</p><a href="#lab">Перейти к настройкам ↗</a></div></template>
     </section>

@@ -41,7 +41,19 @@
   const unused={extract:{title:'Извлечение',description:'Работа с текстами и структурой документов.'},build:{title:'Построение',description:'Специализированный инструмент для скриптов и параметрической геометрии.'},transcribe:{title:'Расшифровка',description:'Работа с речью, расшифровками и решениями из разговора.'}};
   const state={task:'document',step:0,node:'input',running:false,timer:null};
   const route=()=>['input','router',jobs[state.task].tool,'verify','output'];
-  function stop(){clearTimeout(state.timer);state.timer=null;state.running=false;$('#run-example').textContent='Пройти пример';}
+  function syncRunButton(){
+    $('#run-example').textContent=state.running?'Пауза':state.step===route().length-1?'Повторить пример':state.step>0?'Продолжить':'Пройти пример';
+  }
+  function stop(){clearTimeout(state.timer);state.timer=null;state.running=false;syncRunButton();}
+  function revealCurrentNode(){
+    const container=$('.n-map-scroll'),node=$('.n-node.is-current');
+    if(!container||!node||container.scrollWidth<=container.clientWidth)return;
+    const frame=container.getBoundingClientRect(),box=node.getBoundingClientRect();
+    if(box.left<frame.left || box.right>frame.right){
+      const x=container.scrollLeft+box.left-frame.left+box.width/2-frame.width/2;
+      container.scrollLeft=Math.max(0,x);
+    }
+  }
   function inspect(node){
     state.node=node;
     const job=jobs[state.task],active=route().includes(node),data=job.steps[node] || unused[node];
@@ -68,24 +80,25 @@
     $('#step-progress').textContent='Шаг '+(state.step+1)+' из '+steps.length+(state.step===steps.length-1?' · пример пройден':'');
     $('#next-step').disabled=state.step===steps.length-1;
     $('#real-case').hidden=state.task!=='cad';
-    inspect(state.node);
+    inspect(state.node);syncRunButton();
   }
   function next(){
     const steps=route();
-    if(state.step<steps.length-1){state.step+=1;state.node=steps[state.step];render();}
+    if(state.step<steps.length-1){state.step+=1;state.node=steps[state.step];render();revealCurrentNode();}
   }
   function tick(){
     if(!state.running)return;
     if(state.step===route().length-1){stop();render();return;}
     state.timer=setTimeout(()=>{if(!state.running)return;next();tick();},matchMedia('(prefers-reduced-motion: reduce)').matches?300:1050);
   }
-  document.querySelectorAll('[data-task]').forEach(el=>el.addEventListener('click',()=>{stop();state.task=el.dataset.task;state.step=0;state.node='input';render();}));
+  document.querySelectorAll('[data-task]').forEach(el=>el.addEventListener('click',()=>{stop();state.task=el.dataset.task;state.step=0;state.node='input';render();revealCurrentNode();}));
   document.querySelectorAll('[data-node]').forEach(el=>el.addEventListener('click',()=>{stop();inspect(el.dataset.node);render();}));
   $('#next-step').addEventListener('click',()=>{stop();next();});
-  $('#reset-example').addEventListener('click',()=>{stop();state.step=0;state.node='input';render();});
+  $('#reset-example').addEventListener('click',()=>{stop();state.step=0;state.node='input';render();revealCurrentNode();});
   $('#run-example').addEventListener('click',()=>{
     if(state.running){stop();render();return;}
-    state.step=0;state.node='input';state.running=true;$('#run-example').textContent='Пауза';render();tick();
+    if(state.step===route().length-1){state.step=0;state.node='input';}
+    state.running=true;state.node=route()[state.step];render();revealCurrentNode();tick();
   });
   $('#export-example').addEventListener('click',()=>{
     const job=jobs[state.task],data={type:'portfolio_demo',scenario:job.title,route:route(),input:job.input,result:job.result,model_called:false};

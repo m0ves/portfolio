@@ -2,7 +2,8 @@ import {CASES} from './case-data.js';
 const $=id=>document.getElementById(id);
 const fmt=new Intl.NumberFormat('ru-RU',{maximumFractionDigits:2});
 const size=c=>[c.width,c.depth,c.height].map(n=>fmt.format(n)).join(' × ')+' мм';
-let current='wide', showing=false, viewer=null, serial=0;
+const fromURL=()=>{const key=new URLSearchParams(location.search).get('variant');return Object.hasOwn(CASES,key)?key:'wide'};
+let current=fromURL(), showing=false, viewer=null, serial=0, timer=0;
 const vp=$('viewport'), status=$('viewer-status'), toggle=$('toggle-3d'), image=$('model-image'),range=$('explode');
 const buttons=[...document.querySelectorAll('[data-case]')];
 const initialStatus='Рендер получен из экспортированной CAD-геометрии. 3D загружается по запросу.';
@@ -37,14 +38,15 @@ function updateLabels(){
 }
 function state(value){vp.dataset.state=value}
 function fallback(msg){
-  serial++;showing=false;
-  viewer?.setVisible(false);vp.hidden=true;image.hidden=false;
+  serial++;showing=false;clearTimeout(timer);
+  viewer?.dispose();viewer=null;vp.hidden=true;image.hidden=false;
   $('loading').hidden=true;$('viewer-controls').hidden=true;toggle.setAttribute('aria-expanded','false');
   toggle.firstChild.textContent='Открыть 3D ';
   text('view-label','01 / РЕНДЕР CAD');state('fallback');setStatus(msg);
 }
 async function loadModel(){
   const n=++serial, selected=current;
+  clearTimeout(timer);timer=setTimeout(()=>{if(n===serial&&showing)fallback('3D не загрузилась за 12 секунд. Рендер, STEP и GLB доступны.');},12000);
   showing=true;image.hidden=true;vp.hidden=false;$('loading').hidden=false;
   $('viewer-controls').hidden=true;toggle.setAttribute('aria-expanded','true');
   toggle.firstChild.textContent='К рендеру ';
@@ -59,16 +61,18 @@ async function loadModel(){
     const info=await viewer.load('examples/'+selected+'/assembly.glb');
     if(n!==serial||!showing||selected!==current||!info)return;
     if(info.parts!==CASES[current].solids || info.triangles!==CASES[current].triangles)throw new Error('incomplete CAD mesh');
-    range.value='0';text('explode-value','0%');$('loading').hidden=true;$('viewer-controls').hidden=false;
+    clearTimeout(timer);range.value='0';text('explode-value','0%');$('loading').hidden=true;$('viewer-controls').hidden=false;
+    setView('iso');
     state('ready');vp.dataset.parts=String(info.parts);vp.dataset.triangles=String(info.triangles);
-    setStatus(info.parts+' отдельных деталей · '+fmt.format(info.triangles)+' треугольников · вращение и разборка');
+    setStatus(info.parts+' отдельных деталей · '+fmt.format(info.triangles)+' треугольников · мышь / касание; в области 3D клавиши ← ↑ → ↓, +/−');
   }catch(e){
     if(n===serial)fallback('Интерактивная 3D-сцена недоступна на этом устройстве. Используйте рендер или скачайте STEP/GLB.');
   }
 }
-function select(key){
+function select(key,sync=true){
   if(!Object.hasOwn(CASES,key)||key===current)return;
   current=key;updateLabels();
+  if(sync){const url=new URL(location.href);if(key==='wide')url.searchParams.delete('variant');else url.searchParams.set('variant',key);history.replaceState(null,'',url);}
   if(showing)loadModel();
 }
 buttons.forEach(b=>b.addEventListener('click',()=>select(b.dataset.case)));
@@ -76,7 +80,13 @@ toggle.addEventListener('click',()=>{
   if(showing){fallback(initialStatus);state('photo')}
   else loadModel();
 });
-document.querySelectorAll('[data-view]').forEach(b=>b.addEventListener('click',()=>viewer?.setView(b.dataset.view)));
+function setView(view){
+  document.querySelectorAll('[data-view]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.view===view)));
+  viewer?.setView(view);
+}
+document.querySelectorAll('[data-view]').forEach(b=>b.addEventListener('click',()=>setView(b.dataset.view)));
+window.addEventListener('popstate',()=>select(fromURL(),false));
+window.addEventListener('pagehide',()=>{if(showing||viewer){fallback(initialStatus);state('photo')}});
 range.addEventListener('input',()=>{
   const v=Number(range.value);text('explode-value',v+'%');viewer?.explode(v/100);
 });

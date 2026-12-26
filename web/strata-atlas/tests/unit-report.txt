@@ -1,0 +1,23 @@
+✔ garden schematic sections exactly tile interior envelope (0.882111ms)
+✔ garden room adjacency and access graph (11.556277ms)
+✔ canopy schematic sections exactly tile interior envelope (0.090314ms)
+✔ canopy room adjacency and access graph (0.460514ms)
+✔ sky schematic sections exactly tile interior envelope (0.072538ms)
+✔ sky room adjacency and access graph (0.269521ms)
+✔ initial state drops invalid and duplicated saved entries (0.557478ms)
+✔ level and room events enter cutaway and select matching rooms (0.138386ms)
+✔ filters and selections are independent, brief derives exact data (0.304563ms)
+✔ unknown reducer events do not corrupt state (0.186197ms)
+✔ query deep links restore exact canonical view and never expose local selection (0.363441ms)
+✔ default view removes owned query fields while preserving unrelated params (0.078607ms)
+✔ garden terrace footprint agrees with the canonical area and both visual dimensions (1.007157ms)
+✔ canopy terrace footprint agrees with the canonical area and both visual dimensions (0.225295ms)
+✔ sky terrace footprint agrees with the canonical area and both visual dimensions (0.446824ms)
+ℹ tests 15
+ℹ suites 0
+ℹ pass 15
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 154.795077

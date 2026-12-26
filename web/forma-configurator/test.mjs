@@ -97,3 +97,83 @@ test('Actual default geometry visual material and topology change; diagram keeps
   assert.ok(billCSV(createDefault()).includes('"42400"'));
   disposeDesk(a);disposeDesk(b);
 });
+
+test('All 160 distinct desk geometries have connected nominal module joints and bounded separations',()=>{
+  const geometryOptions=[];
+  for(const w of WIDTHS)for(const d of DEPTHS)for(const base of Object.keys(BASES))for(let mask=0;mask<8;mask++){
+    geometryOptions.push({...createDefault(),width:w,depth:d,base,modules:options.filter((_,i)=>mask&(1<<i))});
+  }
+  assert.equal(geometryOptions.length,160);
+  const aabb=o=>new THREE.Box3().setFromObject(o);
+  const get=(g,name)=>{const a=[];g.traverse(x=>{if(x.name===name)a.push(x)});return a;};
+  const overlaps=(a,b,k)=>Math.min(a.max[k],b.max[k])-Math.max(a.min[k],b.min[k]);
+  const positive=(a,b,axes)=>axes.every(k=>overlaps(a,b,k)>1e-5);
+  let minFrontGap=Infinity,minHardGap=Infinity;
+  for(const c of geometryOptions){
+    const g=createDesk(c),desktop=aabb(g.getObjectByName('Desktop')),outer=aabb(g);
+    near(outer.min.y,0);near(outer.max.y,c.modules.includes('riser')?.851:.74);
+    const modules=g.getObjectByName('modules');
+    // Each distinct option must fit within desktop plan. The optional module solids
+    // are visual parts, not a certified load, screw, or tolerance design.
+    for(const m of modules.children){
+      const b=aabb(m);
+      assert.ok(b.min.x>=desktop.min.x-1e-5&&b.max.x<=desktop.max.x+1e-5&&b.min.z>=desktop.min.z-1e-5&&b.max.z<=desktop.max.z+1e-5,m.name);
+    }
+    for(let i=0;i<modules.children.length;i++)for(let j=i+1;j<modules.children.length;j++){
+      const a=aabb(modules.children[i]),b=aabb(modules.children[j]);
+      assert.ok(!positive(a,b,['x','y','z']),modules.children[i].name+' vs '+modules.children[j].name);
+    }
+    if(c.modules.includes('tray')){
+      const halves=get(g,'Tray_lip').map(aabb).sort((a,b)=>a.min.z-b.min.z),rear=halves[0];
+      const hangers=get(g,'Tray_hanger').map(aabb),mounts=get(g,'Tray_mount').map(aabb);
+      assert.equal(hangers.length,2);assert.equal(mounts.length,2);
+      for(let i=0;i<2;i++){
+        const a=hangers[i],m=mounts[i];
+        near(a.min.y,rear.max.y);assert.ok(positive(a,rear,['x','z']),'hanger touches rear lip');
+        near(a.max.y,m.min.y);assert.ok(positive(a,m,['x','z']),'hanger touches mount');
+        near(m.max.y,desktop.min.y);assert.ok(positive(m,desktop,['x','z']),'mount touches underside');
+      }
+    }
+    if(c.modules.includes('drawer')){
+      const body=aabb(g.getObjectByName('Drawer_body')),front=aabb(g.getObjectByName('Drawer_front'));
+      const runners=get(g,'Drawer_shelf_runner').map(aabb);
+      assert.equal(runners.length,2);
+      for(const a of runners){
+        near(a.max.y,desktop.min.y);
+        near(a.max.x<=body.min.x+1e-5?a.max.x-body.min.x:a.min.x-body.max.x,0);
+        assert.ok(positive(a,body,['y','z']),'side runner touches drawer');
+        assert.ok(a.max.z<front.min.z,'runner clears front');minFrontGap=Math.min(minFrontGap,front.min.z-a.max.z);
+        for(const supportName of ['supports','hardware','beam']){
+          g.getObjectByName(supportName).traverse(m=>{
+            if(!m.isMesh)return;const b=aabb(m);
+            assert.ok(!positive(a,b,['x','y','z']),'drawer runner vs '+m.name+' at '+JSON.stringify(c));
+            // Conservative disjoint AABB separating distance; not physical tolerance.
+            minHardGap=Math.min(minHardGap,Math.max(...['x','y','z'].map(k=>Math.max(a.min[k]-b.max[k],b.min[k]-a.max[k]))));
+          });
+        }
+      }
+    }
+    disposeDesk(g);
+  }
+  console.log('Nominal runner/front clearance mm:',(minFrontGap*1000).toFixed(3),'runner vs support/hardware/beam minimum separating AABB mm:',(minHardGap*1000).toFixed(3));
+});
+
+test('Finish-only updates preserve all mesh and geometry objects while changing actual PBR values',async()=>{
+  const {applyDeskFinish}=await import('./desk-model.mjs');
+  const g=createDesk(createDefault());
+  const meshes=[];g.traverse(o=>{if(o.isMesh)meshes.push(o)});
+  const ids=meshes.map(o=>o.geometry.uuid),colors=[];
+  for(const wood of Object.keys(WOODS))for(const frame of Object.keys(FRAMES)){
+    applyDeskFinish(g,{...createDefault(),wood,frame});
+    const now=[];g.traverse(o=>{if(o.isMesh)now.push(o)});
+    assert.equal(now.length,meshes.length);assert(now.every((o,i)=>o===meshes[i]&&o.geometry.uuid===ids[i]));
+    const face=g.getObjectByName('Desktop').material[2],leg=g.getObjectByName('Portal_leg_0').material;
+    near(face.roughness,WOODS[wood].roughness);near(leg.roughness,FRAMES[frame].roughness);
+    assert.equal(face.color.getHexString(),WOODS[wood].color.slice(1));assert.equal(leg.color.getHexString(),FRAMES[frame].color.slice(1));
+    colors.push(face.color.getHexString()+leg.color.getHexString());
+  }
+  assert.equal(new Set(colors).size,9);
+  // Implementation references must not be embedded in exported GLTF userData extras.
+  assert(!('finishMaterials' in g.userData)&&!('allMaterials' in g.userData));
+  disposeDesk(g);
+});

@@ -20,22 +20,47 @@
   const groups = {forma:'3d',strata:'3d',lumen:'3d',ops:'apps',nutrifit:'sites',steelfox:'sites',graffiti:'sites',pretzel:'sites',chelphoto:'sites',studioatlas:'archive',multiverse:'archive',orbital:'archive'};
   let filter = 'all';
   const deviceButtons = [...document.querySelectorAll('button[data-device]')];
-  const frame = $('#project-frame');
+  let frame = $('#project-frame');
   const windowElement = $('#browser-window');
-  const params = new URLSearchParams(location.search);
-  let project = Object.hasOwn(projects,params.get('project')) ? params.get('project') : 'forma';
   const defaultDevice = () => matchMedia('(max-width:760px)').matches ? 'mobile' : 'desktop';
+  const categories = ['all','3d','apps','sites','archive'];
+  const normalizeFilter = v => categories.includes(v) ? v : 'all';
   const normalizeDevice = v => ['mobile','desktop'].includes(v) ? v : defaultDevice();
-  let device = normalizeDevice(params.get('device'));
-  let currentPath = '';
+  const validDevice = v => ['mobile','desktop'].includes(v);
+  let project = 'forma', device = defaultDevice(), explicitDevice=false;
+  let currentPath = '', expectedPath = '';
   let loadingTimer;
-
+  const retry=$('#preview-retry');
+  function parseRoute() {
+    const params=new URLSearchParams(location.search);
+    let nextFilter=normalizeFilter(params.get('category'));
+    const requestedProject=params.get('project'), hasProject=Object.hasOwn(projects,requestedProject);
+    const nextProject=hasProject?requestedProject:Object.keys(projects).find(key=>nextFilter==='all'||groups[key]===nextFilter)||'forma';
+    if(hasProject&&nextFilter!=='all'&&groups[nextProject]!==nextFilter)nextFilter='all';
+    return {project:nextProject,filter:nextFilter,device:normalizeDevice(params.get('device')),explicit:validDevice(params.get('device'))};
+  }
   function syncURL() {
     const url = new URL(location.href);
     url.searchParams.set('project',project);
-    url.searchParams.set('device',device);
+    if(explicitDevice)url.searchParams.set('device',device);else url.searchParams.delete('device');
     if(filter === 'all') url.searchParams.delete('category'); else url.searchParams.set('category',filter);
-    history.replaceState(null,'',url);
+    if(url.href!==location.href)history.pushState(null,'',url);
+  }
+  function showLoadStatus(message,failed=false){
+    $('#load-status').textContent=message;
+    retry.hidden=!failed;
+  }
+  function loadFrame(path,force=false){
+    currentPath=path;
+    expectedPath=new URL('../'+path+'/',location.href).pathname;
+    clearTimeout(loadingTimer);showLoadStatus('Загрузка страницы');
+    // Replace the browsing context to prevent iframe navigation from adding
+    // extra joint-history entries and stale load events from previous projects.
+    const next=frame.cloneNode(false);
+    next.src='../'+path+'/';
+    next.addEventListener('load',onFrameLoad);
+    frame.replaceWith(next);frame=next;
+    loadingTimer=setTimeout(()=>showLoadStatus('Предпросмотр ещё не загружен · можно открыть отдельно',true),14000);
   }
   function viewportLabel() {
     const width = Math.round(frame.getBoundingClientRect().width);
@@ -50,18 +75,21 @@
     windowElement.dataset.device = device;
     deviceButtons.forEach(button => button.setAttribute('aria-pressed',String(button.dataset.device === device)));
     viewportLabel();
-    if(shouldSync) syncURL();
+    if(shouldSync){explicitDevice=true;syncURL();}
   }
   const visibleButtons = () => buttons.filter(b => !b.hidden);
-  function setFilter(next,shouldSync = true,keepProject = false) {
-    filter = ['all','3d','apps','sites','archive'].includes(next) ? next : 'all';
-    if(keepProject && filter !== 'all' && groups[project] !== filter) filter = 'all';
+  function paintFilter(next){
+    filter=normalizeFilter(next);
     filterButtons.forEach(b => b.setAttribute('aria-pressed',String(b.dataset.filter===filter)));
     buttons.forEach(b => b.hidden = filter !== 'all' && groups[b.dataset.project] !== filter);
-    const visible = visibleButtons();
-    $('#project-count').textContent = 'Показано: '+visible.length+' из '+buttons.length;
-    if(!visible.some(b=>b.dataset.project===project)) setProject(visible[0].dataset.project,false);
-    if(shouldSync) syncURL();
+    const visible=visibleButtons();
+    $('#project-count').textContent='Показано: '+visible.length+' из '+buttons.length;
+    return visible;
+  }
+  function setFilter(next,shouldSync = true) {
+    const visible=paintFilter(next);
+    if(!visible.some(b=>b.dataset.project===project))setProject(visible[0].dataset.project,false);
+    if(shouldSync)syncURL();
   }
   function revealSelected() {
     const selected = buttons.find(b => b.dataset.project===project);
@@ -73,7 +101,7 @@
   function setProject(next,shouldSync = true) {
     if(!Object.hasOwn(projects,next)) return;
     project = next;
-    if(filter !== 'all' && groups[project] !== filter) setFilter('all',false,true);
+    if(filter !== 'all' && groups[project] !== filter) paintFilter('all');
     const data = projects[project];
     buttons.forEach(button => button.setAttribute('aria-pressed',String(button.dataset.project === project)));
     $('#project-name').textContent = data.name;
@@ -83,18 +111,11 @@
     $('#project-address').textContent = `${data.path}/`;
     $('#project-open').href = `../${data.path}/`;
     $('#project-open').textContent = data.kind === 'experiment' ? 'Открыть эксперимент' : data.kind === 'app' ? 'Открыть приложение' : 'Открыть сайт';
-    $('#web-case-brief').dataset.briefReference = data.path + '/';
-    $('#web-case-brief').dataset.briefCase = data.name;
+    for(const id of ['#web-case-brief','#project-brief']){$(id).dataset.briefReference=data.path+'/';$(id).dataset.briefCase=data.name;}
     $('#project-source').href = `https://github.com/m0ves/portfolio/tree/main/${data.path}`;
     frame.title = `Живой предпросмотр проекта ${data.name}`;
     document.title = `${data.name} · Веб-дизайн — Молдованов`;
-    if(currentPath !== data.path) {
-      $('#load-status').textContent = 'Загрузка страницы';
-      frame.src = `../${data.path}/`;
-      currentPath = data.path;
-      clearTimeout(loadingTimer);
-      loadingTimer = setTimeout(() => {$('#load-status').textContent = 'Страница загружается · доступна отдельная ссылка';},14000);
-    }
+    if(currentPath !== data.path) loadFrame(data.path);
     $('#web-announcement').textContent = `Выбран проект ${data.name}.`;
     revealSelected();
     if(shouldSync) syncURL();
@@ -116,7 +137,23 @@
     });
   });
   deviceButtons.forEach(button => button.addEventListener('click',() => setDevice(button.dataset.device)));
-  frame.addEventListener('load',() => {clearTimeout(loadingTimer);$('#load-status').textContent = 'Живой предпросмотр';viewportLabel();});
+  retry.addEventListener('click',()=>loadFrame(currentPath,true));
+  function onFrameLoad(event){
+    if(event.currentTarget!==frame)return;
+    try{
+      const location=frame.contentWindow.location;
+      if(location.href==='about:blank')return;
+      if(location.pathname!==expectedPath){clearTimeout(loadingTimer);showLoadStatus('Предпросмотр сменил адрес · доступен отдельно',true);return;}
+      const doc=frame.contentDocument,navigation=frame.contentWindow.performance.getEntriesByType('navigation')[0];
+      // iframe load fires on HTTP errors too. Check the same-origin response status
+      // when available, and common error-document markers otherwise.
+      const badStatus=Number(navigation?.responseStatus)>=400;
+      const errorTitle=/^(?:404|403|500|error response|page not found|site not found)/i.test(doc?.title?.trim()||'');
+      clearTimeout(loadingTimer);
+      if(!doc?.body||badStatus||errorTitle){showLoadStatus('Предпросмотр недоступен · попробуйте повторить',true);return;}
+      showLoadStatus('Живой предпросмотр');viewportLabel();
+    }catch{clearTimeout(loadingTimer);showLoadStatus('Не удалось проверить предпросмотр · доступна отдельная ссылка',true);}
+  }
   const fullscreenButton = $('#fullscreen-button');
   if(!document.fullscreenEnabled) fullscreenButton.hidden = true;
   fullscreenButton.addEventListener('click',async () => {
@@ -125,14 +162,15 @@
   });
   document.addEventListener('fullscreenchange',() => {fullscreenButton.textContent = document.fullscreenElement ? 'Свернуть' : 'Развернуть';viewportLabel();});
   new ResizeObserver(viewportLabel).observe($('#iframe-surround'));
-  window.addEventListener('popstate',() => {
-    const next = new URLSearchParams(location.search);
-    setProject(Object.hasOwn(projects,next.get('project')) ? next.get('project') : 'forma',false);
-    setFilter(next.get('category'),false,Object.hasOwn(projects,next.get('project')));
-    setDevice(normalizeDevice(next.get('device')),false);
-  });
-  setProject(project,false);
-  setFilter(params.get('category'),false,Object.hasOwn(projects,params.get('project')));
-  setDevice(device,false);
+  function restoreRoute(){
+    const next=parseRoute();
+    project=next.project;explicitDevice=next.explicit;
+    paintFilter(next.filter);
+    setDevice(next.device,false);
+    setProject(next.project,false);
+  }
+  window.addEventListener('popstate',restoreRoute);
+  matchMedia('(max-width:760px)').addEventListener('change',()=>{if(!explicitDevice)setDevice(defaultDevice(),false);});
+  restoreRoute();
   requestAnimationFrame(revealSelected);
 })();

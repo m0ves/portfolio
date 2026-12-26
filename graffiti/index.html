@@ -1,52 +1,46 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ru">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>СТЕНОГРАФФИЯ | Фестиваль граффити в Челябинске</title>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Montserrat:wght@300;400;600;800&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="style.css">
-</head>
+    <title>СТЕНОГРАФФИЯ — демо</title>
+    <link rel="stylesheet" href="../steel-fox/vendor/fontawesome/css/all.min.css?v=b8eb6937afd970383594d695">
+    <link href="../steel-fox/vendor/fonts/fonts.css?v=11dd58e57ee9b357cce4830a" rel="stylesheet">
+    <link rel="stylesheet" href="style.css?v=a5460cbb72c1f48ca4e7a8a3">
+<meta name="description" content="Концепция сайта фестиваля уличного искусства. Демонстрационный проект портфолио, не действующая услуга."><meta name="robots" content="noindex, follow"><meta http-equiv="Content-Security-Policy" content="form-action 'none'; object-src 'none'; base-uri 'self'"><link rel="icon" href="assets/mark.svg" type="image/svg+xml"><link rel="stylesheet" href="../steel-fox/vendor/legacy-access.css?v=67c562eb9bfa2814071b3b2c"></head>
 <body>
-    <!-- Canvas для граффити-анимации -->
-    <canvas id="graffitiCanvas"></canvas>
-    
+    <a class="skip-legacy" href="#main-content">К содержанию</a><noscript><p class="demo-noscript">Демонстрационная страница: для интерактивных функций нужен JavaScript. Реальная отправка данных отключена.</p></noscript><!-- Static gradient background; no animation loop. -->
     <!-- Навигация -->
-    <nav class="navbar">
+    <nav class="navbar" aria-label="Основная навигация">
         <div class="container">
-            <a href="#" class="logo">СТЕНО<span>ГРАФФИЯ</span></a>
-            <button class="menu-toggle" id="menuToggle">
-                <i class="fas fa-bars"></i>
+            <a href="#home" class="logo">СТЕНО<span>ГРАФФИЯ</span></a>
+            <button class="menu-toggle" id="menuToggle" type="button" aria-label="Открыть меню" aria-controls="navLinks" aria-expanded="false">
+                <i class="fas fa-bars" aria-hidden="true"></i>
             </button>
             <ul class="nav-links" id="navLinks">
                 <li><a href="#about">О фестивале</a></li>
                 <li><a href="#artists">Художники</a></li>
                 <li><a href="#schedule">Расписание</a></li>
                 <li><a href="#gallery">Галерея</a></li>
-                <li><a href="#tickets" class="nav-btn">Билеты</a></li>
+                <li><a href="#tickets" class="nav-btn">Демо-билеты</a></li>
             </ul>
         </div>
     </nav>
 
     <!-- Hero-секция -->
-    <header class="hero">
+    <main id="main-content" tabindex="-1"><header class="hero" id="home">
         <div class="hero-content">
-            <div class="hero-tagline">Первый городской фестиваль</div>
+            <p class="demo-label">ДЕМО · ВЕБ-КЕЙС ПОРТФОЛИО</p><div class="hero-tagline">Вымышленная концепция городского фестиваля</div>
             <h1 class="hero-title">
                 <span class="title-line line-1">УЛИЧНОГО</span>
                 <span class="title-line line-2">ИСКУССТВА</span>
                 <span class="title-line line-3">В ЧЕЛЯБИНСКЕ</span>
             </h1>
-            <p class="hero-subtitle">12-14 июля 2024 • Исторический центр города</p>
+            <p class="hero-subtitle">Три условных дня • пример программы</p>
             <div class="hero-buttons">
-                <a href="#tickets" class="btn-primary">
-                    <i class="fas fa-ticket-alt"></i> Купить билет
-                </a>
+                <a href="#tickets" class="btn-primary"><i class="fas fa-ticket-alt" aria-hidden="true"></i> Демо-билеты</a>
                 <a href="#about" class="btn-secondary">
-                    <i class="fas fa-info-circle"></i> Подробнее
+                    <i class="fas fa-info-circle" aria-hidden="true"></i> Подробнее
                 </a>
             </div>
         </div>
@@ -58,32 +52,31 @@
         </div>
     </header>
 
-    <!-- Секция "О фестивале" -->
     <section id="about" class="section">
         <div class="container">
             <h2 class="section-title">ПРЕОБРАЖАЕМ ГОРОД <span class="accent">ВМЕСТЕ</span></h2>
             <p class="section-subtitle">Три дня творчества, музыки и уличной культуры</p>
-            
+
             <div class="features-grid">
                 <div class="feature-card">
                     <div class="feature-icon">
-                        <i class="fas fa-spray-can"></i>
+                        <i class="fas fa-spray-can" aria-hidden="true"></i>
                     </div>
                     <h3>15+ ХУДОЖНИКОВ</h3>
                     <p>Лучшие райтеры из России и Европы создадут масштабные работы на фасадах в центре города.</p>
                 </div>
-                
+
                 <div class="feature-card">
                     <div class="feature-icon">
-                        <i class="fas fa-music"></i>
+                        <i class="fas fa-music" aria-hidden="true"></i>
                     </div>
                     <h3>ЖИВЫЕ ВЫСТУПЛЕНИЯ</h3>
                     <p>Концерты, диджей-сеты и выступления местных групп на открытой сцене.</p>
                 </div>
-                
+
                 <div class="feature-card">
                     <div class="feature-icon">
-                        <i class="fas fa-users"></i>
+                        <i class="fas fa-users" aria-hidden="true"></i>
                     </div>
                     <h3>МАСТЕР-КЛАССЫ</h3>
                     <p>Научись основам граффити и стрит-арта на воркшопах от участников фестиваля.</p>
@@ -92,46 +85,42 @@
         </div>
     </section>
 
-    <!-- Секция художников -->
     <section id="artists" class="section dark">
         <div class="container">
-            <h2 class="section-title">НАШИ <span class="accent">ХУДОЖНИКИ</span></h2>
-            <p class="section-subtitle">Лучшие мастера уличного искусства</p>
-            
+            <h2 class="section-title">ПРОФИЛИ <span class="accent">ХУДОЖНИКОВ</span></h2>
+            <p class="section-subtitle">Вымышленные карточки направлений с оригинальными иллюстрациями.</p>
+
             <div class="artists-grid">
                 <div class="artist-card">
                     <div class="artist-image">
-                        <img src="https://plus.unsplash.com/premium_photo-1692650759130-3b3c32d645b3?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8OXx8JUQwJUIzJUQxJTgwJUQwJUIwJUQxJTg0JUQxJTg0JUQwJUI4JUQxJTgyJUQwJUI4JUQxJTgxJUQxJTgyfGVufDB8fDB8fHww" 
-                             alt="Художник KRASER" loading="lazy">
+                        <img src="assets/artist-0.svg" alt="" loading="lazy" decoding="async" width="560" height="420">
                     </div>
-                    <h3>KRASER</h3>
-                    <p>Москва • 3D-стиль</p>
+                    <h3>ГЕОМЕТРИЯ</h3>
+                    <p>Пример профиля • 3D-стиль</p>
                     <div class="artist-tags">
                         <span class="tag">Абстракция</span>
                         <span class="tag">Геометрия</span>
                     </div>
                 </div>
-                
+
                 <div class="artist-card">
                     <div class="artist-image">
-                        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&h=400&fit=crop&crop=face" 
-                             alt="Художник ZUKA" loading="lazy">
+                        <img src="assets/artist-1.svg" alt="" loading="lazy" decoding="async" width="560" height="420">
                     </div>
-                    <h3>ZUKA</h3>
-                    <p>Санкт-Петербург • Каллиграффити</p>
+                    <h3>ТИПОГРАФИКА</h3>
+                    <p>Пример профиля • Каллиграффити</p>
                     <div class="artist-tags">
                         <span class="tag">Типографика</span>
                         <span class="tag">Каллиграфия</span>
                     </div>
                 </div>
-                
+
                 <div class="artist-card">
                     <div class="artist-image">
-                        <img src="https://images.unsplash.com/photo-1492562080023-ab3db95bfbce?w=400&h=400&fit=crop&crop=face" 
-                             alt="Художник TAPIR" loading="lazy">
+                        <img src="assets/artist-2.svg" alt="" loading="lazy" decoding="async" width="560" height="420">
                     </div>
-                    <h3>TAPIR</h3>
-                    <p>Екатеринбург • Персонажи</p>
+                    <h3>ПЕРСОНАЖИ</h3>
+                    <p>Пример профиля • Сюрреализм</p>
                     <div class="artist-tags">
                         <span class="tag">Персонажи</span>
                         <span class="tag">Сюрреализм</span>
@@ -141,49 +130,41 @@
         </div>
     </section>
 
-    <!-- Галерея работ -->
-    <section id="gallery" class="section">
+    <section id="schedule" class="section dark"><div class="container"><h2 class="section-title">ПРИМЕР <span class="accent">ПРОГРАММЫ</span></h2><p class="section-subtitle">Условная структура трёх дней, не афиша действующего мероприятия.</p><div class="schedule-list"><article><span>ДЕНЬ 01</span><h3>Открытие</h3><p>Знакомство с площадками и концепциями художников.</p></article><article><span>ДЕНЬ 02</span><h3>Мастер-классы</h3><p>Пример программы мастер-классов, выставок и посещения галереи.</p></article><article><span>ДЕНЬ 03</span><h3>Финальная выставка</h3><p>Обзор готовых работ и закрытие выставочной программы.</p></article></div></div></section><section id="gallery" class="section">
         <div class="container">
             <h2 class="section-title">ГАЛЕРЕЯ <span class="accent">РАБОТ</span></h2>
-            <p class="section-subtitle">Как граффити преображает пространство</p>
-            
+            <p class="section-subtitle">Примеры оформления галереи: иллюстративные фотографии Unsplash и авторская графика; это не работы участников фестиваля.</p>
+
             <!-- Добавляем контейнер с классом masonry-grid -->
             <div class="masonry-grid">
-                <div class="masonry-item">
-                    <img src="https://images.unsplash.com/photo-1517776832751-0a7e6993de03?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTZ8fGdyYWZmaXRpfGVufDB8fDB8fHww" 
-                        alt="Граффити работа 1" loading="lazy">
-                </div>
-                <div class="masonry-item">
-                    <img src="https://plus.unsplash.com/premium_photo-1693000474956-1a5d8a85befc?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8Z3JhZmZpdGl8ZW58MHx8MHx8fDA%3D" 
-                        alt="Граффити работа 2" loading="lazy">
-                </div>
-                <div class="masonry-item">
-                    <img src="https://images.unsplash.com/photo-1576096876569-0cffb1b1268d?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTV8fGdyYWZmaXRpfGVufDB8fDB8fHww" 
-                        alt="Граффити работа 3" loading="lazy">
-                </div>
-                <div class="masonry-item">
-                    <img src="https://images.unsplash.com/photo-1506021180614-27b3f7489640?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTJ8fGdyYWZmaXRpfGVufDB8fDB8fHww" 
-                        alt="Граффити работа 4" loading="lazy">
-                </div>
+                <button class="masonry-item" type="button" aria-label="Увеличить: Городские графические элементы на стене">
+                    <img src="assets/photo-1517776832751-0a7e6993de03.webp" alt="Городские графические элементы на стене" loading="lazy" decoding="async" width="600" height="900">
+                </button>
+                <button class="masonry-item" type="button" aria-label="Увеличить: Графическая композиция">
+                    <img src="assets/wall-design.svg" alt="Графическая композиция" loading="lazy" decoding="async" width="560" height="420">
+                </button>
+                <button class="masonry-item" type="button" aria-label="Увеличить: Монохромная надпись на стене">
+                    <img src="assets/photo-1576096876569-0cffb1b1268d.webp" alt="Монохромная надпись на стене" loading="lazy" decoding="async" width="507" height="900">
+                </button>
+                <button class="masonry-item" type="button" aria-label="Увеличить: Яркий уличный рисунок">
+                    <img src="assets/photo-1506021180614-27b3f7489640.webp" alt="Яркий уличный рисунок" loading="lazy" decoding="async" width="1200" height="800">
+                </button>
                 <!-- Добавляем еще 2 изображения для более интересной компоновки -->
-                <div class="masonry-item">
-                    <img src="https://images.unsplash.com/photo-1604716053460-3f66248bf8de?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8Z3JhZmZpdGl8ZW58MHx8MHx8fDA%3D" 
-                        alt="Граффити работа 5" loading="lazy">
-                </div>
-                <div class="masonry-item">
-                    <img src="https://images.unsplash.com/photo-1494026222377-872a605b54ba?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTh8fGdyYWZmaXRpfGVufDB8fDB8fHww" 
-                        alt="Граффити работа 6" loading="lazy">
-                </div>
+                <button class="masonry-item" type="button" aria-label="Увеличить: Геометрическая цветная композиция">
+                    <img src="assets/photo-1604716053460-3f66248bf8de.webp" alt="Геометрическая цветная композиция" loading="lazy" decoding="async" width="1200" height="800">
+                </button>
+                <button class="masonry-item" type="button" aria-label="Увеличить: Монохромные рисунки на воротах">
+                    <img src="assets/photo-1494026222377-872a605b54ba.webp" alt="Монохромные рисунки на воротах" loading="lazy" decoding="async" width="1200" height="800">
+                </button>
             </div>
         </div>
     </section>
 
-    <!-- Билеты и форма -->
     <section id="tickets" class="section dark">
         <div class="container">
-            <h2 class="section-title">ПРИОБРЕСТИ <span class="accent">БИЛЕТЫ</span></h2>
-            <p class="section-subtitle">Выбери подходящий вариант участия</p>
-            
+            <h2 class="section-title">ДЕМО <span class="accent">БИЛЕТОВ</span></h2>
+            <p class="section-subtitle">Стоимость условная. Билеты не продаются.</p>
+
             <div class="tickets-grid">
                 <div class="ticket-card">
                     <div class="ticket-header">
@@ -191,14 +172,14 @@
                         <div class="price">600<span>₽</span></div>
                     </div>
                     <ul class="ticket-features">
-                        <li><i class="fas fa-check"></i> Вход в выбранный день</li>
-                        <li><i class="fas fa-check"></i> Доступ ко всем зонам</li>
-                        <li><i class="fas fa-check"></i> Участие в воркшопах</li>
-                        <li><i class="fas fa-times"></i> Мерч не включён</li>
+                        <li><i class="fas fa-check" aria-hidden="true"></i> Вход в выбранный день</li>
+                        <li><i class="fas fa-check" aria-hidden="true"></i> Доступ ко всем зонам</li>
+                        <li><i class="fas fa-check" aria-hidden="true"></i> Участие в воркшопах</li>
+                        <li><i class="fas fa-times" aria-hidden="true"></i> Мерч не включён</li>
                     </ul>
                     <button class="btn-outline select-ticket" data-ticket="oneday">Выбрать</button>
                 </div>
-                
+
                 <div class="ticket-card featured">
                     <div class="featured-badge">ПОПУЛЯРНЫЙ</div>
                     <div class="ticket-header">
@@ -206,105 +187,69 @@
                         <div class="price">1500<span>₽</span></div>
                     </div>
                     <ul class="ticket-features">
-                        <li><i class="fas fa-check"></i> Вход на все 3 дня</li>
-                        <li><i class="fas fa-check"></i> Фирменная футболка</li>
-                        <li><i class="fas fa-check"></i> Набор наклеек</li>
-                        <li><i class="fas fa-check"></i> Early access</li>
+                        <li><i class="fas fa-check" aria-hidden="true"></i> Вход на все 3 дня</li>
+                        <li><i class="fas fa-check" aria-hidden="true"></i> Фирменная футболка</li>
+                        <li><i class="fas fa-check" aria-hidden="true"></i> Набор наклеек</li>
+                        <li><i class="fas fa-check" aria-hidden="true"></i> Early access</li>
                     </ul>
                     <button class="btn-primary select-ticket" data-ticket="allinclusive">Выбрать</button>
                 </div>
-                
+
                 <div class="ticket-card">
                     <div class="ticket-header">
                         <h3>ГРУППОВОЙ</h3>
                         <div class="price">400<span>₽/чел</span></div>
                     </div>
                     <ul class="ticket-features">
-                        <li><i class="fas fa-check"></i> Для групп от 5 чел</li>
-                        <li><i class="fas fa-check"></i> Вход на один день</li>
-                        <li><i class="fas fa-check"></i> Фото с художником</li>
-                        <li><i class="fas fa-times"></i> Мерч не включён</li>
+                        <li><i class="fas fa-check" aria-hidden="true"></i> Для групп от 5 чел</li>
+                        <li><i class="fas fa-check" aria-hidden="true"></i> Вход на один день</li>
+                        <li><i class="fas fa-check" aria-hidden="true"></i> Фото с художником</li>
+                        <li><i class="fas fa-times" aria-hidden="true"></i> Мерч не включён</li>
                     </ul>
                     <button class="btn-outline select-ticket" data-ticket="group">Выбрать</button>
                 </div>
             </div>
-            
+
             <!-- Форма заказа -->
             <div class="order-form" id="orderForm">
-                <h3><i class="fas fa-shopping-cart"></i> ОФОРМЛЕНИЕ ЗАКАЗА</h3>
-                <form id="ticketForm">
-                    <div class="form-row">
-                        <div class="form-group">
-                            <input type="text" placeholder="Ваше имя" required>
-                        </div>
-                        <div class="form-group">
-                            <input type="email" placeholder="Email" required>
-                        </div>
-                    </div>
-                    <div class="form-row">
-                        <div class="form-group">
-                            <input type="tel" placeholder="Телефон" required>
-                        </div>
-                        <div class="form-group">
-                            <select id="ticketType" required>
-                                <option value="">Выберите билет</option>
-                                <option value="oneday">Один день (600₽)</option>
-                                <option value="allinclusive">Всё включено (1500₽)</option>
-                                <option value="group">Групповой (400₽/чел)</option>
-                            </select>
-                        </div>
-                    </div>
-                    <div class="form-group">
-                        <textarea placeholder="Дополнительные пожелания..." rows="3"></textarea>
-                    </div>
-                    <button type="submit" class="btn-primary btn-submit">
-                        <i class="fas fa-paper-plane"></i> ОТПРАВИТЬ ЗАЯВКУ
-                    </button>
-                    <p class="form-note">
-                        <i class="fas fa-info-circle"></i> После отправки мы свяжемся с вами для подтверждения заказа.
-                    </p>
-                </form>
+                <h3><i class="fas fa-shopping-cart" aria-hidden="true"></i> ОФОРМЛЕНИЕ ЗАКАЗА</h3>
+                <form id="ticketForm"><p class="demo-muted">Локальная демонстрация расчёта. Не вводите реальные персональные данные.</p>
+<div class="form-row"><div class="form-group"><label for="gfName">Имя (пример)</label><input id="gfName" type="text" placeholder="Тест" maxlength="80" autocomplete="off" required></div><div class="form-group"><label for="gfEmail">Email (пример)</label><input id="gfEmail" type="email" placeholder="demo@example.invalid" maxlength="120" autocomplete="off" required></div></div>
+<div class="form-row"><div class="form-group"><label for="ticketType">Тип билета</label><select id="ticketType" required><option value="">Выберите билет</option><option value="oneday">Один день (600 ₽)</option><option value="allinclusive">Всё включено (1500 ₽)</option><option value="group">Групповой (400 ₽/чел)</option></select></div><div class="form-group"><label for="gfQty">Количество гостей</label><input id="gfQty" type="number" min="1" max="20" value="1" required></div></div>
+<p class="ticket-total" aria-live="polite">Итого (пример): <output id="gfTotal" for="ticketType gfQty">—</output></p>
+<button type="submit" class="btn-primary btn-submit" disabled>ПРОВЕРИТЬ РАСЧЁТ</button><p id="gfStatus" class="demo-status" role="status" aria-live="polite"></p></form>
             </div>
         </div>
     </section>
 
+    </main><!-- Секция "О фестивале" -->
+    <!-- Секция художников -->
+    <!-- Галерея работ -->
+    <!-- Билеты и форма -->
     <!-- Футер -->
     <footer class="footer">
         <div class="container">
             <div class="footer-content">
                 <div class="footer-brand">
-                    <a href="#" class="logo">СТЕНО<span>ГРАФФИЯ</span></a>
+                    <a href="#home" class="logo">СТЕНО<span>ГРАФФИЯ</span></a>
                     <p>Фестиваль уличного искусства в Челябинске</p>
-                    <div class="social-links">
-                        <a href="#"><i class="fab fa-vk"></i></a>
-                        <a href="#"><i class="fab fa-telegram"></i></a>
-                        <a href="#"><i class="fab fa-instagram"></i></a>
-                        <a href="#"><i class="fab fa-youtube"></i></a>
-                    </div>
+                    <div class="social-links"><p class="small demo-muted">Соцсети в демоверсии не подключены.</p></div>
                 </div>
-                <div class="footer-contact">
-                    <h4>КОНТАКТЫ</h4>
-                    <p><i class="fas fa-map-marker-alt"></i> Челябинск, ул. Кирова, 159</p>
-                    <p><i class="fas fa-envelope"></i> info@stenografia.ru</p>
-                    <p><i class="fas fa-phone"></i> +7 (351) 123-45-67</p>
-                </div>
+                <div class="footer-contact"><h4>КОНТАКТЫ</h4><p>Контактные данные в демонстрации не подключены.</p></div>
                 <div class="footer-nav">
                     <h4>НАВИГАЦИЯ</h4>
                     <ul>
                         <li><a href="#about">О фестивале</a></li>
                         <li><a href="#artists">Художники</a></li>
                         <li><a href="#gallery">Галерея</a></li>
-                        <li><a href="#tickets">Билеты</a></li>
+                        <li><a href="#tickets">Демо-билеты</a></li>
                     </ul>
                 </div>
             </div>
-            <div class="footer-bottom">
-                <p>&copy; 2024 СТЕНОГРАФФИЯ. Все права защищены.</p>
-                <p>Проект реализуется при поддержке администрации г. Челябинска</p>
-            </div>
+            <div class="footer-bottom"><p>«Стенография» — вымышленная концепция сайта фестиваля для портфолио.</p></div>
         </div>
-    </footer>
+    <div class="demo-footer"><span>Демо-проект · данные и отзывы условные</span><a href="../web/?project=graffiti">← Портфолио</a></div></footer>
 
-    <script src="script.js"></script>
-</body>
+    <script src="script.js?v=6a6cd23b2fc39e23d4ac42ae"></script>
+<dialog id="galleryDialog" aria-labelledby="galleryDialogTitle"><div class="lightbox-top"><h2 id="galleryDialogTitle">Иллюстрация галереи</h2><button type="button" class="lightbox-close" aria-label="Закрыть изображение">×</button></div><img id="galleryFull" src="assets/wall-design.svg" alt=""><p id="galleryCaption"></p></dialog></body>
 </html>

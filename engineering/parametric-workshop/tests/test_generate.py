@@ -6,6 +6,7 @@ import unittest
 import sys
 import subprocess
 import hashlib
+from unittest.mock import patch
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]))
 import generate as h
 
@@ -39,6 +40,8 @@ class Validation(unittest.TestCase):
     def test_scoop_boolean(self): self.expect(lambda d:d["modules"][0].update(front_scoop=1))
     def test_color_choice(self): self.expect(lambda d:d["modules"][0].update(color="purple"))
     def test_color_type(self): self.expect(lambda d:d["modules"][0].update(color=["ochre"]))
+
+    def test_huge_integer(self): self.expect(lambda d:d.update(pitch_mm=10**400))
 
 class RealCAD(unittest.TestCase):
     def test_changed_new_layout_build_roundtrip(self):
@@ -85,4 +88,14 @@ class RealCAD(unittest.TestCase):
         second=h.box(10,0,0,10,10,10)
         self.assertTrue(h.pairs([("a",first),("b",second)])["pass"])
 
+    def test_export_failure_does_not_publish_partial_package(self):
+        with tempfile.TemporaryDirectory() as td:
+            base=Path(td);out=base/"output";out.mkdir()
+            with patch.object(sys,"argv",[str(ROOT/"generate.py"),str(ROOT/"examples"/"bench44.json"),"--out",str(out),"--skip-stl","--skip-glb"]), patch.object(h,"reimport",return_value={"pass":False}):
+                self.assertNotEqual(h.main(),0)
+            self.assertFalse(any(out.iterdir()));self.assertEqual(list(base.iterdir()),[out])
+    def test_minimum_layout_real_geometry(self):
+        d={"name":"min_case","grid":[2,2],"pitch_mm":34,"border_mm":8,"base_floor_mm":4.4,"rim_height_mm":4,"wall_mm":3.8,"bin_floor_mm":5.5,"module_gap_mm":2.4,"socket_fit_per_side_mm":.2,"foot_height_mm":1.5,"socket_depth_mm":1.8,"divider_thickness_mm":3.2,"divider_fit_per_side_mm":.18,"mount_holes":True,"modules":[{"name":"one","cell":[0,0],"span":[1,1],"height_mm":19},{"name":"two","cell":[1,0],"span":[1,2],"height_mm":19}]}
+        g=h.parse(d);parts=h.build(g)
+        self.assertTrue(h.verify(g,parts)["pass"])
 if __name__=="__main__": unittest.main(verbosity=2)

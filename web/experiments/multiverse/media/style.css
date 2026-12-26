@@ -36,3 +36,13 @@
 @media(min-width:1101px) and (min-height:800px) and (max-height:849px){.media-page .scene-screen{height:300px}}
 @media(min-width:1650px) and (min-height:1000px){.media-page h1{font-size:72px}.media-page .media-masthead{padding-top:18px;padding-bottom:20px}.media-page .scene-screen{height:clamp(400px,calc(100svh - 570px),580px)}}
 @media(max-width:760px){.media-page .media-footer .concept-note{grid-column:1/-1;margin:0}.media-page .media-footer a{grid-column:2}}
+
+/* Only accessibility/overflow repair of the archived presentation. */
+.media-project>span{color:#b7281a}
+.chapter-inspector>span,.timeline-heading>p,.concept-note{color:#515958}
+.chapter-question>span,.chapter-path>span,.chapter-coordinates>span,.chapter-demo>span,.graphics-track>span,.captions-track>span{color:#424d52}
+@media(max-width:380px){.transport{flex-wrap:wrap;column-gap:8px;row-gap:7px}.transport .speed-picker{margin-left:0}.transport button,.transport select{min-height:36px}}
+.media-page .media-project>span{color:#b7281a}
+.media-page .chapter-inspector>span,.media-page .timeline-heading>p,.media-page .concept-note{color:#515958}
+.media-page .chapter-question>span,.media-page .chapter-path>span,.media-page .chapter-coordinates>span,.media-page .chapter-demo>span,.media-page .graphics-track>span,.media-page .captions-track>span{color:#424d52}
+.media-page .chapter-track span{opacity:1;color:#424d52}

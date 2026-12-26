@@ -25,12 +25,14 @@ function render(track=false){
   labels.forEach(([id,a,b])=>{const el=$(id),dx=b.x-a.x,dy=b.y-a.y,length=Math.hypot(dx,dy);el.setAttribute('x',(a.x+b.x)/2+dy/length*29);el.setAttribute('y',(a.y+b.y)/2-dx/length*29);el.setAttribute('text-anchor','middle');});
   $('#r-angle1').value=degree(result.theta1);$('#r-angle2').value=degree(result.theta2);
   if(document.activeElement!==inputX)inputX.value=point.x.toFixed(0);if(document.activeElement!==inputY)inputY.value=point.y.toFixed(0);
-  $('#r-status').textContent=result.reachable?'Цель достижима':'Вне рабочей области';$('#r-status').classList.toggle('is-outside',!result.reachable);
+  const reachability=result.reachable?'Цель достижима':'Вне рабочей области';if($('#r-status').textContent!==reachability)$('#r-status').textContent=reachability;$('#r-status').classList.toggle('is-outside',!result.reachable);
   $('#r-unreachable-line').toggleAttribute('hidden',result.reachable);line('#r-unreachable-line',end,desired);
   $('#r-control-note').textContent=result.reachable?'Два звена, две ветви решения. Обе приводят инструмент в одну точку.':'Цель находится вне кольца 40–280 мм. Инструмент показан в ближайшей достижимой точке.';
   if(track&&result.reachable)updateTrace(result.end);
 }
-function setPoint(x,y,track=false){point={x:clamp(x,-350,350),y:clamp(y,-350,350)};render(track);}
+function setPoint(x,y,track=false){point={x:clamp(x,-350,350),y:clamp(y,-350,350)};render(track);
+  if(document.activeElement!==inputX&&document.activeElement!==inputY){[inputX,inputY].forEach(input=>input.removeAttribute('aria-invalid'));showInputError(false);}
+}
 function setPlaying(value){
   playing=value;$('#r-play').setAttribute('aria-pressed',String(value));$('#r-play-icon').textContent=value?'Ⅱ':'▶';$('#r-play-label').textContent=value?'Приостановить':'Запустить траекторию';
   if(value){lastTime=null;frame=requestAnimationFrame(tick);}else{if(frame!==null)cancelAnimationFrame(frame);frame=null;lastTime=null;}
@@ -60,9 +62,31 @@ target.addEventListener('keydown',event=>{
   if(delta){event.preventDefault();setPlaying(false);setPoint(point.x+delta[0],point.y+delta[1],true);}
   if(event.key==='Home'){event.preventDefault();setPlaying(false);setPoint(initial.x,initial.y);}
 });
-function inputPoint(){const x=inputX.valueAsNumber,y=inputY.valueAsNumber;if(!Number.isFinite(x)||!Number.isFinite(y))return;setPlaying(false);setPoint(x,y,true);}
+function showInputError(invalid){
+  const note=$('#r-input-error');
+  note.classList.toggle('is-error',invalid);
+  const message=invalid?'Ошибка ввода. Цель не изменена.':'Целые числа от −350 до 350 мм.';if(note.textContent!==message)note.textContent=message;
+}
+function inputPoint(){
+  const x=inputX.valueAsNumber,y=inputY.valueAsNumber;
+  setPlaying(false);
+  const fields=[inputX,inputY];
+  const invalid=fields.filter(input=>!input.validity.valid || !Number.isFinite(input.valueAsNumber));
+  fields.forEach(input=>{if(invalid.includes(input))input.setAttribute('aria-invalid','true');else input.removeAttribute('aria-invalid');});
+  showInputError(invalid.length!==0);
+  if(invalid.length)return;
+  setPoint(x,y,true);
+}
 inputX.addEventListener('input',inputPoint);inputY.addEventListener('input',inputPoint);
-[inputX,inputY].forEach(input=>input.addEventListener('blur',()=>{inputX.value=point.x.toFixed(0);inputY.value=point.y.toFixed(0);}));
+function resetCoordinateFields(){
+  inputX.value=point.x.toFixed(0);inputY.value=point.y.toFixed(0);
+  [inputX,inputY].forEach(input=>input.removeAttribute('aria-invalid'));
+  showInputError(false);
+}
+[inputX,inputY].forEach(input=>input.addEventListener('blur',()=>{
+  if(inputX.getAttribute('aria-invalid')==='true'||inputY.getAttribute('aria-invalid')==='true')resetCoordinateFields();
+  else {inputX.value=point.x.toFixed(0);inputY.value=point.y.toFixed(0);}
+}));
 $$('[data-elbow]').forEach(button=>button.addEventListener('click',()=>{branch=Number(button.dataset.elbow);$$('[data-elbow]').forEach(b=>b.setAttribute('aria-pressed',String(Number(b.dataset.elbow)===branch)));render();}));
 $$('[data-path]').forEach(button=>button.addEventListener('click',()=>choosePath(button.dataset.path)));
 $('#r-speed').addEventListener('input',event=>{speed=Number(event.target.value);$('#r-speed-value').value=`${speed} мм/с`;});

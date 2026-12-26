@@ -12,6 +12,9 @@ from dataclasses import dataclass
 import itertools
 import json
 import math
+import os
+import shutil
+import tempfile
 from pathlib import Path
 import struct
 import sys
@@ -73,7 +76,7 @@ def obj(d, keys, label):
 
 def number(d, key, lo, hi, label="config"):
     value = d[key]
-    require(type(value) in (float, int) and math.isfinite(value) and lo <= value <= hi,
+    require(type(value) in (float, int) and lo <= value <= hi and math.isfinite(value),
             f"{label}.{key}: expected number in [{lo}, {hi}]")
     return float(value)
 
@@ -432,6 +435,47 @@ def write_glb(path,parts):
     return dict(parts=len(counts),triangles=sum(p["triangles"] for p in counts),vertices=sum(p["vertices"] for p in counts),counts=counts,bytes=path.stat().st_size)
 
 
+def output_available(path):
+    if os.path.lexists(path) and (path.is_symlink() or not path.is_dir() or any(path.iterdir())):
+        raise ConfigError("Refusing to overwrite an existing file, symlink or non-empty output directory.")
+
+
+def write_deliverables(cfg,v,parts,qa,out,stl,t):
+    name=cfg["name"]
+    assy=cq.Assembly(name="BENCHCASE")
+    for p in parts:
+        rgb=MATERIALS[p.material][0][:3]
+        assy.add(p.shape,name=p.name,color=cq.Color(*rgb))
+    step=out/"assembly.step"
+    assy.save(str(step),mode="default")
+    qa["step_reimport"]=reimport_step(step,parts)
+    if not qa["step_reimport"]["passed"]:
+        raise RuntimeError("STEP reimport failed; no deliverable published.")
+    qa["glb"]=write_glb(out/"assembly.glb",parts)
+    qa.update(configuration=cfg,units="mm",cadquery_version=cq.__version__,
+              validation_seconds=round(time.monotonic()-t,3),precision_notes="0.001 mm numerical dimension threshold, 0.0001 mm3 overlap; not manufacturing tolerances",
+              scope="Geometric demonstration only. No mass, load, thread/insert, thermal, electrical, ingress or production certification.")
+    qa["passed"] &= qa["step_reimport"]["passed"]
+    (out/"verification.json").write_text(json.dumps(qa,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
+    (out/"config.json").write_text(json.dumps(cfg,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
+    with (out/"bom.csv").open("w",encoding="utf-8-sig",newline="") as f:
+        writer=csv.writer(f);writer.writerow(["id","designation_ru","quantity","total_geometric_volume_mm3","note"])
+        for key in LABELS:
+            ps=[p for p in parts if p.qty_key==key]
+            if ps:
+                note="Концепт; резьба и крепление не специфицированы" if key.startswith("screw") or key=="foot" else "Геометрическая модель"
+                writer.writerow([key,LABELS[key],len(ps),round(sum(vol(p.shape) for p in ps),3),note])
+    if stl:
+        with tempfile.TemporaryDirectory(dir=out) as temp,zipfile.ZipFile(out/"candidate_parts_mm.zip","w",zipfile.ZIP_DEFLATED) as z:
+            for p in parts:
+                if p.qty_key.startswith("screw") or p.qty_key=="foot": continue
+                dest=Path(temp)/f"{p.name}.stl"
+                # Preserve native common datum. Do not prescribe machine orientation or slicer settings.
+                require(p.shape.exportStl(str(dest),tolerance=.10,angularTolerance=.18,relative=False),"STL export failed")
+                z.write(dest,dest.name)
+    return qa
+
+
 def main():
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument("config",type=Path)
@@ -440,51 +484,40 @@ def main():
     args=parser.parse_args()
     t=time.monotonic()
     try:
-        cfg=json.loads(args.config.read_text(encoding="utf-8"))
+        # Fail before expensive CAD work, and never write into an existing file.
+        output_available(args.out)
+    except (OSError,ValueError) as err:
+        print(str(err),file=sys.stderr);return 4
+    try:
+        cfg=json.loads(args.config.read_text(encoding="utf-8-sig"))
         v,parts=build(cfg)
-    except (OSError,ValueError,TypeError) as err:
-        print(f"Configuration rejected: {err}",file=sys.stderr);return 2
-    qa=validate_geometry(v,parts)
-    if not qa["passed"]:
-        print(json.dumps(qa,indent=2,ensure_ascii=False),file=sys.stderr)
-        print("Geometry validation failed; no deliverable exported.",file=sys.stderr)
-        return 3
-    if args.out.exists() and any(args.out.iterdir()):
-        print("Refusing to overwrite a non-empty output directory.",file=sys.stderr);return 4
-    args.out.mkdir(parents=True,exist_ok=True)
-    name=cfg["name"]
-    assy=cq.Assembly(name="BENCHCASE")
-    for p in parts:
-        rgb=MATERIALS[p.material][0][:3]
-        assy.add(p.shape,name=p.name,color=cq.Color(*rgb))
-    step=args.out/"assembly.step"
-    assy.save(str(step),mode="default")
-    qa["step_reimport"]=reimport_step(step,parts)
-    qa["glb"]=write_glb(args.out/"assembly.glb",parts)
-    qa.update(configuration=cfg,units="mm",cadquery_version=cq.__version__,
-              validation_seconds=round(time.monotonic()-t,3),precision_notes="0.001 mm numerical dimension threshold, 0.0001 mm3 overlap; not manufacturing tolerances",
-              scope="Geometric demonstration only. No mass, load, thread/insert, thermal, electrical, ingress or production certification.")
-    qa["passed"] &= qa["step_reimport"]["passed"]
-    (args.out/"verification.json").write_text(json.dumps(qa,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
-    (args.out/"config.json").write_text(json.dumps(cfg,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
-    with (args.out/"bom.csv").open("w",encoding="utf-8-sig",newline="") as f:
-        writer=csv.writer(f);writer.writerow(["id","designation_ru","quantity","total_geometric_volume_mm3","note"])
-        for key in LABELS:
-            ps=[p for p in parts if p.qty_key==key]
-            if ps:
-                note="Концепт; резьба и крепление не специфицированы" if key.startswith("screw") or key=="foot" else "Геометрическая модель"
-                writer.writerow([key,LABELS[key],len(ps),round(sum(vol(p.shape) for p in ps),3),note])
-    if args.stl:
-        import tempfile
-        with tempfile.TemporaryDirectory(dir=args.out) as temp,zipfile.ZipFile(args.out/"candidate_parts_mm.zip","w",zipfile.ZIP_DEFLATED) as z:
-            for p in parts:
-                if p.qty_key.startswith("screw") or p.qty_key=="foot": continue
-                dest=Path(temp)/f"{p.name}.stl"
-                # Preserve native common datum. Do not prescribe machine orientation or slicer settings.
-                require(p.shape.exportStl(str(dest),tolerance=.10,angularTolerance=.18,relative=False),"STL export failed")
-                z.write(dest,dest.name)
-    print(f"{name}: {len(parts)} bodies, {qa['all_pairs']} pair checks, {len(qa['probes'])} aperture/bore probes, STEP reimport {'PASS' if qa['step_reimport']['passed'] else 'FAIL'}, {qa['glb']['triangles']} GLB triangles; {qa['validation_seconds']} s")
-    return 0 if qa["passed"] else 5
+    except Exception as err:
+        print(f"Configuration rejected: {type(err).__name__}: {err}",file=sys.stderr);return 2
+    stage=None
+    try:
+        qa=validate_geometry(v,parts)
+        if not qa["passed"]:
+            print(json.dumps(qa,indent=2,ensure_ascii=False),file=sys.stderr)
+            print("Geometry validation failed; no deliverable exported.",file=sys.stderr);return 3
+        args.out.parent.mkdir(parents=True,exist_ok=True)
+        stage=Path(tempfile.mkdtemp(prefix=".benchcase-",dir=args.out.parent))
+        write_deliverables(cfg,v,parts,qa,stage,args.stl,t)
+        # Promote one complete directory only after all exports and reimport
+        # succeed. Failed exports never appear as an apparently usable kit.
+        output_available(args.out)
+        was_empty=args.out.exists()
+        if was_empty: args.out.rmdir()
+        try:
+            stage.rename(args.out);stage=None
+        except Exception:
+            if was_empty and not os.path.lexists(args.out): args.out.mkdir()
+            raise
+        print(f"{cfg['name']}: {len(parts)} bodies, {qa['all_pairs']} pair checks, {len(qa['probes'])} aperture/bore probes, STEP reimport PASS, {qa['glb']['triangles']} GLB triangles; {qa['validation_seconds']} s")
+        return 0
+    except Exception as err:
+        print(f"Export rejected: {type(err).__name__}: {err}",file=sys.stderr);return 5
+    finally:
+        if stage is not None: shutil.rmtree(stage,ignore_errors=True)
 
 
 if __name__=="__main__":

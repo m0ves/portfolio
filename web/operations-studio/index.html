@@ -8,8 +8,10 @@
   <title>ORBITAL OPS — Диспетчерская заказов</title>
   <link rel="icon" type="image/svg+xml" href="assets/mark.svg">
   <link rel="preload" href="assets/onest.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="style.css">
-  <script type="module" src="app.mjs"></script>
+  <link rel="stylesheet" href="style.css?v=b3363d7edee9af713158ac1f">
+  <!-- Portfolio asset version map -->
+<script type="importmap">{"imports":{"./domain.mjs":"./domain.mjs?v=f9614140981de66dc737ae38","./fixture.mjs":"./fixture.mjs?v=216e26eed11f275990985211","./icons.mjs":"./icons.mjs?v=dea8fda5514ad2a92e2d9c64","./view.mjs":"./view.mjs?v=4a98237164f8d4dec217e0e2"}}</script>
+<script type="module" src="app.mjs?v=eecfc2b36b5eb9672fcf462c"></script>
 </head>
 <body>
   <a class="skip" href="#workspace">К рабочей области</a>
@@ -33,14 +35,14 @@
     <div class="body">
       <header class="topbar">
         <div class="breadcrumbs"><span>Рабочее пространство</span><span data-icon="chevron"></span><strong id="breadcrumb">Диспетчерская</strong></div>
-        <div class="topbar-actions"><span class="demo-label"><i></i>ДЕМО</span><span class="sep" aria-hidden="true"></span><button type="button" class="icon-button" id="data-top" title="Данные и экспорт" aria-label="Данные и экспорт"><span data-icon="database"></span><span class="data-top-label">Данные</span></button><span class="user-avatar" aria-label="Демонстрационная роль: диспетчер">ОД</span></div>
+        <div class="topbar-actions"><span class="demo-label"><i></i>ДЕМО</span><span class="sep" aria-hidden="true"></span><button type="button" class="icon-button" id="data-top" title="Данные и экспорт" aria-label="Данные и экспорт"><span data-icon="database"></span><span class="data-top-label">Данные</span></button><span class="user-avatar" role="img" aria-label="Демонстрационная роль: диспетчер">ОД</span></div>
       </header>
       <main class="content" id="workspace" tabindex="-1">
-        <header class="page-head"><div><div class="eyebrow"><span class="accent-line"></span> ОПЕРАЦИОННЫЙ КОНТУР <span>/</span> 01</div><h1 id="page-title">Диспетчерская</h1><p id="page-subtitle">Ведите заказы от планирования до приёмки.</p></div><div class="page-actions"><div class="date-pill"><span data-icon="calendar"></span><span>Срез <strong id="reference-date"></strong></span></div><button type="button" class="primary" id="new-order"><span data-icon="plus"></span>Новый заказ</button></div></header>
-        <div id="storage-warning" class="warning-panel" hidden></div>
+        <header class="page-head"><div><div class="eyebrow"><span class="accent-line"></span> ОПЕРАЦИОННЫЙ КОНТУР <span>/</span> 01</div><h1 id="page-title">Диспетчерская</h1><p id="page-subtitle">Ведите заказы от планирования до приёмки.</p></div><div class="page-actions"><div class="date-pill"><span data-icon="calendar"></span><span>Срез <strong id="reference-date"></strong></span></div><button type="button" class="primary" id="new-order"><span data-icon="plus"></span><span id="new-order-label">Новый заказ</span></button></div></header>
+        <div id="storage-warning" class="warning-panel" hidden><p data-storage-message role="status"></p><button type="button" class="text-btn" data-load-saved hidden>Загрузить сохранённую копию</button></div>
         <section id="metrics" class="metrics" aria-label="Показатели заказов"></section>
         <section id="work-view" class="work-view" aria-label="Рабочие заказы">
-          <div class="section-head"><div class="section-title"><h2 id="work-heading">Поток заказов</h2><span id="result-count" class="count-pill" aria-live="polite"></span></div><div id="view-switch" class="view-switch" aria-label="Вид заказов"><button type="button" data-view="board" class="switch-btn" aria-pressed="true"><span data-icon="board"></span>Доска</button><button type="button" data-view="registry" class="switch-btn" aria-pressed="false"><span data-icon="list"></span>Реестр</button></div></div>
+          <div class="section-head"><div class="section-title"><h2 id="work-heading">Поток заказов</h2><span id="result-count" class="count-pill" aria-live="polite"></span></div><div id="view-switch" class="view-switch" role="group" aria-label="Вид заказов"><button type="button" data-view="board" class="switch-btn" aria-pressed="true"><span data-icon="board"></span>Доска</button><button type="button" data-view="registry" class="switch-btn" aria-pressed="false"><span data-icon="list"></span>Реестр</button></div></div>
           <div class="toolbar filters-collapsed" id="toolbar">
             <label class="search-wrap"><span data-icon="search"></span><span class="sr">Поиск заказов</span><input id="search" type="search" placeholder="Поиск по заказам…" autocomplete="off"><kbd aria-hidden="true">/</kbd></label>
             <button type="button" class="secondary mobile-filter-btn" id="mobile-filters" aria-expanded="false" aria-controls="filter-options"><span data-icon="filter"></span><span id="mobile-filter-label">Фильтры</span></button>
@@ -66,10 +68,10 @@
   </dialog>
   <dialog id="data-dialog" class="modal" aria-labelledby="data-title">
     <div class="modal-head"><div><div class="eyebrow">ЛОКАЛЬНАЯ КОПИЯ</div><h2 id="data-title">Данные и экспорт</h2></div><button type="button" class="icon-button" aria-label="Закрыть" data-close="data-dialog"><span data-icon="cross"></span></button></div>
-    <p class="muted modal-intro">Сохраните рабочий срез или восстановите его из JSON. Сервер не используется.</p>
+    <p class="muted modal-intro">Сохраните рабочий срез или восстановите его из JSON. Сервер не используется.</p><div class="warning-panel" data-storage-block hidden><p data-storage-message role="status"></p><button type="button" class="text-btn" data-load-saved hidden>Загрузить сохранённую копию</button></div>
     <div class="data-actions"><button type="button" class="outline-card" id="export-json"><span class="action-icon" data-icon="download"></span><span><strong>Экспорт JSON</strong><small>Все заказы и история · для восстановления</small></span><span data-icon="chevron"></span></button><button type="button" class="outline-card" id="export-csv"><span class="action-icon" data-icon="download"></span><span><strong>Экспорт CSV</strong><small>Полный реестр · Excel / таблицы</small></span><span data-icon="chevron"></span></button></div><p id="export-status" class="small-muted" role="status"></p>
     <hr>
-    <label class="field import-label"><span>Импорт рабочей копии</span><input type="file" id="import-file" accept=".json,application/json"><small>ORBITAL OPS v1, до 1 МБ. Проверяются поля и граф зависимостей.</small></label>
+    <label class="field import-label"><span>Импорт рабочей копии</span><input type="file" id="import-file" accept=".json,application/json"><small>ORBITAL OPS v1, до 2 МБ. Проверяются поля и граф зависимостей.</small></label>
     <div id="import-preview" aria-live="polite"></div><button type="button" class="primary full" id="import-confirm" hidden>Заменить рабочую копию</button>
     <hr><button type="button" class="text-btn destructive" id="reset-demo"><span data-icon="reset"></span>Вернуть исходные демо-данные</button><p class="small-muted">Текущая рабочая копия будет заменена только после подтверждения.</p>
   </dialog>

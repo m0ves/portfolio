@@ -6,8 +6,8 @@ from pathlib import Path
 from urllib.parse import urlsplit,unquote
 from playwright.sync_api import sync_playwright
 ROOT=Path(__file__).resolve().parents[1]
-OUT=Path(os.environ.get("TESSERA_BROWSER_OUT",str(ROOT.parent.parent/"browser-evidence")));OUT.mkdir(parents=True,exist_ok=True)
-SHARED=Path(os.environ.get("TESSERA_PORTFOLIO_REPO",str(ROOT.parents[2]/"portfolio26-repo")))
+OUT=Path(os.environ["TESSERA_BROWSER_OUT"]) if "TESSERA_BROWSER_OUT" in os.environ else Path(tempfile.mkdtemp(prefix="tessera-browser-"));OUT.mkdir(parents=True,exist_ok=True)
+SHARED=Path(os.environ.get("TESSERA_PORTFOLIO_REPO",str(ROOT.parents[1])))
 prefix="/portfolio/engineering/parametric-retail/"
 class Handler(SimpleHTTPRequestHandler):
  def log_message(self,*a):pass

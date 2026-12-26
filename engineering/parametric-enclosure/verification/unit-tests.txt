@@ -1,27 +1,28 @@
-test_bool_width (test_generate.Contract.test_bool_width) ... ok
-test_cli_rejects_bad_json (test_generate.Contract.test_cli_rejects_bad_json) ... ok
-test_crossed_vent (test_generate.Contract.test_crossed_vent) ... ok
-test_examples (test_generate.Contract.test_examples) ... ok
-test_extra_field (test_generate.Contract.test_extra_field) ... ok
-test_low_cavity (test_generate.Contract.test_low_cavity) ... ok
-test_missing_field (test_generate.Contract.test_missing_field) ... ok
-test_nan (test_generate.Contract.test_nan) ... ok
-test_negative (test_generate.Contract.test_negative) ... ok
-test_non_catalog (test_generate.Contract.test_non_catalog) ... ok
-test_port_boss (test_generate.Contract.test_port_boss) ... ok
-test_port_edge (test_generate.Contract.test_port_edge) ... ok
-test_port_overlap (test_generate.Contract.test_port_overlap) ... ok
-test_port_radius (test_generate.Contract.test_port_radius) ... ok
-test_refuses_overwrite (test_generate.Contract.test_refuses_overwrite) ... ok
-test_too_high_tray (test_generate.Contract.test_too_high_tray) ... ok
-test_too_wide_tray (test_generate.Contract.test_too_wide_tray) ... ok
-test_unknown_port (test_generate.Contract.test_unknown_port) ... ok
-test_vent_boss (test_generate.Contract.test_vent_boss) ... ok
-test_vent_edge (test_generate.Contract.test_vent_edge) ... ok
-test_zero_bank (test_generate.Contract.test_zero_bank) ... ok
-test_zero_clearance (test_generate.Contract.test_zero_clearance) ... ok
-
-----------------------------------------------------------------------
-Ran 22 tests in 6.257s
-
+test_bool_width (test_generate.Contract.test_bool_width)
+test_cli_rejects_bad_json (test_generate.Contract.test_cli_rejects_bad_json)
+test_crossed_vent (test_generate.Contract.test_crossed_vent)
+test_examples (test_generate.Contract.test_examples)
+test_existing_file_and_symlink_are_not_output_dirs (test_generate.Contract.test_existing_file_and_symlink_are_not_output_dirs)
+test_extra_field (test_generate.Contract.test_extra_field)
+test_huge_integer_rejected_cleanly (test_generate.Contract.test_huge_integer_rejected_cleanly)
+test_low_cavity (test_generate.Contract.test_low_cavity)
+test_minimum_body_new_geometry (test_generate.Contract.test_minimum_body_new_geometry)
+test_missing_field (test_generate.Contract.test_missing_field)
+test_nan (test_generate.Contract.test_nan)
+test_negative (test_generate.Contract.test_negative)
+test_non_catalog (test_generate.Contract.test_non_catalog)
+test_port_boss (test_generate.Contract.test_port_boss)
+test_port_edge (test_generate.Contract.test_port_edge)
+test_port_overlap (test_generate.Contract.test_port_overlap)
+test_port_radius (test_generate.Contract.test_port_radius)
+test_refuses_overwrite (test_generate.Contract.test_refuses_overwrite)
+test_step_reimport_failure_does_not_publish_partial_package (test_generate.Contract.test_step_reimport_failure_does_not_publish_partial_package)
+test_too_high_tray (test_generate.Contract.test_too_high_tray)
+test_too_wide_tray (test_generate.Contract.test_too_wide_tray)
+test_unknown_port (test_generate.Contract.test_unknown_port)
+test_vent_boss (test_generate.Contract.test_vent_boss)
+test_vent_edge (test_generate.Contract.test_vent_edge)
+test_zero_bank (test_generate.Contract.test_zero_bank)
+test_zero_clearance (test_generate.Contract.test_zero_clearance)
+Ran 26 tests in 18.968s
 OK

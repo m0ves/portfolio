@@ -11,6 +11,9 @@ from dataclasses import dataclass
 import hashlib
 import json
 import math
+import os
+import shutil
+import tempfile
 from pathlib import Path
 import re
 import sys
@@ -40,10 +43,10 @@ class ConfigError(ValueError):
 def number(v: Any, name: str, lo: float, hi: float) -> float:
     if isinstance(v, bool) or not isinstance(v, (int, float)):
         raise ConfigError(f"{name}: numeric value required")
-    x = float(v)
-    if not math.isfinite(x) or not lo <= x <= hi:
+    # Bound before float conversion: a huge JSON integer otherwise overflows.
+    if not lo <= v <= hi:
         raise ConfigError(f"{name}: require {lo} <= value <= {hi}")
-    return x
+    return float(v)
 
 def integer(v: Any, name: str, lo: int, hi: int) -> int:
     if type(v) is not int or not lo <= v <= hi:
@@ -503,6 +506,11 @@ def export(g,parts,source_path,outdir,skip_stl=False,skip_glb=False):
             writer.writerow([p.name,p.kind,p.owner,1,*[round(d,5) for d in dims(p.shape)],round(p.shape.Volume(),5),file])
     return {"step":str(layout.name),"step_sha256":sha(layout),"config_sha256":sha(source_path)}
 
+def output_available(path:Path):
+    if os.path.lexists(path) and (path.is_symlink() or not path.is_dir() or any(path.iterdir())):
+        raise ConfigError("--out must be a new or empty directory (protects previous artifacts)")
+
+
 def main():
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument("config",type=Path)
@@ -511,28 +519,42 @@ def main():
     parser.add_argument("--skip-glb",action="store_true",help="omit visual GLB")
     args=parser.parse_args()
     start=time.monotonic()
+    stage=None
     try:
-        g=parse(json.loads(args.config.read_text(encoding="utf-8")))
-        if args.out.exists() and (not args.out.is_dir() or any(args.out.iterdir())):
-            raise ConfigError("--out must be a new or empty directory (protects previous artifacts)")
+        output_available(args.out)
+        g=parse(json.loads(args.config.read_text(encoding="utf-8-sig")))
         parts=build(g)
         report=verify(g,parts)
         if not report["pass"]:
             raise RuntimeError(json.dumps(report,indent=2))
-        exports=export(g,parts,args.config,args.out,args.skip_stl,args.skip_glb)
-        imp=reimport(args.out/"assembly.step",parts)
+        args.out.parent.mkdir(parents=True,exist_ok=True)
+        stage=Path(tempfile.mkdtemp(prefix=".gridform-",dir=args.out.parent))
+        exports=export(g,parts,args.config,stage,args.skip_stl,args.skip_glb)
+        imp=reimport(stage/"assembly.step",parts)
         report.update({"layout":g.name,"units":"mm","cadquery":cq.__version__,"reimported_step":imp,
                        "files":exports,"all_pass":report["pass"] and imp["pass"],
                        "part_manifest":[{"name":p.name,"owner":p.owner,"type":p.kind,"bbox_mm":bbox(p.shape),
                                          "volume_mm3":p.shape.Volume(),"color_srgb":p.color} for p in parts],
                        "runtime_seconds":round(time.monotonic()-start,3)})
-        (args.out/"verification.json").write_text(json.dumps(report,indent=2,ensure_ascii=False)+"\n",encoding="utf-8")
-        print(f"{g.name}: {len(parts)} native solids; STEP reimport {'PASS' if imp['pass'] else 'FAIL'}, "
+        if not report["all_pass"]:
+            raise RuntimeError("STEP round-trip verification failed; no deliverable published")
+        (stage/"verification.json").write_text(json.dumps(report,indent=2,ensure_ascii=False)+"\n",encoding="utf-8")
+        output_available(args.out)
+        was_empty=args.out.exists()
+        if was_empty: args.out.rmdir()
+        try:
+            stage.rename(args.out);stage=None
+        except Exception:
+            if was_empty and not os.path.lexists(args.out): args.out.mkdir()
+            raise
+        print(f"{g.name}: {len(parts)} native solids; STEP reimport PASS, "
               f"extraction {report['sampled_vertical_extraction']['pair_checks']} pair checks in "
               f"{report['runtime_seconds']} s")
-        return 0 if report["all_pass"] else 1
-    except (OSError,ValueError,RuntimeError) as err:
-        print(f"GRIDFORM: {err}",file=sys.stderr)
+        return 0
+    except Exception as err:
+        print(f"GRIDFORM: {type(err).__name__}: {err}",file=sys.stderr)
         return 1
+    finally:
+        if stage is not None: shutil.rmtree(stage,ignore_errors=True)
 if __name__=="__main__":
     raise SystemExit(main())

@@ -11,7 +11,7 @@ export function createViewer(container,onLost){
   renderer.toneMapping=THREE.ACESFilmicToneMapping;
   renderer.toneMappingExposure=1.18;
   renderer.outputColorSpace=THREE.SRGBColorSpace;
-  renderer.shadowMap.enabled=true;renderer.shadowMap.type=THREE.PCFSoftShadowMap;
+  renderer.shadowMap.enabled=true;renderer.shadowMap.type=THREE.PCFShadowMap;
   container.replaceChildren(renderer.domElement);
   const camera=new THREE.PerspectiveCamera(33,1,.005,10);
   camera.position.set(.4,.3,.45);
@@ -19,7 +19,9 @@ export function createViewer(container,onLost){
   controls.enableDamping=false;controls.enablePan=true;controls.zoomSpeed=.8;
   controls.minDistance=.05;controls.maxDistance=2;
   controls.addEventListener('change',draw);
-  renderer.domElement.addEventListener('webglcontextlost',event=>{event.preventDefault();onLost()});
+  let disposed=false,frame=0;
+  const contextLost=event=>{event.preventDefault();if(!disposed)onLost()};
+  renderer.domElement.addEventListener('webglcontextlost',contextLost);
   const env=new RoomEnvironment();
   const pmrem=new THREE.PMREMGenerator(renderer);
   const environment=pmrem.fromScene(env,.04);scene.environment=environment.texture;
@@ -35,14 +37,14 @@ export function createViewer(container,onLost){
   let holder=null,movable=[],scale=.2,visible=true,isIntersecting=true,request=0,amount=0;
   let desiredView='iso',redraw=true;
   function draw(){
-    if(!visible||!isIntersecting||!container.clientWidth||!container.clientHeight)return;
+    if(disposed||document.hidden||!visible||!isIntersecting||!container.clientWidth||!container.clientHeight)return;
     redraw=true;
     // Render on input/resize/load; no autonomous animation loop.
     if(!draw.pending){
       draw.pending=true;
-      requestAnimationFrame(()=>{
-        draw.pending=false;
-        if(!visible||!isIntersecting||!redraw)return;
+      frame=requestAnimationFrame(()=>{
+        draw.pending=false;frame=0;
+        if(disposed||document.hidden||!visible||!isIntersecting||!redraw)return;
         redraw=false;renderer.render(scene,camera);
       });
     }
@@ -56,9 +58,8 @@ export function createViewer(container,onLost){
   const io=new IntersectionObserver(entries=>{
     isIntersecting=entries[0]?.isIntersecting??true;if(isIntersecting)draw();
   });io.observe(container);
-  document.addEventListener('visibilitychange',()=>{
-    if(!document.hidden)draw();
-  });
+  const visibility=()=>{if(!document.hidden)draw();};
+  document.addEventListener('visibilitychange',visibility);
   function dispose(obj){
     if(!obj)return;
     obj.traverse(n=>{
@@ -103,7 +104,7 @@ export function createViewer(container,onLost){
   async function load(url){
     const id=++request;
     const gltf=await new GLTFLoader().loadAsync(url);
-    if(id!==request){dispose(gltf.scene);return null}
+    if(disposed||id!==request){dispose(gltf.scene);return null}
     if(holder){scene.remove(holder);dispose(holder)}
     holder=gltf.scene;scene.add(holder);
     movable=[];let triangles=0;
@@ -123,5 +124,33 @@ export function createViewer(container,onLost){
     resize();setView(desiredView);draw();
     return {parts:movable.length,triangles};
   }
-  return {load,setVisible,setView,explode};
+  function keyOrbit(e){
+    if(disposed||e.target!==container||!holder)return;
+    const orbit=new THREE.Spherical().setFromVector3(camera.position.clone().sub(controls.target));
+    const a=THREE.MathUtils.degToRad(10);
+    if(e.key==='ArrowLeft')orbit.theta-=a;else if(e.key==='ArrowRight')orbit.theta+=a;
+    else if(e.key==='ArrowUp')orbit.phi-=a;else if(e.key==='ArrowDown')orbit.phi+=a;
+    else if(e.key==='+'||e.key==='=')orbit.radius*=.9;else if(e.key==='-')orbit.radius*=1.1;
+    else if(e.key==='Home'){e.preventDefault();setView('iso');return;}else return;
+    e.preventDefault();orbit.phi=THREE.MathUtils.clamp(orbit.phi,.05,Math.PI-.05);
+    orbit.radius=THREE.MathUtils.clamp(orbit.radius,controls.minDistance,controls.maxDistance);
+    camera.position.copy(controls.target).add(new THREE.Vector3().setFromSpherical(orbit));controls.update();draw();
+  }
+  container.addEventListener('keydown',keyOrbit);
+  function close(){
+    if(disposed)return;
+    disposed=true;request++;visible=false;
+    if(frame)cancelAnimationFrame(frame);
+    ro.disconnect();io.disconnect();document.removeEventListener('visibilitychange',visibility);
+    container.removeEventListener('keydown',keyOrbit);
+    renderer.domElement.removeEventListener('webglcontextlost',contextLost);
+    controls.dispose();dispose(holder);holder=null;
+    dispose(ground);environment.dispose();
+    scene.traverse(n=>{if(n.shadow)n.shadow.dispose()});
+    const context=renderer.getContext();
+    renderer.dispose();
+    if(!context.isContextLost())renderer.forceContextLoss();
+    renderer.domElement.remove();
+  }
+  return {load,setVisible,setView,explode,dispose:close};
 }

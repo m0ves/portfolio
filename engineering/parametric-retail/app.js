@@ -1,28 +1,37 @@
 import {CASES} from './data.js';
-import {validateConfig,maxSlot,envelope,deckHeights,readSlots,numbersOkay} from './config.mjs';
+import {validateConfig,configError,maxSlot,envelope,deckHeights,readSlots,numbersOkay} from './config.mjs';
 const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
 const fmt=x=>Number(x).toLocaleString('ru-RU',{maximumFractionDigits:2});
-const state={active:CASES.find(x=>x.key==='atelier'),viewer:null,enabled:false,rev:0};
+const state={active:CASES.find(x=>x.key==='atelier'),viewer:null,enabled:false,rev:0,parts:[],editorDirty:false};
 const refs={poster:$('#poster'),host:$('#canvas-host'),tools:$('#tools'),toggle:$('#toggle-3d'),note:$('#stage-note'),status:$('#status'),picked:$('#picked')};
 function setPicked(part){
  refs.picked.textContent=part?part.name.replaceAll('_',' '):'T–01 / сборка';
  if(part){refs.note.textContent=part.detail;refs.picked.title=part.detail;}
  else {refs.note.textContent='Вращайте модель, выберите деталь или разнесите сборку.';refs.picked.removeAttribute('title');}
+ $('#part-select').value=part?.name||'';
+}
+const groupTypes={frame:new Set(['post','base','plate','pad','cap','tie','rail']),deck:new Set(['deck']),fastener:new Set(['fastener'])};
+function populateParts(group='all'){
+ const select=$('#part-select'),selected=select.value;
+ const options=state.parts.filter(p=>group==='all'||groupTypes[group]?.has(p.kind)).map(p=>new Option(p.name.replaceAll('_',' '),p.name));
+ select.replaceChildren(new Option('Не выбрана',''),...options);
+ if([...select.options].some(o=>o.value===selected))select.value=selected;else setPicked(null);
 }
 function setButtons(view='iso'){$$('[data-view]').forEach(x=>x.setAttribute('aria-pressed',String(x.dataset.view===view)));}
 function resetViewControls(){$('#explode').value=0;$('#explode-value').value='0%';$('#group').value='all';setButtons();refs.host.dataset.explode='0';}
 function stop3D(message='Рендер из экспортированной CAD-геометрии. 3D загружается только по запросу.'){
- state.rev++;state.enabled=false;state.viewer?.dispose();state.viewer=null;
- refs.host.hidden=true;refs.poster.hidden=false;refs.tools.hidden=true;refs.toggle.disabled=false;refs.toggle.innerHTML='⤢ &nbsp; Открыть 3D';refs.status.textContent='Студийный рендер';refs.note.textContent=message;refs.picked.textContent='T–01 / сборка';
+ const moveFocus=refs.tools.contains(document.activeElement);state.rev++;state.enabled=false;state.viewer?.dispose();state.viewer=null;state.parts=[];populateParts();
+ refs.host.hidden=true;refs.host.style.visibility='';Object.keys(refs.host.dataset).forEach(k=>delete refs.host.dataset[k]);$('#stage').setAttribute('aria-busy','false');refs.poster.hidden=false;refs.tools.hidden=true;refs.toggle.disabled=false;refs.toggle.innerHTML='⤢ &nbsp; Открыть 3D';refs.status.textContent='Студийный рендер';refs.note.textContent=message;refs.picked.textContent='T–01 / сборка';refs.picked.removeAttribute('title');if(moveFocus)refs.toggle.focus();
 }
 async function load3D(){
- const rev=++state.rev;state.enabled=true;refs.toggle.disabled=true;refs.status.textContent='Загрузка CAD-меша…';refs.note.textContent='Загружается облегчённый GLB, STEP остаётся отдельной загрузкой.';
- refs.host.hidden=false;refs.poster.hidden=true;refs.tools.hidden=true;resetViewControls();
+ const rev=++state.rev;state.enabled=true;refs.toggle.disabled=false;refs.toggle.textContent='Отменить 3D';refs.status.textContent='Загрузка CAD-меша…';$('#stage').setAttribute('aria-busy','true');refs.note.textContent='Загружается облегчённый GLB, STEP остаётся отдельной загрузкой.';
+ refs.host.style.visibility='hidden';refs.host.hidden=false;refs.poster.hidden=false;refs.tools.hidden=true;resetViewControls();
  try{
   const c=state.active;let v=state.viewer;
   if(!v){const {Viewer}=await import('./viewer.js');if(rev!==state.rev)return;v=new Viewer(refs.host,setPicked,()=>stop3D('Контекст WebGL потерян. Доступны рендер, чертёж и файлы.'));state.viewer=v;}
-  const response=await fetch('examples/'+c.key+'/scene.json');if(!response.ok)throw new Error('scene '+response.status);const json=await response.json();if(rev!==state.rev)return;
-  if(!(await v.load('examples/'+c.key+'/assembly.glb',json.parts))||rev!==state.rev)return;
+  const response=await fetch('examples/'+c.key+'/scene.json',{cache:'no-cache'});if(!response.ok)throw new Error('scene '+response.status);const json=await response.json();if(rev!==state.rev)return;
+  if(!(await v.load('examples/'+c.key+'/assembly.glb',json))||rev!==state.rev)return;
+  state.parts=json.parts;populateParts();refs.host.style.visibility='';refs.poster.hidden=true;$('#stage').setAttribute('aria-busy','false');
   refs.tools.hidden=false;refs.status.textContent='Интерактивная CAD-модель';refs.toggle.disabled=false;refs.toggle.textContent='Закрыть 3D';setPicked(null);
   v.explode(0);v.select('all');
  }catch(e){if(rev===state.rev)stop3D('3D недоступно в этом браузере. Рендер, редактор и скачивания работают.');}
@@ -34,20 +43,22 @@ function caseSelect(c){
  $('#poster-wide').srcset='assets/'+c.key+'_wide.webp';refs.poster.src='assets/'+c.key+'.webp';refs.poster.alt='Витрина TESSERA '+c.name+', рендер фактической CAD-сборки';
  $('#dims').textContent=c.dims.map(fmt).join(' × ');$('#heights').textContent=c.heights.map(fmt).join(' / ');$('#pitch').textContent=fmt(c.config.pitch_mm)+' мм';$('#bodies').textContent=c.count+' / '+c.joints;
  for(const [id,file] of [['step-link','assembly.step'],['parts-link','parts.zip'],['bom-link','bom.csv'],['glb-link','assembly.glb'],['qa-link','verification.json']])$('#'+id).href='examples/'+c.key+'/'+file;
- applyForm(c.config);
+ if(!state.editorDirty)applyForm(c.config);else $('#editor-state').textContent='Ваши параметры сохранены при смене примера. Сбросить — применить выбранный каталог.';
  if(state.enabled)load3D();else {refs.note.textContent='Рендер из экспортированной CAD-геометрии. 3D загружается только по запросу.';refs.picked.textContent='T–01 / сборка';}
 }
 $$('.case').forEach(b=>b.addEventListener('click',()=>caseSelect(CASES.find(c=>c.key===b.dataset.case))));
 refs.toggle.addEventListener('click',()=>state.enabled?stop3D():load3D());
 $$('[data-view]').forEach(b=>b.addEventListener('click',()=>{setButtons(b.dataset.view);state.viewer?.setView(b.dataset.view)}));
 $('#explode').addEventListener('input',e=>{const value=Number(e.target.value);$('#explode-value').value=value+'%';state.viewer?.explode(value/100)});
-$('#group').addEventListener('change',e=>state.viewer?.select(e.target.value));
+$('#group').addEventListener('change',e=>{state.viewer?.select(e.target.value);populateParts(e.target.value)});
+$('#part-select').addEventListener('change',e=>{setPicked(state.parts.find(p=>p.name===e.target.value)||null)});
 const inputs=['width','depth','height','hole-pitch','finish','slots'];
 const numeric=['width','depth','height','hole-pitch'];
 function readForm(){return {name:'tessera-custom',frame_width_mm:$('#width').valueAsNumber,frame_depth_mm:$('#depth').valueAsNumber,height_mm:$('#height').valueAsNumber,pitch_mm:$('#hole-pitch').valueAsNumber,shelf_slots:readSlots($('#slots').value),finish:$('#finish').value}}
-function applyForm(c){$('#width').value=c.frame_width_mm;$('#depth').value=c.frame_depth_mm;$('#height').value=c.height_mm;$('#hole-pitch').value=c.pitch_mm;$('#finish').value=c.finish;$('#slots').value=c.shelf_slots.join(', ');updateForm();}
-inputs.forEach(id=>$('#'+id).addEventListener('input',updateForm));
-$('#finish').addEventListener('change',updateForm);
+function applyForm(c){state.editorDirty=false;$('#editor-state').textContent='Редактор использует параметры '+state.active.name+'.';$('#width').value=c.frame_width_mm;$('#depth').value=c.frame_depth_mm;$('#height').value=c.height_mm;$('#hole-pitch').value=c.pitch_mm;$('#finish').value=c.finish;$('#slots').value=c.shelf_slots.join(', ');updateForm();}
+function markDirty(){state.editorDirty=true;$('#editor-state').textContent='Свои параметры · JSON для локальной генерации';updateForm()}
+inputs.forEach(id=>$('#'+id).addEventListener('input',markDirty));
+$('#finish').addEventListener('change',markDirty);
 $('#reset-config').addEventListener('click',()=>applyForm(state.active.config));
 function slotButtons(c){
  const el=$('#slot-list');
@@ -56,7 +67,7 @@ function slotButtons(c){
  const focus=document.activeElement?.dataset?.slot;
  if(current.length!==max+1){
   const buttons=[];
-  for(let i=0;i<=max;i++){const b=document.createElement('button');b.type='button';b.dataset.slot=i;b.textContent=i;b.setAttribute('aria-label','Уровень '+i);b.addEventListener('click',()=>{const slots=readSlots($('#slots').value);const next=slots.includes(i)?slots.filter(k=>k!==i):[...new Set([...slots,i])].sort((a,b)=>a-b);$('#slots').value=next.join(', ');updateForm()});buttons.push(b);}
+  for(let i=0;i<=max;i++){const b=document.createElement('button');b.type='button';b.dataset.slot=i;b.textContent=i;b.setAttribute('aria-label','Уровень '+i);b.addEventListener('click',()=>{const slots=readSlots($('#slots').value);const next=slots.includes(i)?slots.filter(k=>k!==i):[...new Set([...slots,i])].sort((a,b)=>a-b);$('#slots').value=next.join(', ');markDirty()});buttons.push(b);}
   el.replaceChildren(...buttons);if(focus!==undefined)el.querySelector('[data-slot="'+focus+'"]')?.focus();
  }
  for(const b of el.querySelectorAll('button'))b.setAttribute('aria-pressed',String(c.shelf_slots.includes(Number(b.dataset.slot))));
@@ -98,7 +109,9 @@ function sketch(c,error){
  $('#sketch-caption').textContent='Габарит основания '+envelope(c).slice(0,2).map(fmt).join(' × ')+' мм; '+c.shelf_slots.length+' полки. Точки — условные уровни боковых отверстий. '+(error?'Сначала исправьте параметры.':'Эскиз не является CAD или расчётом несущей способности.');
 }
 function updateForm(){
- const c=readForm(),error=validateConfig(c);slotButtons(c);sketch(c,error);const msg=$('#form-message');msg.classList.toggle('error',Boolean(error));msg.textContent=error||'Параметры допустимы. Высоты полок: '+deckHeights(c).map(fmt).join(' / ')+' мм.';$('#export-config').disabled=Boolean(error);
+ const c=readForm(),issue=configError(c),error=issue?.message??null;slotButtons(c);sketch(c,error);
+ const fields={frame_width_mm:'width',frame_depth_mm:'depth',height_mm:'height',pitch_mm:'hole-pitch',shelf_slots:'slots',finish:'finish'};
+ for(const [key,id] of Object.entries(fields)){$('#'+id).setAttribute('aria-invalid',String(issue?.field===key));}const msg=$('#form-message');msg.classList.toggle('error',Boolean(error));msg.textContent=error||'Параметры допустимы. Высоты полок: '+deckHeights(c).map(fmt).join(' / ')+' мм.';$('#export-config').disabled=Boolean(error);
 }
 $('#export-config').addEventListener('click',()=>{const c=readForm();if(validateConfig(c))return;const blob=new Blob([JSON.stringify(c,null,2)+'\n'],{type:'application/json'}),url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download='tessera-custom.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000)});
 caseSelect(state.active);

@@ -3,12 +3,12 @@ export const MONEY = new Intl.NumberFormat('ru-RU',{style:'currency',currency:'R
 export const FORMAT = n => MONEY.format(n);
 export function find(cat,group,id){return cat[group].find(v=>group==='light'?v.kelvin===id:v.id===id);}
 export function normalize(cat,c){
-  if(!c||typeof c!=='object'||Array.isArray(c)) throw new Error('Ожидался объект конфигурации.');
+  if(!c||typeof c!=='object'||Array.isArray(c)||!CONFIG_KEYS.every(k=>Object.hasOwn(c,k))) throw new Error('Ожидался объект конфигурации со всеми обязательными полями.');
   const product=find(cat,'products',c.product);
   if(!product || !product.sizes.some(s=>s.id===c.size)||!find(cat,'shades',c.shade)||!find(cat,'metals',c.metal)||!find(cat,'light',c.kelvin)||!Number.isInteger(c.brightness)||c.brightness<0||c.brightness>100) throw new Error('Один или несколько параметров отсутствуют в каталоге.');
   return Object.fromEntries(CONFIG_KEYS.map(k=>[k,c[k]]));
 }
-export function defaultFor(cat,product){return normalize(cat,cat.defaults[product] || cat.defaults.mira);}
+export function defaultFor(cat,product){return normalize(cat,Object.hasOwn(cat.defaults,product)?cat.defaults[product]:cat.defaults.mira);}
 export function resolve(cat,c){
   const cfg=normalize(cat,c);
   const p=find(cat,'products',cfg.product);
@@ -31,6 +31,12 @@ export function lines(cat,c){
   ];
 }
 export function total(cat,c){return lines(cat,c).reduce((a,v)=>a+v.price,0);}
+export function startingPrice(cat,product){
+  const p=find(cat,'products',product);
+  if(!p)throw new Error('Неизвестная модель.');
+  const min=options=>Math.min(...options.map(x=>x.premium));
+  return p.basePrice+min(p.sizes)+min(cat.shades)+min(cat.metals)+min(cat.light);
+}
 export function specification(cat,c,comment=''){
   const {p,s,shade,metal,light,cfg}=resolve(cat,c);
   return {schema:'LUMEN-LIGHTING/1',demo:true,configuration:cfg,code:code(cat,cfg),product:p.name,dimensions_mm:{diameter:s.diameter,height_or_drop:s.height},finish:{shade:shade.label,metal:metal.label},light:{temperature_K:light.kelvin,dimming_percent:cfg.brightness,nominal_lumens:p.lumen,nominal_watts:p.watt},estimate:{currency:'RUB',lines:lines(cat,cfg),total:total(cat,cfg)},comment:String(comment).slice(0,1000),notice:'Концепт. Условные цены и характеристики, без фотометрических испытаний, заказа или отправки данных.'};
@@ -50,9 +56,11 @@ export function restore(cat,raw){
   try{
     const j=JSON.parse(raw);
     if(j?.schema!==1)throw new Error('schema');
-    const config=normalize(cat,j.config);const list=[];
-    for(const c of (Array.isArray(j.compare)?j.compare:[]).slice(0,3)){
+    let config;try{config=normalize(cat,j.config);}catch{config=defaultFor(cat,'mira');}
+    const list=[];
+    for(const c of (Array.isArray(j.compare)?j.compare:[]).slice(0,32)){
       try{const x=normalize(cat,c);if(!list.some(k=>equal(k,x)))list.push(x);}catch{}
+      if(list.length===3)break;
     }
     return {config,list};
   }catch{return {config:defaultFor(cat,'mira'),list:[]};}
@@ -64,11 +72,18 @@ export function encodeURL(cat,c,url){
   const u=new URL(url);u.searchParams.delete('lumen');u.searchParams.set('lumen',JSON.stringify(normalize(cat,c)));u.hash='lab';return u.href;
 }
 export function decodeURL(cat,url){
-  try{const str=new URL(url).searchParams.get('lumen');return str?normalize(cat,JSON.parse(str)):null;}catch{return null;}
+  try{const str=new URL(url).searchParams.get('lumen');return str&&str.length<=4096?normalize(cat,JSON.parse(str)):null;}catch{return null;}
 }
-function csvCell(str){return '"'+String(str).replaceAll('"','""')+'"';}
-export function csv(cat,c){
+function csvCell(value){
+  let s=String(value);
+  // CSV is opened in spreadsheets. Quoting alone does not neutralize formulas.
+  // Prefix potentially executable text, including leading control whitespace.
+  if(typeof value==='string'&&(/^\s*[=+\-@]/.test(s)||/^[\t\r\n]/.test(s)))s="'"+s;
+  return '"'+s.replaceAll('"','""')+'"';
+}
+export function csv(cat,c,comment=''){
   const {p,s,cfg}=resolve(cat,c);
   const rows=[['LUMEN / демонстрационная спецификация',code(cat,c)],['Модель',p.name],['Диаметр, мм',s.diameter],['Высота/длина подвеса, мм',s.height],['Температура, К',cfg.kelvin],['Яркость, %',cfg.brightness],[],['Позиция','Стоимость, ₽'],...lines(cat,c).map(v=>[v.label,v.price]),['Итого',total(cat,c)],['Примечание','Условные цены, не заказ.']];
+  if(String(comment).trim())rows.push(['Комментарий',String(comment).slice(0,1000)]);
   return '\uFEFF'+rows.map(line=>line.map(csvCell).join(';')).join('\r\n')+'\r\n';
 }

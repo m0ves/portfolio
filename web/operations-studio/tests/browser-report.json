@@ -224,7 +224,7 @@
     {
       "name": "valid preview shows count",
       "ok": true,
-      "detail": "Файл проверен: 16 заказов, 12 открыто, 4 заблокировано. Срез 21 дек.."
+      "detail": "Файл проверен: 16 заказов, 12 открыто, 4 заблокировано. Срез 21 дек. 2026."
     },
     {
       "name": "replacement requires confirmation",
@@ -617,45 +617,45 @@
   "metrics": [
     {
       "viewport": 1440,
-      "resourceBytes": 172372,
+      "resourceBytes": 179893,
       "resources": 8,
-      "documentBytes": 11327,
-      "dclMs": 560
+      "documentBytes": 11774,
+      "dclMs": 235
     },
     {
       "viewport": 320,
-      "resourceBytes": 172372,
+      "resourceBytes": 179893,
       "resources": 8,
-      "documentBytes": 11327,
-      "dclMs": 138
+      "documentBytes": 11774,
+      "dclMs": 139
     },
     {
       "viewport": 390,
-      "resourceBytes": 172372,
+      "resourceBytes": 179893,
       "resources": 8,
-      "documentBytes": 11327,
-      "dclMs": 167
+      "documentBytes": 11774,
+      "dclMs": 160
     },
     {
       "viewport": 768,
-      "resourceBytes": 172372,
+      "resourceBytes": 179893,
       "resources": 8,
-      "documentBytes": 11327,
-      "dclMs": 174
+      "documentBytes": 11774,
+      "dclMs": 112
     },
     {
       "viewport": 1024,
-      "resourceBytes": 172372,
+      "resourceBytes": 179893,
       "resources": 8,
-      "documentBytes": 11327,
-      "dclMs": 142
+      "documentBytes": 11774,
+      "dclMs": 135
     },
     {
       "viewport": 1280,
-      "resourceBytes": 172372,
+      "resourceBytes": 179893,
       "resources": 8,
-      "documentBytes": 11327,
-      "dclMs": 316
+      "documentBytes": 11774,
+      "dclMs": 81
     }
   ],
   "issues": []

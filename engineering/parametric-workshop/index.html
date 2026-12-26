@@ -7,9 +7,9 @@
   <meta name="theme-color" content="#eae6dc">
   <title>GRIDFORM | Параметрический CAD · m0ves</title>
   <link rel="icon" href="../../assets/mark.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="style.css?v=171aac82937e2f2000bff3bc">
-  <script type="importmap">{"imports":{"three":"../../assets/vendor/three/build/three.module.js","three/addons/":"../../assets/vendor/three/addons/"}}</script>
-  <script type="module" src="app.js"></script>
+  <link rel="stylesheet" href="style.css?v=79c93395b1735b3a7a9bf96e">
+  <script type="importmap">{"imports":{"./data.js":"./data.js?v=ae44b9d8c44958e44b163089","./viewer.js":"./viewer.js?v=fda698fe8ab4c978cce6e17f","three":"../../assets/vendor/three/build/three.module.js","three/addons/":"../../assets/vendor/three/addons/"}}</script>
+  <script type="module" src="app.js?v=9216624d1ba6a15f467a4331"></script>
 </head>
 <body>
   <a class="skip" href="#workbench">К модели</a>
@@ -37,7 +37,7 @@
             <span class="chip"><i></i><span id="stage-status">Студийный рендер</span></span>
             <span class="serial" id="serial">01 / BENCH</span>
           </div>
-          <button type="button" class="load3d" id="toggle-3d"><span>⤢</span> Открыть 3D</button>
+          <button type="button" class="load3d" id="toggle-3d" aria-controls="canvas-host" aria-expanded="false"><span aria-hidden="true">⤢</span> Открыть 3D</button>
         </div>
         <div class="view-tools" id="view-tools" hidden>
           <div class="angle-buttons" aria-label="Ракурс">
@@ -48,7 +48,7 @@
         </div>
         <p class="caption"><span>CAD → STEP / GLB · одна геометрия</span><span id="view-help" aria-live="polite">3D загружается по запросу.</span></p>
       </div>
-      <aside class="selector" aria-label="Готовые конфигурации">
+      <section class="selector" aria-label="Готовые конфигурации">
         <div class="selector-head"><span class="mono">01 — Выберите основу</span><span class="count">03</span></div>
         <div class="variants" role="group" aria-label="Конфигурация">
           <button type="button" class="variant active" data-case="bench44" aria-pressed="true"><span class="vcode">01 / 44</span><strong>Верстак</strong><small>4 × 3 ячейки</small><span class="vmark">↗</span></button>
@@ -70,7 +70,7 @@
           </div>
           <a class="qa-link" id="qa-link" href="examples/bench44/verification.json">Результаты проверки ↗</a>
         </div>
-      </aside>
+      </section>
     </section>
     <section class="detail-block">
       <div class="section-label"><span>02 / Конструкция</span><span>Детали, а не декали</span></div>
@@ -85,7 +85,7 @@
         </figure>
       </div>
       <div class="section-fit">
-        <div><span class="mono">Размерное сечение / BENCH44</span><h3>Посадка в цифрах.</h3><p>Сечение построено из повторно импортированного STEP при Y = 22 мм. Боковой зазор 0,30 мм; зазор под ножкой 0,50 мм. Это номинальная геометрическая проверка, а не измерение напечатанного образца.</p></div>
+        <div><span class="mono">Размерное сечение / BENCH44</span><h2>Посадка в цифрах.</h2><p>Сечение построено из повторно импортированного STEP при Y = 22 мм. Боковой зазор 0,30 мм; зазор под ножкой 0,50 мм. Это номинальная геометрическая проверка, а не измерение напечатанного образца.</p></div>
         <img src="assets/bench44_section.svg" alt="Фактическое STEP-сечение ножки в гнезде: боковой зазор 0,30 мм, зазор под ножкой 0,50 мм" width="1000" height="450" loading="lazy">
       </div>
     </section>
@@ -96,16 +96,16 @@
         <div class="proof">
           <div><strong>30</strong><span>валидных твёрдых тел, повторный импорт в CadQuery и FreeCAD</span></div>
           <div><strong>1 165</strong><span>парных проверок на дискретных позах вертикального извлечения</span></div>
-          <div><strong>24</strong><span>теста, включая четвёртую конфигурацию вне демонстрационных</span></div>
+          <div><strong>27</strong><span>тестов, включая четвёртую конфигурацию вне демонстрационных</span></div>
         </div>
       </div>
       <div class="code-and-copy">
         <div class="codecopy">
           <span class="mono">Python 3 / CadQuery 2.7.0</span>
           <p>Измените JSON, выполните команду, получите новую сборку. Размеры не масштабируются из одного меша: скрипт заново строит скругления, пазы, стенки, посадочные элементы и перегородки.</p>
-          <div class="source-links"><a href="generate.py" download>Генератор Python ↓</a><a href="README.md">Инструкция ↗</a><a href="verification/freecad-results.json">Отчёт FreeCAD ↗</a></div>
+          <div class="source-links"><a href="gridform-source.zip" download>Пакет генератора ZIP ↓</a><a href="generate.py" download>Генератор Python ↓</a><a href="README.md">Инструкция ↗</a><a href="verification/freecad-results.json">Отчёт FreeCAD ↗</a></div>
         </div>
-        <pre aria-label="Сокращённая конфигурация с одним лотком"><span class="code-label">JSON / пример одного модуля</span><code id="code-sample">{
+        <pre tabindex="0" role="region" aria-label="Сокращённая конфигурация с одним лотком"><span class="code-label">JSON / пример одного модуля</span><code id="code-sample">{
   "name": "bench44",
   "grid": [4, 3],
   "pitch_mm": 44,

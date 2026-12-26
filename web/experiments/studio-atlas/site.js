@@ -214,7 +214,20 @@
     await customElements.whenDefined('model-viewer');
   }
 
+  function supportsWebGL2() {
+    try {
+      const gl = document.createElement('canvas').getContext('webgl2');
+      if (!gl) return false;
+      gl.getExtension('WEBGL_lose_context')?.loseContext();
+      return true;
+    } catch { return false; }
+  }
+
   async function start3D() {
+    if (!supportsWebGL2()) {
+      fail3D('WebGL 2 недоступен. Рендер, JSON и исходный STEP доступны.');
+      return;
+    }
     state.wants3D = true;
     modelMessage.textContent = '';
     $('#toggle-3d > span').textContent = 'Вернуть рендер';

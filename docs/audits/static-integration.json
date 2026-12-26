@@ -1,0 +1,40 @@
+{
+  "ok": true,
+  "cases": [
+    {
+      "path": "web/forma-configurator",
+      "pages": 1
+    },
+    {
+      "path": "web/strata-atlas",
+      "pages": 1
+    },
+    {
+      "path": "engineering/parametric-enclosure",
+      "pages": 1
+    },
+    {
+      "path": "engineering/parametric-workshop",
+      "pages": 1
+    },
+    {
+      "path": "web/lighting-lab",
+      "pages": 1
+    },
+    {
+      "path": "web/operations-studio",
+      "pages": 1
+    },
+    {
+      "path": "engineering/parametric-fixture",
+      "pages": 1
+    },
+    {
+      "path": "engineering/parametric-retail",
+      "pages": 1
+    }
+  ],
+  "html_local_references": 216,
+  "js_syntax_files": 39,
+  "failures": []
+}

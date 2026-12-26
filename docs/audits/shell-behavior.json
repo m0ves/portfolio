@@ -1,0 +1,278 @@
+{
+  "passed": 47,
+  "total": 47,
+  "checks": [
+    {
+      "name": "home engineering wide link",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "selected direction brief",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "download brief exact local contents",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "dialog restores focus",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "tab keyboard navigation",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "automation example honest no send",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "mobile menu opens brief without nested dialog",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "menu brief restores original focus",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "responsive image source camera",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "image source clears stale srcset",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "direct category correct",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "direct category no unrelated FORMA navigation",
+      "ok": true,
+      "detail": [
+        "http://127.0.0.1:40641/portfolio/web/operations-studio/",
+        "http://127.0.0.1:40641/portfolio/web/forma-configurator/",
+        "http://127.0.0.1:40641/portfolio/web/strata-atlas/",
+        "http://127.0.0.1:40641/portfolio/web/forma-configurator/",
+        "http://127.0.0.1:40641/portfolio/web/strata-atlas/",
+        "http://127.0.0.1:40641/portfolio/web/lighting-lab/",
+        "http://127.0.0.1:40641/portfolio/web/lighting-lab/"
+      ]
+    },
+    {
+      "name": "mobile auto default",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "selection strata",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "history back returns FORMA",
+      "ok": true,
+      "detail": "http://127.0.0.1:40641/portfolio/web/?project=forma"
+    },
+    {
+      "name": "history forward returns STRATA",
+      "ok": true,
+      "detail": "http://127.0.0.1:40641/portfolio/web/?project=strata"
+    },
+    {
+      "name": "404 is not live",
+      "ok": true,
+      "detail": "Предпросмотр недоступен · попробуйте повторить"
+    },
+    {
+      "name": "404 retry available",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "retry obtains real page",
+      "ok": true,
+      "detail": "Живой предпросмотр"
+    },
+    {
+      "name": "retry hides failure control",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "case-specific brief",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "case reference visible on mobile",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "clear case removes only reference",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "footer case brief matches current project",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "desktop auto default",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "auto responds to resize",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "explicit mode persists resize",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "tank starts with poster without engine or GLB",
+      "ok": true,
+      "detail": [
+        "http://127.0.0.1:40641/portfolio/engineering/",
+        "http://127.0.0.1:40641/portfolio/shared/common.css?v=8b410a61dcf94b93283ddc10",
+        "http://127.0.0.1:40641/portfolio/engineering/style.css?v=796e306ec14ea66bb1f72648",
+        "http://127.0.0.1:40641/portfolio/assets/tall-studio-1440.webp",
+        "http://127.0.0.1:40641/portfolio/shared/common.js?v=af2dec22994bfca80c3b6ef0",
+        "http://127.0.0.1:40641/portfolio/engineering/app.js?v=9a611694344cd59bd2f28144",
+        "http://127.0.0.1:40641/portfolio/shared/fonts/portfolio-brand.woff2",
+        "http://127.0.0.1:40641/portfolio/shared/fonts/onest.woff2",
+        "http://127.0.0.1:40641/portfolio/shared/fonts/portfolio-display.woff2",
+        "http://127.0.0.1:40641/portfolio/engineering/parametric-tank-generator/examples/tall.json",
+        "http://127.0.0.1:40641/portfolio/engineering/parametric-tank-generator/examples/wide.json",
+        "http://127.0.0.1:40641/portfolio/assets/wide-studio-1440.webp",
+        "http://127.0.0.1:40641/portfolio/assets/vendor/model-viewer.min.js",
+        "http://127.0.0.1:40641/portfolio/assets/wide.glb",
+        "http://127.0.0.1:40641/portfolio/assets/tall.glb",
+        "http://127.0.0.1:40641/portfolio/assets/tall-studio-1440.webp"
+      ]
+    },
+    {
+      "name": "tank initial toggle accessible",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "full actual tall JSON",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "full actual wide JSON",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "independent JSON tab",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "wide STEP bytes",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "actual 3D load wide",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "loaded wide GLB",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "explode enabled",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "animation position",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "rapid variant switch last model wins",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "poster toggle clears model source",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "poster toggle state",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "open again after poster",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "no WebGL honest visible message",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "no WebGL no engine request",
+      "ok": true,
+      "detail": [
+        "http://127.0.0.1:40641/portfolio/engineering/",
+        "http://127.0.0.1:40641/portfolio/shared/common.css?v=8b410a61dcf94b93283ddc10",
+        "http://127.0.0.1:40641/portfolio/engineering/style.css?v=796e306ec14ea66bb1f72648",
+        "http://127.0.0.1:40641/portfolio/assets/tall-studio-480.webp",
+        "http://127.0.0.1:40641/portfolio/shared/common.js?v=af2dec22994bfca80c3b6ef0",
+        "http://127.0.0.1:40641/portfolio/engineering/app.js?v=9a611694344cd59bd2f28144",
+        "http://127.0.0.1:40641/portfolio/shared/fonts/onest.woff2",
+        "http://127.0.0.1:40641/portfolio/shared/fonts/portfolio-display.woff2",
+        "http://127.0.0.1:40641/portfolio/shared/fonts/portfolio-brand.woff2",
+        "http://127.0.0.1:40641/portfolio/engineering/parametric-tank-generator/examples/tall.json"
+      ]
+    },
+    {
+      "name": "fallback keeps STEP and poster",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "module failure shows fallback",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "failed import can retry",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "no uncaught page JS errors",
+      "ok": true,
+      "detail": []
+    }
+  ],
+  "limitations": "Chromium software GPU and viewport emulation; no physical phone, no Telegram send, no CAD physical test."
+}

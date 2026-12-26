@@ -1,0 +1,1097 @@
+{
+  "baseline": "cf87ba036ffa41807e4e7739542ce9ad531962b1",
+  "origins": "All third-party origins blocked; route /portfolio/; reduced motion; viewport 1440/390/320",
+  "results": [
+    {
+      "site": "steel-fox",
+      "width": 1440,
+      "measured": true,
+      "error": null,
+      "localBytes": 17597,
+      "scrollWidth": 1440,
+      "brokenImages": 8,
+      "externalBlocked": 16,
+      "jsErrors": [],
+      "axe": [
+        {
+          "id": "button-name",
+          "impact": "critical",
+          "nodes": 3,
+          "selectors": [
+            [
+              ".navbar-toggler"
+            ],
+            [
+              ".prev-btn"
+            ],
+            [
+              ".next-btn"
+            ]
+          ]
+        },
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "nodes": 10,
+          "selectors": [
+            [
+              ".btn-lg"
+            ],
+            [
+              ".feature-item.d-flex.align-items-start:nth-child(1) > div > .feature-text"
+            ],
+            [
+              ".feature-item.d-flex.align-items-start:nth-child(2) > div > .feature-text"
+            ],
+            [
+              ".feature-item.d-flex.align-items-start:nth-child(3) > div > .feature-text"
+            ],
+            [
+              ".trainer-card:nth-child(1) > .trainer-info > .trainer-spec"
+            ],
+            [
+              ".trainer-card:nth-child(2) > .trainer-info > .trainer-spec"
+            ],
+            [
+              ".trainer-card:nth-child(3) > .trainer-info > .trainer-spec"
+            ],
+            [
+              ".trainer-card:nth-child(4) > .trainer-info > .trainer-spec"
+            ]
+          ]
+        },
+        {
+          "id": "heading-order",
+          "impact": "moderate",
+          "nodes": 4,
+          "selectors": [
+            [
+              ".feature-item.d-flex.align-items-start:nth-child(1) > div > h4"
+            ],
+            [
+              ".col-md-4.mb-4:nth-child(1) > .review-card > .review-header > .review-author > h4"
+            ],
+            [
+              ".contact-item.d-flex.align-items-start:nth-child(1) > div > h4"
+            ],
+            [
+              ".col-lg-4.mb-lg-0.mb-4:nth-child(2) > h4"
+            ]
+          ]
+        },
+        {
+          "id": "landmark-one-main",
+          "impact": "moderate",
+          "nodes": 1,
+          "selectors": [
+            [
+              "html"
+            ]
+          ]
+        },
+        {
+          "id": "link-name",
+          "impact": "serious",
+          "nodes": 4,
+          "selectors": [
+            [
+              ".social-links > a[href=\"#\"]:nth-child(1)"
+            ],
+            [
+              "a[href=\"#\"]:nth-child(2)"
+            ],
+            [
+              "a[href=\"#\"]:nth-child(3)"
+            ],
+            [
+              "a[href=\"#\"]:nth-child(4)"
+            ]
+          ]
+        },
+        {
+          "id": "region",
+          "impact": "moderate",
+          "nodes": 11,
+          "selectors": [
+            [
+              "#home"
+            ],
+            [
+              "#about"
+            ],
+            [
+              "#trainers > .container > .section-title.text-center"
+            ],
+            [
+              "#trainers > .container > .section-subtitle.text-center"
+            ],
+            [
+              ".trainers-container"
+            ],
+            [
+              "#reviews"
+            ],
+            [
+              "#contact > .container > .row > .col-lg-6.mb-lg-0.mb-4"
+            ],
+            [
+              ".contact-form > h3"
+            ]
+          ]
+        },
+        {
+          "id": "scrollable-region-focusable",
+          "impact": "serious",
+          "nodes": 1,
+          "selectors": [
+            [
+              ".trainers-container"
+            ]
+          ]
+        },
+        {
+          "id": "select-name",
+          "impact": "critical",
+          "nodes": 1,
+          "selectors": [
+            [
+              "select"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "site": "graffiti",
+      "width": 1440,
+      "measured": false,
+      "error": "Page.screenshot: Timeout 10000ms exceeded.\nCall log:\n  - taking page screenshot\n    - disabled all CSS animations\n  - waiting for fonts to load...\n  - fonts loaded\n",
+      "localBytes": null,
+      "scrollWidth": null,
+      "brokenImages": null,
+      "externalBlocked": 11,
+      "jsErrors": [],
+      "axe": null
+    },
+    {
+      "site": "pretzel-bakery",
+      "width": 1440,
+      "measured": true,
+      "error": null,
+      "localBytes": 22281,
+      "scrollWidth": 1440,
+      "brokenImages": 8,
+      "externalBlocked": 17,
+      "jsErrors": [
+        "bootstrap is not defined"
+      ],
+      "axe": [
+        {
+          "id": "button-name",
+          "impact": "critical",
+          "nodes": 10,
+          "selectors": [
+            [
+              ".navbar-toggler"
+            ],
+            [
+              "button[data-product-id=\"bread-1\"]"
+            ],
+            [
+              "button[data-product-id=\"pastry-1\"]"
+            ],
+            [
+              "button[data-product-id=\"dessert-1\"]"
+            ],
+            [
+              "button[data-product-id=\"bread-2\"]"
+            ],
+            [
+              ".prev-btn"
+            ],
+            [
+              ".next-btn"
+            ],
+            [
+              ".w-100"
+            ]
+          ]
+        },
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "nodes": 3,
+          "selectors": [
+            [
+              ".me-3"
+            ],
+            [
+              ".active"
+            ],
+            [
+              "button[data-bs-target=\"#fullMenuModal\"]"
+            ]
+          ]
+        },
+        {
+          "id": "heading-order",
+          "impact": "moderate",
+          "nodes": 3,
+          "selectors": [
+            [
+              ".timeline-item:nth-child(1) > .timeline-content > h4"
+            ],
+            [
+              ".col-lg-4.mb-4:nth-child(1) > .review-card > .review-header > div > h4"
+            ],
+            [
+              ".contact-item.mb-4:nth-child(2) > div > h4"
+            ]
+          ]
+        },
+        {
+          "id": "landmark-one-main",
+          "impact": "moderate",
+          "nodes": 1,
+          "selectors": [
+            [
+              "html"
+            ]
+          ]
+        },
+        {
+          "id": "link-name",
+          "impact": "serious",
+          "nodes": 4,
+          "selectors": [
+            [
+              ".social-link[href=\"#\"]:nth-child(1)"
+            ],
+            [
+              ".social-link[href=\"#\"]:nth-child(2)"
+            ],
+            [
+              ".social-link[href=\"#\"]:nth-child(3)"
+            ],
+            [
+              ".social-link[href=\"#\"]:nth-child(4)"
+            ]
+          ]
+        },
+        {
+          "id": "region",
+          "impact": "moderate",
+          "nodes": 33,
+          "selectors": [
+            [
+              "h1"
+            ],
+            [
+              ".hero-subtitle"
+            ],
+            [
+              ".me-3"
+            ],
+            [
+              "#about"
+            ],
+            [
+              "#menu > .container > .mb-5.text-center"
+            ],
+            [
+              ".product-card[data-category=\"bread\"]:nth-child(1) > .product-badge"
+            ],
+            [
+              ".product-card[data-category=\"bread\"]:nth-child(1) > .product-image"
+            ],
+            [
+              ".product-card[data-category=\"bread\"]:nth-child(1) > .product-content > .product-title"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "site": "chelphoto",
+      "width": 1440,
+      "measured": true,
+      "error": null,
+      "localBytes": 15200,
+      "scrollWidth": 1440,
+      "brokenImages": 21,
+      "externalBlocked": 28,
+      "jsErrors": [
+        "Swiper is not defined"
+      ],
+      "axe": [
+        {
+          "id": "button-name",
+          "impact": "critical",
+          "nodes": 2,
+          "selectors": [
+            [
+              ".navbar-toggler"
+            ],
+            [
+              ".btn-close"
+            ]
+          ]
+        },
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "nodes": 15,
+          "selectors": [
+            [
+              ".btn-book"
+            ],
+            [
+              ".btn-accent.btn[href$=\"#gallery\"]"
+            ],
+            [
+              ".experience-badge > span"
+            ],
+            [
+              ".experience-badge > small"
+            ],
+            [
+              ".stat-item:nth-child(1) > .number"
+            ],
+            [
+              ".stat-item:nth-child(1) > .label"
+            ],
+            [
+              ".stat-item:nth-child(2) > .number"
+            ],
+            [
+              ".stat-item:nth-child(2) > .label"
+            ]
+          ]
+        },
+        {
+          "id": "heading-order",
+          "impact": "moderate",
+          "nodes": 2,
+          "selectors": [
+            [
+              ".swiper-slide:nth-child(1) > .gallery-card > .gallery-overlay > h5"
+            ],
+            [
+              ".mb-lg-0.col-lg-4.mb-4:nth-child(2) > h5"
+            ]
+          ]
+        },
+        {
+          "id": "landmark-one-main",
+          "impact": "moderate",
+          "nodes": 1,
+          "selectors": [
+            [
+              "html"
+            ]
+          ]
+        },
+        {
+          "id": "link-name",
+          "impact": "serious",
+          "nodes": 4,
+          "selectors": [
+            [
+              ".social-icon[href=\"#\"]:nth-child(1)"
+            ],
+            [
+              ".social-icon[href=\"#\"]:nth-child(2)"
+            ],
+            [
+              ".social-icon[href=\"#\"]:nth-child(3)"
+            ],
+            [
+              ".social-icon[href=\"#\"]:nth-child(4)"
+            ]
+          ]
+        },
+        {
+          "id": "region",
+          "impact": "moderate",
+          "nodes": 17,
+          "selectors": [
+            [
+              "#gallery"
+            ],
+            [
+              "#about"
+            ],
+            [
+              "#pricing > .container > .mb-5"
+            ],
+            [
+              ".col:nth-child(1) > .card.pricing-card.h-100 > .card-header.py-4"
+            ],
+            [
+              ".col:nth-child(1) > .card.pricing-card.h-100 > .card-body"
+            ],
+            [
+              ".card-badge"
+            ],
+            [
+              ".border-accent > .card-header.py-4"
+            ],
+            [
+              ".border-accent > .card-body"
+            ]
+          ]
+        },
+        {
+          "id": "select-name",
+          "impact": "critical",
+          "nodes": 1,
+          "selectors": [
+            [
+              "select"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "site": "NutriFit",
+      "width": 1440,
+      "measured": true,
+      "error": null,
+      "localBytes": 35151730,
+      "scrollWidth": 1440,
+      "brokenImages": 0,
+      "externalBlocked": 0,
+      "jsErrors": [],
+      "axe": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "nodes": 5,
+          "selectors": [
+            [
+              ".cta-button"
+            ],
+            [
+              ".feature:nth-child(2) > .feature-description > p"
+            ],
+            [
+              ".feature:nth-child(3) > .feature-description > p"
+            ],
+            [
+              ".feature:nth-child(4) > .feature-description > p"
+            ],
+            [
+              ".feature:nth-child(5) > .feature-description > p"
+            ]
+          ]
+        },
+        {
+          "id": "landmark-one-main",
+          "impact": "moderate",
+          "nodes": 1,
+          "selectors": [
+            [
+              "html"
+            ]
+          ]
+        },
+        {
+          "id": "region",
+          "impact": "moderate",
+          "nodes": 4,
+          "selectors": [
+            [
+              ".hero"
+            ],
+            [
+              ".features"
+            ],
+            [
+              ".screenshots"
+            ],
+            [
+              ".faq"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "site": "steel-fox",
+      "width": 390,
+      "measured": true,
+      "error": null,
+      "localBytes": 17597,
+      "scrollWidth": 390,
+      "brokenImages": 8,
+      "externalBlocked": 16,
+      "jsErrors": [],
+      "axe": [
+        {
+          "id": "button-name",
+          "impact": "critical",
+          "nodes": 3,
+          "selectors": [
+            [
+              ".navbar-toggler"
+            ],
+            [
+              ".prev-btn"
+            ],
+            [
+              ".next-btn"
+            ]
+          ]
+        },
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "nodes": 8,
+          "selectors": [
+            [
+              ".btn-lg"
+            ],
+            [
+              ".feature-item.d-flex.align-items-start:nth-child(1) > div > .feature-text"
+            ],
+            [
+              ".feature-item.d-flex.align-items-start:nth-child(2) > div > .feature-text"
+            ],
+            [
+              ".feature-item.d-flex.align-items-start:nth-child(3) > div > .feature-text"
+            ],
+            [
+              ".trainer-card:nth-child(1) > .trainer-info > .trainer-spec"
+            ],
+            [
+              ".trainer-card:nth-child(2) > .trainer-info > .trainer-spec"
+            ],
+            [
+              "#reviews > .container > .section-subtitle.text-center"
+            ],
+            [
+              ".w-100"
+            ]
+          ]
+        },
+        {
+          "id": "heading-order",
+          "impact": "moderate",
+          "nodes": 4,
+          "selectors": [
+            [
+              ".feature-item.d-flex.align-items-start:nth-child(1) > div > h4"
+            ],
+            [
+              ".col-md-4.mb-4:nth-child(1) > .review-card > .review-header > .review-author > h4"
+            ],
+            [
+              ".contact-item.d-flex.align-items-start:nth-child(1) > div > h4"
+            ],
+            [
+              ".col-lg-4.mb-lg-0.mb-4:nth-child(2) > h4"
+            ]
+          ]
+        },
+        {
+          "id": "landmark-one-main",
+          "impact": "moderate",
+          "nodes": 1,
+          "selectors": [
+            [
+              "html"
+            ]
+          ]
+        },
+        {
+          "id": "link-name",
+          "impact": "serious",
+          "nodes": 4,
+          "selectors": [
+            [
+              ".social-links > a[href=\"#\"]:nth-child(1)"
+            ],
+            [
+              "a[href=\"#\"]:nth-child(2)"
+            ],
+            [
+              "a[href=\"#\"]:nth-child(3)"
+            ],
+            [
+              "a[href=\"#\"]:nth-child(4)"
+            ]
+          ]
+        },
+        {
+          "id": "region",
+          "impact": "moderate",
+          "nodes": 11,
+          "selectors": [
+            [
+              "#home"
+            ],
+            [
+              "#about"
+            ],
+            [
+              "#trainers > .container > .section-title.text-center"
+            ],
+            [
+              "#trainers > .container > .section-subtitle.text-center"
+            ],
+            [
+              ".trainers-container"
+            ],
+            [
+              "#reviews"
+            ],
+            [
+              "#contact > .container > .row > .col-lg-6.mb-lg-0.mb-4"
+            ],
+            [
+              ".contact-form > h3"
+            ]
+          ]
+        },
+        {
+          "id": "scrollable-region-focusable",
+          "impact": "serious",
+          "nodes": 1,
+          "selectors": [
+            [
+              ".trainers-container"
+            ]
+          ]
+        },
+        {
+          "id": "select-name",
+          "impact": "critical",
+          "nodes": 1,
+          "selectors": [
+            [
+              "select"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "site": "graffiti",
+      "width": 390,
+      "measured": false,
+      "error": "Page.screenshot: Timeout 10000ms exceeded.\nCall log:\n  - taking page screenshot\n    - disabled all CSS animations\n  - waiting for fonts to load...\n  - fonts loaded\n",
+      "localBytes": null,
+      "scrollWidth": null,
+      "brokenImages": null,
+      "externalBlocked": 5,
+      "jsErrors": [],
+      "axe": null
+    },
+    {
+      "site": "pretzel-bakery",
+      "width": 390,
+      "measured": true,
+      "error": null,
+      "localBytes": 22281,
+      "scrollWidth": 390,
+      "brokenImages": 8,
+      "externalBlocked": 17,
+      "jsErrors": [
+        "bootstrap is not defined"
+      ],
+      "axe": [
+        {
+          "id": "button-name",
+          "impact": "critical",
+          "nodes": 8,
+          "selectors": [
+            [
+              ".navbar-toggler"
+            ],
+            [
+              "button[data-product-id=\"bread-1\"]"
+            ],
+            [
+              "button[data-product-id=\"pastry-1\"]"
+            ],
+            [
+              "button[data-product-id=\"dessert-1\"]"
+            ],
+            [
+              "button[data-product-id=\"bread-2\"]"
+            ],
+            [
+              ".w-100"
+            ],
+            [
+              ".modal-dialog-centered > .modal-content > .modal-header > .btn-close[type=\"button\"][data-bs-dismiss=\"modal\"]"
+            ],
+            [
+              ".modal-lg > .modal-content > .modal-header > .btn-close[type=\"button\"][data-bs-dismiss=\"modal\"]"
+            ]
+          ]
+        },
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "nodes": 3,
+          "selectors": [
+            [
+              ".me-3"
+            ],
+            [
+              ".active"
+            ],
+            [
+              "button[data-bs-target=\"#fullMenuModal\"]"
+            ]
+          ]
+        },
+        {
+          "id": "heading-order",
+          "impact": "moderate",
+          "nodes": 3,
+          "selectors": [
+            [
+              ".timeline-item:nth-child(1) > .timeline-content > h4"
+            ],
+            [
+              ".col-lg-4.mb-4:nth-child(1) > .review-card > .review-header > div > h4"
+            ],
+            [
+              ".contact-item.mb-4:nth-child(2) > div > h4"
+            ]
+          ]
+        },
+        {
+          "id": "landmark-one-main",
+          "impact": "moderate",
+          "nodes": 1,
+          "selectors": [
+            [
+              "html"
+            ]
+          ]
+        },
+        {
+          "id": "link-name",
+          "impact": "serious",
+          "nodes": 4,
+          "selectors": [
+            [
+              ".social-link[href=\"#\"]:nth-child(1)"
+            ],
+            [
+              ".social-link[href=\"#\"]:nth-child(2)"
+            ],
+            [
+              ".social-link[href=\"#\"]:nth-child(3)"
+            ],
+            [
+              ".social-link[href=\"#\"]:nth-child(4)"
+            ]
+          ]
+        },
+        {
+          "id": "region",
+          "impact": "moderate",
+          "nodes": 33,
+          "selectors": [
+            [
+              "h1"
+            ],
+            [
+              ".hero-subtitle"
+            ],
+            [
+              ".me-3"
+            ],
+            [
+              "#about"
+            ],
+            [
+              "#menu > .container > .mb-5.text-center"
+            ],
+            [
+              ".product-card[data-category=\"bread\"]:nth-child(1) > .product-badge"
+            ],
+            [
+              ".product-card[data-category=\"bread\"]:nth-child(1) > .product-image"
+            ],
+            [
+              ".product-card[data-category=\"bread\"]:nth-child(1) > .product-content > .product-title"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "site": "chelphoto",
+      "width": 390,
+      "measured": true,
+      "error": null,
+      "localBytes": 15200,
+      "scrollWidth": 390,
+      "brokenImages": 21,
+      "externalBlocked": 28,
+      "jsErrors": [
+        "Swiper is not defined"
+      ],
+      "axe": [
+        {
+          "id": "button-name",
+          "impact": "critical",
+          "nodes": 2,
+          "selectors": [
+            [
+              ".navbar-toggler"
+            ],
+            [
+              ".btn-close"
+            ]
+          ]
+        },
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "nodes": 15,
+          "selectors": [
+            [
+              ".btn-book"
+            ],
+            [
+              ".btn-accent.btn[href$=\"#gallery\"]"
+            ],
+            [
+              ".experience-badge > span"
+            ],
+            [
+              ".experience-badge > small"
+            ],
+            [
+              ".stat-item:nth-child(1) > .number"
+            ],
+            [
+              ".stat-item:nth-child(1) > .label"
+            ],
+            [
+              ".stat-item:nth-child(2) > .number"
+            ],
+            [
+              ".stat-item:nth-child(2) > .label"
+            ]
+          ]
+        },
+        {
+          "id": "heading-order",
+          "impact": "moderate",
+          "nodes": 2,
+          "selectors": [
+            [
+              ".swiper-slide:nth-child(1) > .gallery-card > .gallery-overlay > h5"
+            ],
+            [
+              ".mb-lg-0.col-lg-4.mb-4:nth-child(2) > h5"
+            ]
+          ]
+        },
+        {
+          "id": "landmark-one-main",
+          "impact": "moderate",
+          "nodes": 1,
+          "selectors": [
+            [
+              "html"
+            ]
+          ]
+        },
+        {
+          "id": "link-name",
+          "impact": "serious",
+          "nodes": 4,
+          "selectors": [
+            [
+              ".social-icon[href=\"#\"]:nth-child(1)"
+            ],
+            [
+              ".social-icon[href=\"#\"]:nth-child(2)"
+            ],
+            [
+              ".social-icon[href=\"#\"]:nth-child(3)"
+            ],
+            [
+              ".social-icon[href=\"#\"]:nth-child(4)"
+            ]
+          ]
+        },
+        {
+          "id": "region",
+          "impact": "moderate",
+          "nodes": 19,
+          "selectors": [
+            [
+              "#gallery > .container > .mb-5"
+            ],
+            [
+              ".swiper-wrapper"
+            ],
+            [
+              ".mt-5"
+            ],
+            [
+              "#about"
+            ],
+            [
+              "#pricing > .container > .mb-5"
+            ],
+            [
+              ".col:nth-child(1) > .card.pricing-card.h-100 > .card-header.py-4"
+            ],
+            [
+              ".col:nth-child(1) > .card.pricing-card.h-100 > .card-body"
+            ],
+            [
+              ".card-badge"
+            ]
+          ]
+        },
+        {
+          "id": "select-name",
+          "impact": "critical",
+          "nodes": 1,
+          "selectors": [
+            [
+              "select"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "site": "NutriFit",
+      "width": 390,
+      "measured": true,
+      "error": null,
+      "localBytes": 35151730,
+      "scrollWidth": 469,
+      "brokenImages": 0,
+      "externalBlocked": 0,
+      "jsErrors": [],
+      "axe": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "nodes": 4,
+          "selectors": [
+            [
+              ".cta-button"
+            ],
+            [
+              ".feature:nth-child(3) > .feature-description > p"
+            ],
+            [
+              ".feature:nth-child(4) > .feature-description > p"
+            ],
+            [
+              ".feature:nth-child(5) > .feature-description > p"
+            ]
+          ]
+        },
+        {
+          "id": "landmark-one-main",
+          "impact": "moderate",
+          "nodes": 1,
+          "selectors": [
+            [
+              "html"
+            ]
+          ]
+        },
+        {
+          "id": "region",
+          "impact": "moderate",
+          "nodes": 4,
+          "selectors": [
+            [
+              ".hero"
+            ],
+            [
+              ".features"
+            ],
+            [
+              ".screenshots"
+            ],
+            [
+              ".faq"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "site": "steel-fox",
+      "width": 320,
+      "measured": true,
+      "error": null,
+      "localBytes": 17597,
+      "scrollWidth": 320,
+      "brokenImages": 8,
+      "externalBlocked": 13,
+      "jsErrors": [],
+      "axe": null
+    },
+    {
+      "site": "graffiti",
+      "width": 320,
+      "measured": false,
+      "error": "Page.screenshot: Timeout 10000ms exceeded.\nCall log:\n  - taking page screenshot\n    - disabled all CSS animations\n  - waiting for fonts to load...\n  - fonts loaded\n",
+      "localBytes": null,
+      "scrollWidth": null,
+      "brokenImages": null,
+      "externalBlocked": 5,
+      "jsErrors": [],
+      "axe": null
+    },
+    {
+      "site": "pretzel-bakery",
+      "width": 320,
+      "measured": true,
+      "error": null,
+      "localBytes": 22281,
+      "scrollWidth": 320,
+      "brokenImages": 8,
+      "externalBlocked": 14,
+      "jsErrors": [
+        "bootstrap is not defined"
+      ],
+      "axe": null
+    },
+    {
+      "site": "chelphoto",
+      "width": 320,
+      "measured": true,
+      "error": null,
+      "localBytes": 15200,
+      "scrollWidth": 320,
+      "brokenImages": 21,
+      "externalBlocked": 25,
+      "jsErrors": [
+        "Swiper is not defined"
+      ],
+      "axe": null
+    },
+    {
+      "site": "NutriFit",
+      "width": 320,
+      "measured": true,
+      "error": null,
+      "localBytes": 35151730,
+      "scrollWidth": 462,
+      "brokenImages": 0,
+      "externalBlocked": 0,
+      "jsErrors": [],
+      "axe": null
+    }
+  ]
+}

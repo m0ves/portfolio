@@ -1,6 +1,8 @@
 import {CASES} from './data.js';
+import {fieldNames,validate} from './config.mjs';
+export {validate} from './config.mjs';
 const $=s=>document.querySelector(s);
-const variantButtons=[...document.querySelectorAll('.variant')],form=$('#config-form'),fieldNames=['base_width_mm','base_depth_mm','base_thickness_mm','work_width_mm','work_depth_mm','work_height_mm','reach_mm'];
+const variantButtons=[...document.querySelectorAll('.variant')],form=$('#config-form');
 let current='studio',viewer=null,active=false,loading=false,generation=0;
 const segment=(key)=>(['compact','studio','wide'].includes(key)?key:'studio');
 function display(key){
@@ -20,52 +22,41 @@ function resetMotion(){
  $('#explode').value=0;$('#release').value=0;$('#explode-value').value='0%';$('#release-value').value='0 мм';
 }
 function fallback(msg){
+ const moveFocus=$('#controls').contains(document.activeElement);
  generation++;loading=false;active=false;
  try{viewer?.dispose()}catch{}
- viewer=null;$('#canvas-host').hidden=true;$('#poster').hidden=false;$('#overlay').hidden=false;$('#controls').hidden=true;
+ viewer=null;$('#canvas-host').hidden=true;$('#canvas-host').style.visibility='';$('#viewer').setAttribute('aria-busy','false');$('#poster').hidden=false;$('#overlay').hidden=false;$('#controls').hidden=true;
  $('#view-status').textContent='Студийный рендер';$('#activate').disabled=false;$('#activate').innerHTML='Открыть 3D <span>↗</span>';
- $('#viewer-note').textContent=msg||'WebGL недоступен. Рендер, размеры и скачивания работают.';
+ $('#viewer-note').textContent=msg||'3D закрыто. Студийный рендер, размеры и скачивания доступны.';
+ if(moveFocus)$('#activate').focus();
 }
 async function open3D(){
  const rev=++generation,key=current;active=true;loading=true;
- $('#activate').disabled=true;$('#activate').textContent='Загрузка…';$('#view-status').textContent='Загрузка 3D…';$('#poster').hidden=false;$('#canvas-host').hidden=true;$('#overlay').hidden=false;$('#controls').hidden=true;
+ $('#activate').disabled=false;$('#activate').textContent='Отменить 3D';$('#viewer').setAttribute('aria-busy','true');$('#canvas-host').style.visibility='hidden';$('#view-status').textContent='Загрузка 3D…';$('#poster').hidden=false;$('#canvas-host').hidden=true;$('#overlay').hidden=false;$('#controls').hidden=true;
  try{
   if(!viewer){
    const {Viewer}=await import('./viewer.js');
    if(rev!==generation)return;
    viewer=new Viewer($('#canvas-host'),fallback);
   }
-  const resp=await fetch('examples/'+key+'/manifest.json');
+  const resp=await fetch('examples/'+key+'/manifest.json',{cache:'no-cache'});
   if(!resp.ok)throw Error('Manifest '+resp.status);
   const manifest=await resp.json();if(rev!==generation)return;
   $('#canvas-host').hidden=false;
   const done=await viewer.load('examples/'+key+'/assembly.glb',manifest);
   if(!done||rev!==generation)return;
-  $('#poster').hidden=true;$('#overlay').hidden=true;$('#controls').hidden=false;$('#view-status').textContent='3D / '+manifest.parts.length+' тел';
+  const moveFocus=document.activeElement===$('#activate');$('#canvas-host').style.visibility='';$('#poster').hidden=true;$('#overlay').hidden=true;$('#controls').hidden=false;$('#viewer').setAttribute('aria-busy','false');$('#view-status').textContent='3D / '+manifest.parts.length+' тел';
   $('#viewer-note').textContent='Вращайте сборку мышью или касанием. Разборка иллюстративна; отвод винтов — 0/4/8 мм. 3D без условной заготовки.';
-  loading=false;
+  loading=false;if(moveFocus)$('#iso').focus();
  }catch(e){if(rev===generation)fallback('Не удалось включить 3D. '+(String(e?.message||'').includes('WebGL')?'Проверьте поддержку WebGL. ':'')+'Рендер и CAD-файлы доступны.')}
 }
 for(const button of variantButtons)button.addEventListener('click',()=>display(button.dataset.case));
-$('#activate').addEventListener('click',open3D);
+$('#activate').addEventListener('click',()=>loading?fallback('Загрузка 3D отменена.'):open3D());
+$('#close-viewer').addEventListener('click',()=>fallback());
 $('#iso').addEventListener('click',()=>viewer?.iso());$('#top').addEventListener('click',()=>viewer?.top());
 $('#explode').addEventListener('input',e=>{if(!viewer||loading)return;$('#release').value=0;$('#release-value').value='0 мм';const v=Number(e.target.value);$('#explode-value').value=v+'%';viewer.explode(v/100)});
 $('#release').addEventListener('input',e=>{if(!viewer||loading)return;$('#explode').value=0;$('#explode-value').value='0%';const v=Number(e.target.value);$('#release-value').value=v+' мм';viewer.release(v)});
-const limits={base_width_mm:[250,520],base_depth_mm:[190,390],base_thickness_mm:[10,20],work_width_mm:[100,360],work_depth_mm:[70,230],work_height_mm:[28,60],reach_mm:[25,34]};
 function read(){return Object.fromEntries(fieldNames.map(k=>[k,form.elements[k].value.trim()===''?NaN:Number(form.elements[k].value)]))}
-export function validate(g){
- const errors=[];
- for(const k of fieldNames){const [lo,hi]=limits[k];if(!Number.isFinite(g[k])||g[k]<lo||g[k]>hi)errors.push([k,'Диапазон '+lo+'–'+hi+' мм.'])}
- if(errors.length)return errors;
- for(const [b,w] of [['base_width_mm','work_width_mm'],['base_depth_mm','work_depth_mm']]){
-  if(g[b]/2-19<g[w]/2+Math.max(29,g.reach_mm+13)+.5)errors.push([b,'Недостаточная длина паза для выбранной заготовки.']);
-  if(g[b]/2-8<g[w]/2+g.reach_mm+20)errors.push([b,'Прижим выходит за допустимую границу плиты.']);
-  if(g[w]/2+29<37)errors.push([w,'Недостаточный размер заготовки.'])
- }
- if(g.work_depth_mm*.32<22)errors.push(['work_depth_mm','Между прижимами слишком мало места.']);
- if(g.base_depth_mm/2-g.work_depth_mm*.32<46)errors.push(['base_depth_mm','Ряд прижимов близко к опорам плиты.']);
- return errors;
-}
 function validateForm(){
  const g=read(),errors=validate(g);
  for(const k of fieldNames)form.elements[k].setAttribute('aria-invalid',String(errors.some(e=>e[0]===k)));

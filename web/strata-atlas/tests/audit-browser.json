@@ -1,0 +1,219 @@
+{
+  "engine": "Local Chromium / SwiftShader, project-prefix; emulated viewport and DPR (720 CSS px/DPR 2 is 1440 physical at 200% equivalent, not native browser zoom).",
+  "passed": 44,
+  "total": 44,
+  "checks": [
+    {
+      "name": "deep URL restores real WebGL room, floor and filter",
+      "ok": true
+    },
+    {
+      "name": "reload retains exact room not default Garden",
+      "ok": true
+    },
+    {
+      "name": "local selection not serialized in link",
+      "ok": true
+    },
+    {
+      "name": "real clipboard share link retains view and original query, anchors explorer",
+      "ok": true
+    },
+    {
+      "name": "discrete rotate button changes actual rendered frame",
+      "ok": true
+    },
+    {
+      "name": "keyboard remains alternative for rotation",
+      "ok": true
+    },
+    {
+      "name": "software WebGL exposes genuine context-loss extension",
+      "ok": true
+    },
+    {
+      "name": "context loss removes canvas and exposes coherent 2D plan with focus",
+      "ok": true
+    },
+    {
+      "name": "direct 2D room click selects canonical room",
+      "ok": true
+    },
+    {
+      "name": "retry after actual context loss has one fresh canvas",
+      "ok": true
+    },
+    {
+      "name": "manual 2D no canvas / rotation controls 0",
+      "ok": true
+    },
+    {
+      "name": "3D recreation one canvas 0",
+      "ok": true
+    },
+    {
+      "name": "manual 2D no canvas / rotation controls 1",
+      "ok": true
+    },
+    {
+      "name": "3D recreation one canvas 1",
+      "ok": true
+    },
+    {
+      "name": "manual 2D no canvas / rotation controls 2",
+      "ok": true
+    },
+    {
+      "name": "3D recreation one canvas 2",
+      "ok": true
+    },
+    {
+      "name": "no continuous render loop after repeated toggle",
+      "ok": true
+    },
+    {
+      "name": "sequential edits across tabs retain all 3 residences",
+      "ok": true
+    },
+    {
+      "name": "removal synchronizes to other tab",
+      "ok": true
+    },
+    {
+      "name": "actual shared brief excludes removed Sky and contains updated selection",
+      "ok": true
+    },
+    {
+      "name": "direct schematic selection at 320px/DPR1",
+      "ok": true
+    },
+    {
+      "name": "fallback plan no overflow 320px/DPR1",
+      "ok": true,
+      "detail": [
+        320,
+        320
+      ]
+    },
+    {
+      "name": "clipboard denied exposes selectable link 320",
+      "ok": true
+    },
+    {
+      "name": "fallback downloads selected Sky 320",
+      "ok": true
+    },
+    {
+      "name": "direct schematic selection at 390px/DPR1",
+      "ok": true
+    },
+    {
+      "name": "fallback plan no overflow 390px/DPR1",
+      "ok": true,
+      "detail": [
+        390,
+        390
+      ]
+    },
+    {
+      "name": "clipboard denied exposes selectable link 390",
+      "ok": true
+    },
+    {
+      "name": "fallback downloads selected Sky 390",
+      "ok": true
+    },
+    {
+      "name": "direct schematic selection at 720px/DPR2",
+      "ok": true
+    },
+    {
+      "name": "fallback plan no overflow 720px/DPR2",
+      "ok": true,
+      "detail": [
+        720,
+        720
+      ]
+    },
+    {
+      "name": "clipboard denied exposes selectable link 720",
+      "ok": true
+    },
+    {
+      "name": "fallback downloads selected Sky 720",
+      "ok": true
+    },
+    {
+      "name": "direct schematic selection at 768px/DPR1",
+      "ok": true
+    },
+    {
+      "name": "fallback plan no overflow 768px/DPR1",
+      "ok": true,
+      "detail": [
+        768,
+        768
+      ]
+    },
+    {
+      "name": "clipboard denied exposes selectable link 768",
+      "ok": true
+    },
+    {
+      "name": "fallback downloads selected Sky 768",
+      "ok": true
+    },
+    {
+      "name": "storage denial clearly warns and retains both in-memory selections read",
+      "ok": true
+    },
+    {
+      "name": "memory-only brief downloadable after two selections",
+      "ok": true
+    },
+    {
+      "name": "storage denial clearly warns and retains both in-memory selections write",
+      "ok": true
+    },
+    {
+      "name": "memory-only brief downloadable after two selections",
+      "ok": true
+    },
+    {
+      "name": "no observer APIs: real canvas resizes on window resize",
+      "ok": true,
+      "detail": {
+        "before": [
+          391,
+          340
+        ],
+        "after": [
+          342,
+          305
+        ]
+      }
+    },
+    {
+      "name": "small viewport initially above 3D threshold and no module fetched",
+      "ok": true,
+      "detail": {
+        "scene": false,
+        "top": 895.90625,
+        "height": 480
+      }
+    },
+    {
+      "name": "scroll activates actual 3D",
+      "ok": true
+    },
+    {
+      "name": "no uncaught page/HTTP/external errors; forced WebGL creation failure expected",
+      "ok": true,
+      "detail": []
+    }
+  ],
+  "metrics": {
+    "lazy_activation_ms": 369.5
+  },
+  "issues": []
+}

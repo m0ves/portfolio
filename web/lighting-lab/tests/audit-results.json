@@ -1,0 +1,1424 @@
+{
+  "baseline_commit": "cf87ba036ffa41807e4e7739542ce9ad531962b1",
+  "test_environment": "Headless Chromium Angle SwiftShader; local HTTP project prefix; simulated widths, not physical devices",
+  "axe": "4.10.3, baseline WCAG 2.0/2.1 A/AA tags; final adds best-practice",
+  "baseline": {
+    "passed": 58,
+    "total": 70,
+    "checks": [
+      {
+        "name": "forma layout 1440px",
+        "pass": true
+      },
+      {
+        "name": "forma modal 1440px",
+        "pass": true
+      },
+      {
+        "name": "forma modal focus 1440px",
+        "pass": true
+      },
+      {
+        "name": "forma no JS error 1440px",
+        "pass": true
+      },
+      {
+        "name": "forma layout 768px",
+        "pass": true
+      },
+      {
+        "name": "forma modal 768px",
+        "pass": true
+      },
+      {
+        "name": "forma modal focus 768px",
+        "pass": true
+      },
+      {
+        "name": "forma no JS error 768px",
+        "pass": true
+      },
+      {
+        "name": "forma layout 720px",
+        "pass": true
+      },
+      {
+        "name": "forma modal 720px",
+        "pass": true
+      },
+      {
+        "name": "forma modal focus 720px",
+        "pass": true
+      },
+      {
+        "name": "forma no JS error 720px",
+        "pass": true
+      },
+      {
+        "name": "forma layout 390px",
+        "pass": true
+      },
+      {
+        "name": "forma modal 390px",
+        "pass": true
+      },
+      {
+        "name": "forma modal focus 390px",
+        "pass": true
+      },
+      {
+        "name": "forma no JS error 390px",
+        "pass": true
+      },
+      {
+        "name": "forma layout 320px",
+        "pass": true
+      },
+      {
+        "name": "forma modal 320px",
+        "pass": true
+      },
+      {
+        "name": "forma modal focus 320px",
+        "pass": true
+      },
+      {
+        "name": "forma no JS error 320px",
+        "pass": true
+      },
+      {
+        "name": "lumen layout 1440px",
+        "pass": true
+      },
+      {
+        "name": "lumen modal 1440px",
+        "pass": true
+      },
+      {
+        "name": "lumen modal focus 1440px",
+        "pass": true
+      },
+      {
+        "name": "lumen no JS error 1440px",
+        "pass": true
+      },
+      {
+        "name": "lumen layout 768px",
+        "pass": true
+      },
+      {
+        "name": "lumen modal 768px",
+        "pass": true
+      },
+      {
+        "name": "lumen modal focus 768px",
+        "pass": true
+      },
+      {
+        "name": "lumen no JS error 768px",
+        "pass": true
+      },
+      {
+        "name": "lumen layout 720px",
+        "pass": true
+      },
+      {
+        "name": "lumen modal 720px",
+        "pass": true
+      },
+      {
+        "name": "lumen modal focus 720px",
+        "pass": true
+      },
+      {
+        "name": "lumen no JS error 720px",
+        "pass": true
+      },
+      {
+        "name": "lumen layout 390px",
+        "pass": true
+      },
+      {
+        "name": "lumen modal 390px",
+        "pass": true
+      },
+      {
+        "name": "lumen modal focus 390px",
+        "pass": true
+      },
+      {
+        "name": "lumen no JS error 390px",
+        "pass": true
+      },
+      {
+        "name": "lumen layout 320px",
+        "pass": true
+      },
+      {
+        "name": "lumen modal 320px",
+        "pass": true
+      },
+      {
+        "name": "lumen modal focus 320px",
+        "pass": true
+      },
+      {
+        "name": "lumen no JS error 320px",
+        "pass": true
+      },
+      {
+        "name": "lumen valid shared link restores Terra",
+        "pass": true
+      },
+      {
+        "name": "lumen exposed share URL follows current edits",
+        "pass": false
+      },
+      {
+        "name": "lumen shared-link edits survive reload",
+        "pass": false
+      },
+      {
+        "name": "lumen remove moves focus to existing actionable element",
+        "pass": true
+      },
+      {
+        "name": "lumen invalid malicious imported configuration rejected",
+        "pass": true
+      },
+      {
+        "name": "lumen imported BOM file accepted and recomputed",
+        "pass": true
+      },
+      {
+        "name": "forma dpr pixel budget activation 0",
+        "pass": true
+      },
+      {
+        "name": "forma render-on-demand idle 0",
+        "pass": true
+      },
+      {
+        "name": "forma explicit context released after disable 0",
+        "pass": false
+      },
+      {
+        "name": "forma dpr pixel budget activation 1",
+        "pass": true
+      },
+      {
+        "name": "forma render-on-demand idle 1",
+        "pass": true
+      },
+      {
+        "name": "forma explicit context released after disable 1",
+        "pass": false
+      },
+      {
+        "name": "forma dpr pixel budget activation 2",
+        "pass": true
+      },
+      {
+        "name": "forma render-on-demand idle 2",
+        "pass": true
+      },
+      {
+        "name": "forma explicit context released after disable 2",
+        "pass": false
+      },
+      {
+        "name": "forma context loss falls back and retry available",
+        "pass": false
+      },
+      {
+        "name": "forma actual retry after context loss",
+        "pass": false
+      },
+      {
+        "name": "lumen dpr pixel budget activation 0",
+        "pass": true
+      },
+      {
+        "name": "lumen render-on-demand idle 0",
+        "pass": true
+      },
+      {
+        "name": "lumen explicit context released after disable 0",
+        "pass": false
+      },
+      {
+        "name": "lumen dpr pixel budget activation 1",
+        "pass": true
+      },
+      {
+        "name": "lumen render-on-demand idle 1",
+        "pass": true
+      },
+      {
+        "name": "lumen explicit context released after disable 1",
+        "pass": false
+      },
+      {
+        "name": "lumen dpr pixel budget activation 2",
+        "pass": true
+      },
+      {
+        "name": "lumen render-on-demand idle 2",
+        "pass": true
+      },
+      {
+        "name": "lumen explicit context released after disable 2",
+        "pass": false
+      },
+      {
+        "name": "lumen reopened selects actual orbit",
+        "pass": false
+      },
+      {
+        "name": "lumen context loss falls back and retry available",
+        "pass": true
+      },
+      {
+        "name": "lumen actual retry after context loss",
+        "pass": true
+      },
+      {
+        "name": "lumen catalog recovery visible and no unhandled JS",
+        "pass": false
+      }
+    ],
+    "accessibility": [
+      {
+        "case": "forma",
+        "state": "1440-initial",
+        "nodes": 5,
+        "violation_ids": [
+          "color-contrast"
+        ],
+        "incomplete": 1
+      },
+      {
+        "case": "forma",
+        "state": "1440-modal",
+        "nodes": 0,
+        "violation_ids": [],
+        "incomplete": 1
+      },
+      {
+        "case": "forma",
+        "state": "320-initial",
+        "nodes": 5,
+        "violation_ids": [
+          "color-contrast"
+        ],
+        "incomplete": 1
+      },
+      {
+        "case": "forma",
+        "state": "320-modal",
+        "nodes": 0,
+        "violation_ids": [],
+        "incomplete": 1
+      },
+      {
+        "case": "lumen",
+        "state": "1440-initial",
+        "nodes": 25,
+        "violation_ids": [
+          "color-contrast"
+        ],
+        "incomplete": 2
+      },
+      {
+        "case": "lumen",
+        "state": "1440-modal",
+        "nodes": 4,
+        "violation_ids": [
+          "color-contrast"
+        ],
+        "incomplete": 1
+      },
+      {
+        "case": "lumen",
+        "state": "320-initial",
+        "nodes": 23,
+        "violation_ids": [
+          "color-contrast"
+        ],
+        "incomplete": 2
+      },
+      {
+        "case": "lumen",
+        "state": "320-modal",
+        "nodes": 4,
+        "violation_ids": [
+          "color-contrast"
+        ],
+        "incomplete": 1
+      },
+      {
+        "case": "lumen",
+        "state": "compare",
+        "nodes": 33,
+        "violation_ids": [
+          "color-contrast"
+        ],
+        "incomplete": 2
+      }
+    ],
+    "measurements": [
+      {
+        "case": "forma",
+        "layout": 1440,
+        "width": 1440,
+        "scrollWidth": 1440,
+        "initialBytes": 220808,
+        "three": false,
+        "dcl": 159.79999999998836
+      },
+      {
+        "case": "forma",
+        "layout": 768,
+        "width": 768,
+        "scrollWidth": 768,
+        "initialBytes": 220808,
+        "three": false,
+        "dcl": 243.79999999998836
+      },
+      {
+        "case": "forma",
+        "layout": 720,
+        "width": 720,
+        "scrollWidth": 720,
+        "initialBytes": 220808,
+        "three": false,
+        "dcl": 225
+      },
+      {
+        "case": "forma",
+        "layout": 390,
+        "width": 390,
+        "scrollWidth": 390,
+        "initialBytes": 220808,
+        "three": false,
+        "dcl": 54.70000000001164
+      },
+      {
+        "case": "forma",
+        "layout": 320,
+        "width": 320,
+        "scrollWidth": 320,
+        "initialBytes": 220808,
+        "three": false,
+        "dcl": 96.59999999997672
+      },
+      {
+        "case": "lumen",
+        "layout": 1440,
+        "width": 1440,
+        "scrollWidth": 1440,
+        "initialBytes": 198630,
+        "three": false,
+        "dcl": 202.10000000003492
+      },
+      {
+        "case": "lumen",
+        "layout": 768,
+        "width": 768,
+        "scrollWidth": 768,
+        "initialBytes": 198630,
+        "three": false,
+        "dcl": 139
+      },
+      {
+        "case": "lumen",
+        "layout": 720,
+        "width": 720,
+        "scrollWidth": 720,
+        "initialBytes": 198630,
+        "three": false,
+        "dcl": 271.9000000000233
+      },
+      {
+        "case": "lumen",
+        "layout": 390,
+        "width": 390,
+        "scrollWidth": 390,
+        "initialBytes": 198630,
+        "three": false,
+        "dcl": 202.30000000004657
+      },
+      {
+        "case": "lumen",
+        "layout": 320,
+        "width": 320,
+        "scrollWidth": 320,
+        "initialBytes": 198630,
+        "three": false,
+        "dcl": 41
+      }
+    ],
+    "selected": [
+      {
+        "name": "forma explicit context released after disable 0",
+        "pass": false,
+        "detail": {
+          "created": 1,
+          "live": 1
+        }
+      },
+      {
+        "name": "forma explicit context released after disable 1",
+        "pass": false,
+        "detail": {
+          "created": 2,
+          "live": 2
+        }
+      },
+      {
+        "name": "forma explicit context released after disable 2",
+        "pass": false,
+        "detail": {
+          "created": 3,
+          "live": 3
+        }
+      },
+      {
+        "name": "lumen explicit context released after disable 0",
+        "pass": false,
+        "detail": {
+          "created": 1,
+          "live": 1
+        }
+      },
+      {
+        "name": "lumen explicit context released after disable 1",
+        "pass": false,
+        "detail": {
+          "created": 2,
+          "live": 2
+        }
+      },
+      {
+        "name": "lumen explicit context released after disable 2",
+        "pass": false,
+        "detail": {
+          "created": 3,
+          "live": 3
+        }
+      }
+    ]
+  },
+  "current": {
+    "passed": 100,
+    "total": 100,
+    "checks": [
+      {
+        "name": "forma layout 1440px",
+        "pass": true
+      },
+      {
+        "name": "forma unobstructed model viewport 1440px",
+        "pass": true
+      },
+      {
+        "name": "forma modal 1440px",
+        "pass": true
+      },
+      {
+        "name": "forma modal focus 1440px",
+        "pass": true
+      },
+      {
+        "name": "forma no JS error 1440px",
+        "pass": true
+      },
+      {
+        "name": "forma layout 768px",
+        "pass": true
+      },
+      {
+        "name": "forma unobstructed model viewport 768px",
+        "pass": true
+      },
+      {
+        "name": "forma modal 768px",
+        "pass": true
+      },
+      {
+        "name": "forma modal focus 768px",
+        "pass": true
+      },
+      {
+        "name": "forma no JS error 768px",
+        "pass": true
+      },
+      {
+        "name": "forma layout 720px",
+        "pass": true
+      },
+      {
+        "name": "forma unobstructed model viewport 720px",
+        "pass": true
+      },
+      {
+        "name": "forma modal 720px",
+        "pass": true
+      },
+      {
+        "name": "forma modal focus 720px",
+        "pass": true
+      },
+      {
+        "name": "forma no JS error 720px",
+        "pass": true
+      },
+      {
+        "name": "forma layout 390px",
+        "pass": true
+      },
+      {
+        "name": "forma unobstructed model viewport 390px",
+        "pass": true
+      },
+      {
+        "name": "forma modal 390px",
+        "pass": true
+      },
+      {
+        "name": "forma modal focus 390px",
+        "pass": true
+      },
+      {
+        "name": "forma no JS error 390px",
+        "pass": true
+      },
+      {
+        "name": "forma layout 320px",
+        "pass": true
+      },
+      {
+        "name": "forma unobstructed model viewport 320px",
+        "pass": true
+      },
+      {
+        "name": "forma modal 320px",
+        "pass": true
+      },
+      {
+        "name": "forma modal focus 320px",
+        "pass": true
+      },
+      {
+        "name": "forma no JS error 320px",
+        "pass": true
+      },
+      {
+        "name": "lumen layout 1440px",
+        "pass": true
+      },
+      {
+        "name": "lumen modal 1440px",
+        "pass": true
+      },
+      {
+        "name": "lumen modal focus 1440px",
+        "pass": true
+      },
+      {
+        "name": "lumen no JS error 1440px",
+        "pass": true
+      },
+      {
+        "name": "lumen layout 768px",
+        "pass": true
+      },
+      {
+        "name": "lumen modal 768px",
+        "pass": true
+      },
+      {
+        "name": "lumen modal focus 768px",
+        "pass": true
+      },
+      {
+        "name": "lumen no JS error 768px",
+        "pass": true
+      },
+      {
+        "name": "lumen layout 720px",
+        "pass": true
+      },
+      {
+        "name": "lumen modal 720px",
+        "pass": true
+      },
+      {
+        "name": "lumen modal focus 720px",
+        "pass": true
+      },
+      {
+        "name": "lumen no JS error 720px",
+        "pass": true
+      },
+      {
+        "name": "lumen layout 390px",
+        "pass": true
+      },
+      {
+        "name": "lumen modal 390px",
+        "pass": true
+      },
+      {
+        "name": "lumen modal focus 390px",
+        "pass": true
+      },
+      {
+        "name": "lumen no JS error 390px",
+        "pass": true
+      },
+      {
+        "name": "lumen layout 320px",
+        "pass": true
+      },
+      {
+        "name": "lumen modal 320px",
+        "pass": true
+      },
+      {
+        "name": "lumen modal focus 320px",
+        "pass": true
+      },
+      {
+        "name": "lumen no JS error 320px",
+        "pass": true
+      },
+      {
+        "name": "lumen valid shared link restores Terra",
+        "pass": true
+      },
+      {
+        "name": "lumen exposed share URL follows current edits",
+        "pass": true
+      },
+      {
+        "name": "lumen shared-link edits survive reload",
+        "pass": true
+      },
+      {
+        "name": "lumen remove moves focus to existing actionable element",
+        "pass": true
+      },
+      {
+        "name": "lumen invalid malicious imported configuration rejected",
+        "pass": true
+      },
+      {
+        "name": "lumen imported BOM file accepted and recomputed",
+        "pass": true
+      },
+      {
+        "name": "forma dpr pixel budget activation 0",
+        "pass": true
+      },
+      {
+        "name": "forma render-on-demand idle 0",
+        "pass": true
+      },
+      {
+        "name": "forma explicit context released after disable 0",
+        "pass": true
+      },
+      {
+        "name": "forma dpr pixel budget activation 1",
+        "pass": true
+      },
+      {
+        "name": "forma render-on-demand idle 1",
+        "pass": true
+      },
+      {
+        "name": "forma explicit context released after disable 1",
+        "pass": true
+      },
+      {
+        "name": "forma dpr pixel budget activation 2",
+        "pass": true
+      },
+      {
+        "name": "forma render-on-demand idle 2",
+        "pass": true
+      },
+      {
+        "name": "forma explicit context released after disable 2",
+        "pass": true
+      },
+      {
+        "name": "forma context loss falls back and retry available",
+        "pass": true
+      },
+      {
+        "name": "forma actual retry after context loss",
+        "pass": true
+      },
+      {
+        "name": "lumen dpr pixel budget activation 0",
+        "pass": true
+      },
+      {
+        "name": "lumen render-on-demand idle 0",
+        "pass": true
+      },
+      {
+        "name": "lumen explicit context released after disable 0",
+        "pass": true
+      },
+      {
+        "name": "lumen dpr pixel budget activation 1",
+        "pass": true
+      },
+      {
+        "name": "lumen render-on-demand idle 1",
+        "pass": true
+      },
+      {
+        "name": "lumen explicit context released after disable 1",
+        "pass": true
+      },
+      {
+        "name": "lumen dpr pixel budget activation 2",
+        "pass": true
+      },
+      {
+        "name": "lumen render-on-demand idle 2",
+        "pass": true
+      },
+      {
+        "name": "lumen explicit context released after disable 2",
+        "pass": true
+      },
+      {
+        "name": "lumen reopened selects actual orbit",
+        "pass": true
+      },
+      {
+        "name": "lumen context loss falls back and retry available",
+        "pass": true
+      },
+      {
+        "name": "lumen actual retry after context loss",
+        "pass": true
+      },
+      {
+        "name": "lumen catalog recovery visible and no unhandled JS",
+        "pass": true
+      },
+      {
+        "name": "lumen catalog gate disables dead commands",
+        "pass": true
+      },
+      {
+        "name": "lumen retry restores actual catalog and controls",
+        "pass": true
+      },
+      {
+        "name": "forma poster failure shows actual fallback",
+        "pass": true
+      },
+      {
+        "name": "forma reset does not revive missing poster",
+        "pass": true
+      },
+      {
+        "name": "lumen poster failure shows actual fallback",
+        "pass": true
+      },
+      {
+        "name": "lumen reset does not revive missing poster",
+        "pass": true
+      },
+      {
+        "name": "lumen storage blocked notice visible",
+        "pass": true
+      },
+      {
+        "name": "lumen comparison still works without storage",
+        "pass": true
+      },
+      {
+        "name": "lumen CSV includes neutralized comment",
+        "pass": true
+      },
+      {
+        "name": "lumen JSON preserves literal comment",
+        "pass": true
+      },
+      {
+        "name": "forma concurrent import newest file wins",
+        "pass": true
+      },
+      {
+        "name": "lumen concurrent import newest file wins",
+        "pass": true
+      },
+      {
+        "name": "forma same-shape finish edits preserve GL allocations",
+        "pass": true
+      },
+      {
+        "name": "forma finish edits never rebuild geometry",
+        "pass": true
+      },
+      {
+        "name": "forma real material pixel differences",
+        "pass": true
+      },
+      {
+        "name": "forma shape edit rebuilds once",
+        "pass": true
+      },
+      {
+        "name": "forma vertical swipe scrolls page without orbit change",
+        "pass": true
+      },
+      {
+        "name": "forma horizontal swipe changes actual orbit",
+        "pass": true
+      },
+      {
+        "name": "forma Ctrl-wheel browser zoom not intercepted",
+        "pass": true
+      },
+      {
+        "name": "lumen same-shape finish edits preserve GL allocations",
+        "pass": true
+      },
+      {
+        "name": "lumen real material pixel differences",
+        "pass": true
+      },
+      {
+        "name": "lumen actual Terra M nondegenerate faces",
+        "pass": true
+      },
+      {
+        "name": "lumen vertical swipe scrolls page without orbit change",
+        "pass": true
+      },
+      {
+        "name": "lumen horizontal swipe changes actual orbit",
+        "pass": true
+      },
+      {
+        "name": "lumen Ctrl-wheel browser zoom not intercepted",
+        "pass": true
+      }
+    ],
+    "accessibility": [
+      {
+        "case": "forma",
+        "state": "1440-initial",
+        "nodes": 0,
+        "violation_ids": [],
+        "incomplete": 1
+      },
+      {
+        "case": "forma",
+        "state": "1440-modal",
+        "nodes": 0,
+        "violation_ids": [],
+        "incomplete": 1
+      },
+      {
+        "case": "forma",
+        "state": "320-initial",
+        "nodes": 0,
+        "violation_ids": [],
+        "incomplete": 1
+      },
+      {
+        "case": "forma",
+        "state": "320-modal",
+        "nodes": 0,
+        "violation_ids": [],
+        "incomplete": 1
+      },
+      {
+        "case": "lumen",
+        "state": "1440-initial",
+        "nodes": 0,
+        "violation_ids": [],
+        "incomplete": 1
+      },
+      {
+        "case": "lumen",
+        "state": "1440-modal",
+        "nodes": 0,
+        "violation_ids": [],
+        "incomplete": 1
+      },
+      {
+        "case": "lumen",
+        "state": "320-initial",
+        "nodes": 0,
+        "violation_ids": [],
+        "incomplete": 1
+      },
+      {
+        "case": "lumen",
+        "state": "320-modal",
+        "nodes": 0,
+        "violation_ids": [],
+        "incomplete": 1
+      },
+      {
+        "case": "lumen",
+        "state": "compare",
+        "nodes": 0,
+        "violation_ids": [],
+        "incomplete": 1
+      }
+    ],
+    "measurements": [
+      {
+        "case": "forma",
+        "layout": 1440,
+        "width": 1440,
+        "scrollWidth": 1440,
+        "initialBytes": 217827,
+        "three": false,
+        "dcl": 122.60000000009313
+      },
+      {
+        "case": "forma",
+        "layout": 768,
+        "width": 768,
+        "scrollWidth": 768,
+        "initialBytes": 217827,
+        "three": false,
+        "dcl": 59
+      },
+      {
+        "case": "forma",
+        "layout": 720,
+        "width": 720,
+        "scrollWidth": 720,
+        "initialBytes": 217827,
+        "three": false,
+        "dcl": 55.199999999953434
+      },
+      {
+        "case": "forma",
+        "layout": 390,
+        "width": 390,
+        "scrollWidth": 390,
+        "initialBytes": 217827,
+        "three": false,
+        "dcl": 32.4000000001397
+      },
+      {
+        "case": "forma",
+        "layout": 320,
+        "width": 320,
+        "scrollWidth": 320,
+        "initialBytes": 217827,
+        "three": false,
+        "dcl": 31.699999999953434
+      },
+      {
+        "case": "lumen",
+        "layout": 1440,
+        "width": 1440,
+        "scrollWidth": 1440,
+        "initialBytes": 205677,
+        "three": false,
+        "dcl": 27.4000000001397
+      },
+      {
+        "case": "lumen",
+        "layout": 768,
+        "width": 768,
+        "scrollWidth": 768,
+        "initialBytes": 205677,
+        "three": false,
+        "dcl": 30.800000000046566
+      },
+      {
+        "case": "lumen",
+        "layout": 720,
+        "width": 720,
+        "scrollWidth": 720,
+        "initialBytes": 205677,
+        "three": false,
+        "dcl": 31.5
+      },
+      {
+        "case": "lumen",
+        "layout": 390,
+        "width": 390,
+        "scrollWidth": 390,
+        "initialBytes": 205677,
+        "three": false,
+        "dcl": 59.799999999813735
+      },
+      {
+        "case": "lumen",
+        "layout": 320,
+        "width": 320,
+        "scrollWidth": 320,
+        "initialBytes": 205677,
+        "three": false,
+        "dcl": 37.9000000001397
+      }
+    ],
+    "selected": [
+      {
+        "name": "forma explicit context released after disable 0",
+        "pass": true,
+        "detail": {
+          "created": 1,
+          "live": 0
+        }
+      },
+      {
+        "name": "forma explicit context released after disable 1",
+        "pass": true,
+        "detail": {
+          "created": 2,
+          "live": 0
+        }
+      },
+      {
+        "name": "forma explicit context released after disable 2",
+        "pass": true,
+        "detail": {
+          "created": 3,
+          "live": 0
+        }
+      },
+      {
+        "name": "lumen explicit context released after disable 0",
+        "pass": true,
+        "detail": {
+          "created": 1,
+          "live": 0
+        }
+      },
+      {
+        "name": "lumen explicit context released after disable 1",
+        "pass": true,
+        "detail": {
+          "created": 2,
+          "live": 0
+        }
+      },
+      {
+        "name": "lumen explicit context released after disable 2",
+        "pass": true,
+        "detail": {
+          "created": 3,
+          "live": 0
+        }
+      },
+      {
+        "name": "forma same-shape finish edits preserve GL allocations",
+        "pass": true,
+        "detail": {
+          "before": {
+            "geometries": "21",
+            "textures": "7",
+            "geometry-builds": "1",
+            "finish-updates": "0"
+          },
+          "after": {
+            "geometries": "21",
+            "textures": "7",
+            "geometry-builds": "1",
+            "finish-updates": "19"
+          }
+        }
+      },
+      {
+        "name": "forma finish edits never rebuild geometry",
+        "pass": true,
+        "detail": {
+          "geometries": "21",
+          "textures": "7",
+          "geometry-builds": "1",
+          "finish-updates": "19"
+        }
+      },
+      {
+        "name": "forma shape edit rebuilds once",
+        "pass": true,
+        "detail": null
+      },
+      {
+        "name": "forma vertical swipe scrolls page without orbit change",
+        "pass": true,
+        "detail": {
+          "scroll_before": 13,
+          "scroll_after": 88,
+          "before": [
+            "0.68000",
+            "0.37000"
+          ],
+          "after": [
+            "0.68000",
+            "0.37000"
+          ]
+        }
+      },
+      {
+        "name": "forma horizontal swipe changes actual orbit",
+        "pass": true,
+        "detail": {
+          "before": "0.68000",
+          "after": "-0.04000"
+        }
+      },
+      {
+        "name": "forma Ctrl-wheel browser zoom not intercepted",
+        "pass": true,
+        "detail": null
+      },
+      {
+        "name": "lumen same-shape finish edits preserve GL allocations",
+        "pass": true,
+        "detail": {
+          "before": {
+            "geometries": "11",
+            "textures": "6",
+            "geometry-builds": null,
+            "finish-updates": null
+          },
+          "after": {
+            "geometries": "11",
+            "textures": "6",
+            "geometry-builds": null,
+            "finish-updates": null
+          }
+        }
+      },
+      {
+        "name": "lumen vertical swipe scrolls page without orbit change",
+        "pass": true,
+        "detail": {
+          "scroll_before": 1382,
+          "scroll_after": 1457,
+          "before": [
+            "0.62000",
+            "0.19000"
+          ],
+          "after": [
+            "0.62000",
+            "0.19000"
+          ]
+        }
+      },
+      {
+        "name": "lumen horizontal swipe changes actual orbit",
+        "pass": true,
+        "detail": {
+          "before": "0.62000",
+          "after": "-0.19000"
+        }
+      },
+      {
+        "name": "lumen Ctrl-wheel browser zoom not intercepted",
+        "pass": true,
+        "detail": null
+      }
+    ]
+  },
+  "forma": {
+    "configuration_combinations": 1440,
+    "distinct_geometry_combinations": 160,
+    "nominal_baseline": {
+      "tray_gap_mm": 12.38,
+      "hanger_desktop_overlap_mm": 2,
+      "runner_body_gap_mm": 8.5,
+      "runner_desktop_gap_mm": 4
+    },
+    "nominal_current": {
+      "tray_hanger_lip_gap_mm": 0,
+      "hanger_mount_gap_mm": 0,
+      "mount_desktop_gap_mm": 0,
+      "runner_body_gap_mm": 0,
+      "runner_desktop_gap_mm": 0,
+      "runner_front_gap_mm": 3,
+      "minimum_separating_aabb_gap_to_support_hardware_beam_mm": 7
+    }
+  },
+  "lumen": {
+    "configuration_combinations": 29088,
+    "nominal_profile_method": "CadQuery intersection of 1 mm extruded radial profile polygons; Pappus theorem for nominal rotational volume",
+    "current_profile_intersections": {
+      "mira": [
+        {
+          "parts": [
+            "Основание",
+            "Стойка"
+          ],
+          "nominal_revolved_mm3": 1847.25648
+        },
+        {
+          "parts": [
+            "Стойка",
+            "Втулка плафона"
+          ],
+          "nominal_revolved_mm3": 9852.034562
+        },
+        {
+          "parts": [
+            "Втулка плафона",
+            "Opal рассеиватель"
+          ],
+          "nominal_revolved_mm3": 30762.475264
+        },
+        {
+          "parts": [
+            "Купол",
+            "Кольцо кромки"
+          ],
+          "nominal_revolved_mm3": 47477.929641
+        },
+        {
+          "parts": [
+            "Купол",
+            "Opal рассеиватель"
+          ],
+          "nominal_revolved_mm3": 1888.379642
+        },
+        {
+          "parts": [
+            "Купол",
+            "Верхний декоративный диск"
+          ],
+          "nominal_revolved_mm3": 1962.963628
+        }
+      ],
+      "vesper": [
+        {
+          "parts": [
+            "Кабель",
+            "Подвесная втулка"
+          ],
+          "nominal_revolved_mm3": 235.619449
+        },
+        {
+          "parts": [
+            "Плафон",
+            "Пояс"
+          ],
+          "nominal_revolved_mm3": 96374.606927
+        },
+        {
+          "parts": [
+            "Плафон",
+            "Opal рассеиватель"
+          ],
+          "nominal_revolved_mm3": 32598.238933
+        },
+        {
+          "parts": [
+            "Плафон",
+            "Подвесная втулка"
+          ],
+          "nominal_revolved_mm3": 1333.812206
+        }
+      ],
+      "terra": [
+        {
+          "parts": [
+            "Основание",
+            "Нижняя втулка"
+          ],
+          "nominal_revolved_mm3": 1507.964474
+        },
+        {
+          "parts": [
+            "Основание",
+            "Стойка"
+          ],
+          "nominal_revolved_mm3": 3185.574951
+        },
+        {
+          "parts": [
+            "Стойка",
+            "Фиксатор плафона"
+          ],
+          "nominal_revolved_mm3": 19113.449704
+        },
+        {
+          "parts": [
+            "Стойка",
+            "Opal рассеиватель"
+          ],
+          "nominal_revolved_mm3": 1061.858317
+        },
+        {
+          "parts": [
+            "Фиксатор плафона",
+            "Opal рассеиватель"
+          ],
+          "nominal_revolved_mm3": 12375.322511
+        },
+        {
+          "parts": [
+            "Плафон",
+            "Кольцо нижней кромки"
+          ],
+          "nominal_revolved_mm3": 83305.165306
+        },
+        {
+          "parts": [
+            "Плафон",
+            "Opal рассеиватель"
+          ],
+          "nominal_revolved_mm3": 30229.848335
+        },
+        {
+          "parts": [
+            "Плафон",
+            "Верхняя крышка"
+          ],
+          "nominal_revolved_mm3": 1080.707873
+        }
+      ]
+    },
+    "baseline_gasket_intersection_mm3": 243023.135706,
+    "current_gasket_intersection_mm3": 0,
+    "contact_y_mm": 4,
+    "nominal_profile_intersection_counts_baseline": {
+      "mira": 7,
+      "vesper": 4,
+      "terra": 8
+    },
+    "nominal_profile_intersection_counts_current": {
+      "mira": 6,
+      "vesper": 4,
+      "terra": 8
+    },
+    "mesh_triangles_baseline": {
+      "mira": 13056,
+      "vesper": 9216,
+      "terra": 10560
+    },
+    "mesh_triangles_current": {
+      "mira": 11136,
+      "vesper": 7680,
+      "terra": 8640
+    },
+    "mesh_degenerate_current": {
+      "mira": 0,
+      "vesper": 0,
+      "terra": 0
+    }
+  },
+  "limitations": [
+    "SwiftShader emulation; not physical mobile hardware, network, GPU memory bytes, manufacturing, photometry, or accessibility certification.",
+    "720 CSS px at DPR2 approximates 1440px at 200%; true browser zoom and screen reader not exercised.",
+    "Axe incomplete rules require manual inspection."
+  ]
+}

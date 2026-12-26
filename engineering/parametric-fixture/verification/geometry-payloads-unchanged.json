@@ -1,0 +1,18 @@
+{
+  "base_commit": "cf87ba036ffa41807e4e7739542ce9ad531962b1",
+  "sha256": {
+    "examples/studio/parts.zip": "8b3416b700178bed569b13e659a549a51fea651f326598c1a02da70fc812bbc5",
+    "examples/studio/assembly.step": "34aaa350cbe67fdf07e9719c1f9d3c62b529365c0b04e0a79a1366719fcf3756",
+    "examples/studio/unique-parts.zip": "725408744f2e89cf577ff0c71d43310fd39af03b4ad3f83ba21f372112a75762",
+    "examples/studio/assembly.glb": "e760dced8b152b97f59d7eddb4f47db388bf3ac8374c811db534c9ff2d6a00f7",
+    "examples/wide/parts.zip": "8f1830f94467e6390ca7d60b2920d168e8e65f1736c38efe9a700f247193f659",
+    "examples/wide/assembly.step": "90300bff40d54b9bf34f0feee6c2cc90d8761de08e818f9d89608b333d19b103",
+    "examples/wide/unique-parts.zip": "a62bcb2a7217311285c15a55d596e57e34c743d567924d3712f739819089c5ba",
+    "examples/wide/assembly.glb": "4132768f21dff24b592a9bab7a719df1f9cb64391c58388b7e48e6bc2ffc99ac",
+    "examples/compact/parts.zip": "d6c61cd9e10b39cebdfa819d32593e8315345061347f7ada7404c394afe81293",
+    "examples/compact/assembly.step": "2b9f0037b6c45f503864d2d3398db70e60028e875d90a44e92c839c004821806",
+    "examples/compact/unique-parts.zip": "ade2fc085e75fccc9d1a6860de078b8c7411fddad94f95dc547b1081f0725216",
+    "examples/compact/assembly.glb": "3a5f3b029178f7cffdbe9b8269f565c678208ac1cdd86243e1a904e5de32e009"
+  },
+  "all_match_base_git_blobs": true
+}

@@ -45,10 +45,12 @@ class Geometry(unittest.TestCase):
    m=json.loads((out/'manifest.json').read_text());self.assertAlmostEqual(m['parts'][0]['bbox_mm'][3]-m['parts'][0]['bbox_mm'][0],383.5,6)
    before=(out/'assembly.step').read_bytes();again=subprocess.run(cmd,capture_output=True,text=True)
    self.assertNotEqual(again.returncode,0);self.assertEqual(before,(out/'assembly.step').read_bytes())
+ @unittest.skipUnless((ROOT/'examples/studio/manifest.json').exists(),'Published CAD catalog required')
  def test_19_exported_native_counts(self):
   for case in ("compact","studio","wide"):
    m=json.loads((ROOT/'examples'/case/'manifest.json').read_text());r=json.loads((ROOT/'examples'/case/'verification.json').read_text())
    self.assertEqual(len(m['parts']),42);self.assertTrue(r['all_pass']);self.assertEqual(r['pair_check']['pairs'],861);self.assertEqual(len(r['release_samples']),9)
+ @unittest.skipUnless((ROOT/'examples/studio/manifest.json').exists(),'Published CAD catalog required')
  def test_20_exported_same_contact_planes(self):
   for case in ("compact","studio","wide"):
    r=json.loads((ROOT/'examples'/case/'verification.json').read_text());self.assertEqual(len(r['contact_planes']),6);self.assertTrue(all(c['passed'] for c in r['contact_planes']))

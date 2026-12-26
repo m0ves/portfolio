@@ -52,7 +52,11 @@
     if(!slider.disabled){model.animationName='Explode';model.pause();setExplode(slider.value);}
     $('#e-mode-status').textContent='Перетаскивайте модель для вращения';hotspot();
   }
+  function supportsWebGL2(){
+    try{const gl=document.createElement('canvas').getContext('webgl2');if(!gl)return false;gl.getExtension('WEBGL_lose_context')?.loseContext();return true;}catch{return false;}
+  }
   async function load3D(){
+    if(!supportsWebGL2()){showPoster('WebGL 2 недоступен. Студийный рендер и исходный STEP доступны.');return;}
     wants3D=true;$('#e-model-message').textContent='';$('#e-loading').hidden=false;
     if(loaded===variant&&model.loaded){reveal();return;}
     model.hidden=true;art.classList.remove('is-3d');slider.disabled=true;$$('[data-camera]').forEach(b=>b.disabled=true);

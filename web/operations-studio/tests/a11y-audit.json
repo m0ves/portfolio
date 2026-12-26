@@ -1,0 +1,602 @@
+{
+  "engine": "axe-core 4.10.3, Chromium",
+  "baseCommit": "cf87ba036ffa41807e4e7739542ce9ad531962b1",
+  "before": [
+    {
+      "label": "ops board 1440",
+      "passes": 47,
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "nodes": [
+            {
+              "target": [
+                "#search"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.45 (foreground color: #697c6e, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1",
+              "html": "<input id=\"search\" type=\"search\" placeholder=\"Поиск по заказам…\" autocomplete=\"off\">"
+            },
+            {
+              "target": [
+                "footer > span:nth-child(1)"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.72 (foreground color: #728278, background color: #f4f6f1, font size: 7.5pt (10px), font weight: normal). Expected contrast ratio of 4.5:1",
+              "html": "<span>ORBITAL OPS / Demo workspace</span>"
+            },
+            {
+              "target": [
+                "footer > span:nth-child(2)"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.72 (foreground color: #728278, background color: #f4f6f1, font size: 7.5pt (10px), font weight: normal). Expected contrast ratio of 4.5:1",
+              "html": "<span>Синтетические данные · <button type=\"button\" class=\"text-link\" id=\"data-footer\">Управление данными</button></span>"
+            }
+          ]
+        }
+      ],
+      "incomplete": [
+        {
+          "id": "aria-prohibited-attr",
+          "count": 7
+        },
+        {
+          "id": "color-contrast",
+          "count": 5
+        }
+      ]
+    },
+    {
+      "label": "ops order dialog 1440",
+      "passes": 26,
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "nodes": [
+            {
+              "target": [
+                ".stepper-step:nth-child(2)"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.16 (foreground color: #66776a, background color: #edf1eb, font size: 7.5pt (10px), font weight: normal). Expected contrast ratio of 4.5:1",
+              "html": "<div class=\"stepper-step \">Работа</div>"
+            },
+            {
+              "target": [
+                ".stepper-step:nth-child(3)"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.16 (foreground color: #66776a, background color: #edf1eb, font size: 7.5pt (10px), font weight: normal). Expected contrast ratio of 4.5:1",
+              "html": "<div class=\"stepper-step \">Приёмка</div>"
+            },
+            {
+              "target": [
+                ".stepper-step:nth-child(4)"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.16 (foreground color: #66776a, background color: #edf1eb, font size: 7.5pt (10px), font weight: normal). Expected contrast ratio of 4.5:1",
+              "html": "<div class=\"stepper-step \">Готово</div>"
+            }
+          ]
+        }
+      ],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "count": 26
+        }
+      ]
+    },
+    {
+      "label": "ops registry 1440",
+      "passes": 52,
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "nodes": [
+            {
+              "target": [
+                "#search"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.45 (foreground color: #697c6e, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1",
+              "html": "<input id=\"search\" type=\"search\" placeholder=\"Поиск по заказам…\" autocomplete=\"off\">"
+            },
+            {
+              "target": [
+                "th:nth-child(1)"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.21 (foreground color: #65776b, background color: #eef2ec, font size: 7.5pt (10px), font weight: normal). Expected contrast ratio of 4.5:1",
+              "html": "<th scope=\"col\">Номер / заказ</th>"
+            },
+            {
+              "target": [
+                "th:nth-child(2)"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.21 (foreground color: #65776b, background color: #eef2ec, font size: 7.5pt (10px), font weight: normal). Expected contrast ratio of 4.5:1",
+              "html": "<th scope=\"col\">Этап</th>"
+            },
+            {
+              "target": [
+                "th:nth-child(3)"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.21 (foreground color: #65776b, background color: #eef2ec, font size: 7.5pt (10px), font weight: normal). Expected contrast ratio of 4.5:1",
+              "html": "<th scope=\"col\">Срок</th>"
+            },
+            {
+              "target": [
+                "th:nth-child(4)"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.21 (foreground color: #65776b, background color: #eef2ec, font size: 7.5pt (10px), font weight: normal). Expected contrast ratio of 4.5:1",
+              "html": "<th scope=\"col\">Исполнитель</th>"
+            },
+            {
+              "target": [
+                "th:nth-child(5)"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.21 (foreground color: #65776b, background color: #eef2ec, font size: 7.5pt (10px), font weight: normal). Expected contrast ratio of 4.5:1",
+              "html": "<th scope=\"col\">Приоритет</th>"
+            },
+            {
+              "target": [
+                "th:nth-child(6)"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.21 (foreground color: #65776b, background color: #eef2ec, font size: 7.5pt (10px), font weight: normal). Expected contrast ratio of 4.5:1",
+              "html": "<th scope=\"col\">Оценка, ч</th>"
+            },
+            {
+              "target": [
+                "th:nth-child(7)"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.21 (foreground color: #65776b, background color: #eef2ec, font size: 7.5pt (10px), font weight: normal). Expected contrast ratio of 4.5:1",
+              "html": "<th scope=\"col\">Связи</th>"
+            },
+            {
+              "target": [
+                "footer > span:nth-child(1)"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.72 (foreground color: #728278, background color: #f4f6f1, font size: 7.5pt (10px), font weight: normal). Expected contrast ratio of 4.5:1",
+              "html": "<span>ORBITAL OPS / Demo workspace</span>"
+            },
+            {
+              "target": [
+                "footer > span:nth-child(2)"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.72 (foreground color: #728278, background color: #f4f6f1, font size: 7.5pt (10px), font weight: normal). Expected contrast ratio of 4.5:1",
+              "html": "<span>Синтетические данные · <button type=\"button\" class=\"text-link\" id=\"data-footer\">Управление данными</button></span>"
+            }
+          ]
+        }
+      ],
+      "incomplete": [
+        {
+          "id": "aria-prohibited-attr",
+          "count": 17
+        },
+        {
+          "id": "color-contrast",
+          "count": 5
+        }
+      ]
+    },
+    {
+      "label": "ops analytics 1440",
+      "passes": 43,
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "nodes": [
+            {
+              "target": [
+                "footer > span:nth-child(1)"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.72 (foreground color: #728278, background color: #f4f6f1, font size: 7.5pt (10px), font weight: normal). Expected contrast ratio of 4.5:1",
+              "html": "<span>ORBITAL OPS / Demo workspace</span>"
+            },
+            {
+              "target": [
+                "footer > span:nth-child(2)"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.72 (foreground color: #728278, background color: #f4f6f1, font size: 7.5pt (10px), font weight: normal). Expected contrast ratio of 4.5:1",
+              "html": "<span>Синтетические данные · <button type=\"button\" class=\"text-link\" id=\"data-footer\">Управление данными</button></span>"
+            }
+          ]
+        }
+      ],
+      "incomplete": [
+        {
+          "id": "aria-prohibited-attr",
+          "count": 6
+        }
+      ]
+    },
+    {
+      "label": "ops board 320",
+      "passes": 46,
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "nodes": [
+            {
+              "target": [
+                "#search"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.45 (foreground color: #697c6e, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1",
+              "html": "<input id=\"search\" type=\"search\" placeholder=\"Поиск по заказам…\" autocomplete=\"off\">"
+            },
+            {
+              "target": [
+                "footer > span:nth-child(1)"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.72 (foreground color: #728278, background color: #f4f6f1, font size: 6.8pt (9px), font weight: normal). Expected contrast ratio of 4.5:1",
+              "html": "<span>ORBITAL OPS / Demo workspace</span>"
+            },
+            {
+              "target": [
+                "footer > span:nth-child(2)"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.72 (foreground color: #728278, background color: #f4f6f1, font size: 6.8pt (9px), font weight: normal). Expected contrast ratio of 4.5:1",
+              "html": "<span>Синтетические данные · <button type=\"button\" class=\"text-link\" id=\"data-footer\">Управление данными</button></span>"
+            }
+          ]
+        }
+      ],
+      "incomplete": [
+        {
+          "id": "aria-prohibited-attr",
+          "count": 7
+        }
+      ]
+    },
+    {
+      "label": "ops order dialog 320",
+      "passes": 26,
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "nodes": [
+            {
+              "target": [
+                ".stepper-step:nth-child(2)"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.16 (foreground color: #66776a, background color: #edf1eb, font size: 7.5pt (10px), font weight: normal). Expected contrast ratio of 4.5:1",
+              "html": "<div class=\"stepper-step \">Работа</div>"
+            },
+            {
+              "target": [
+                ".stepper-step:nth-child(3)"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.16 (foreground color: #66776a, background color: #edf1eb, font size: 7.5pt (10px), font weight: normal). Expected contrast ratio of 4.5:1",
+              "html": "<div class=\"stepper-step \">Приёмка</div>"
+            },
+            {
+              "target": [
+                ".stepper-step:nth-child(4)"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.16 (foreground color: #66776a, background color: #edf1eb, font size: 7.5pt (10px), font weight: normal). Expected contrast ratio of 4.5:1",
+              "html": "<div class=\"stepper-step \">Готово</div>"
+            }
+          ]
+        }
+      ],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "count": 25
+        }
+      ]
+    },
+    {
+      "label": "ops registry 320",
+      "passes": 52,
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "nodes": [
+            {
+              "target": [
+                "#search"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.45 (foreground color: #697c6e, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1",
+              "html": "<input id=\"search\" type=\"search\" placeholder=\"Поиск по заказам…\" autocomplete=\"off\">"
+            },
+            {
+              "target": [
+                "th:nth-child(1)"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.21 (foreground color: #65776b, background color: #eef2ec, font size: 7.5pt (10px), font weight: normal). Expected contrast ratio of 4.5:1",
+              "html": "<th scope=\"col\">Номер / заказ</th>"
+            },
+            {
+              "target": [
+                "th:nth-child(2)"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.21 (foreground color: #65776b, background color: #eef2ec, font size: 7.5pt (10px), font weight: normal). Expected contrast ratio of 4.5:1",
+              "html": "<th scope=\"col\">Этап</th>"
+            },
+            {
+              "target": [
+                "th:nth-child(3)"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.21 (foreground color: #65776b, background color: #eef2ec, font size: 7.5pt (10px), font weight: normal). Expected contrast ratio of 4.5:1",
+              "html": "<th scope=\"col\">Срок</th>"
+            },
+            {
+              "target": [
+                "th:nth-child(4)"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.21 (foreground color: #65776b, background color: #eef2ec, font size: 7.5pt (10px), font weight: normal). Expected contrast ratio of 4.5:1",
+              "html": "<th scope=\"col\">Исполнитель</th>"
+            },
+            {
+              "target": [
+                "th:nth-child(5)"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.21 (foreground color: #65776b, background color: #eef2ec, font size: 7.5pt (10px), font weight: normal). Expected contrast ratio of 4.5:1",
+              "html": "<th scope=\"col\">Приоритет</th>"
+            },
+            {
+              "target": [
+                "th:nth-child(6)"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.21 (foreground color: #65776b, background color: #eef2ec, font size: 7.5pt (10px), font weight: normal). Expected contrast ratio of 4.5:1",
+              "html": "<th scope=\"col\">Оценка, ч</th>"
+            },
+            {
+              "target": [
+                "th:nth-child(7)"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.21 (foreground color: #65776b, background color: #eef2ec, font size: 7.5pt (10px), font weight: normal). Expected contrast ratio of 4.5:1",
+              "html": "<th scope=\"col\">Связи</th>"
+            },
+            {
+              "target": [
+                "footer > span:nth-child(1)"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.72 (foreground color: #728278, background color: #f4f6f1, font size: 6.8pt (9px), font weight: normal). Expected contrast ratio of 4.5:1",
+              "html": "<span>ORBITAL OPS / Demo workspace</span>"
+            },
+            {
+              "target": [
+                "footer > span:nth-child(2)"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.72 (foreground color: #728278, background color: #f4f6f1, font size: 6.8pt (9px), font weight: normal). Expected contrast ratio of 4.5:1",
+              "html": "<span>Синтетические данные · <button type=\"button\" class=\"text-link\" id=\"data-footer\">Управление данными</button></span>"
+            }
+          ]
+        }
+      ],
+      "incomplete": [
+        {
+          "id": "aria-prohibited-attr",
+          "count": 17
+        }
+      ]
+    },
+    {
+      "label": "ops analytics 320",
+      "passes": 43,
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "nodes": [
+            {
+              "target": [
+                "footer > span:nth-child(1)"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.72 (foreground color: #728278, background color: #f4f6f1, font size: 6.8pt (9px), font weight: normal). Expected contrast ratio of 4.5:1",
+              "html": "<span>ORBITAL OPS / Demo workspace</span>"
+            },
+            {
+              "target": [
+                "footer > span:nth-child(2)"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.72 (foreground color: #728278, background color: #f4f6f1, font size: 6.8pt (9px), font weight: normal). Expected contrast ratio of 4.5:1",
+              "html": "<span>Синтетические данные · <button type=\"button\" class=\"text-link\" id=\"data-footer\">Управление данными</button></span>"
+            }
+          ]
+        }
+      ],
+      "incomplete": [
+        {
+          "id": "aria-prohibited-attr",
+          "count": 6
+        }
+      ]
+    },
+    {
+      "label": "ops board 768",
+      "passes": 47,
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "nodes": [
+            {
+              "target": [
+                "#search"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.45 (foreground color: #697c6e, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1",
+              "html": "<input id=\"search\" type=\"search\" placeholder=\"Поиск по заказам…\" autocomplete=\"off\">"
+            },
+            {
+              "target": [
+                "footer > span:nth-child(1)"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.72 (foreground color: #728278, background color: #f4f6f1, font size: 7.5pt (10px), font weight: normal). Expected contrast ratio of 4.5:1",
+              "html": "<span>ORBITAL OPS / Demo workspace</span>"
+            },
+            {
+              "target": [
+                "footer > span:nth-child(2)"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.72 (foreground color: #728278, background color: #f4f6f1, font size: 7.5pt (10px), font weight: normal). Expected contrast ratio of 4.5:1",
+              "html": "<span>Синтетические данные · <button type=\"button\" class=\"text-link\" id=\"data-footer\">Управление данными</button></span>"
+            }
+          ]
+        }
+      ],
+      "incomplete": [
+        {
+          "id": "aria-prohibited-attr",
+          "count": 7
+        },
+        {
+          "id": "color-contrast",
+          "count": 5
+        }
+      ]
+    },
+    {
+      "label": "ops board 390",
+      "passes": 46,
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "nodes": [
+            {
+              "target": [
+                "#search"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.45 (foreground color: #697c6e, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1",
+              "html": "<input id=\"search\" type=\"search\" placeholder=\"Поиск по заказам…\" autocomplete=\"off\">"
+            },
+            {
+              "target": [
+                "footer > span:nth-child(1)"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.72 (foreground color: #728278, background color: #f4f6f1, font size: 6.8pt (9px), font weight: normal). Expected contrast ratio of 4.5:1",
+              "html": "<span>ORBITAL OPS / Demo workspace</span>"
+            },
+            {
+              "target": [
+                "footer > span:nth-child(2)"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.72 (foreground color: #728278, background color: #f4f6f1, font size: 6.8pt (9px), font weight: normal). Expected contrast ratio of 4.5:1",
+              "html": "<span>Синтетические данные · <button type=\"button\" class=\"text-link\" id=\"data-footer\">Управление данными</button></span>"
+            }
+          ]
+        }
+      ],
+      "incomplete": [
+        {
+          "id": "aria-prohibited-attr",
+          "count": 7
+        }
+      ]
+    }
+  ],
+  "after": [
+    {
+      "label": "ops board 1440",
+      "passes": 48,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "count": 5
+        }
+      ]
+    },
+    {
+      "label": "ops order dialog 1440",
+      "passes": 30,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "count": 26
+        }
+      ]
+    },
+    {
+      "label": "ops registry 1440",
+      "passes": 53,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "count": 5
+        }
+      ]
+    },
+    {
+      "label": "ops analytics 1440",
+      "passes": 43,
+      "violations": [],
+      "incomplete": []
+    },
+    {
+      "label": "ops board 320",
+      "passes": 47,
+      "violations": [],
+      "incomplete": []
+    },
+    {
+      "label": "ops order dialog 320",
+      "passes": 30,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "count": 25
+        }
+      ]
+    },
+    {
+      "label": "ops registry 320",
+      "passes": 53,
+      "violations": [],
+      "incomplete": []
+    },
+    {
+      "label": "ops analytics 320",
+      "passes": 43,
+      "violations": [],
+      "incomplete": []
+    },
+    {
+      "label": "ops board 768",
+      "passes": 48,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "count": 5
+        }
+      ]
+    },
+    {
+      "label": "ops board 390",
+      "passes": 47,
+      "violations": [],
+      "incomplete": []
+    }
+  ],
+  "manualRepresentativeContrast": {
+    "dependency hover text": {
+      "foreground": "#53665a",
+      "background": "#f0f4ed",
+      "ratio": 5.52
+    },
+    "select text": {
+      "foreground": "#405347",
+      "background": "#ffffff",
+      "ratio": 8.25
+    }
+  },
+  "limits": "Automated audit not WCAG conformance; remaining contrast needs review for layered or SVG content. No physical device or screenreader testing."
+}

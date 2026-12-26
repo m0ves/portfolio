@@ -1,0 +1,85 @@
+[
+  {
+    "id": "photo-1536922246289-88c42f957773",
+    "url": "https://images.unsplash.com/photo-1536922246289-88c42f957773?auto=format&fit=crop&w=1200&q=80",
+    "status": "ok",
+    "size": [
+      1200,
+      770
+    ],
+    "bytes": 34620,
+    "file": "photo-1536922246289-88c42f957773.webp",
+    "license": "https://unsplash.com/license",
+    "origin": "Ordinary Unsplash photo URL already referenced by pinned baseline; creator/model release not separately verified"
+  },
+  {
+    "id": "photo-1549476464-37392f717541",
+    "url": "https://images.unsplash.com/photo-1549476464-37392f717541?auto=format&fit=crop&w=1200&q=80",
+    "status": "ok",
+    "size": [
+      600,
+      900
+    ],
+    "bytes": 21300,
+    "file": "photo-1549476464-37392f717541.webp",
+    "license": "https://unsplash.com/license",
+    "origin": "Ordinary Unsplash photo URL already referenced by pinned baseline; creator/model release not separately verified"
+  },
+  {
+    "id": "photo-1601422407692-ec4eeec1d9b3",
+    "url": "https://images.unsplash.com/photo-1601422407692-ec4eeec1d9b3?auto=format&fit=crop&w=1200&q=80",
+    "status": "ok",
+    "size": [
+      1125,
+      900
+    ],
+    "bytes": 67324,
+    "file": "photo-1601422407692-ec4eeec1d9b3.webp",
+    "license": "https://unsplash.com/license",
+    "origin": "Ordinary Unsplash photo URL already referenced by pinned baseline; creator/model release not separately verified"
+  },
+  {
+    "id": "photo-1599058917212-d750089bc07e",
+    "url": "https://images.unsplash.com/photo-1599058917212-d750089bc07e?auto=format&fit=crop&w=1200&q=80",
+    "status": "ok",
+    "size": [
+      1200,
+      802
+    ],
+    "bytes": 65530,
+    "file": "photo-1599058917212-d750089bc07e.webp",
+    "license": "https://unsplash.com/license",
+    "origin": "Ordinary Unsplash photo URL already referenced by pinned baseline; creator/model release not separately verified"
+  },
+  {
+    "id": "photo-1594381898411-846e7d193883",
+    "url": "https://images.unsplash.com/photo-1594381898411-846e7d193883?auto=format&fit=crop&w=1200&q=80",
+    "status": "ok",
+    "size": [
+      600,
+      900
+    ],
+    "bytes": 43216,
+    "file": "photo-1594381898411-846e7d193883.webp",
+    "license": "https://unsplash.com/license",
+    "origin": "Ordinary Unsplash photo URL already referenced by pinned baseline; creator/model release not separately verified"
+  },
+  {
+    "id": "photo-1541534741688-6078c6bfb5c5",
+    "url": "https://images.unsplash.com/photo-1541534741688-6078c6bfb5c5?auto=format&fit=crop&w=1600&q=80",
+    "status": "ok",
+    "size": [
+      1600,
+      1068
+    ],
+    "bytes": 82694,
+    "file": "photo-1541534741688-6078c6bfb5c5.webp",
+    "license": "https://unsplash.com/license",
+    "origin": "Ordinary Unsplash photo URL already referenced by pinned baseline; creator/model release not separately verified"
+  },
+  {
+    "file": "mark.svg",
+    "bytes": 241,
+    "origin": "Original vector authored for this repair; no stock image/AI generation or external font dependency."
+  }
+]

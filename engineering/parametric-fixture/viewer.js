@@ -18,7 +18,7 @@ export class Viewer{
   this.renderer.setPixelRatio(Math.min(window.devicePixelRatio||1,1.35));
   this.renderer.outputColorSpace=THREE.SRGBColorSpace;
   this.renderer.toneMapping=THREE.ACESFilmicToneMapping;this.renderer.toneMappingExposure=.85;
-  this.renderer.shadowMap.enabled=true;this.renderer.shadowMap.type=THREE.PCFSoftShadowMap;
+  this.renderer.shadowMap.enabled=true;this.renderer.shadowMap.type=THREE.PCFShadowMap;
   const env=new RoomEnvironment();const pmrem=new THREE.PMREMGenerator(this.renderer);this.environment=pmrem.fromScene(env,.04);this.scene.environment=this.environment.texture;this.scene.environmentIntensity=.75;env.dispose();pmrem.dispose();
   const hemi=new THREE.HemisphereLight(0xfff9e9,0x89949c,1.45);this.scene.add(hemi);
   const key=new THREE.DirectionalLight(0xfff5e0,2.1);key.position.set(-.6,.85,.58);key.castShadow=true;
@@ -39,16 +39,25 @@ export class Viewer{
   const model=gltf.scene;model.updateMatrixWorld(true);
   const bbox=new THREE.Box3().setFromObject(model);const size=bbox.getSize(new THREE.Vector3);
   if(!Number.isFinite(size.length())||size.length()<.10||size.length()>1.0){clearModel(model);throw Error('Размер GLB не соответствует метрической модели')}
-  const by=manifest.parts.map(p=>{const mesh=model.getObjectByName(p.name);if(!mesh||!mesh.isMesh)throw Error('Missing '+p.name);
-   const b=p.bbox_mm;return {mesh,p,start:mesh.position.clone(),dx:(b[0]+b[3])*.0005*.22,dz:-(b[1]+b[4])*.0005*.22}});
+  let by;
+  try{
+   by=manifest.parts.map(p=>{const mesh=model.getObjectByName(p.name);if(!mesh||!mesh.isMesh)throw Error('Missing '+p.name);
+    const b=p.bbox_mm, actual=new THREE.Box3().setFromObject(mesh);
+    const expected=[b[0],b[2],-b[4],b[3],b[5],-b[1]].map(x=>x/1000);
+    const observed=[...actual.min.toArray(),...actual.max.toArray()];
+    if(observed.some((x,i)=>!Number.isFinite(expected[i])||Math.abs(x-expected[i])>.00013))throw Error('Габарит детали не соответствует CAD: '+p.name);
+    return {mesh,p,start:mesh.position.clone(),dx:(b[0]+b[3])*.0005*.22,dz:-(b[1]+b[4])*.0005*.22}
+   });
+  }catch(e){clearModel(model);throw e}
   if(this.model){this.scene.remove(this.model);clearModel(this.model)}
   this.model=model;this.scene.add(model);this.nodes=by;model.traverse(o=>{if(o.isMesh){o.castShadow=true;o.receiveShadow=true}});
-  this.explode(0);this.frame(new THREE.Vector3(1,.92,1.25));this.resize();return true;
+  this.resize(false);this.frame(new THREE.Vector3(1,.92,1.25));return true;
  }
- resize(){
+ resize(refit=true){
   if(this.dead)return;
   const w=this.host.clientWidth,h=this.host.clientHeight;if(!w||!h)return;
-  this.renderer.setSize(w,h,false);this.camera.aspect=w/h;this.camera.updateProjectionMatrix();this.draw()
+  const changed=Math.abs(this.camera.aspect-w/h)>.001;this.renderer.setSize(w,h,false);this.camera.aspect=w/h;this.camera.updateProjectionMatrix();
+  if(refit&&changed&&this.model)this.frame(this.direction());else this.draw()
  }
  draw(){if(!this.dead&&this.model&&this.host.clientWidth&&!document.hidden)this.renderer.render(this.scene,this.camera)}
  frame(dir){
@@ -56,27 +65,28 @@ export class Viewer{
   const box=new THREE.Box3().setFromObject(this.model),center=box.getCenter(new THREE.Vector3),radius=box.getSize(new THREE.Vector3).length()/2;
   const vertical=THREE.MathUtils.degToRad(this.camera.fov)/2;
   const horizontal=Math.atan(Math.tan(vertical)*this.camera.aspect);const fit=Math.min(vertical,horizontal);
-  const distance=radius/Math.sin(fit)*.92;
+  const distance=radius/Math.sin(fit)*1.045;
   this.camera.position.copy(center).addScaledVector(dir.clone().normalize(),distance);this.controls.target.copy(center);
   this.controls.minDistance=radius*.50;this.controls.maxDistance=radius*9;this.controls.update();this.draw()
  }
+ direction(){const d=this.camera.position.clone().sub(this.controls.target);return d.lengthSq()>1e-10?d:new THREE.Vector3(1,.92,1.25)}
  iso(){this.frame(new THREE.Vector3(1,.92,1.25))}
  top(){this.frame(new THREE.Vector3(0,1,.001))}
  explode(t){
   if(!this.model)return;
   for(const n of this.nodes){const {p,mesh,start,dx,dz}=n;mesh.position.copy(start);
    if(p.kind!=='base'){mesh.position.x+=dx*t;mesh.position.z+=dz*t;mesh.position.y+=(elevations[p.kind]||0)*t}}
-  this.plane.position.y=-.0161-.05*t;this.model.updateMatrixWorld(true);this.draw()
+  this.model.updateMatrixWorld(true);const box=new THREE.Box3().setFromObject(this.model);this.plane.position.y=box.min.y-.00015;this.frame(this.direction())
  }
  release(mm){
   if(!this.model)return;
   for(const {mesh,p,start} of this.nodes){mesh.position.copy(start);
    if(['shaft','knob','pad'].includes(p.kind)){if(p.group==='y_clamp')mesh.position.z-=mm/1000;else mesh.position.x+=mm/1000}}
-  this.plane.position.y=-.0161;this.model.updateMatrixWorld(true);this.draw()
+  this.plane.position.y=-.0161;this.model.updateMatrixWorld(true);this.frame(this.direction())
  }
  dispose(){
-  this.dead=true;this.version++;this.resizeObs.disconnect();document.removeEventListener('visibilitychange',this.onVisibility);
+  if(this.dead)return;this.dead=true;this.version++;this.resizeObs.disconnect();document.removeEventListener('visibilitychange',this.onVisibility);
   this.controls.dispose();clearModel(this.model);this.plane.geometry.dispose();this.plane.material.dispose();this.environment.dispose();
-  this.scene.traverse(o=>o.shadow?.dispose());this.renderer.dispose();this.renderer.domElement.remove()
+  this.scene.traverse(o=>o.shadow?.dispose());this.renderer.dispose();this.renderer.forceContextLoss();this.renderer.domElement.remove()
  }
 }

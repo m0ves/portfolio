@@ -15,7 +15,7 @@ export class Viewer{
   this.renderer=new THREE.WebGLRenderer({antialias:true,alpha:false,powerPreference:'low-power'});
   this.renderer.setPixelRatio(Math.min(window.devicePixelRatio||1,1.5));this.renderer.outputColorSpace=THREE.SRGBColorSpace;
   this.renderer.toneMapping=THREE.ACESFilmicToneMapping;this.renderer.toneMappingExposure=1.05;
-  this.renderer.shadowMap.enabled=true;this.renderer.shadowMap.type=THREE.PCFSoftShadowMap;
+  this.renderer.shadowMap.enabled=true;this.renderer.shadowMap.type=THREE.PCFShadowMap;
   const canvas=this.renderer.domElement;canvas.setAttribute('aria-label','Интерактивная CAD-сборка TESSERA');host.append(canvas);
   canvas.addEventListener('webglcontextlost',e=>{e.preventDefault();if(!this.dead)this.onFail();});
   this.scene.add(new THREE.HemisphereLight(0xfffaf0,0x8c978c,2.4));
@@ -29,26 +29,41 @@ export class Viewer{
   this.ray=new THREE.Raycaster();
   let start=null;
   canvas.addEventListener('pointerdown',e=>{start=[e.clientX,e.clientY]});
-  canvas.addEventListener('pointerup',e=>{if(!start||Math.hypot(e.clientX-start[0],e.clientY-start[1])>5)return;const rect=canvas.getBoundingClientRect();this.ray.setFromCamera(new THREE.Vector2((e.clientX-rect.left)/rect.width*2-1,-((e.clientY-rect.top)/rect.height)*2+1),this.camera);const hit=this.ray.intersectObjects(this.model?.children||[],true).find(h=>h.object.visible&&this.nodes.some(n=>n.mesh===h.object&&n.mesh.visible));if(hit)this.onPick(this.nodes.find(n=>n.mesh===hit.object).part);else this.onPick(null);});
+  canvas.addEventListener('pointerup',e=>{if(!start)return;const moved=Math.hypot(e.clientX-start[0],e.clientY-start[1])>5;start=null;if(moved)return;const rect=canvas.getBoundingClientRect();this.ray.setFromCamera(new THREE.Vector2((e.clientX-rect.left)/rect.width*2-1,-((e.clientY-rect.top)/rect.height)*2+1),this.camera);const hit=this.ray.intersectObjects(this.model?.children||[],true).find(h=>h.object.visible&&this.nodes.some(n=>n.mesh===h.object&&n.mesh.visible));if(hit)this.onPick(this.nodes.find(n=>n.mesh===hit.object).part);else this.onPick(null);});
+  canvas.addEventListener('pointercancel',()=>{start=null});
   this.loader=new GLTFLoader();this.model=null;this.nodes=[];this.rev=0;this.amount=0;this.group='all';this.view='iso';
  }
- async load(url,parts){
+ async load(url,metadata){
+  const parts=metadata.parts;
   const revision=++this.rev;
   const gltf=await this.loader.loadAsync(url);
   if(this.dead||revision!==this.rev){clean(gltf.scene);return false;}
+  const model=gltf.scene;model.updateMatrixWorld(true);
+  let nodes;
+  try{
+   function checkBounds(object,b){
+    const bounds=new THREE.Box3().setFromObject(object);
+    const expected=[b[0],b[2],-b[4],b[3],b[5],-b[1]].map(x=>x/1000);
+    const observed=[...bounds.min.toArray(),...bounds.max.toArray()];
+    if(observed.some((x,i)=>!Number.isFinite(expected[i])||Math.abs(x-expected[i])>.00015))throw new Error('GLB bounds do not match CAD: '+object.name);
+   }
+   checkBounds(model,metadata.bbox_mm);
+   nodes=parts.map(part=>{
+    const mesh=model.getObjectByName(part.name);
+    if(!mesh||!mesh.isMesh)throw new Error('Named CAD body missing: '+part.name);
+    checkBounds(mesh,part.bbox_mm);
+    mesh.castShadow=true;mesh.receiveShadow=true;
+    return {part,mesh,original:mesh.position.clone(),delta:new THREE.Vector3(part.explode[0],part.explode[2],-part.explode[1]).multiplyScalar(.001)}
+   });
+  }catch(e){clean(model);throw e}
   if(this.model){this.scene.remove(this.model);clean(this.model)}
-  this.model=gltf.scene;this.scene.add(this.model);this.nodes=parts.map(part=>{
-   const mesh=this.model.getObjectByName(part.name);
-   if(!mesh||!mesh.isMesh)throw new Error('Named CAD body missing: '+part.name);
-   mesh.castShadow=true;mesh.receiveShadow=true;
-   return {part,mesh,original:mesh.position.clone(),delta:new THREE.Vector3(part.explode[0],part.explode[2],-part.explode[1]).multiplyScalar(.001)}
-  });
+  this.model=model;this.scene.add(model);this.nodes=nodes;
   this.amount=0;this.group='all';this.model.updateMatrixWorld(true);
   this.host.dataset.parts=String(this.nodes.length);
   this.host.dataset.modelTriangles=String(this.nodes.reduce((a,n)=>a+(n.mesh.geometry.index?.count||n.mesh.geometry.attributes.position.count)/3,0));
-  this.resize();this.setView('iso');return true;
+  this.resize(false);this.setView('iso');return true;
  }
- resize(){if(this.dead)return;const w=this.host.clientWidth,h=this.host.clientHeight;if(!w||!h)return;this.renderer.setSize(w,h,false);this.camera.aspect=w/h;this.camera.updateProjectionMatrix();this.draw()}
+ resize(refit=true){if(this.dead)return;const w=this.host.clientWidth,h=this.host.clientHeight;if(!w||!h)return;const changed=Math.abs(this.camera.aspect-w/h)>.001;this.renderer.setSize(w,h,false);this.camera.aspect=w/h;this.camera.updateProjectionMatrix();if(refit&&changed&&this.model)this.frame(this.camera.position.clone().sub(this.controls.target));else this.draw()}
  draw(){if(this.dead||!this.model||!this.host.clientWidth||document.hidden)return;this.renderer.render(this.scene,this.camera);this.host.dataset.drawCalls=String(this.renderer.info.render.calls);}
  frame(direction){
   if(!this.model)return;this.model.updateMatrixWorld(true);const box=new THREE.Box3().setFromObject(this.model),center=box.getCenter(new THREE.Vector3()),size=box.getSize(new THREE.Vector3());
@@ -67,5 +82,5 @@ export class Viewer{
   this.group=group;for(const n of this.nodes)n.mesh.visible=group==='all'||groups[group]?.has(n.part.kind);
   this.host.dataset.visibleParts=String(this.nodes.filter(n=>n.mesh.visible).length);this.draw();
  }
- dispose(){if(this.dead)return;this.dead=true;this.rev++;this.ro.disconnect();this.controls.dispose();clean(this.model);clean(this.ground);this.scene.traverse(o=>{if(o.shadow)o.shadow.dispose()});this.renderer.dispose();this.renderer.domElement.remove();}
+ dispose(){if(this.dead)return;this.dead=true;this.rev++;this.ro.disconnect();this.controls.dispose();clean(this.model);clean(this.ground);this.scene.traverse(o=>{if(o.shadow)o.shadow.dispose()});this.renderer.dispose();this.renderer.forceContextLoss();this.renderer.domElement.remove();}
 }

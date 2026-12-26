@@ -71,67 +71,67 @@
       "frames": "2",
       "triangles": "32474",
       "drawCalls": "183",
-      "submitMs": "4.60",
+      "submitMs": "5.70",
       "mode": "building",
       "level": "garden",
       "room": "living",
-      "loadMs": "413.20",
+      "loadMs": "662.30",
       "cls": "stage ready"
     },
     "desktopCutaway": {
       "ready": "true",
-      "frames": "3",
+      "frames": "5",
       "triangles": "4344",
       "drawCalls": "42",
-      "submitMs": "1.80",
+      "submitMs": "3.20",
       "mode": "floor",
       "level": "canopy",
       "room": "living",
-      "loadMs": "413.20",
+      "loadMs": "662.30",
       "cls": "stage ready plan"
     },
     "resources": [
       {
         "name": "/portfolio/web/strata-atlas/styles.css",
-        "bytes": 17203,
-        "transfer": 17503,
-        "durationMs": 4
+        "bytes": 18982,
+        "transfer": 19282,
+        "durationMs": 15
       },
       {
         "name": "/portfolio/web/strata-atlas/src/data.mjs",
-        "bytes": 9072,
-        "transfer": 9372,
-        "durationMs": 6
+        "bytes": 9638,
+        "transfer": 9938,
+        "durationMs": 15
       },
       {
         "name": "/portfolio/web/strata-atlas/src/state.mjs",
-        "bytes": 1785,
-        "transfer": 2085,
-        "durationMs": 6
+        "bytes": 2786,
+        "transfer": 3086,
+        "durationMs": 15
       },
       {
         "name": "/portfolio/web/strata-atlas/src/main.mjs",
-        "bytes": 10935,
-        "transfer": 11235,
-        "durationMs": 6
+        "bytes": 14329,
+        "transfer": 14629,
+        "durationMs": 15
       },
       {
         "name": "/portfolio/web/strata-atlas/assets/poster.webp",
         "bytes": 21378,
         "transfer": 21678,
-        "durationMs": 6
+        "durationMs": 15
       },
       {
         "name": "/portfolio/shared/fonts/onest.woff2",
         "bytes": 84036,
         "transfer": 84336,
-        "durationMs": 18
+        "durationMs": 4
       },
       {
         "name": "/portfolio/web/strata-atlas/src/scene.mjs",
-        "bytes": 20270,
-        "transfer": 20570,
-        "durationMs": 6
+        "bytes": 20534,
+        "transfer": 20834,
+        "durationMs": 5
       },
       {
         "name": "/portfolio/assets/vendor/three/build/three.module.js",
@@ -143,7 +143,7 @@
         "name": "/portfolio/assets/vendor/three/build/three.core.js",
         "bytes": 1474799,
         "transfer": 1475099,
-        "durationMs": 4
+        "durationMs": 20
       }
     ],
     "mobileExterior": {
@@ -151,11 +151,11 @@
       "frames": "2",
       "triangles": "32474",
       "drawCalls": "183",
-      "submitMs": "3.60",
+      "submitMs": "7.40",
       "mode": "building",
       "level": "garden",
       "room": "living",
-      "loadMs": "270.80",
+      "loadMs": "370.50",
       "cls": "stage ready"
     }
   },

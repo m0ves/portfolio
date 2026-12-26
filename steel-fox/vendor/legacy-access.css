@@ -1,0 +1,21 @@
+/* Shared utilities for the five old, deliberately fictional portfolio demos. */
+[hidden] { display: none !important; }
+.skip-legacy { position: fixed; top: 8px; left: 8px; z-index: 12000; padding: 12px 20px; background:#fff; color:#15201c; border: 2px solid currentColor; border-radius: 6px; transform: translateY(-150%); }
+.skip-legacy:focus { transform: none; }
+:focus-visible { outline: 3px solid #2687ff !important; outline-offset:3px; }
+a,button,input,textarea,select { -webkit-tap-highlight-color: transparent; }
+.demo-label { display: inline-flex; border: 1px solid currentColor; border-radius: 4px; padding: .35rem .65rem; font-size: .75rem; font-weight: 700; line-height: 1.4; letter-spacing: .08em; margin: 0 0 .9rem; color:#fff; background:rgba(20,20,20,.62); }
+.demo-footer { display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap: .75rem 1rem; width:min(1200px,100%); margin:1.75rem auto 0; padding:1rem clamp(16px,4vw,36px); border-top:1px solid rgba(145,145,145,.65); color:inherit; font-size:.875rem; }
+.demo-footer a { padding:.35rem 0; text-decoration:underline; text-underline-offset:.2em; color:inherit !important; }
+.demo-muted { font-size:.92rem; line-height:1.5; color:inherit; }
+.demo-status { min-height:1.5em; margin:.8rem 0 0; font-size:.92rem; font-weight:650; line-height:1.55; overflow-wrap:anywhere; }
+.demo-noscript { padding: .8rem 1rem; background:#ffc94c; color:#2c200a; text-align:center; }
+.demo-avatar { width:60px;height:60px; flex:0 0 60px; display:inline-grid; place-items:center; border-radius:50%; font-weight:700; font-size:1.15rem; border:1px solid currentColor; color:inherit; background:rgba(145,145,145,.15); margin-right:12px; }
+button:disabled, button[aria-disabled=true] { cursor:not-allowed; }
+select, input, textarea { max-width:100%; min-width:0; }
+.scroll-region { min-width:0; }
+section[id],header[id],footer[id],#main-content { scroll-margin-top: 100px; }
+@media(prefers-reduced-motion:reduce) {
+ html{scroll-behavior:auto !important}
+ *,*::before,*::after { animation-duration:.01ms!important; animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important; }
+}

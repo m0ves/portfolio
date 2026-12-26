@@ -1,0 +1,535 @@
+{
+  "engine": "Headless Chromium / ANGLE SwiftShader; local HTTP project-prefix; warm-cache resource timings; no physical GPU or device test",
+  "results": [
+    {
+      "path": "",
+      "viewport": 1440,
+      "ok": true,
+      "errors": [],
+      "failed": [],
+      "metrics": {
+        "width": 1440,
+        "scrollWidth": 1440,
+        "heading": "Сайты, 3D и инструменты\nпод вашу задачу.",
+        "title": "Евгений Молдованов — сайты, 3D и инструменты",
+        "resources": 332463,
+        "dcl": 165,
+        "visible": 3265
+      }
+    },
+    {
+      "path": "web/",
+      "viewport": 1440,
+      "ok": true,
+      "errors": [],
+      "failed": [],
+      "metrics": {
+        "width": 1440,
+        "scrollWidth": 1440,
+        "heading": "WEB.",
+        "title": "FORMA · Веб-дизайн — Молдованов",
+        "resources": 203618,
+        "dcl": 59.200000000186265,
+        "visible": 1065
+      }
+    },
+    {
+      "path": "engineering/",
+      "viewport": 1440,
+      "ok": true,
+      "errors": [],
+      "failed": [],
+      "metrics": {
+        "width": 1440,
+        "scrollWidth": 1440,
+        "heading": "ГЕОМЕТРИЯ",
+        "title": "Инженерия — Евгений Молдованов",
+        "resources": 48188,
+        "dcl": 59.699999999953434,
+        "visible": 2772
+      }
+    },
+    {
+      "path": "web/forma-configurator/",
+      "viewport": 1440,
+      "ok": true,
+      "errors": [],
+      "failed": [],
+      "metrics": {
+        "width": 1440,
+        "scrollWidth": 1440,
+        "heading": "Пространство вашей\nработы.",
+        "title": "FORMA — System 01 / Конфигуратор",
+        "resources": 0,
+        "dcl": 50,
+        "visible": 1602
+      }
+    },
+    {
+      "path": "web/strata-atlas/",
+      "viewport": 1440,
+      "ok": true,
+      "errors": [],
+      "failed": [],
+      "metrics": {
+        "width": 1440,
+        "scrollWidth": 1440,
+        "heading": "Три этажа.\nТри способа\nжить в свете.",
+        "title": "STRATA / Atlas — архитектура в пространстве",
+        "resources": 2155129,
+        "dcl": 40.39999999990687,
+        "visible": 2498
+      }
+    },
+    {
+      "path": "engineering/parametric-enclosure/",
+      "viewport": 1440,
+      "ok": true,
+      "errors": [],
+      "failed": [],
+      "metrics": {
+        "width": 1440,
+        "scrollWidth": 1440,
+        "heading": "BenchCase.",
+        "title": "BenchCase / Параметрический CAD — m0ves",
+        "resources": 197683,
+        "dcl": 129.5,
+        "visible": 2993
+      }
+    },
+    {
+      "path": "engineering/parametric-workshop/",
+      "viewport": 1440,
+      "ok": true,
+      "errors": [],
+      "failed": [],
+      "metrics": {
+        "width": 1440,
+        "scrollWidth": 1440,
+        "heading": "GRID\nFORM",
+        "title": "GRIDFORM | Параметрический CAD · m0ves",
+        "resources": 324909,
+        "dcl": 136.79999999981374,
+        "visible": 2421
+      }
+    },
+    {
+      "path": "web/lighting-lab/",
+      "viewport": 1440,
+      "ok": true,
+      "errors": [],
+      "failed": [],
+      "metrics": {
+        "width": 1440,
+        "scrollWidth": 1440,
+        "heading": "Свет как\nматериал.",
+        "title": "LUMEN — Световая мастерская, коллекция 01",
+        "resources": 300,
+        "dcl": 75.9000000001397,
+        "visible": 2875
+      }
+    },
+    {
+      "path": "web/operations-studio/",
+      "viewport": 1440,
+      "ok": true,
+      "errors": [],
+      "failed": [],
+      "metrics": {
+        "width": 1440,
+        "scrollWidth": 1440,
+        "heading": "Диспетчерская",
+        "title": "ORBITAL OPS — Диспетчерская заказов",
+        "resources": 0,
+        "dcl": 66.30000000004657,
+        "visible": 2514
+      }
+    },
+    {
+      "path": "engineering/parametric-fixture/",
+      "viewport": 1440,
+      "ok": true,
+      "errors": [],
+      "failed": [],
+      "metrics": {
+        "width": 1440,
+        "scrollWidth": 1440,
+        "heading": "Точная\nсборка.\nСвободная\nгеометрия.",
+        "title": "ALIGN / Параметрический сборочный кондуктор",
+        "resources": 114025,
+        "dcl": 117.30000000004657,
+        "visible": 3525
+      }
+    },
+    {
+      "path": "engineering/parametric-retail/",
+      "viewport": 1440,
+      "ok": true,
+      "errors": [],
+      "failed": [],
+      "metrics": {
+        "width": 1440,
+        "scrollWidth": 1440,
+        "heading": "TESSERA.",
+        "title": "TESSERA — параметрические торговые витрины · m0ves",
+        "resources": 215512,
+        "dcl": 117.5,
+        "visible": 2997
+      }
+    },
+    {
+      "path": "",
+      "viewport": 390,
+      "ok": true,
+      "errors": [],
+      "failed": [],
+      "metrics": {
+        "width": 390,
+        "scrollWidth": 390,
+        "heading": "Сайты, 3D и инструменты\nпод вашу задачу.",
+        "title": "Евгений Молдованов — сайты, 3D и инструменты",
+        "resources": 290043,
+        "dcl": 94.89999999990687,
+        "visible": 3182
+      }
+    },
+    {
+      "path": "web/",
+      "viewport": 390,
+      "ok": true,
+      "errors": [],
+      "failed": [],
+      "metrics": {
+        "width": 390,
+        "scrollWidth": 390,
+        "heading": "WEB.",
+        "title": "FORMA · Веб-дизайн — Молдованов",
+        "resources": 203618,
+        "dcl": 77,
+        "visible": 930
+      }
+    },
+    {
+      "path": "engineering/",
+      "viewport": 390,
+      "ok": true,
+      "errors": [],
+      "failed": [],
+      "metrics": {
+        "width": 390,
+        "scrollWidth": 390,
+        "heading": "ГЕОМЕТРИЯ",
+        "title": "Инженерия — Евгений Молдованов",
+        "resources": 30732,
+        "dcl": 47.200000000186265,
+        "visible": 2681
+      }
+    },
+    {
+      "path": "web/forma-configurator/",
+      "viewport": 390,
+      "ok": true,
+      "errors": [],
+      "failed": [],
+      "metrics": {
+        "width": 390,
+        "scrollWidth": 390,
+        "heading": "Пространство вашей работы.",
+        "title": "FORMA — System 01 / Конфигуратор",
+        "resources": 0,
+        "dcl": 41.4000000001397,
+        "visible": 1577
+      }
+    },
+    {
+      "path": "web/strata-atlas/",
+      "viewport": 390,
+      "ok": true,
+      "errors": [],
+      "failed": [],
+      "metrics": {
+        "width": 390,
+        "scrollWidth": 390,
+        "heading": "Три этажа.\nТри способа\nжить в свете.",
+        "title": "STRATA / Atlas — архитектура в пространстве",
+        "resources": 2155129,
+        "dcl": 29.5,
+        "visible": 2498
+      }
+    },
+    {
+      "path": "engineering/parametric-enclosure/",
+      "viewport": 390,
+      "ok": true,
+      "errors": [],
+      "failed": [],
+      "metrics": {
+        "width": 390,
+        "scrollWidth": 390,
+        "heading": "BenchCase.",
+        "title": "BenchCase / Параметрический CAD — m0ves",
+        "resources": 197683,
+        "dcl": 115.29999999981374,
+        "visible": 2981
+      }
+    },
+    {
+      "path": "engineering/parametric-workshop/",
+      "viewport": 390,
+      "ok": true,
+      "errors": [],
+      "failed": [],
+      "metrics": {
+        "width": 390,
+        "scrollWidth": 390,
+        "heading": "GRID\nFORM",
+        "title": "GRIDFORM | Параметрический CAD · m0ves",
+        "resources": 324909,
+        "dcl": 130.79999999981374,
+        "visible": 2400
+      }
+    },
+    {
+      "path": "web/lighting-lab/",
+      "viewport": 390,
+      "ok": true,
+      "errors": [],
+      "failed": [],
+      "metrics": {
+        "width": 390,
+        "scrollWidth": 390,
+        "heading": "Свет как\nматериал.",
+        "title": "LUMEN — Световая мастерская, коллекция 01",
+        "resources": 300,
+        "dcl": 83.39999999990687,
+        "visible": 2647
+      }
+    },
+    {
+      "path": "web/operations-studio/",
+      "viewport": 390,
+      "ok": true,
+      "errors": [],
+      "failed": [],
+      "metrics": {
+        "width": 390,
+        "scrollWidth": 390,
+        "heading": "Диспетчерская",
+        "title": "ORBITAL OPS — Диспетчерская заказов",
+        "resources": 0,
+        "dcl": 50.299999999813735,
+        "visible": 2025
+      }
+    },
+    {
+      "path": "engineering/parametric-fixture/",
+      "viewport": 390,
+      "ok": true,
+      "errors": [],
+      "failed": [],
+      "metrics": {
+        "width": 390,
+        "scrollWidth": 390,
+        "heading": "Точная\nсборка.\nСвободная\nгеометрия.",
+        "title": "ALIGN / Параметрический сборочный кондуктор",
+        "resources": 114025,
+        "dcl": 52.60000000009313,
+        "visible": 3491
+      }
+    },
+    {
+      "path": "engineering/parametric-retail/",
+      "viewport": 390,
+      "ok": true,
+      "errors": [],
+      "failed": [],
+      "metrics": {
+        "width": 390,
+        "scrollWidth": 390,
+        "heading": "TESSERA.",
+        "title": "TESSERA — параметрические торговые витрины · m0ves",
+        "resources": 223356,
+        "dcl": 74.89999999990687,
+        "visible": 2983
+      }
+    },
+    {
+      "path": "",
+      "viewport": 320,
+      "ok": true,
+      "errors": [],
+      "failed": [],
+      "metrics": {
+        "width": 320,
+        "scrollWidth": 320,
+        "heading": "Сайты, 3D и инструменты\nпод вашу задачу.",
+        "title": "Евгений Молдованов — сайты, 3D и инструменты",
+        "resources": 290043,
+        "dcl": 53.799999999813735,
+        "visible": 3182
+      }
+    },
+    {
+      "path": "web/",
+      "viewport": 320,
+      "ok": true,
+      "errors": [],
+      "failed": [],
+      "metrics": {
+        "width": 320,
+        "scrollWidth": 320,
+        "heading": "WEB.",
+        "title": "FORMA · Веб-дизайн — Молдованов",
+        "resources": 203618,
+        "dcl": 60.6999999997206,
+        "visible": 930
+      }
+    },
+    {
+      "path": "engineering/",
+      "viewport": 320,
+      "ok": true,
+      "errors": [],
+      "failed": [],
+      "metrics": {
+        "width": 320,
+        "scrollWidth": 320,
+        "heading": "ГЕОМЕТРИЯ",
+        "title": "Инженерия — Евгений Молдованов",
+        "resources": 30732,
+        "dcl": 50.200000000186265,
+        "visible": 2681
+      }
+    },
+    {
+      "path": "web/forma-configurator/",
+      "viewport": 320,
+      "ok": true,
+      "errors": [],
+      "failed": [],
+      "metrics": {
+        "width": 320,
+        "scrollWidth": 320,
+        "heading": "Пространство вашей работы.",
+        "title": "FORMA — System 01 / Конфигуратор",
+        "resources": 0,
+        "dcl": 25.300000000279397,
+        "visible": 1577
+      }
+    },
+    {
+      "path": "web/strata-atlas/",
+      "viewport": 320,
+      "ok": true,
+      "errors": [],
+      "failed": [],
+      "metrics": {
+        "width": 320,
+        "scrollWidth": 320,
+        "heading": "Три этажа.\nТри способа\nжить в свете.",
+        "title": "STRATA / Atlas — архитектура в пространстве",
+        "resources": 2155129,
+        "dcl": 30.700000000186265,
+        "visible": 2498
+      }
+    },
+    {
+      "path": "engineering/parametric-enclosure/",
+      "viewport": 320,
+      "ok": true,
+      "errors": [],
+      "failed": [],
+      "metrics": {
+        "width": 320,
+        "scrollWidth": 320,
+        "heading": "BenchCase.",
+        "title": "BenchCase / Параметрический CAD — m0ves",
+        "resources": 197683,
+        "dcl": 89,
+        "visible": 2981
+      }
+    },
+    {
+      "path": "engineering/parametric-workshop/",
+      "viewport": 320,
+      "ok": true,
+      "errors": [],
+      "failed": [],
+      "metrics": {
+        "width": 320,
+        "scrollWidth": 320,
+        "heading": "GRID\nFORM",
+        "title": "GRIDFORM | Параметрический CAD · m0ves",
+        "resources": 324909,
+        "dcl": 99.10000000009313,
+        "visible": 2400
+      }
+    },
+    {
+      "path": "web/lighting-lab/",
+      "viewport": 320,
+      "ok": true,
+      "errors": [],
+      "failed": [],
+      "metrics": {
+        "width": 320,
+        "scrollWidth": 320,
+        "heading": "Свет как\nматериал.",
+        "title": "LUMEN — Световая мастерская, коллекция 01",
+        "resources": 300,
+        "dcl": 49.299999999813735,
+        "visible": 2647
+      }
+    },
+    {
+      "path": "web/operations-studio/",
+      "viewport": 320,
+      "ok": true,
+      "errors": [],
+      "failed": [],
+      "metrics": {
+        "width": 320,
+        "scrollWidth": 320,
+        "heading": "Диспетчерская",
+        "title": "ORBITAL OPS — Диспетчерская заказов",
+        "resources": 0,
+        "dcl": 33.89999999990687,
+        "visible": 2025
+      }
+    },
+    {
+      "path": "engineering/parametric-fixture/",
+      "viewport": 320,
+      "ok": true,
+      "errors": [],
+      "failed": [],
+      "metrics": {
+        "width": 320,
+        "scrollWidth": 320,
+        "heading": "Точная\nсборка.\nСвободная\nгеометрия.",
+        "title": "ALIGN / Параметрический сборочный кондуктор",
+        "resources": 69595,
+        "dcl": 44.89999999990687,
+        "visible": 3491
+      }
+    },
+    {
+      "path": "engineering/parametric-retail/",
+      "viewport": 320,
+      "ok": true,
+      "errors": [],
+      "failed": [],
+      "metrics": {
+        "width": 320,
+        "scrollWidth": 320,
+        "heading": "TESSERA.",
+        "title": "TESSERA — параметрические торговые витрины · m0ves",
+        "resources": 223356,
+        "dcl": 53.700000000186265,
+        "visible": 2983
+      }
+    }
+  ],
+  "passed": 33,
+  "total": 33
+}

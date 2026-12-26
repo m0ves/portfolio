@@ -24,8 +24,8 @@
   "python_tests": 20,
   "browser_assertions": 37,
   "browser_assertions_total": 37,
-  "initial_resource_transfer_B": 111758,
-  "software_3d_activate_ms": 889.5,
+  "initial_resource_transfer_B": 114006,
+  "software_3d_activate_ms": 363.0,
   "real_cpu_cycles_frames": 4,
   "samples_per_frame": 80,
   "paid_generation_usd": 0,
@@ -38,5 +38,13 @@
     "Threads represented as smooth envelopes",
     "Release positions sampled; no continuous collision proof",
     "No physical tooling/force, no KOMPAS native import, software WebGL only"
-  ]
+  ],
+  "audit_python_tests": 6,
+  "audit_browser_assertions": 54,
+  "audit_browser_assertions_total": 54,
+  "additional_configurations": 8,
+  "sampled_mixed_release_poses": 451,
+  "additional_pose_pair_checks": 154242,
+  "additional_pose_exact_boolean_calls": 1839,
+  "independent_step_body_center_matching": true
 }

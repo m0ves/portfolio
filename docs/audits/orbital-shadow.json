@@ -1,0 +1,19 @@
+{
+  "before": {
+    "canvases": 1,
+    "logs": [
+      {
+        "type": "warning",
+        "text": "THREE.WebGLShadowMap: PCFSoftShadowMap has been removed. Using PCFShadowMap instead."
+      },
+      {
+        "type": "warning",
+        "text": "[.WebGL-0xcac003c1a00] GL_INVALID_OPERATION: glDrawElements: Mismatch between texture format and sampler type (signed/unsigned/float/shadow)."
+      }
+    ]
+  },
+  "after": {
+    "canvases": 1,
+    "logs": []
+  }
+}

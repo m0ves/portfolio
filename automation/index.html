@@ -7,10 +7,10 @@
   <meta name="description" content="Telegram-боты и автоматизация: интерактивные прототипы приёма заявок, подготовки технических документов и маршрута заказа.">
   <title>Боты и процессы — Молдованов</title>
   <link rel="icon" href="../assets/mark.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="../shared/common.css?v=428f5ecd6a59136db5df260f">
-  <link rel="stylesheet" href="style.css?v=044df134fbe3b023831b24e2">
-  <script src="../shared/common.js?v=809642045de72012dabfdc99" defer></script>
-  <script src="app.js?v=a903c9f9b1da4e649d296ea9" defer></script>
+  <link rel="stylesheet" href="../shared/common.css?v=8b410a61dcf94b93283ddc10">
+  <link rel="stylesheet" href="style.css?v=be5a42ca357a8a663db3ecc6">
+  <script src="../shared/common.js?v=af2dec22994bfca80c3b6ef0" defer></script>
+  <script src="app.js?v=6cc2d75d5f5c0a2bff8af10a" defer></script>
 </head>
 <body data-category="automation">
   <header id="global-nav"></header>
@@ -25,7 +25,7 @@
         <div class="a-mini-route" aria-live="polite"><p id="mini-route-title">Маршрут заявки</p><div id="mini-route-steps" role="list" aria-label="Текущий маршрут"><span role="listitem">Вопросы</span><span role="listitem">Материалы</span><span role="listitem">Карточка</span><span role="listitem">Дальше</span></div></div>
       </div>
       <div class="a-conversation" id="conversation" aria-labelledby="conversation-title">
-        <div class="a-chat-head"><div class="a-bot-symbol" aria-hidden="true"><i></i><i></i><i></i></div><div><h2 id="conversation-title">Приём заявок</h2><p>Демонстрация диалога</p></div><span class="a-local-label">В браузере</span></div>
+        <div class="a-chat-head"><div class="a-bot-symbol" aria-hidden="true"><i></i><i></i><i></i></div><div><h2 id="conversation-title" tabindex="-1">Приём заявок</h2><p>Демонстрация диалога</p></div><span class="a-local-label">В браузере</span></div>
         <div class="a-messages" id="messages" aria-live="polite" aria-relevant="additions text">
           <div class="a-message a-message-bot"><span class="a-sender">Бот</span><p id="first-prompt">С чего начнём? Выберите задачу.</p></div>
           <div class="a-message a-message-user" id="task-message" hidden><span class="a-sender">Вы</span><p id="task-answer"></p></div>
@@ -46,13 +46,13 @@
           <div class="a-route" id="route" aria-label="Маршрут выбранного сценария"></div>
           <div class="a-node-detail" id="node-detail" aria-live="polite"><span class="a-section-label">Вход</span><p>Пользователь выбирает задачу в диалоге. Следующий вопрос зависит от ответа.</p></div>
         </div>
-        <aside class="a-result" aria-labelledby="result-title">
+        <section class="a-result" aria-labelledby="result-title">
           <div class="a-result-heading"><span>Результат разговора</span><span id="result-state">Пока пусто</span></div>
-          <h3 id="result-title">Карточка<br>задачи.</h3>
+          <h3 id="result-title" tabindex="-1">Карточка<br>задачи.</h3>
           <dl id="result-fields"><div><dt>Тип</dt><dd id="result-task">Выберите в диалоге</dd></div><div><dt id="result-detail-label">Срок</dt><dd id="result-detail">Ещё не указан</dd></div><div><dt>Дальше</dt><dd id="result-next">Собрать вводные</dd></div></dl>
           <button type="button" id="download-result" class="a-download" disabled>Скачать JSON</button>
           <p class="a-result-note">Файл создаётся на вашем устройстве. Сообщения и заявки никуда не отправляются.</p>
-        </aside>
+        </section>
       </div>
     </section>
 

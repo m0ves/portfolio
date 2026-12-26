@@ -1,0 +1,46 @@
+{
+  "FreeCAD": [
+    "1",
+    "0",
+    "0",
+    "",
+    "https://code.launchpad.net/~vcs-imports/freecad/trunk",
+    "2026/08/25 11:49:11"
+  ],
+  "cases": {
+    "compact": {
+      "expected": 42,
+      "reread": 42,
+      "valid": 42,
+      "max_bbox_error_mm": 8.697043085703626e-12,
+      "max_center_error_mm": 6.394884621840902e-12,
+      "max_volume_error_fraction": 9.993688288516534e-13,
+      "errors": [],
+      "unmatched": 0,
+      "pass_": true
+    },
+    "studio": {
+      "expected": 42,
+      "reread": 42,
+      "valid": 42,
+      "max_bbox_error_mm": 8.697043085703626e-12,
+      "max_center_error_mm": 6.394884621840902e-12,
+      "max_volume_error_fraction": 9.991552885036082e-13,
+      "errors": [],
+      "unmatched": 0,
+      "pass_": true
+    },
+    "wide": {
+      "expected": 42,
+      "reread": 42,
+      "valid": 42,
+      "max_bbox_error_mm": 8.697043085703626e-12,
+      "max_center_error_mm": 6.409095476556104e-12,
+      "max_volume_error_fraction": 9.98941748155566e-13,
+      "errors": [],
+      "unmatched": 0,
+      "pass_": true
+    }
+  },
+  "all_pass": true
+}

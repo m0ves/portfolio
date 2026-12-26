@@ -1,0 +1,1688 @@
+{
+  "audit_date_local": "2026-12-27",
+  "baseline_revision": "cf87ba036ffa41807e4e7739542ce9ad531962b1",
+  "scope": "Civilian CAD demonstration only. No physical load, fabrication, pressure or KOMPAS native certification.",
+  "unit_tests": {
+    "passed": 27,
+    "total": 27,
+    "test_names": [
+      "test_changed_new_layout_build_roundtrip (test_generate.RealCAD.test_changed_new_layout_build_roundtrip)",
+      "test_cli_fresh_output_and_protect_repeat (test_generate.RealCAD.test_cli_fresh_output_and_protect_repeat)",
+      "test_contact_not_interference (test_generate.RealCAD.test_contact_not_interference)",
+      "test_export_failure_does_not_publish_partial_package (test_generate.RealCAD.test_export_failure_does_not_publish_partial_package)",
+      "test_minimum_layout_real_geometry (test_generate.RealCAD.test_minimum_layout_real_geometry)",
+      "test_overlap_detector_rejects_bad_placement (test_generate.RealCAD.test_overlap_detector_rejects_bad_placement)",
+      "test_bad_fit (test_generate.Validation.test_bad_fit)",
+      "test_bad_grid_shape (test_generate.Validation.test_bad_grid_shape)",
+      "test_bool_pitch (test_generate.Validation.test_bool_pitch)",
+      "test_color_choice (test_generate.Validation.test_color_choice)",
+      "test_color_type (test_generate.Validation.test_color_type)",
+      "test_depth_vs_foot (test_generate.Validation.test_depth_vs_foot)",
+      "test_duplicate (test_generate.Validation.test_duplicate)",
+      "test_examples (test_generate.Validation.test_examples)",
+      "test_extra_field (test_generate.Validation.test_extra_field)",
+      "test_fraction_corners (test_generate.Validation.test_fraction_corners)",
+      "test_fraction_duplicate (test_generate.Validation.test_fraction_duplicate)",
+      "test_generated_id_collision (test_generate.Validation.test_generated_id_collision)",
+      "test_huge_integer (test_generate.Validation.test_huge_integer)",
+      "test_nan_pitch (test_generate.Validation.test_nan_pitch)",
+      "test_oob (test_generate.Validation.test_oob)",
+      "test_path_traversal (test_generate.Validation.test_path_traversal)",
+      "test_pocket_floor (test_generate.Validation.test_pocket_floor)",
+      "test_reserved (test_generate.Validation.test_reserved)",
+      "test_scoop_boolean (test_generate.Validation.test_scoop_boolean)",
+      "test_shared_cells (test_generate.Validation.test_shared_cells)",
+      "test_too_short (test_generate.Validation.test_too_short)"
+    ]
+  },
+  "published_examples_unchanged": {
+    "engineering/parametric-workshop/assets/bench44.webp": {
+      "sha256": "352515d7fc56a56a74579de14e72d32c47ab7204cda0c603ed7a815cb5b1309a",
+      "bytes": 80204,
+      "same_as_baseline": true
+    },
+    "engineering/parametric-workshop/assets/bench44_exploded.webp": {
+      "sha256": "261ad2c0c0ce84bf3d62ed41588eb95dd5904eddd729c813c113292e15133330",
+      "bytes": 100444,
+      "same_as_baseline": true
+    },
+    "engineering/parametric-workshop/assets/bench44_seat.webp": {
+      "sha256": "f66a4763bbabd0b795f53e4d1518573d8f136ac8fa5ebc2f925e78d19908c7a3",
+      "bytes": 58342,
+      "same_as_baseline": true
+    },
+    "engineering/parametric-workshop/assets/bench44_section.svg": {
+      "sha256": "1cf16d44c0269e2750b2325a3d724a6f560a87ed7bb065ad28b0bc9f8ebaaab8",
+      "bytes": 57376,
+      "same_as_baseline": true
+    },
+    "engineering/parametric-workshop/assets/drawer38.webp": {
+      "sha256": "1c32aafd065ea34d681641a9c965d299d6b2bb37e6565f7348cbf2c4f9626a03",
+      "bytes": 61622,
+      "same_as_baseline": true
+    },
+    "engineering/parametric-workshop/assets/service50.webp": {
+      "sha256": "69f9917dd4d323f93d0737fc6fc7f6fda201f0c5d11060ff2c427d12c7adb1fd",
+      "bytes": 50978,
+      "same_as_baseline": true
+    },
+    "engineering/parametric-workshop/examples/bench44/assembly.glb": {
+      "sha256": "9dfe329cdd8bc434b1cb14c93d64d7f926fd1c23868cdfdcfd1fd4831c0860c5",
+      "bytes": 899544,
+      "same_as_baseline": true
+    },
+    "engineering/parametric-workshop/examples/bench44/assembly.step": {
+      "sha256": "7334a791fda14f6df38d6c63052ad764ed2fb1e5dd7985d93039d8bc7bd540ce",
+      "bytes": 2120592,
+      "same_as_baseline": true
+    },
+    "engineering/parametric-workshop/examples/bench44/bom.csv": {
+      "sha256": "547937981729adcd2f1b4858df0b83e05416163d3fc589ae860c3aefb77130ce",
+      "bytes": 990,
+      "same_as_baseline": true
+    },
+    "engineering/parametric-workshop/examples/bench44/parts-stl.zip": {
+      "sha256": "845e8784d2f83bd49e4a877d9b77a0755c15edb14dda5f7fb64b269384a1fe14",
+      "bytes": 232031,
+      "same_as_baseline": true
+    },
+    "engineering/parametric-workshop/examples/bench44/verification.json": {
+      "sha256": "8f9f3bf91c16a4f9de9f8af56ad3c55b3b9689474d8fa2606d8d8ce32b5f8ab8",
+      "bytes": 13886,
+      "same_as_baseline": true
+    },
+    "engineering/parametric-workshop/examples/bench44.json": {
+      "sha256": "229bc1707e82899066f5e8c5346faced356e38f3c6f218893decfbe9bc9551d7",
+      "bytes": 691,
+      "same_as_baseline": true
+    },
+    "engineering/parametric-workshop/examples/drawer38/assembly.glb": {
+      "sha256": "c460e7ace9fb2a19c0870975d9da840b9c7d98ab4b8a6c9235b896374848de6f",
+      "bytes": 900060,
+      "same_as_baseline": true
+    },
+    "engineering/parametric-workshop/examples/drawer38/assembly.step": {
+      "sha256": "79b4aabaa5c378b894fcb3d4b513b347e4933b48902716fc718f64fc89e38f92",
+      "bytes": 2227771,
+      "same_as_baseline": true
+    },
+    "engineering/parametric-workshop/examples/drawer38/bom.csv": {
+      "sha256": "a6e65a42e811df492b70bd1d4ae71d0ff75d2bdbcb4bfff5e865ad55cb4a8660",
+      "bytes": 820,
+      "same_as_baseline": true
+    },
+    "engineering/parametric-workshop/examples/drawer38/parts-stl.zip": {
+      "sha256": "31a41acff9aeb5017a106cbaa2ab431a525da45f97315086dbe555f6d047cb96",
+      "bytes": 225006,
+      "same_as_baseline": true
+    },
+    "engineering/parametric-workshop/examples/drawer38/verification.json": {
+      "sha256": "136e15fbab3eee15ee2bf6e10989d746efe7e1fe76d033eae74e64bd49420436",
+      "bytes": 13157,
+      "same_as_baseline": true
+    },
+    "engineering/parametric-workshop/examples/drawer38.json": {
+      "sha256": "8ef7e26ddab64ec60d6fa989ac9c19df04141494413f8bd9cd2f14b48304985f",
+      "bytes": 947,
+      "same_as_baseline": true
+    },
+    "engineering/parametric-workshop/examples/service50/assembly.glb": {
+      "sha256": "9105df41a06b51be1bc0bf194905549f0ae505c6c6ec2a9fd8b7159bb00ca9ab",
+      "bytes": 755372,
+      "same_as_baseline": true
+    },
+    "engineering/parametric-workshop/examples/service50/assembly.step": {
+      "sha256": "97dbca218b6097a0960d7fd82badd6bb38f6fd1740a15515bf4cd0dc5a1e3e64",
+      "bytes": 1802442,
+      "same_as_baseline": true
+    },
+    "engineering/parametric-workshop/examples/service50/bom.csv": {
+      "sha256": "8444e08b2f87c242488f468802654f5f7dd68660b085bbc1bdded88baa8d876a",
+      "bytes": 787,
+      "same_as_baseline": true
+    },
+    "engineering/parametric-workshop/examples/service50/parts-stl.zip": {
+      "sha256": "43dfc14fc28cb0b16348929032c8dba6393a57d03e66cc6aed77985b2dd12fcd",
+      "bytes": 193297,
+      "same_as_baseline": true
+    },
+    "engineering/parametric-workshop/examples/service50/verification.json": {
+      "sha256": "2065c2e7dbc89574af314db034958f182a6bf5292ce7213185a2d99dbc430ffd",
+      "bytes": 12102,
+      "same_as_baseline": true
+    },
+    "engineering/parametric-workshop/examples/service50.json": {
+      "sha256": "cd3eea092ab42c7ed9b1269279fbb41519f7f5b0f2a8a60f8686a53d158558ec",
+      "bytes": 764,
+      "same_as_baseline": true
+    }
+  },
+  "current_generator_sha256": "15ee5d8d981020f0ecf3d819b931dbe3dd71c7ddac098c7fa31e2e7554a50a44",
+  "independent_STEP_import": {
+    "bench44": {
+      "filename": "examples/bench44/assembly.step",
+      "sha256": "7334a791fda14f6df38d6c63052ad764ed2fb1e5dd7985d93039d8bc7bd540ce",
+      "expected_solids": 11,
+      "solids": 11,
+      "valid": true,
+      "pair_count": 55,
+      "boolean_candidates": 14,
+      "max_overlap_mm3": 0.0,
+      "clashes": [],
+      "bbox_mm": [
+        -9.00000000000053,
+        -9.0,
+        0.0,
+        185.00000000000054,
+        141.0,
+        56.20000000000342
+      ],
+      "max_body_volume_delta_mm3": 1.6952981241047382e-09,
+      "max_body_bbox_delta_mm": 3.979039320256561e-12,
+      "unmatched": [],
+      "remaining": 0,
+      "pass": true
+    },
+    "drawer38": {
+      "filename": "examples/drawer38/assembly.step",
+      "sha256": "79b4aabaa5c378b894fcb3d4b513b347e4933b48902716fc718f64fc89e38f92",
+      "expected_solids": 10,
+      "solids": 10,
+      "valid": true,
+      "pair_count": 45,
+      "boolean_candidates": 12,
+      "max_overlap_mm3": 0.0,
+      "clashes": [],
+      "bbox_mm": [
+        -8.0000000000011,
+        -8.0,
+        0.0,
+        122.0000000000011,
+        198.0,
+        35.800000000002875
+      ],
+      "max_body_volume_delta_mm3": 1.367880031466484e-09,
+      "max_body_bbox_delta_mm": 4.661160346586257e-12,
+      "unmatched": [],
+      "remaining": 0,
+      "pass": true
+    },
+    "service50": {
+      "filename": "examples/service50/assembly.step",
+      "sha256": "97dbca218b6097a0960d7fd82badd6bb38f6fd1740a15515bf4cd0dc5a1e3e64",
+      "expected_solids": 9,
+      "solids": 9,
+      "valid": true,
+      "pair_count": 36,
+      "boolean_candidates": 12,
+      "max_overlap_mm3": 0.0,
+      "clashes": [],
+      "bbox_mm": [
+        -12.00000000000053,
+        -12.0,
+        0.0,
+        262.0000000000005,
+        112.0,
+        64.50000000000341
+      ],
+      "max_body_volume_delta_mm3": 2.1827872842550278e-09,
+      "max_body_bbox_delta_mm": 4.1487924207217475e-12,
+      "unmatched": [],
+      "remaining": 0,
+      "pass": true
+    }
+  },
+  "boundary_after": {
+    "gf_min": {
+      "success": true,
+      "result": {
+        "pass": true,
+        "solids": 3,
+        "clashes": [],
+        "failed_measurements": [],
+        "extraction_failures": []
+      }
+    },
+    "gf_max": {
+      "success": true,
+      "result": {
+        "pass": true,
+        "solids": 11,
+        "clashes": [],
+        "failed_measurements": [],
+        "extraction_failures": []
+      }
+    },
+    "gf_boundary_big_int": {
+      "success": false,
+      "exception": "ConfigError",
+      "message": "pitch: require 34 <= value <= 65"
+    }
+  },
+  "deterministic_geometry_variation": {
+    "seed": 8261227,
+    "cases": [
+      {
+        "input": {
+          "name": "sample_0",
+          "grid": [
+            4,
+            2
+          ],
+          "pitch_mm": 39.792,
+          "base_floor_mm": 8.621,
+          "rim_height_mm": 11.815,
+          "wall_mm": 3.286,
+          "bin_floor_mm": 4.222,
+          "module_gap_mm": 0.768,
+          "socket_fit_per_side_mm": 0.491,
+          "foot_height_mm": 1.584,
+          "socket_depth_mm": 2.661,
+          "border_mm": 9.012,
+          "divider_thickness_mm": 1.852,
+          "divider_fit_per_side_mm": 0.326,
+          "mount_holes": false,
+          "modules": [
+            {
+              "name": "bin_0",
+              "cell": [
+                0,
+                0
+              ],
+              "span": [
+                3,
+                1
+              ],
+              "height_mm": 36.488,
+              "front_scoop": false,
+              "dividers": [
+                0.5
+              ]
+            },
+            {
+              "name": "bin_1",
+              "cell": [
+                0,
+                1
+              ],
+              "span": [
+                4,
+                1
+              ],
+              "height_mm": 30.295,
+              "front_scoop": true,
+              "dividers": [
+                0.5
+              ]
+            }
+          ]
+        },
+        "precheck_accepted": true,
+        "computed": {
+          "passed": true,
+          "solids": 5,
+          "pairs_checked": 10,
+          "lift_checks": 72,
+          "failed": [],
+          "clashes": [],
+          "extraction_failures": []
+        },
+        "seconds": 2.716
+      },
+      {
+        "input": {
+          "name": "sample_1",
+          "grid": [
+            5,
+            2
+          ],
+          "pitch_mm": 37.294,
+          "base_floor_mm": 5.405,
+          "rim_height_mm": 9.161,
+          "wall_mm": 1.99,
+          "bin_floor_mm": 2.754,
+          "module_gap_mm": 0.924,
+          "socket_fit_per_side_mm": 0.466,
+          "foot_height_mm": 1.771,
+          "socket_depth_mm": 2.394,
+          "border_mm": 14.903,
+          "divider_thickness_mm": 2.322,
+          "divider_fit_per_side_mm": 0.185,
+          "mount_holes": true,
+          "modules": [
+            {
+              "name": "bin_0",
+              "cell": [
+                0,
+                0
+              ],
+              "span": [
+                5,
+                1
+              ],
+              "height_mm": 38.702,
+              "front_scoop": true
+            },
+            {
+              "name": "bin_1",
+              "cell": [
+                0,
+                1
+              ],
+              "span": [
+                4,
+                1
+              ],
+              "height_mm": 42.663,
+              "front_scoop": false
+            }
+          ]
+        },
+        "precheck_accepted": true,
+        "computed": {
+          "passed": true,
+          "solids": 3,
+          "pairs_checked": 3,
+          "lift_checks": 16,
+          "failed": [],
+          "clashes": [],
+          "extraction_failures": []
+        },
+        "seconds": 3.098
+      },
+      {
+        "input": {
+          "name": "sample_2",
+          "grid": [
+            4,
+            4
+          ],
+          "pitch_mm": 41.64,
+          "base_floor_mm": 5.091,
+          "rim_height_mm": 11.068,
+          "wall_mm": 2.699,
+          "bin_floor_mm": 2.974,
+          "module_gap_mm": 2.273,
+          "socket_fit_per_side_mm": 0.443,
+          "foot_height_mm": 1.557,
+          "socket_depth_mm": 2.129,
+          "border_mm": 14.759,
+          "divider_thickness_mm": 2.655,
+          "divider_fit_per_side_mm": 0.364,
+          "mount_holes": false,
+          "modules": [
+            {
+              "name": "bin_0",
+              "cell": [
+                0,
+                0
+              ],
+              "span": [
+                3,
+                1
+              ],
+              "height_mm": 25.887,
+              "front_scoop": false
+            },
+            {
+              "name": "bin_1",
+              "cell": [
+                0,
+                1
+              ],
+              "span": [
+                4,
+                1
+              ],
+              "height_mm": 63.914,
+              "front_scoop": true
+            },
+            {
+              "name": "bin_2",
+              "cell": [
+                0,
+                2
+              ],
+              "span": [
+                3,
+                1
+              ],
+              "height_mm": 30.719,
+              "front_scoop": false
+            }
+          ]
+        },
+        "precheck_accepted": true,
+        "computed": {
+          "passed": true,
+          "solids": 4,
+          "pairs_checked": 6,
+          "lift_checks": 36,
+          "failed": [],
+          "clashes": [],
+          "extraction_failures": []
+        },
+        "seconds": 6.72
+      },
+      {
+        "input": {
+          "name": "sample_3",
+          "grid": [
+            2,
+            4
+          ],
+          "pitch_mm": 57.033,
+          "base_floor_mm": 8.987,
+          "rim_height_mm": 7.049,
+          "wall_mm": 3.654,
+          "bin_floor_mm": 4.748,
+          "module_gap_mm": 1.244,
+          "socket_fit_per_side_mm": 0.671,
+          "foot_height_mm": 1.508,
+          "socket_depth_mm": 2.15,
+          "border_mm": 11.556,
+          "divider_thickness_mm": 2.59,
+          "divider_fit_per_side_mm": 0.418,
+          "mount_holes": true,
+          "modules": [
+            {
+              "name": "bin_0",
+              "cell": [
+                0,
+                0
+              ],
+              "span": [
+                2,
+                1
+              ],
+              "height_mm": 42.231,
+              "front_scoop": true,
+              "dividers": [
+                0.5
+              ]
+            },
+            {
+              "name": "bin_1",
+              "cell": [
+                0,
+                1
+              ],
+              "span": [
+                1,
+                1
+              ],
+              "height_mm": 26.073,
+              "front_scoop": false,
+              "dividers": [
+                0.5
+              ]
+            },
+            {
+              "name": "bin_2",
+              "cell": [
+                0,
+                2
+              ],
+              "span": [
+                2,
+                1
+              ],
+              "height_mm": 30.928,
+              "front_scoop": true,
+              "dividers": [
+                0.5
+              ]
+            }
+          ]
+        },
+        "precheck_accepted": true,
+        "computed": {
+          "passed": true,
+          "solids": 7,
+          "pairs_checked": 21,
+          "lift_checks": 174,
+          "failed": [],
+          "clashes": [],
+          "extraction_failures": []
+        },
+        "seconds": 5.3
+      },
+      {
+        "input": {
+          "name": "sample_4",
+          "grid": [
+            2,
+            2
+          ],
+          "pitch_mm": 37.763,
+          "base_floor_mm": 6.49,
+          "rim_height_mm": 11.304,
+          "wall_mm": 2.547,
+          "bin_floor_mm": 4.184,
+          "module_gap_mm": 1.949,
+          "socket_fit_per_side_mm": 0.68,
+          "foot_height_mm": 2.066,
+          "socket_depth_mm": 2.437,
+          "border_mm": 11.258,
+          "divider_thickness_mm": 1.772,
+          "divider_fit_per_side_mm": 0.371,
+          "mount_holes": false,
+          "modules": [
+            {
+              "name": "bin_0",
+              "cell": [
+                0,
+                0
+              ],
+              "span": [
+                1,
+                1
+              ],
+              "height_mm": 42.608,
+              "front_scoop": false
+            },
+            {
+              "name": "bin_1",
+              "cell": [
+                0,
+                1
+              ],
+              "span": [
+                2,
+                1
+              ],
+              "height_mm": 29.233,
+              "front_scoop": true
+            }
+          ]
+        },
+        "precheck_accepted": true,
+        "computed": {
+          "passed": true,
+          "solids": 3,
+          "pairs_checked": 3,
+          "lift_checks": 16,
+          "failed": [],
+          "clashes": [],
+          "extraction_failures": []
+        },
+        "seconds": 2.381
+      },
+      {
+        "input": {
+          "name": "sample_5",
+          "grid": [
+            2,
+            4
+          ],
+          "pitch_mm": 36.424,
+          "base_floor_mm": 4.677,
+          "rim_height_mm": 11.368,
+          "wall_mm": 3.515,
+          "bin_floor_mm": 2.988,
+          "module_gap_mm": 1.84,
+          "socket_fit_per_side_mm": 0.648,
+          "foot_height_mm": 1.579,
+          "socket_depth_mm": 1.971,
+          "border_mm": 8.264,
+          "divider_thickness_mm": 1.541,
+          "divider_fit_per_side_mm": 0.366,
+          "mount_holes": true,
+          "modules": [
+            {
+              "name": "bin_0",
+              "cell": [
+                0,
+                0
+              ],
+              "span": [
+                2,
+                1
+              ],
+              "height_mm": 42.575,
+              "front_scoop": true
+            },
+            {
+              "name": "bin_1",
+              "cell": [
+                0,
+                1
+              ],
+              "span": [
+                1,
+                1
+              ],
+              "height_mm": 27.171,
+              "front_scoop": false
+            },
+            {
+              "name": "bin_2",
+              "cell": [
+                0,
+                2
+              ],
+              "span": [
+                2,
+                1
+              ],
+              "height_mm": 37.963,
+              "front_scoop": true
+            }
+          ]
+        },
+        "precheck_accepted": true,
+        "computed": {
+          "passed": true,
+          "solids": 4,
+          "pairs_checked": 6,
+          "lift_checks": 36,
+          "failed": [],
+          "clashes": [],
+          "extraction_failures": []
+        },
+        "seconds": 4.36
+      },
+      {
+        "input": {
+          "name": "sample_6",
+          "grid": [
+            4,
+            2
+          ],
+          "pitch_mm": 48.312,
+          "base_floor_mm": 8.543,
+          "rim_height_mm": 6.323,
+          "wall_mm": 2.259,
+          "bin_floor_mm": 4.761,
+          "module_gap_mm": 1.235,
+          "socket_fit_per_side_mm": 0.549,
+          "foot_height_mm": 2.615,
+          "socket_depth_mm": 4.279,
+          "border_mm": 8.205,
+          "divider_thickness_mm": 3.136,
+          "divider_fit_per_side_mm": 0.213,
+          "mount_holes": false,
+          "modules": [
+            {
+              "name": "bin_0",
+              "cell": [
+                0,
+                0
+              ],
+              "span": [
+                3,
+                1
+              ],
+              "height_mm": 67.36,
+              "front_scoop": false,
+              "dividers": [
+                0.5
+              ]
+            },
+            {
+              "name": "bin_1",
+              "cell": [
+                0,
+                1
+              ],
+              "span": [
+                4,
+                1
+              ],
+              "height_mm": 28.359,
+              "front_scoop": true,
+              "dividers": [
+                0.5
+              ]
+            }
+          ]
+        },
+        "precheck_accepted": true,
+        "computed": {
+          "passed": true,
+          "solids": 5,
+          "pairs_checked": 10,
+          "lift_checks": 72,
+          "failed": [],
+          "clashes": [],
+          "extraction_failures": []
+        },
+        "seconds": 3.646
+      },
+      {
+        "input": {
+          "name": "sample_7",
+          "grid": [
+            5,
+            4
+          ],
+          "pitch_mm": 60.592,
+          "base_floor_mm": 7.743,
+          "rim_height_mm": 5.728,
+          "wall_mm": 3.605,
+          "bin_floor_mm": 4.908,
+          "module_gap_mm": 2.18,
+          "socket_fit_per_side_mm": 0.525,
+          "foot_height_mm": 1.585,
+          "socket_depth_mm": 1.881,
+          "border_mm": 12.247,
+          "divider_thickness_mm": 2.23,
+          "divider_fit_per_side_mm": 0.217,
+          "mount_holes": true,
+          "modules": [
+            {
+              "name": "bin_0",
+              "cell": [
+                0,
+                0
+              ],
+              "span": [
+                5,
+                1
+              ],
+              "height_mm": 29.133,
+              "front_scoop": true
+            },
+            {
+              "name": "bin_1",
+              "cell": [
+                0,
+                1
+              ],
+              "span": [
+                4,
+                1
+              ],
+              "height_mm": 55.743,
+              "front_scoop": false
+            },
+            {
+              "name": "bin_2",
+              "cell": [
+                0,
+                2
+              ],
+              "span": [
+                5,
+                1
+              ],
+              "height_mm": 44.718,
+              "front_scoop": true
+            }
+          ]
+        },
+        "precheck_accepted": true,
+        "computed": {
+          "passed": true,
+          "solids": 4,
+          "pairs_checked": 6,
+          "lift_checks": 36,
+          "failed": [],
+          "clashes": [],
+          "extraction_failures": []
+        },
+        "seconds": 7.617
+      },
+      {
+        "input": {
+          "name": "sample_8",
+          "grid": [
+            5,
+            2
+          ],
+          "pitch_mm": 49.782,
+          "base_floor_mm": 8.468,
+          "rim_height_mm": 10.55,
+          "wall_mm": 3.392,
+          "bin_floor_mm": 4.018,
+          "module_gap_mm": 2.051,
+          "socket_fit_per_side_mm": 0.252,
+          "foot_height_mm": 1.983,
+          "socket_depth_mm": 2.431,
+          "border_mm": 9.476,
+          "divider_thickness_mm": 2.673,
+          "divider_fit_per_side_mm": 0.187,
+          "mount_holes": false,
+          "modules": [
+            {
+              "name": "bin_0",
+              "cell": [
+                0,
+                0
+              ],
+              "span": [
+                4,
+                1
+              ],
+              "height_mm": 57.936,
+              "front_scoop": false
+            },
+            {
+              "name": "bin_1",
+              "cell": [
+                0,
+                1
+              ],
+              "span": [
+                5,
+                1
+              ],
+              "height_mm": 50.542,
+              "front_scoop": true
+            }
+          ]
+        },
+        "precheck_accepted": true,
+        "computed": {
+          "passed": true,
+          "solids": 3,
+          "pairs_checked": 3,
+          "lift_checks": 16,
+          "failed": [],
+          "clashes": [],
+          "extraction_failures": []
+        },
+        "seconds": 4.052
+      },
+      {
+        "input": {
+          "name": "sample_9",
+          "grid": [
+            3,
+            4
+          ],
+          "pitch_mm": 57.858,
+          "base_floor_mm": 8.641,
+          "rim_height_mm": 5.343,
+          "wall_mm": 3.527,
+          "bin_floor_mm": 4.493,
+          "module_gap_mm": 2.088,
+          "socket_fit_per_side_mm": 0.508,
+          "foot_height_mm": 2.813,
+          "socket_depth_mm": 3.569,
+          "border_mm": 11.625,
+          "divider_thickness_mm": 1.812,
+          "divider_fit_per_side_mm": 0.193,
+          "mount_holes": true,
+          "modules": [
+            {
+              "name": "bin_0",
+              "cell": [
+                0,
+                0
+              ],
+              "span": [
+                3,
+                1
+              ],
+              "height_mm": 31.069,
+              "front_scoop": true,
+              "dividers": [
+                0.5
+              ]
+            },
+            {
+              "name": "bin_1",
+              "cell": [
+                0,
+                1
+              ],
+              "span": [
+                2,
+                1
+              ],
+              "height_mm": 70.073,
+              "front_scoop": false,
+              "dividers": [
+                0.5
+              ]
+            },
+            {
+              "name": "bin_2",
+              "cell": [
+                0,
+                2
+              ],
+              "span": [
+                3,
+                1
+              ],
+              "height_mm": 41.743,
+              "front_scoop": true,
+              "dividers": [
+                0.5
+              ]
+            }
+          ]
+        },
+        "precheck_accepted": true,
+        "computed": {
+          "passed": true,
+          "solids": 7,
+          "pairs_checked": 21,
+          "lift_checks": 174,
+          "failed": [],
+          "clashes": [],
+          "extraction_failures": []
+        },
+        "seconds": 7.051
+      }
+    ],
+    "accepted_and_passed": 10
+  },
+  "source_package_retest": {
+    "source_zip_sha256": "63c084aa02210957cf7c181143b5cc66335f7129787b12b7270cc47c789151fd",
+    "members": [
+      "generate.py",
+      "requirements.txt",
+      "QUICKSTART.md",
+      "tests/test_generate.py",
+      "examples/bench44.json",
+      "examples/drawer38.json",
+      "examples/service50.json"
+    ],
+    "members_match_checkout": true,
+    "configuration": {
+      "name": "source_retest",
+      "grid": [
+        3,
+        2
+      ],
+      "pitch_mm": 47.3,
+      "border_mm": 10.7,
+      "socket_fit_per_side_mm": 0.43,
+      "modules": [
+        {
+          "name": "tools",
+          "cell": [
+            0,
+            0
+          ],
+          "span": [
+            2,
+            1
+          ],
+          "height_mm": 38.2,
+          "dividers": [
+            0.4
+          ]
+        },
+        {
+          "name": "small",
+          "cell": [
+            2,
+            0
+          ],
+          "span": [
+            1,
+            1
+          ],
+          "height_mm": 25.4
+        },
+        {
+          "name": "long",
+          "cell": [
+            0,
+            1
+          ],
+          "span": [
+            3,
+            1
+          ],
+          "height_mm": 53,
+          "dividers": [
+            0.31,
+            0.66
+          ],
+          "front_scoop": false
+        }
+      ]
+    },
+    "exit_code": 0,
+    "step_sha256": "2b9ee5fa4d9cefbdaa373e101bcee80f89bf3bf61b5f114b5098851857758043",
+    "solid_count": 7,
+    "output_files": {
+      "assembly.glb": 538172,
+      "assembly.step": 1239207,
+      "bom.csv": 555,
+      "stl/base.stl": 297484,
+      "stl/long.stl": 145484,
+      "stl/long_divider_01.stl": 1084,
+      "stl/long_divider_02.stl": 1084,
+      "stl/small.stl": 87484,
+      "stl/tools.stl": 121184,
+      "stl/tools_divider_01.stl": 1084,
+      "verification.json": 8745
+    },
+    "step_reimport": {
+      "body_count": 7,
+      "valid": true,
+      "max_volume_delta_mm3": 1.000444171950221e-09,
+      "max_relative_body_volume_delta": 6.066477258364533e-14,
+      "bounding_box_max_deviation_mm": 2.842170943040401e-14,
+      "all_expected_step_product_names_present": true,
+      "overlap": {
+        "pairs": 21,
+        "aabb_zero": 12,
+        "exact_boolean_pairs": 9,
+        "max_overlap_mm3": 0.0,
+        "failures": [],
+        "pass": true
+      },
+      "pass": true
+    },
+    "passed": true,
+    "independent_FreeCAD": {
+      "expected": 7,
+      "solids": 7,
+      "all_valid": true,
+      "candidate_pairs": 9,
+      "max_overlap_mm3": 0.0,
+      "clashes": [],
+      "full_bbox_mm": [
+        -10.700000000000529,
+        -10.7,
+        0.0,
+        152.60000000000053,
+        105.3,
+        58.20000000000001
+      ],
+      "step_sha256": "2b9ee5fa4d9cefbdaa373e101bcee80f89bf3bf61b5f114b5098851857758043",
+      "pass": true,
+      "FreeCAD": [
+        "1",
+        "0",
+        "0",
+        "",
+        "https://code.launchpad.net/~vcs-imports/freecad/trunk",
+        "2026/08/25 11:49:11"
+      ]
+    }
+  },
+  "viewer_before": {
+    "320": {
+      "size": [
+        320,
+        320
+      ],
+      "initial_glb": 0,
+      "init_axe": [],
+      "drawer38_step_match": true,
+      "service50_step_match": true,
+      "bench44_step_match": true,
+      "3d_size": [
+        320,
+        320
+      ],
+      "3d_axe": [],
+      "exploded_slider": "100",
+      "closed_canvas_count": 0,
+      "errors": [],
+      "http_errors": []
+    },
+    "390": {
+      "size": [
+        390,
+        390
+      ],
+      "initial_glb": 0,
+      "init_axe": [],
+      "drawer38_step_match": true,
+      "service50_step_match": true,
+      "bench44_step_match": true,
+      "3d_size": [
+        390,
+        390
+      ],
+      "3d_axe": [],
+      "exploded_slider": "100",
+      "closed_canvas_count": 0,
+      "errors": [],
+      "http_errors": []
+    },
+    "1440": {
+      "size": [
+        1440,
+        1440
+      ],
+      "initial_glb": 0,
+      "init_axe": [],
+      "drawer38_step_match": true,
+      "service50_step_match": true,
+      "bench44_step_match": true,
+      "3d_size": [
+        1440,
+        1440
+      ],
+      "3d_axe": [],
+      "exploded_slider": "100",
+      "after_context_loss_canvas_count": 0,
+      "reopen_context_is_lost": false,
+      "reopen_state": "Геометрия CAD / 3D",
+      "synthetic_pagehide": {
+        "canvas_count": 0,
+        "poster_visible": false,
+        "viewer_visible": true,
+        "toggle": "↙\nПоказать рендер"
+      },
+      "errors": [],
+      "http_errors": []
+    }
+  },
+  "viewer_after": {
+    "320": {
+      "size": [
+        320,
+        320
+      ],
+      "initial_glb": 0,
+      "init_axe": [],
+      "drawer38_step_match": true,
+      "service50_step_match": true,
+      "bench44_step_match": true,
+      "3d_size": [
+        320,
+        320
+      ],
+      "3d_axe": [],
+      "exploded_slider": "100",
+      "closed_canvas_count": 0,
+      "errors": [],
+      "http_errors": []
+    },
+    "390": {
+      "size": [
+        390,
+        390
+      ],
+      "initial_glb": 0,
+      "init_axe": [],
+      "drawer38_step_match": true,
+      "service50_step_match": true,
+      "bench44_step_match": true,
+      "3d_size": [
+        390,
+        390
+      ],
+      "3d_axe": [],
+      "exploded_slider": "100",
+      "closed_canvas_count": 0,
+      "errors": [],
+      "http_errors": []
+    },
+    "1440": {
+      "size": [
+        1440,
+        1440
+      ],
+      "initial_glb": 0,
+      "init_axe": [],
+      "drawer38_step_match": true,
+      "service50_step_match": true,
+      "bench44_step_match": true,
+      "3d_size": [
+        1440,
+        1440
+      ],
+      "3d_axe": [],
+      "exploded_slider": "100",
+      "after_context_loss_canvas_count": 0,
+      "reopen_context_is_lost": false,
+      "reopen_state": "Геометрия CAD / 3D",
+      "synthetic_pagehide": {
+        "canvas_count": 0,
+        "poster_visible": true,
+        "viewer_visible": false,
+        "toggle": "⤢\nОткрыть 3D"
+      },
+      "errors": [],
+      "http_errors": []
+    }
+  },
+  "viewer_regression": {
+    "assertions": 78,
+    "passed": 78,
+    "checks": [
+      {
+        "name": "320px no initial GLB request",
+        "pass": true,
+        "detail": null
+      },
+      {
+        "name": "320px photo width",
+        "pass": true,
+        "detail": null
+      },
+      {
+        "name": "320px photo axe WCAG A/AA automatic scan",
+        "pass": true,
+        "detail": []
+      },
+      {
+        "name": "320px select drawer38",
+        "pass": true,
+        "detail": null
+      },
+      {
+        "name": "320px drawer38 STEP exact bytes",
+        "pass": true,
+        "detail": null
+      },
+      {
+        "name": "320px select service50",
+        "pass": true,
+        "detail": null
+      },
+      {
+        "name": "320px service50 STEP exact bytes",
+        "pass": true,
+        "detail": null
+      },
+      {
+        "name": "320px select bench44",
+        "pass": true,
+        "detail": null
+      },
+      {
+        "name": "320px bench44 STEP exact bytes",
+        "pass": true,
+        "detail": null
+      },
+      {
+        "name": "320px deep link reload",
+        "pass": true,
+        "detail": null
+      },
+      {
+        "name": "320px actual 3D canvas and live WebGL",
+        "pass": true,
+        "detail": null
+      },
+      {
+        "name": "320px 3D width",
+        "pass": true,
+        "detail": null
+      },
+      {
+        "name": "320px 3D axe WCAG A/AA automatic scan",
+        "pass": true,
+        "detail": []
+      },
+      {
+        "name": "320px keyboard orbit changes canvas pixels",
+        "pass": true,
+        "detail": null
+      },
+      {
+        "name": "320px explode reached 100%",
+        "pass": true,
+        "detail": null
+      },
+      {
+        "name": "320px ordinary close releases canvas",
+        "pass": true,
+        "detail": null
+      },
+      {
+        "name": "320px no unexpected JS/HTTP errors",
+        "pass": true,
+        "detail": [
+          [],
+          []
+        ]
+      },
+      {
+        "name": "390px no initial GLB request",
+        "pass": true,
+        "detail": null
+      },
+      {
+        "name": "390px photo width",
+        "pass": true,
+        "detail": null
+      },
+      {
+        "name": "390px photo axe WCAG A/AA automatic scan",
+        "pass": true,
+        "detail": []
+      },
+      {
+        "name": "390px select drawer38",
+        "pass": true,
+        "detail": null
+      },
+      {
+        "name": "390px drawer38 STEP exact bytes",
+        "pass": true,
+        "detail": null
+      },
+      {
+        "name": "390px select service50",
+        "pass": true,
+        "detail": null
+      },
+      {
+        "name": "390px service50 STEP exact bytes",
+        "pass": true,
+        "detail": null
+      },
+      {
+        "name": "390px select bench44",
+        "pass": true,
+        "detail": null
+      },
+      {
+        "name": "390px bench44 STEP exact bytes",
+        "pass": true,
+        "detail": null
+      },
+      {
+        "name": "390px deep link reload",
+        "pass": true,
+        "detail": null
+      },
+      {
+        "name": "390px actual 3D canvas and live WebGL",
+        "pass": true,
+        "detail": null
+      },
+      {
+        "name": "390px 3D width",
+        "pass": true,
+        "detail": null
+      },
+      {
+        "name": "390px 3D axe WCAG A/AA automatic scan",
+        "pass": true,
+        "detail": []
+      },
+      {
+        "name": "390px keyboard orbit changes canvas pixels",
+        "pass": true,
+        "detail": null
+      },
+      {
+        "name": "390px explode reached 100%",
+        "pass": true,
+        "detail": null
+      },
+      {
+        "name": "390px ordinary close releases canvas",
+        "pass": true,
+        "detail": null
+      },
+      {
+        "name": "390px no unexpected JS/HTTP errors",
+        "pass": true,
+        "detail": [
+          [],
+          []
+        ]
+      },
+      {
+        "name": "720px no initial GLB request",
+        "pass": true,
+        "detail": null
+      },
+      {
+        "name": "720px photo width",
+        "pass": true,
+        "detail": null
+      },
+      {
+        "name": "720px photo axe WCAG A/AA automatic scan",
+        "pass": true,
+        "detail": []
+      },
+      {
+        "name": "720px select drawer38",
+        "pass": true,
+        "detail": null
+      },
+      {
+        "name": "720px drawer38 STEP exact bytes",
+        "pass": true,
+        "detail": null
+      },
+      {
+        "name": "720px select service50",
+        "pass": true,
+        "detail": null
+      },
+      {
+        "name": "720px service50 STEP exact bytes",
+        "pass": true,
+        "detail": null
+      },
+      {
+        "name": "720px select bench44",
+        "pass": true,
+        "detail": null
+      },
+      {
+        "name": "720px bench44 STEP exact bytes",
+        "pass": true,
+        "detail": null
+      },
+      {
+        "name": "720px deep link reload",
+        "pass": true,
+        "detail": null
+      },
+      {
+        "name": "720px actual 3D canvas and live WebGL",
+        "pass": true,
+        "detail": null
+      },
+      {
+        "name": "720px 3D width",
+        "pass": true,
+        "detail": null
+      },
+      {
+        "name": "720px 3D axe WCAG A/AA automatic scan",
+        "pass": true,
+        "detail": []
+      },
+      {
+        "name": "720px keyboard orbit changes canvas pixels",
+        "pass": true,
+        "detail": null
+      },
+      {
+        "name": "720px explode reached 100%",
+        "pass": true,
+        "detail": null
+      },
+      {
+        "name": "720px ordinary close releases canvas",
+        "pass": true,
+        "detail": null
+      },
+      {
+        "name": "720px no unexpected JS/HTTP errors",
+        "pass": true,
+        "detail": [
+          [],
+          []
+        ]
+      },
+      {
+        "name": "1440px no initial GLB request",
+        "pass": true,
+        "detail": null
+      },
+      {
+        "name": "1440px photo width",
+        "pass": true,
+        "detail": null
+      },
+      {
+        "name": "1440px photo axe WCAG A/AA automatic scan",
+        "pass": true,
+        "detail": []
+      },
+      {
+        "name": "1440px select drawer38",
+        "pass": true,
+        "detail": null
+      },
+      {
+        "name": "1440px drawer38 STEP exact bytes",
+        "pass": true,
+        "detail": null
+      },
+      {
+        "name": "1440px select service50",
+        "pass": true,
+        "detail": null
+      },
+      {
+        "name": "1440px service50 STEP exact bytes",
+        "pass": true,
+        "detail": null
+      },
+      {
+        "name": "1440px select bench44",
+        "pass": true,
+        "detail": null
+      },
+      {
+        "name": "1440px bench44 STEP exact bytes",
+        "pass": true,
+        "detail": null
+      },
+      {
+        "name": "1440px deep link reload",
+        "pass": true,
+        "detail": null
+      },
+      {
+        "name": "1440px actual 3D canvas and live WebGL",
+        "pass": true,
+        "detail": null
+      },
+      {
+        "name": "1440px 3D width",
+        "pass": true,
+        "detail": null
+      },
+      {
+        "name": "1440px 3D axe WCAG A/AA automatic scan",
+        "pass": true,
+        "detail": []
+      },
+      {
+        "name": "1440px keyboard orbit changes canvas pixels",
+        "pass": true,
+        "detail": null
+      },
+      {
+        "name": "1440px explode reached 100%",
+        "pass": true,
+        "detail": null
+      },
+      {
+        "name": "source ZIP is byte-identical download",
+        "pass": true,
+        "detail": null
+      },
+      {
+        "name": "context lost releases canvas and restores poster",
+        "pass": true,
+        "detail": null
+      },
+      {
+        "name": "context retry new working context",
+        "pass": true,
+        "detail": null
+      },
+      {
+        "name": "persisted pagehide fixtures restore usable static view",
+        "pass": true,
+        "detail": null
+      },
+      {
+        "name": "1440px no unexpected JS/HTTP errors",
+        "pass": true,
+        "detail": [
+          [],
+          []
+        ]
+      },
+      {
+        "name": "delayed GLB request actually observed",
+        "pass": true,
+        "detail": null
+      },
+      {
+        "name": "cancel during real pending load restores poster",
+        "pass": true,
+        "detail": null
+      },
+      {
+        "name": "first variant request held for race test",
+        "pass": true,
+        "detail": null
+      },
+      {
+        "name": "new variant visible while old request hangs",
+        "pass": true,
+        "detail": null
+      },
+      {
+        "name": "old request failure did not replace ready variant",
+        "pass": true,
+        "detail": null
+      },
+      {
+        "name": "12-second live request deadline restores poster",
+        "pass": true,
+        "detail": 12.482
+      },
+      {
+        "name": "WebGL disabled graceful fallback",
+        "pass": true,
+        "detail": null
+      }
+    ],
+    "environment": "Chromium software WebGL, local HTTP project prefix; 320/390/720/1440 CSS widths, axe-core automatic WCAG A/AA scan; synthetic pagehide, not a physical phone."
+  },
+  "mesh_audit": {
+    "bench44": {
+      "GLB_nodes": 11,
+      "triangles": 21750,
+      "max_bbox_error_mm": 6.10351563734568e-06,
+      "STL_count": 11,
+      "max_STL_volume_error_relative": 6.448299240300047e-05,
+      "all_pass": true
+    },
+    "drawer38": {
+      "GLB_nodes": 10,
+      "triangles": 21078,
+      "max_bbox_error_mm": 7.324218759263701e-06,
+      "STL_count": 10,
+      "max_STL_volume_error_relative": 8.24160793744542e-05,
+      "all_pass": true
+    },
+    "service50": {
+      "GLB_nodes": 9,
+      "triangles": 18340,
+      "max_bbox_error_mm": 6.713867184426903e-06,
+      "STL_count": 9,
+      "max_STL_volume_error_relative": 4.8101002266193925e-05,
+      "all_pass": true
+    },
+    "new_source_zip": {
+      "GLB_nodes": 7,
+      "triangles": 13086,
+      "max_bbox_error_mm": 6.103515665101256e-06,
+      "STL_count": 7,
+      "max_STL_volume_error_relative": 5.3710609317738706e-05,
+      "all_pass": true
+    }
+  },
+  "additional_before_fix": {
+    "drawer38_320px": "axe scrollable-region-focusable, inaccessible <pre>; tabindex and visible focus added before final 78/78 run"
+  }
+}

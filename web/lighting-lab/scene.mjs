@@ -3,6 +3,19 @@ import {resolve,scale,normalize,equal} from './domain.mjs';
 function area2(points){
   let s=0;for(let i=0;i<points.length-1;i++)s+=points[i][0]*points[i+1][1]-points[i+1][0]*points[i][1];return s;
 }
+// LatheGeometry emits duplicated triangles at points on the rotation axis.
+// Removing zero-area faces preserves the profile, normals and silhouette while
+// avoiding work on 1,536–1,920 non-renderable faces per model.
+export function removeDegenerateFaces(geometry){
+  const pos=geometry.getAttribute('position'),index=geometry.getIndex(),keep=[];
+  const a=new THREE.Vector3(),b=new THREE.Vector3(),c=new THREE.Vector3();
+  for(let i=0;i<index.count;i+=3){
+    const ai=index.getX(i),bi=index.getX(i+1),ci=index.getX(i+2);
+    a.fromBufferAttribute(pos,ai);b.fromBufferAttribute(pos,bi);c.fromBufferAttribute(pos,ci);
+    if(b.sub(a).cross(c.sub(a)).lengthSq()>1e-22)keep.push(ai,bi,ci);
+  }
+  geometry.setIndex(keep);return geometry;
+}
 export function geometryFor(cat,c){
   const {p,shade,metal,light,cfg}=resolve(cat,c),sc=scale(cat,c);
   const colors={
@@ -15,7 +28,7 @@ export function geometryFor(cat,c){
   for(const part of p.parts){
     let pts=part.points.slice();
     if(area2(pts)<0)pts.reverse();
-    const g=new THREE.LatheGeometry(pts.map(([r,y])=>new THREE.Vector2(r*sc.radius,y*sc.height)),96);
+    const g=removeDegenerateFaces(new THREE.LatheGeometry(pts.map(([r,y])=>new THREE.Vector2(r*sc.radius,y*sc.height)),96));
     g.computeBoundingBox();const m=new THREE.Mesh(g,colors[part.material]);m.name=part.name;m.castShadow=part.material!=='diffuser';m.receiveShadow=true;group.add(m);
   }
   return group;
@@ -27,7 +40,7 @@ function setMaterials(group,cat,c){
   m.diffuser.color.set(cfg.brightness?light.hex:'#e5e0d4');m.diffuser.emissive.set(light.hex);m.diffuser.emissiveIntensity=cfg.brightness/100*1.8;
 }
 function disposeGroup(group){
-  const mats=new Set();
+  const mats=new Set(Object.values(group.userData.materials||{}));
   group.traverse(o=>{if(o.isMesh){o.geometry.dispose();mats.add(o.material);}});
   mats.forEach(m=>m.dispose());
 }
@@ -84,12 +97,12 @@ export async function createViewer(host,cat,initial,initialNight,onView,onLost){
     camera.lookAt(target);camera.updateProjectionMatrix();
   }
   function draw(){
-    frame=0;if(disposed||lost||!visibility||host.hidden)return;
+    frame=0;if(disposed||lost||!visibility||host.hidden||document.hidden)return;
     position();renderer.render(scene,camera);draws++;
     const bb=new THREE.Box3().setFromObject(group),size0=bb.getSize(new THREE.Vector3()),diag=renderer.info.render;
-    Object.assign(host.dataset,{drawCount:String(draws),drawCalls:String(diag.calls),triangles:String(diag.triangles),parts:String(group.children.length),meshTriangles:String(group.children.reduce((sum,o)=>sum+o.geometry.index.count/3,0)),diameterMm:String(Math.round(Math.max(size0.x,size0.z)*1000)),heightMm:String(Math.round(size0.y*1000)),product:current.product,shade:current.shade,metal:current.metal,kelvin:String(current.kelvin),brightness:String(current.brightness),night:String(night),view:mode,zoom:z.toFixed(3)});
+    Object.assign(host.dataset,{drawCount:String(draws),drawCalls:String(diag.calls),triangles:String(diag.triangles),parts:String(group.children.length),meshTriangles:String(group.children.reduce((sum,o)=>sum+o.geometry.index.count/3,0)),diameterMm:String(Math.round(Math.max(size0.x,size0.z)*1000)),heightMm:String(Math.round(size0.y*1000)),product:current.product,shade:current.shade,metal:current.metal,kelvin:String(current.kelvin),brightness:String(current.brightness),night:String(night),view:mode,zoom:z.toFixed(3),azimuth:az.toFixed(5),elevation:el.toFixed(5),geometries:String(renderer.info.memory.geometries),textures:String(renderer.info.memory.textures)});
   }
-  function request(){if(!frame&&!disposed&&!lost&&visibility)frame=requestAnimationFrame(draw);}
+  function request(){if(!frame&&!disposed&&!lost&&visibility&&!document.hidden)frame=requestAnimationFrame(draw);}
   function view(next){
     mode=next;
     if(next==='front'){az=0;el=0;}
@@ -98,16 +111,35 @@ export async function createViewer(host,cat,initial,initialNight,onView,onLost){
     onView(mode);request();
   }
   function zoom(factor){z=Math.max(.58,Math.min(2.4,z*factor));request();}
-  function start(e){if(e.button!==0&&e.pointerType!=='touch')return;drag={id:e.pointerId,x:e.clientX,y:e.clientY};canvas.setPointerCapture?.(e.pointerId);}
-  function move(e){if(!drag||drag.id!==e.pointerId)return;const dx=e.clientX-drag.x,dy=e.clientY-drag.y;drag.x=e.clientX;drag.y=e.clientY;az-=dx*.009;el=Math.max(-.34,Math.min(.83,el+dy*.007));mode='orbit';onView(mode);request();}
+  function start(e){
+    if(drag||e.button!==0&&e.pointerType!=='touch')return;
+    drag={id:e.pointerId,x:e.clientX,y:e.clientY,pending:e.pointerType==='touch'};
+    if(!drag.pending)canvas.setPointerCapture?.(e.pointerId);
+  }
+  function move(e){
+    if(!drag||drag.id!==e.pointerId)return;
+    const dx=e.clientX-drag.x,dy=e.clientY-drag.y;
+    if(drag.pending){
+      if(Math.max(Math.abs(dx),Math.abs(dy))<6)return;
+      if(Math.abs(dy)>Math.abs(dx)){drag=null;return;} // preserve vertical page scrolling
+      drag.pending=false;canvas.setPointerCapture?.(e.pointerId);
+    }
+    drag.x=e.clientX;drag.y=e.clientY;az-=dx*.009;el=Math.max(-.34,Math.min(.83,el+dy*.007));mode='orbit';onView(mode);request();
+  }
   function end(e){if(drag?.id===e.pointerId)drag=null;}
   canvas.addEventListener('pointerdown',start);canvas.addEventListener('pointermove',move);canvas.addEventListener('pointerup',end);canvas.addEventListener('pointercancel',end);canvas.addEventListener('lostpointercapture',end);
+  canvas.addEventListener('wheel',e=>{
+    if(e.ctrlKey||e.metaKey||document.activeElement!==canvas)return;
+    e.preventDefault();zoom(Math.exp(-e.deltaY*.0012));
+  },{passive:false});
   canvas.addEventListener('keydown',e=>{
     if(e.key==='ArrowLeft'||e.key==='ArrowRight'||e.key==='ArrowUp'||e.key==='ArrowDown'){e.preventDefault();az+=e.key==='ArrowLeft'?-.13:e.key==='ArrowRight'?.13:0;el=Math.max(-.34,Math.min(.83,el+(e.key==='ArrowUp'?.09:e.key==='ArrowDown'?-.09:0)));mode='orbit';onView(mode);request();}
-    if(e.key==='+'||e.key==='='){e.preventDefault();zoom(1.16);}if(e.key==='-'){e.preventDefault();zoom(1/1.16);}
+    if(e.key==='+'||e.key==='='){e.preventDefault();zoom(1.16);}if(e.key==='-'){e.preventDefault();zoom(1/1.16);}if(e.key==='Home'){e.preventDefault();z=1;view('orbit');}
   });
   const resize=new ResizeObserver(()=>request());resize.observe(host);
   const observer=new IntersectionObserver(rows=>{visibility=rows.some(r=>r.isIntersecting);if(visibility)request();});observer.observe(host);
+  const onVisibility=()=>{if(!document.hidden)request();};
+  document.addEventListener('visibilitychange',onVisibility);
   canvas.addEventListener('webglcontextlost',event=>{event.preventDefault();if(!disposed){lost=true;onLost?.();}});
   function update(next,isNight){
     next=normalize(cat,next);const old=current;
@@ -119,7 +151,20 @@ export async function createViewer(host,cat,initial,initialNight,onView,onLost){
     }
     night=Boolean(isNight);lighting();request();
   }
-  function dispose(){disposed=true;resize.disconnect();observer.disconnect();cancelAnimationFrame(frame);disposeGroup(group);floor.geometry.dispose();floor.material.dispose();ceiling.geometry.dispose();ceiling.material.dispose();env.dispose();renderer.dispose();host.replaceChildren();}
-  lighting();draw();
+  function dispose(){
+    if(disposed)return;disposed=true;
+    resize.disconnect();observer.disconnect();document.removeEventListener('visibilitychange',onVisibility);cancelAnimationFrame(frame);
+    disposeGroup(group);floor.geometry.dispose();floor.material.dispose();ceiling.geometry.dispose();ceiling.material.dispose();env.dispose();sun.shadow.dispose();
+    renderer.dispose();
+    // Discard the actual context, not only Three.js listeners/caches. Repeated enable/
+    // disable must not accumulate GPU contexts while the browser waits for GC.
+    if(!renderer.getContext().isContextLost())renderer.forceContextLoss();
+    host.replaceChildren();
+    for(const key of Object.keys(host.dataset))delete host.dataset[key];
+  }
+  try{
+    onView(mode);lighting();draw();
+    if(renderer.getContext().isContextLost())throw new Error('Графический контекст потерян');
+  }catch(error){dispose();throw error;}
   return {update,view,zoom,reset(){z=1;view('orbit');},dispose};
 }

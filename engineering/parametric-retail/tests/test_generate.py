@@ -23,6 +23,7 @@ class T(unittest.TestCase):
  def test_13_finish(self):self.invalid("finish","invalid")
  def test_14_path(self):self.invalid("name","../../tmp")
  def test_15_boolean_dimension(self):self.invalid("frame_width_mm",True)
+ @unittest.skipUnless((ROOT/'examples/atelier/verification.json').exists(),'Published CAD catalog required')
  def test_16_catalog_configs(self):
   for f in (ROOT/"configs").glob("*.json"):
    with self.subTest(case=f.name):
@@ -38,6 +39,7 @@ class T(unittest.TestCase):
    self.assertTrue(r["pass_"]);self.assertEqual(tuple(r["measured_envelope_mm"]),g.footprint)
    self.assertEqual([x["deck_height_mm"] for x in r["deck_gaps"]],[362,650,1010])
    self.assertEqual(len(r["overlaps"]),0);self.assertEqual(r["joint_count"],36)
+ @unittest.skipUnless((ROOT/'examples/atelier/verification.json').exists(),'Published CAD catalog required')
  def test_19_bom_and_parts(self):
   import csv,zipfile
   for f in (ROOT/"examples").glob("*/bom.csv"):

@@ -4,7 +4,7 @@ Units mm. +X right, +Y rear, +Z above underside of base (Z=0).
 No thread surfaces, preload, tolerance class, load rating or fabrication approval.
 """
 from __future__ import annotations
-import argparse, csv, json, math, re, sys, struct, hashlib, zipfile
+import argparse, csv, json, math, re, sys, struct, hashlib, zipfile, tempfile
 from pathlib import Path
 from dataclasses import dataclass, asdict
 from itertools import combinations
@@ -28,7 +28,7 @@ MATERIAL={
 
 class ConfigError(ValueError): pass
 def number(x,name,lo,hi):
- if isinstance(x,bool) or not isinstance(x,(float,int)) or not math.isfinite(x) or not lo<=x<=hi:
+ if isinstance(x,bool) or not isinstance(x,(float,int)) or not lo<=x<=hi or not math.isfinite(x):
   raise ConfigError(f"{name}: require finite numeric {lo}..{hi}")
  return float(x)
 @dataclass(frozen=True)
@@ -180,6 +180,26 @@ def make_reference(g):
 def move_axis(s,group,delta):
  return s.translate((0,delta,0) if group=="y_clamp" else (delta,0,0))
 
+def simultaneous_release(g,parts,distances=(0,4,8)):
+ # The viewer opens all three screws together. Verify this same discrete motion,
+ # in addition to the three independent screw sweeps; do not imply continuous clearance.
+ moving=[p for p in parts if p.kind in {"shaft","knob","pad"}]
+ fixed=[p for p in parts if p not in moving]+[Part("reference","reference","reference",make_reference(g))]
+ result=[]
+ for dx in distances:
+  moved=[Part(p.name,p.kind,p.group,move_axis(p.shape,p.group,dx)) for p in moving]
+  candidates=[(a,b) for a in moved for b in fixed]+list(combinations(moved,2))
+  bounds={p.name:bb(p.shape) for p in moved+fixed}
+  tested=0;bad=[];mx=0
+  for a,b in candidates:
+   if not intersects(bounds[a.name],bounds[b.name]):continue
+   tested+=1
+   v=a.shape.intersect(b.shape).Volume();mx=max(mx,v)
+   if v>TOL:bad.append([a.name,b.name,v])
+  result.append(dict(open_mm=dx,pair_checks=len(candidates),boolean_candidates=tested,
+   max_overlap_mm3=mx,overlaps=bad,passed=not bad))
+ return result
+
 def verify(g,parts):
  bounds=bb(parts[0].shape); t=g.base_thickness_mm
  geom=all(p.shape.isValid() and len(p.shape.Solids())==1 and p.shape.Volume()>1e-5 for p in parts)
@@ -215,6 +235,7 @@ def verify(g,parts):
      ov=s.intersect(fixed.shape).Volume();mx=max(mx,ov)
      if ov>TOL:bad.append([p.name,fixed.name,ov])
    motions.append(dict(group=group,open_mm=dx,pair_checks=checks,max_overlap_mm3=mx,overlaps=bad,passed=not bad))
+ simultaneous=simultaneous_release(g,parts)
  # Tool clearance envelope on the bolt heads (radius 8 mm around the 12.5-corner head).
  # Test upper 15 mm access cylinder, excluding own bolt & shoe (starts above shoe).
  access=[]
@@ -246,11 +267,11 @@ def verify(g,parts):
   goal=(g.work_depth_mm if a==90 else g.work_width_mm)/2*(-1 if kind=="stop" else 1)
   gap=abs(bounds[idx]-goal)
   contacts.append(dict(group=group,target_mm=goal,actual_mm=bounds[idx],abs_error_mm=gap,passed=gap<.001))
- all_pass=bool(geom and base_bounds_ok and pair["passed"] and work_overlap<TOL and all(v["passed"] for v in voids+motions+access+underside+contacts))
+ all_pass=bool(geom and base_bounds_ok and pair["passed"] and work_overlap<TOL and all(v["passed"] for v in voids+motions+simultaneous+access+underside+contacts))
  return dict(all_pass=all_pass,valid_solids=len(parts) if geom else 0,base_bounds_mm=bb(parts[0].shape),base_bounds_passed=base_bounds_ok,
-  pair_check=pair,reference_overlap_max_mm3=work_overlap,anchor_probes=voids,release_samples=motions,upper_access=access,lower_access=underside,contact_planes=contacts,
+  pair_check=pair,reference_overlap_max_mm3=work_overlap,anchor_probes=voids,release_samples=motions,simultaneous_release_samples=simultaneous,upper_access=access,lower_access=underside,contact_planes=contacts,
   limitations=["Nominal B-rep only; no tolerances, physical clamp force, load, thread engagement, wear or manufacture.",
-  "Release sampled only at 0/4/8 mm; not continuous collision validation. Mounting slots permit manual relocation only with bolts loose and unloaded.",
+  "Individual and simultaneous release sampled only at 0/4/8 mm; not continuous collision validation. Mounting slots permit manual relocation only with bolts loose and unloaded.",
   "Tool envelope is a simplified cylinder; actual wrench, user's hands, and real access have not been tested."])
 
 def glb_write(path,parts):
@@ -289,12 +310,12 @@ def glb_write(path,parts):
  path.write_bytes(payload)
  return triangles
 
-def export(g,parts,out,verification,skip_stl=False):
+def _export_into(g,parts,out,verification,skip_stl=False):
  out.mkdir(parents=True,exist_ok=True)
  assembly=cq.Assembly(name=g.name)
  for p in parts:assembly.add(p.shape,name=p.name,color=cq.Color(*COLORS[p.kind]))
  assembly.save(str(out/"assembly.step"),"STEP")
- # Individual STL are in global CAD coords and named; ZIP also includes STEP, source input and BOM.
+ # Named individual STL are in global CAD coords. The parts ZIP contains these meshes.
  if not skip_stl:
   stls=out/"stl";stls.mkdir(exist_ok=True)
   for p in parts:cq.exporters.export(p.shape,str(stls/(p.name+".stl")),tolerance=.085,angularTolerance=.16)
@@ -317,11 +338,35 @@ def export(g,parts,out,verification,skip_stl=False):
  (out/"verification.json").write_text(json.dumps(verification,indent=2))
  return meta
 
+def ensure_empty_output(out):
+ if out.is_symlink() or (out.exists() and (not out.is_dir() or any(out.iterdir()))):
+  raise ConfigError("Output must be a new or empty directory (not a symbolic link).")
+
+def export(g,parts,out,verification,skip_stl=False):
+ # Stage in a sibling temporary directory. No mixed generations and no final
+ # folder containing incomplete geometry if export or round-trip validation fails.
+ out=Path(out)
+ ensure_empty_output(out)
+ if not verification["all_pass"]:raise ConfigError("Geometry checks failed")
+ out.parent.mkdir(parents=True,exist_ok=True)
+ with tempfile.TemporaryDirectory(prefix=".align-stage-",dir=out.parent) as temp:
+  stage=Path(temp)/"payload"
+  meta=_export_into(g,parts,stage,verification,skip_stl)
+  if not verification["all_pass"]:raise ConfigError("STEP roundtrip failed")
+  ensure_empty_output(out)
+  was_empty=out.exists()
+  if was_empty:out.rmdir()
+  try:stage.rename(out)
+  except OSError:
+   if was_empty and not out.exists():out.mkdir()
+   raise
+ return meta
+
 def main():
  ap=argparse.ArgumentParser(description=__doc__);ap.add_argument("configuration",type=Path);ap.add_argument("--out",type=Path,required=True);ap.add_argument("--skip-stl",action="store_true")
  args=ap.parse_args()
  try:
-  if args.out.exists() and any(args.out.iterdir()):raise ConfigError("Output must be new or empty directory.")
+  ensure_empty_output(args.out)
   g=parse(json.loads(args.configuration.read_text()));parts=build(g);report=verify(g,parts)
   if not report["all_pass"]:
    print(json.dumps(report,indent=2),file=sys.stderr);raise ConfigError("Geometry checks failed")

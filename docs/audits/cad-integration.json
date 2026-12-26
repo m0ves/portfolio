@@ -1,0 +1,36 @@
+{
+  "tests": 121,
+  "all_pass": true,
+  "results": [
+    {
+      "case": "parametric-enclosure",
+      "tests": 26,
+      "seconds": 11.095,
+      "passed": true
+    },
+    {
+      "case": "parametric-fixture",
+      "tests": 26,
+      "seconds": 16.833,
+      "passed": true
+    },
+    {
+      "case": "parametric-retail",
+      "tests": 24,
+      "seconds": 17.227,
+      "passed": true
+    },
+    {
+      "case": "parametric-tank-generator",
+      "tests": 18,
+      "seconds": 11.337,
+      "passed": true
+    },
+    {
+      "case": "parametric-workshop",
+      "tests": 27,
+      "seconds": 17.017,
+      "passed": true
+    }
+  ]
+}

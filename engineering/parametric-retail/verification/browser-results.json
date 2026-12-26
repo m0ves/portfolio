@@ -309,8 +309,8 @@
   "passed": 53,
   "total": 53,
   "measurements": {
-    "cold_initial_bytes": 297059,
-    "cold_initial_dcl_ms": 199.19999999995343,
-    "software_webgl_activation_ms": 283.2
+    "cold_initial_bytes": 299829,
+    "cold_initial_dcl_ms": 252.30000000004657,
+    "software_webgl_activation_ms": 255.9
   }
 }

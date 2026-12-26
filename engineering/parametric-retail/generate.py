@@ -5,7 +5,7 @@ Coordinate system: X width, Y back, Z up; origin at floor centre. All mm.
 Components are separate analytic solids. Threads/weld beads intentionally omitted.
 """
 from __future__ import annotations
-import argparse, csv, hashlib, json, math, re, struct, time, zipfile
+import argparse, csv, hashlib, json, math, re, struct, time, zipfile, tempfile, sys
 from collections import Counter
 from dataclasses import dataclass
 from itertools import combinations
@@ -52,7 +52,7 @@ def parse(data):
  if set(data)!=keys:raise ValueError("config requires exactly "+", ".join(sorted(keys)))
  def num(k,min_,max_):
   x=data[k]
-  if type(x) not in (int,float) or not math.isfinite(x) or not min_<=x<=max_:raise ValueError(f"{k}: {min_}..{max_} mm")
+  if type(x) not in (int,float) or not min_<=x<=max_ or not math.isfinite(x):raise ValueError(f"{k}: {min_}..{max_} mm")
   return float(x)
  name=data["name"]
  if not isinstance(name,str) or not re.fullmatch(r"[a-z][a-z0-9_-]{0,24}",name):raise ValueError("invalid name")
@@ -60,9 +60,11 @@ def parse(data):
  finish=data["finish"]
  if not isinstance(finish,str) or finish not in COLORS:raise ValueError("finish not in palette")
  s=data["shelf_slots"]
- if not isinstance(s,list) or not 2<=len(s)<=5 or any(type(i)!=int for i in s) or s!=sorted(set(s)):
+ if not isinstance(s,list) or not 2<=len(s)<=5 or any(type(i) not in (int,float) or not -(2**53-1)<=i<=2**53-1 or int(i)!=i for i in s):
   raise ValueError("2..5 unique strictly ordered integer slots")
- g=Config(name,W,D,H,p,tuple(s),finish)
+ s=tuple(int(i) for i in s)
+ if tuple(sorted(set(s)))!=s:raise ValueError("2..5 unique strictly ordered integer slots")
+ g=Config(name,W,D,H,p,s,finish)
  if s[0]<0 or s[-1]>g.maxslot:raise ValueError(f"slots must lie in 0..{g.maxslot}")
  if any((b-a)*p < 180 for a,b in zip(s,s[1:])):raise ValueError("shelf pitch separation >=180 mm")
  if min(g.depth,g.width)<300:raise ValueError("insufficient room")
@@ -290,22 +292,31 @@ def bom(parts):
   if abs(row["volume_each_mm3"]-p.shape.Volume())>.02:raise ValueError("Non-identical repeated SKU "+key)
  return list(groups.values())
 
-def export_assembly(g,parts,joints,out,config,skip_mesh=False):
+def _export_into(g,parts,joints,out,config,skip_mesh=False):
+ # Geometry and BOM validation precede serialization. The final destination
+ # is published only after model and STEP round-trip checks succeed.
+ report=audit(g,parts,joints)
+ if not report["pass_"]:
+  print(json.dumps({k:v for k,v in report.items() if k not in ("part_manifest","probes")},indent=2))
+  print("failed probes",[x for x in report["probes"] if not x["passed"]])
+  raise ValueError("geometry gate failed")
+ rows=bom(parts)
  out.mkdir(parents=True,exist_ok=True)
  a=cq.Assembly(name="TESSERA_"+g.name)
  for p in parts:a.add(p.shape,name=p.name,color=cq.Color(*p.color))
  a.export(str(out/"assembly.step"),"STEP")
  mesh_stats=glb_write(out/"assembly.glb",parts,bb) if not skip_mesh else None
- (out/"config.json").write_text(json.dumps(config,indent=2)+"\n")
- report=audit(g,parts,joints)
  report["web_mesh"]=mesh_stats
- if not report["pass_"]:
-  print(json.dumps({k:v for k,v in report.items() if k not in ("part_manifest","probes")},indent=2))
-  print("failed probes",[x for x in report["probes"] if not x["passed"]])
-  raise ValueError("geometry gate failed")
+ if not skip_mesh:
+  # Companion metadata uses the exact names/translations of the GLB meshes.
+  # Web source is not required for CAD generation and no external fetch occurs.
+  (out/"scene.json").write_text(json.dumps({"parts":[{"name":p.name,"kind":p.kind,
+    "detail":p.detail,"explode":list(p.explode_mm),"bbox_mm":list(bb(p.shape))} for p in parts],
+    "bbox_mm":report["envelope_bbox_mm"]},
+    ensure_ascii=False,separators=(",",":"))+"\n",encoding="utf-8")
+ (out/"config.json").write_text(json.dumps(config,indent=2)+"\n",encoding="utf-8")
  # Representative exact CAD part exports, oriented in assembly but translated
  # to min XYZ=0. Individual solids remain separate in assembly STEP.
- rows=bom(parts)
  with (out/"bom.csv").open("w",newline="",encoding="utf-8") as f:
   wr=csv.DictWriter(f,fieldnames=list(rows[0]));wr.writeheader();wr.writerows(rows)
  if not skip_mesh:
@@ -332,7 +343,33 @@ def export_assembly(g,parts,joints,out,config,skip_mesh=False):
  if not report["pass_"]:raise ValueError("STEP reimport failed")
  return report
 
+def ensure_empty_output(out):
+ if out.is_symlink() or (out.exists() and (not out.is_dir() or any(out.iterdir()))):
+  raise ValueError("Output must be a new or empty directory (not a symbolic link).")
+
+def export_assembly(g,parts,joints,out,config,skip_mesh=False):
+ out=Path(out)
+ ensure_empty_output(out)
+ out.parent.mkdir(parents=True,exist_ok=True)
+ # Same-filesystem staging allows atomic publication after gate/roundtrip.
+ with tempfile.TemporaryDirectory(prefix=".tessera-stage-",dir=out.parent) as temp:
+  stage=Path(temp)/"payload"
+  report=_export_into(g,parts,joints,stage,config,skip_mesh)
+  ensure_empty_output(out)
+  was_empty=out.exists()
+  if was_empty:out.rmdir()
+  try:stage.rename(out)
+  except OSError:
+   if was_empty and not out.exists():out.mkdir()
+   raise
+ return report
+
 def cli():
  ap=argparse.ArgumentParser(description=__doc__);ap.add_argument("config",type=Path);ap.add_argument("--out",type=Path,required=True);ap.add_argument("--skip-mesh",action="store_true");args=ap.parse_args()
- data=json.loads(args.config.read_text());g=parse(data);p,j=build(g);export_assembly(g,p,j,args.out,data,args.skip_mesh)
-if __name__=="__main__":cli()
+ try:
+  ensure_empty_output(args.out)
+  data=json.loads(args.config.read_text(encoding="utf-8"));g=parse(data);p,j=build(g);export_assembly(g,p,j,args.out,data,args.skip_mesh)
+ except (ValueError,OSError,RuntimeError) as exc:
+  print(str(exc),file=sys.stderr);return 1
+ return 0
+if __name__=="__main__":sys.exit(cli())

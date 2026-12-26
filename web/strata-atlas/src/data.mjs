@@ -34,6 +34,7 @@ export const LEVELS=Object.freeze(levels.map(v=>Object.freeze({...v,rooms:Object
 export const TYPE_COLORS=Object.freeze({living:"#b6bca2",kitchen:"#d4b99e",hall:"#dcd8c7",bed:"#acb9aa",bath:"#9eafbc",utility:"#c7bbaa"});
 export const fmt=n=>Number(n.toFixed(5)).toLocaleString("ru-RU",{minimumFractionDigits:1,maximumFractionDigits:1});
 export const levelOf=id=>LEVELS.find(x=>x.id===id)||LEVELS[0];
+export const terraceOf=l=>Object.freeze({width:10,depth:l.terrace/10,x0:-5,x1:5,z0:l.depth/2,z1:l.depth/2+l.terrace/10});
 export const roomOf=(id,rid)=>levelOf(id).rooms.find(x=>x.id===rid)||levelOf(id).rooms[0];
 const pairMatch=(pairs,a,b)=>pairs.some(p=>p.includes(a)&&p.includes(b));
 export function wallSegments(level){
@@ -52,7 +53,7 @@ export function wallSegments(level){
  return walls;
 }
 export function planSvg(level,selected=null,mini=false){
- const vW=level.width+1.6,vH=level.depth+1.6,ox=-vW/2,oz=-vH/2;
+ const terrace=terraceOf(level),vW=level.width+1.6,vH=level.depth+1.6+terrace.depth,ox=-vW/2,oz=-level.depth/2-.8;
  const rooms=level.rooms.map(r=>{
   const w=r.x1-r.x0,h=r.z1-r.z0,d=h,cx=(r.x0+r.x1)/2,cz=(r.z0+r.z1)/2;
   const code=r.id==="bedroom2"?"С2":{living:"Г",kitchen:"К",hall:"Х",bed:"С",bath:"В",utility:"Ш"}[r.type];
@@ -68,8 +69,8 @@ export function planSvg(level,selected=null,mini=false){
    else{const bw=Math.min(1.7,d-.45),bl=Math.min(2.1,w-.5),bx=r.x0+.25,bz=cz-bw/2;furniture=rect(bx,bz,bl,bw)+rect(bx+.10,bz+.09,.47,bw*.42)+rect(bx+.10,bz+bw*.51,.47,bw*.42)}
   }else if(r.type==="bath"){furniture=rect(r.x0+.14,r.z0+.12,Math.min(w-.35,1.6),Math.min(d-.30,.68),.16)+rect(r.x1-.825,cz-.235,.75,.47)+`<ellipse cx="${cx+.35}" cy="${r.z1-.34}" rx=".25" ry=".3"/>`}
   else if(r.type==="utility")furniture=rect(r.x1-.60,r.z0+.125,.58,d-.25);
-  return `<g><rect x="${r.x0}" y="${r.z0}" width="${w}" height="${h}" rx=".025" fill="${selected===r.id?"#a8674f":TYPE_COLORS[r.type]}" stroke="#6b7b6b" stroke-width=".023"/><g fill="${selected===r.id?"#f3d9c8":"#f2eee1"}" fill-opacity=".72" stroke="#71806f" stroke-width=".027">${furniture}</g>${mini?"":`<rect x="${cx-.73}" y="${cz-.27}" width="1.46" height=".54" rx=".06" fill="${selected===r.id?"#8b4e3b":"#f2eee1"}" opacity=".94"/><text x="${cx}" y="${cz+.12}" text-anchor="middle" fill="${selected===r.id?"#fff":"#26332c"}" font-size=".33" font-weight="700">${code} · ${fmt(r.area)}</text>`}</g>`
+  return `<g${mini?"":` data-plan-room="${r.id}"`}><rect x="${r.x0}" y="${r.z0}" width="${w}" height="${h}" rx=".025" fill="${selected===r.id?"#a8674f":TYPE_COLORS[r.type]}" stroke="#6b7b6b" stroke-width=".023"/><g fill="${selected===r.id?"#f3d9c8":"#f2eee1"}" fill-opacity=".72" stroke="#71806f" stroke-width=".027">${furniture}</g>${mini?"":`<rect x="${cx-.73}" y="${cz-.27}" width="1.46" height=".54" rx=".06" fill="${selected===r.id?"#8b4e3b":"#f2eee1"}" opacity=".94"/><text x="${cx}" y="${cz+.12}" text-anchor="middle" fill="${selected===r.id?"#fff":"#26332c"}" font-size=".33" font-weight="700">${code} · ${fmt(r.area)}</text>`}</g>`
  }).join("");
  const wall=wallSegments(level).map(s=>s.axis==="x"?`<path d="M${s.from} ${s.fixed}H${s.to}"/>`:`<path d="M${s.fixed} ${s.from}V${s.to}"/>`).join("");
- return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="${ox} ${oz} ${vW} ${vH}" role="img" aria-label="Схематический план ${level.name}"><rect x="${-level.width/2}" y="${-level.depth/2}" width="${level.width}" height="${level.depth}" fill="#f3f0e2" stroke="#516455" stroke-width=".065"/>${rooms}<g fill="none" stroke="#5b6d5e" stroke-width=".105">${wall}</g><path d="M${-level.width/2+.5} ${level.depth/2+.3}h${Math.min(level.width-1,level.terrace/2.1)}" stroke="#a8674f" stroke-width=".09" stroke-dasharray=".25 .12"/><path d="M${-level.width/2} ${-level.depth/2-.28}h${level.width} M${-level.width/2} ${-level.depth/2-.42}v.28 M${level.width/2} ${-level.depth/2-.42}v.28" stroke="#879684" stroke-width=".025" fill="none"/><text x="0" y="${-level.depth/2-.36}" text-anchor="middle" fill="#627363" font-size=".32" font-family="sans-serif">${level.width.toString().replace(".",",")} м</text></svg>`;
+ return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="${ox} ${oz} ${vW} ${vH}" role="img" aria-label="Схематический план ${level.name}"><rect x="${terrace.x0}" y="${terrace.z0}" width="${terrace.width}" height="${terrace.depth}" fill="#ddd9c8" stroke="#879684" stroke-width=".06"/><path d="M${terrace.x0} ${terrace.z0+.05}V${terrace.z1}H${terrace.x1}V${terrace.z0+.05}" fill="none" stroke="#a8674f" stroke-width=".085" stroke-dasharray=".25 .12"/>${mini?"":`<text x="0" y="${(terrace.z0+terrace.z1)/2+.11}" text-anchor="middle" fill="#534c3e" font-size=".33" font-weight="650">Терраса · ${fmt(level.terrace)} м²</text>`}<rect x="${-level.width/2}" y="${-level.depth/2}" width="${level.width}" height="${level.depth}" fill="#f3f0e2" stroke="#516455" stroke-width=".065"/>${rooms}<g fill="none" stroke="#5b6d5e" stroke-width=".105" pointer-events="none">${wall}</g><path d="M${-level.width/2} ${-level.depth/2-.28}h${level.width} M${-level.width/2} ${-level.depth/2-.42}v.28 M${level.width/2} ${-level.depth/2-.42}v.28" stroke="#879684" stroke-width=".025" fill="none"/><text x="0" y="${-level.depth/2-.36}" text-anchor="middle" fill="#3c5143" font-size=".32" font-family="sans-serif">${level.width.toString().replace(".",",")} м</text></svg>`;
 }

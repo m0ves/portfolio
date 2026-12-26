@@ -1,196 +1,46 @@
-TAP version 13
-# Subtest: demo fixture has exact canonical counts and reference date
-ok 1 - demo fixture has exact canonical counts and reference date
-  ---
-  duration_ms: 7.69181
-  type: 'test'
-  ...
-# Subtest: chart buckets and hours derive from dataset, no additive discrepancy
-ok 2 - chart buckets and hours derive from dataset, no additive discrepancy
-  ---
-  duration_ms: 0.514064
-  type: 'test'
-  ...
-# Subtest: date validation rejects impossible dates and noncanonical strings
-ok 3 - date validation rejects impossible dates and noncanonical strings
-  ---
-  duration_ms: 21.525239
-  type: 'test'
-  ...
-# Subtest: late and soon boundaries include due today and exclude completed
-ok 4 - late and soon boundaries include due today and exclude completed
-  ---
-  duration_ms: 0.504349
-  type: 'test'
-  ...
-# Subtest: blocked order lists real prerequisite; reverse edge works
-ok 5 - blocked order lists real prerequisite; reverse edge works
-  ---
-  duration_ms: 0.341618
-  type: 'test'
-  ...
-# Subtest: invalid move to work rejected; state not mutated
-ok 6 - invalid move to work rejected; state not mutated
-  ---
-  duration_ms: 0.697657
-  type: 'test'
-  ...
-# Subtest: complete prerequisite, unblock dependent, then start
-ok 7 - complete prerequisite, unblock dependent, then start
-  ---
-  duration_ms: 2.535378
-  type: 'test'
-  ...
-# Subtest: completed prerequisite cannot reopen once dependent started
-ok 8 - completed prerequisite cannot reopen once dependent started
-  ---
-  duration_ms: 0.47809
-  type: 'test'
-  ...
-# Subtest: return dependent to plan, reopen prerequisite, block again
-ok 9 - return dependent to plan, reopen prerequisite, block again
-  ---
-  duration_ms: 0.674703
-  type: 'test'
-  ...
-# Subtest: skip, same, unknown stage and missing order rejected
-ok 10 - skip, same, unknown stage and missing order rejected
-  ---
-  duration_ms: 0.355669
-  type: 'test'
-  ...
-# Subtest: status changes not possible through field patch; ID protected
-ok 11 - status changes not possible through field patch; ID protected
-  ---
-  duration_ms: 0.342218
-  type: 'test'
-  ...
-# Subtest: add validates and generates unique queued ID
-ok 12 - add validates and generates unique queued ID
-  ---
-  duration_ms: 4.509742
-  type: 'test'
-  ...
-# Subtest: add rejects unknown owner, invalid dates and empty fields
-ok 13 - add rejects unknown owner, invalid dates and empty fields
-  ---
-  duration_ms: 0.960567
-  type: 'test'
-  ...
-# Subtest: deleting prerequisite rejected, leaf deletion succeeds
-ok 14 - deleting prerequisite rejected, leaf deletion succeeds
-  ---
-  duration_ms: 0.515076
-  type: 'test'
-  ...
-# Subtest: duplicate IDs rejected
-ok 15 - duplicate IDs rejected
-  ---
-  duration_ms: 0.368027
-  type: 'test'
-  ...
-# Subtest: missing dependency, self dependency and duplicate links rejected
-ok 16 - missing dependency, self dependency and duplicate links rejected
-  ---
-  duration_ms: 7.147171
-  type: 'test'
-  ...
-# Subtest: indirect cyclic dependency detected before accepting patch
-ok 17 - indirect cyclic dependency detected before accepting patch
-  ---
-  duration_ms: 0.665359
-  type: 'test'
-  ...
-# Subtest: active order with unfinished dependency rejected
-ok 18 - active order with unfinished dependency rejected
-  ---
-  duration_ms: 0.277702
-  type: 'test'
-  ...
-# Subtest: import graph invariant independent of UI
-ok 19 - import graph invariant independent of UI
-  ---
-  duration_ms: 0.274999
-  type: 'test'
-  ...
-# Subtest: empty dataset analytics safe (no divide by zero)
-ok 20 - empty dataset analytics safe (no divide by zero)
-  ---
-  duration_ms: 0.61257
-  type: 'test'
-  ...
-# Subtest: invalid version, date, array, order limit, history rejected
-ok 21 - invalid version, date, array, order limit, history rejected
-  ---
-  duration_ms: 2.054813
-  type: 'test'
-  ...
-# Subtest: import invalid JSON and oversized input rejected
-ok 22 - import invalid JSON and oversized input rejected
-  ---
-  duration_ms: 14.488922
-  type: 'test'
-  ...
-# Subtest: JSON export/import round trip equal and strips unknown properties
-ok 23 - JSON export/import round trip equal and strips unknown properties
-  ---
-  duration_ms: 1.496934
-  type: 'test'
-  ...
-# Subtest: safe CSV defuses spreadsheet formulas and preserves escapes
-ok 24 - safe CSV defuses spreadsheet formulas and preserves escapes
-  ---
-  duration_ms: 0.794211
-  type: 'test'
-  ...
-# Subtest: filter search is case insensitive, includes descriptions and precise ID
-ok 25 - filter search is case insensitive, includes descriptions and precise ID
-  ---
-  duration_ms: 0.804786
-  type: 'test'
-  ...
-# Subtest: filters compose owner and high priority, urgency and status
-ok 26 - filters compose owner and high priority, urgency and status
-  ---
-  duration_ms: 21.723393
-  type: 'test'
-  ...
-# Subtest: due and priority sorting reliable
-ok 27 - due and priority sorting reliable
-  ---
-  duration_ms: 0.546482
-  type: 'test'
-  ...
-# Subtest: rendered HTML escapes stored script-like text and imported names
-ok 28 - rendered HTML escapes stored script-like text and imported names
-  ---
-  duration_ms: 66.300979
-  type: 'test'
-  ...
-# Subtest: history bounded to 30 while preserving canonical import
-ok 29 - history bounded to 30 while preserving canonical import
-  ---
-  duration_ms: 9.348964
-  type: 'test'
-  ...
-# Subtest: status transition reasons describe rules; clean leaf can advance
-ok 30 - status transition reasons describe rules; clean leaf can advance
-  ---
-  duration_ms: 0.278934
-  type: 'test'
-  ...
-# Subtest: business graph remains consistent across many legal adjacent moves
-ok 31 - business graph remains consistent across many legal adjacent moves
-  ---
-  duration_ms: 93.37918
-  type: 'test'
-  ...
-1..31
-# tests 31
-# suites 0
-# pass 31
-# fail 0
-# cancelled 0
-# skipped 0
-# todo 0
-# duration_ms 628.880855
+✔ demo fixture has exact canonical counts and reference date (9.644796ms)
+✔ chart buckets and hours derive from dataset, no additive discrepancy (0.692058ms)
+✔ date validation rejects impossible dates and noncanonical strings (0.178846ms)
+✔ late and soon boundaries include due today and exclude completed (1.347053ms)
+✔ blocked order lists real prerequisite; reverse edge works (0.239816ms)
+✔ invalid move to work rejected; state not mutated (3.98935ms)
+✔ complete prerequisite, unblock dependent, then start (0.674162ms)
+✔ completed prerequisite cannot reopen once dependent started (6.974106ms)
+✔ return dependent to plan, reopen prerequisite, block again (4.131211ms)
+✔ skip, same, unknown stage and missing order rejected (0.604548ms)
+✔ status changes not possible through field patch; ID protected (0.413915ms)
+✔ add validates and generates unique queued ID (0.500193ms)
+✔ add rejects unknown owner, invalid dates and empty fields (1.159804ms)
+✔ deleting prerequisite rejected, leaf deletion succeeds (0.448537ms)
+✔ duplicate IDs rejected (0.596637ms)
+✔ missing dependency, self dependency and duplicate links rejected (0.447034ms)
+✔ indirect cyclic dependency detected before accepting patch (0.265134ms)
+✔ active order with unfinished dependency rejected (0.14105ms)
+✔ import graph invariant independent of UI (0.18177ms)
+✔ empty dataset analytics safe (no divide by zero) (0.505241ms)
+✔ invalid version, date, array, order limit, history rejected (0.574414ms)
+✔ import invalid JSON and oversized input rejected (4.386269ms)
+✔ JSON export/import round trip equal and strips unknown properties (3.351732ms)
+✔ safe CSV defuses spreadsheet formulas and preserves escapes (0.695824ms)
+✔ filter search is case insensitive, includes descriptions and precise ID (0.770916ms)
+✔ filters compose owner and high priority, urgency and status (8.280894ms)
+✔ due and priority sorting reliable (0.547854ms)
+✔ rendered HTML escapes stored script-like text and imported names (12.492008ms)
+✔ history bounded to 30 while preserving canonical import (11.381752ms)
+✔ status transition reasons describe rules; clean leaf can advance (0.353626ms)
+✔ business graph remains consistent across many legal adjacent moves (27.440788ms)
+✔ valid maximum-length multilingual snapshot can be exported and restored (18.39987ms)
+✔ high-water mark survives deletion, history eviction, and v1 export/import (5.482059ms)
+✔ legacy v1 high-water mark derived from retained historical ID even without live order (0.670466ms)
+✔ ID ordering is numeric across digit widths and malformed duplicate-padding rejected (0.412253ms)
+✔ deadlines from a different reference year include year in card and all accessible deadline labels (0.833539ms)
+✔ malformed escaped surrogate rejected; valid astral Unicode survives UTF-8 export (0.824435ms)
+✔ seeded maximum-size DAG and dense prerequisite lists remain consistent under legal moves (40.363416ms)
+ℹ tests 38
+ℹ suites 0
+ℹ pass 38
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 346.182865

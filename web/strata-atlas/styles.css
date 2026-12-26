@@ -198,3 +198,26 @@ h1 em,h2 em{font-weight:400;color:#71816d}
 .view-toggle[aria-pressed=true]{color:#2c4030;background:#e6ead8}
 .stage.fallback .view-actions{display:none}
 .stage.fallback{cursor:default}
+
+/* Audit: readable labels, direct schematic selection and discrete rotation. */
+.index-stamp,.disclaimer-chip{color:#536557}
+.method-notes div span{color:#874b39}
+.plan-fallback{padding:10% 12% 9%}
+.plan-fallback [data-plan-room]{cursor:pointer}
+.plan-fallback [data-plan-room]:hover>rect:first-child{stroke:#63392e;stroke-width:.10}
+.rotate-actions{position:absolute;right:13px;bottom:13px;display:flex;gap:7px}
+.rotate-actions button{width:39px;height:39px;padding:0;display:grid;place-items:center;background:#f8f6ecd9;color:#304136;border:1px solid #929c90;border-radius:2px;font-size:23px;line-height:1;box-shadow:0 2px 6px #34433810}
+.rotate-actions button:hover{background:#fff}
+.model-foot{align-items:center;flex-wrap:wrap}
+.model-foot #share-view{margin-left:auto;background:transparent;color:#e4e9dc;border:1px solid #829382;border-radius:2px;padding:5px 8px;min-height:32px;font-size:11px}
+.model-foot #share-view:hover{background:#405044}
+.share-fallback{display:grid;gap:5px;color:#d4dece;font-size:12px;margin:9px 0}
+.share-fallback input{min-width:0;width:100%;padding:7px 8px;background:#f3f2e7;border:1px solid #829382;color:#25332c;border-radius:2px}
+#selection-status{color:#70492c;font-weight:650;margin-top:8px}
+@media(max-width:470px){.rotate-actions{right:9px;bottom:9px}.rotate-actions button{width:36px;height:36px}.model-foot #share-view{margin-left:0}.plan-fallback{padding:11% 5% 7%}}
+.stage.fallback{touch-action:pan-y pinch-zoom}
+.area-note{font-size:11px;color:#c1cdbd;line-height:1.45;margin:0 4px 12px}
+/* Backing for annotations over arbitrary camera pixels / gradient. */
+.figure-label,.compass{background:#e8e9df;color:#33463a;border-radius:2px}
+.figure-label{padding:6px 8px}.compass{padding:5px 6px}
+.selection-tray h3 span{color:#48604a}

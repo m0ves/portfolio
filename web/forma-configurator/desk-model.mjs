@@ -2,6 +2,8 @@ import * as THREE from '../../assets/vendor/three/build/three.module.js';
 import { RoundedBoxGeometry } from '../../assets/vendor/three/addons/geometries/RoundedBoxGeometry.js';
 import { normalize, WOODS, FRAMES, HEIGHT, TOP_THICKNESS } from './config.mjs';
 
+// Keep implementation references off serializable Three.js userData (GLTF extras).
+const materialsByDesk=new WeakMap();
 // World axes in metres: x = left/right, y = floor/up, z = back/front.
 // All pieces are independent objects in an assembled group. Intended contact at joints
 // is a visual approximation, not fit/strength or manufacturing validation.
@@ -20,6 +22,7 @@ export function createDesk(input, grain=null) {
   const plastic=mat('#292c28',.69,.04);
   const boltMat=mat('#72756f',.28,.75);
   const slotMat=mat('#2a2e27',.65,0);
+  materialsByDesk.set(root,{face,edge,metal,accent,all:[face,edge,metal,accent,plastic,boltMat,slotMat]});
   const groups={top:new THREE.Group(),supports:new THREE.Group(),beam:new THREE.Group(),hardware:new THREE.Group(),modules:new THREE.Group()};
   for(const [name,g] of Object.entries(groups)){g.name=name;root.add(g);}
   function box(group,name,sx,sy,sz,x,y,z,material,radius=0){
@@ -93,9 +96,12 @@ export function createDesk(input, grain=null) {
     }
     for(const s of [-1,1]){
       box(g,'Tray_end_plate',.007,.056,td,s*(tw/2-.002),ty+.024,tz,metal,.002);
-      const x=s*(tw/2-.055);
-      box(g,'Tray_hanger',.023,.074,.009,x,ty+.065,tz-td*.32,accent,.001);
-      box(g,'Tray_mount',.046,.005,.046,x,h-t-.0025,tz-td*.32,metal,.001);
+      const x=s*(tw/2-.055),rearLipZ=tz-td/2;
+      // Nominal contact: hanger bottom meets rear lip top; hanger top meets
+      // mounting plate underside, plate top meets the underside of the desktop.
+      const hangerBottom=ty+.051,hangerTop=h-t-.005;
+      box(g,'Tray_hanger',.023,hangerTop-hangerBottom,.009,x,(hangerTop+hangerBottom)/2,rearLipZ,accent,.001);
+      box(g,'Tray_mount',.046,.005,.046,x,h-t-.0025,rearLipZ,metal,.001);
     }
   }
   if(c.modules.includes('drawer')){
@@ -105,7 +111,9 @@ export function createDesk(input, grain=null) {
     box(g,'Drawer_front',.326,.078,.012,x,y,z+.133,accent,.004);
     box(g,'Drawer_pull',.125,.012,.017,x,y-.014,z+.146,plastic,.004);
     for(const s of [-1,1]){
-      box(g,'Drawer_shelf_runner',.018,.012,.270,x+s*.141,h-t-.010,z,accent,.001);
+      // Side runners touch the drawer's nominal 320-mm body and the desktop
+      // underside. Shorter than the box, so they do not intersect the front panel.
+      box(g,'Drawer_shelf_runner',.012,.040,.248,x+s*.166,h-t-.020,z,accent,.001);
     }
   }
   // Bounds measured from actual geometry, used by verification and UI diagnostic attributes.
@@ -123,9 +131,21 @@ export function createDesk(input, grain=null) {
   root.userData.options=[...c.modules];
   return root;
 }
+// Finish-only edits must preserve every mesh, geometry and texture reference.
+// Geometry dimensions are controlled separately by createDesk.
+export function applyDeskFinish(root,input) {
+  const c=normalize(input),wood=WOODS[c.wood],frame=FRAMES[c.frame],m=materialsByDesk.get(root);
+  if(!m)throw new Error('Desk materials are unavailable');
+  m.face.color.set(wood.color);m.face.roughness=wood.roughness;
+  m.edge.color.set(wood.edge);m.edge.roughness=wood.roughness+.04;
+  m.metal.color.set(frame.color);m.metal.roughness=frame.roughness;
+  m.accent.color.set(frame.color).multiplyScalar(.7);
+  return root;
+}
 export function disposeDesk(root) {
-  const geometries=new Set(),materials=new Set();
+  const geometries=new Set(),materials=new Set(materialsByDesk.get(root)?.all||[]);
   root.traverse(o=>{if(o.isMesh){geometries.add(o.geometry);for(const m of Array.isArray(o.material)?o.material:[o.material])materials.add(m);}});
   for(const g of geometries)g.dispose();
   for(const m of materials)m.dispose();
+  materialsByDesk.delete(root);
 }

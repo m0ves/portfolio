@@ -7,10 +7,10 @@
   <meta name="description" content="Navigator: интерактивный прототип маршрута обработки задачи. Подготовленные примеры документов, CAD-конфигурации и записи встречи; данные и проверка каждого шага.">
   <title>Navigator / Маршрут задачи · Автоматизация — Молдованов</title>
   <link rel="icon" href="../assets/mark.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="../shared/common.css?v=428f5ecd6a59136db5df260f">
-  <link rel="stylesheet" href="style.css?v=ba44adf5e7cf16aa2529a074">
-  <script src="../shared/common.js?v=809642045de72012dabfdc99" defer></script>
-  <script src="app.js?v=537278cbd39e60a104f772b0" defer></script>
+  <link rel="stylesheet" href="../shared/common.css?v=8b410a61dcf94b93283ddc10">
+  <link rel="stylesheet" href="style.css?v=ff014e047bf73d0c56aaf897">
+  <script src="../shared/common.js?v=af2dec22994bfca80c3b6ef0" defer></script>
+  <script src="app.js?v=3fed22c6ae56d52bc589d30f" defer></script>
 </head>
 <body data-category="ai" data-nav-category="automation">
   <header id="global-nav"></header>
@@ -43,7 +43,7 @@
           <div class="n-runbar"><div class="n-run-buttons"><button type="button" class="n-primary" id="run-example">Пройти пример</button><button type="button" class="n-step" id="next-step">Следующий шаг</button><button type="button" class="n-reset" id="reset-example">Сбросить</button></div><span id="step-progress" aria-live="polite">Шаг 1 из 5</span></div>
           <p class="n-map-caption">Нажмите на любой узел, чтобы увидеть его вход и выход. Подсветка показывает маршрут выбранной задачи.</p>
         </div>
-        <aside class="n-inspector" aria-labelledby="inspector-title">
+        <section class="n-inspector" aria-labelledby="inspector-title">
           <div class="n-inspector-head"><span>Инспектор шага</span><span id="node-mode">В маршруте</span></div>
           <h2 id="inspector-title">Вход</h2>
           <p id="node-description">Исходные данные для выбранного примера.</p>
@@ -51,7 +51,7 @@
           <div class="n-payload n-payload-output"><div><span>Выход</span><span id="output-format">json</span></div><pre id="node-output" tabindex="0"></pre></div>
           <button type="button" class="n-export" id="export-example">Скачать пример JSON</button>
           <a id="real-case" class="n-real-case" href="../engineering/" hidden>Открыть реальный CAD-кейс</a>
-        </aside>
+        </section>
       </div>
     </section>
 

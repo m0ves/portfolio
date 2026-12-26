@@ -32,9 +32,16 @@ jobs:
         run: python3 build-tools/version-assets.py --check
       - name: Verify portfolio case paths and scripts
         run: python3 build-tools/check-portfolio-cases.py
+      - name: Verify all public routes and local resources
+        run: python3 build-tools/check-site-integrity.py
+      - name: Verify published CAD file manifests
+        run: |
+          for manifest in engineering/*/SHA256SUMS; do
+            test ! -f "$manifest" || (cd "$(dirname "$manifest")" && sha256sum -c SHA256SUMS)
+          done
       - name: Run deterministic application tests
         run: |
-          node --test web/operations-studio/tests/domain.test.mjs web/lighting-lab/tests/domain.test.mjs
+          node --test web/operations-studio/tests/domain.test.mjs web/lighting-lab/tests/domain.test.mjs web/forma-configurator/test.mjs web/strata-atlas/tests/data.test.mjs
           node engineering/parametric-retail/tests/test_config.mjs
       - name: Configure Pages
         uses: actions/configure-pages@v5

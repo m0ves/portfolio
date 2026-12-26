@@ -1,5 +1,5 @@
 import * as THREE from '../../assets/vendor/three/build/three.module.js';
-import { createDesk, disposeDesk } from './desk-model.mjs';
+import { createDesk, applyDeskFinish, disposeDesk } from './desk-model.mjs';
 import { normalize } from './config.mjs';
 
 export async function makePreview(host, initial, callbacks={}) {
@@ -51,7 +51,7 @@ export async function makePreview(host, initial, callbacks={}) {
   scene.add(model);
 
   let azimuth=.68,elevation=.37,zoom=1,mode='orbit',frame=0,disposed=false,inside=true;
-  let contextLost=false,needsRender=true,renderCount=0,firstDrawTime=0;
+  let contextLost=false,needsRender=true,renderCount=0,firstDrawTime=0,geometryBuilds=1,finishUpdates=0,bufferKey='';
   const initialTime=performance.now();
   function dimensions(){
     const rect=host.getBoundingClientRect();
@@ -59,8 +59,10 @@ export async function makePreview(host, initial, callbacks={}) {
     // Bound pixel budget for weaker graphics hardware, including mobile.
     let dpr=Math.min(window.devicePixelRatio||1,1.5,Math.sqrt(1000000/(width*height)));
     dpr=Math.max(.65,dpr);
-    if(renderer.getPixelRatio()!==dpr)renderer.setPixelRatio(dpr);
-    if(canvas.width!==Math.round(width*dpr)||canvas.height!==Math.round(height*dpr))renderer.setSize(width,height,false);
+    // Three.js floors internal sizes, while Math.round may differ by one pixel.
+    // Compare the requested size key, not rounded drawing-buffer dimensions.
+    const key=width+':'+height+':'+dpr.toFixed(5);
+    if(key!==bufferKey){renderer.setPixelRatio(dpr);renderer.setSize(width,height,false);bufferKey=key;}
     return {width,height,dpr,aspect:width/height};
   }
   function updateCamera(){
@@ -97,6 +99,9 @@ export async function makePreview(host, initial, callbacks={}) {
     host.dataset.triangles=String(renderer.info.render.triangles);
     host.dataset.drawCalls=String(renderer.info.render.calls);
     host.dataset.firstDrawMs=String(Math.round(firstDrawTime));
+    host.dataset.geometryBuilds=String(geometryBuilds);host.dataset.finishUpdates=String(finishUpdates);
+    host.dataset.azimuth=azimuth.toFixed(5);host.dataset.elevation=elevation.toFixed(5);host.dataset.zoom=zoom.toFixed(5);
+    host.dataset.geometries=String(renderer.info.memory.geometries);host.dataset.textures=String(renderer.info.memory.textures);
     callbacks.onFrame?.({renders:renderCount,dimensions:measured,view:mode});
   }
   function schedule(){needsRender=true;if(!frame&&!disposed&&!contextLost&&inside&&!document.hidden)frame=requestAnimationFrame(draw);}
@@ -118,19 +123,23 @@ export async function makePreview(host, initial, callbacks={}) {
   const pointerEnd=e=>{if(pointer?.id===e.pointerId)pointer=null;};
   canvas.addEventListener('pointerup',pointerEnd);
   canvas.addEventListener('pointercancel',pointerEnd);
+  canvas.addEventListener('lostpointercapture',pointerEnd);
   canvas.addEventListener('pointermove',event=>{
     if(pointer?.id!==event.pointerId)return;
     const dx=event.clientX-pointer.x,dy=event.clientY-pointer.y;
     if(!dx&&!dy)return;
-    if(event.pointerType==='touch'&&!pointer.moved&&Math.abs(dy)>Math.abs(dx))return; // preserve page scroll
+    if(event.pointerType==='touch'&&!pointer.moved){
+      if(Math.max(Math.abs(dx),Math.abs(dy))<6)return;
+      if(Math.abs(dy)>Math.abs(dx)){pointer=null;return;} // preserve vertical page scroll
+    }
     pointer.moved=true;
     if(mode!=='orbit'){mode='orbit';callbacks.onViewChange?.(mode);}
     azimuth-=dx*.008;elevation=THREE.MathUtils.clamp(elevation+dy*.007,.07,1.25);
     pointer.x=event.clientX;pointer.y=event.clientY;schedule();
   });
   canvas.addEventListener('wheel',event=>{
-    // Modifier or explicit focus means this is an intentional 3D interaction.
-    if(document.activeElement!==canvas&&!event.ctrlKey)return;
+    // A focused model accepts wheel zoom; browser Ctrl/Command-wheel zoom must remain available.
+    if(event.ctrlKey||event.metaKey||document.activeElement!==canvas)return;
     event.preventDefault();zoom=THREE.MathUtils.clamp(zoom*Math.exp(event.deltaY*.0012),.62,1.68);schedule();
   },{passive:false});
   canvas.addEventListener('keydown',event=>{
@@ -142,19 +151,34 @@ export async function makePreview(host, initial, callbacks={}) {
       event.preventDefault();zoom=THREE.MathUtils.clamp(zoom*(event.key==='-'||event.key==='_'?1.12:.9),.62,1.68);schedule();
     }else if(event.key==='Home'){event.preventDefault();selectView('orbit');}
   });
-  canvas.addEventListener('webglcontextlost',event=>{event.preventDefault();contextLost=true;callbacks.onContextLost?.();});
-  canvas.addEventListener('webglcontextrestored',()=>{contextLost=false;schedule();callbacks.onContextRestored?.();});
+  canvas.addEventListener('webglcontextlost',event=>{event.preventDefault();if(!disposed){contextLost=true;callbacks.onContextLost?.();}});
+  canvas.addEventListener('webglcontextrestored',()=>{if(!disposed){contextLost=false;schedule();callbacks.onContextRestored?.();}});
+  function dispose(){
+    if(disposed)return;disposed=true;if(frame)cancelAnimationFrame(frame);observer.disconnect();io.disconnect();document.removeEventListener('visibilitychange',onVisibility);
+    disposeDesk(model);floor.geometry.dispose();floor.material.dispose();grain?.dispose();environment.dispose();main.shadow.dispose();
+    renderer.dispose();
+    if(!renderer.getContext().isContextLost())renderer.forceContextLoss();
+    host.replaceChildren();
+    for(const key of Object.keys(host.dataset))delete host.dataset[key];
+  }
   // First render occurs synchronously to avoid reporting live before the renderer succeeds.
-  try {draw();} catch(err){observer.disconnect();io.disconnect();document.removeEventListener('visibilitychange',onVisibility);renderer.dispose();host.replaceChildren();throw err;}
+  try {draw();if(renderer.getContext().isContextLost())throw new Error('Графический контекст потерян');}
+  catch(err){dispose();throw err;}
   return {
-    setConfig(input){config=normalize(input);const old=model;model=createDesk(config,grain);scene.remove(old);disposeDesk(old);scene.add(model);schedule();},
+    setConfig(input){
+      const next=normalize(input),old=config;
+      const shapeChanged=next.width!==old.width||next.depth!==old.depth||next.base!==old.base||next.modules.join(',')!==old.modules.join(',');
+      const finishChanged=next.wood!==old.wood||next.frame!==old.frame;
+      config=next;
+      if(shapeChanged){
+        const previous=model;model=createDesk(next,grain);scene.remove(previous);disposeDesk(previous);scene.add(model);geometryBuilds++;
+      }else if(finishChanged){applyDeskFinish(model,next);finishUpdates++;}
+      if(shapeChanged||finishChanged)schedule();
+    },
     setView:selectView,
     zoomBy(factor){zoom=THREE.MathUtils.clamp(zoom*factor,.62,1.68);schedule();},
     reset(){selectView('orbit');},
-    diagnostics(){return {draws:renderCount,...model.userData.dimensions,camera:mode,options:[...model.userData.options],triangles:renderer.info.render.triangles,drawCalls:renderer.info.render.calls,firstDrawTime};},
-    dispose(){
-      disposed=true;if(frame)cancelAnimationFrame(frame);observer.disconnect();io.disconnect();document.removeEventListener('visibilitychange',onVisibility);
-      disposeDesk(model);floor.geometry.dispose();floor.material.dispose();grain?.dispose();environment.dispose();renderer.dispose();host.replaceChildren();
-    }
+    diagnostics(){return {draws:renderCount,...model.userData.dimensions,camera:mode,options:[...model.userData.options],triangles:renderer.info.render.triangles,drawCalls:renderer.info.render.calls,firstDrawTime,geometryBuilds,finishUpdates};},
+    dispose
   };
 }

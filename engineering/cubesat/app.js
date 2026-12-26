@@ -8,7 +8,11 @@ const parts={
   'solar-right':{target:[.151,0,0],orbit:'-12deg 78deg 82%',radius:'82%',metric:'Симметричное раскрытое крыло',description:'Вторая панель продолжает компоновку первой: 36 фотоэлементов, крепёж, контактный блок и отдельные шарнирные узлы.'},
   electronics:{target:[0,0,.012],orbit:'28deg 65deg 51%',radius:'51%',metric:'6 плат в открытом отсеке',description:'Стойки, микросхемы, пассивные элементы, контактные гребёнки и проводка. Детали можно рассмотреть с разных сторон.'}
 };
-let selected='frame',view='detail',loaded=false,wants3D=true,rotating=false,modulePromise,timeout;
+let selected='frame',view='detail',loaded=false,wants3D=false,rotating=false,modulePromise,timeout,gpuAvailable;
+function supports3D(){
+  if(gpuAvailable===true)return true;
+  try{const gl=document.createElement('canvas').getContext('webgl2');if(!gl)return false;gl.getExtension('WEBGL_lose_context')?.loseContext();gpuAvailable=true;return true;}catch{return false;}
+}
 const vector=point=>point.map(value=>`${value}m`).join(' ');
 
 function updateControls(){
@@ -16,8 +20,7 @@ function updateControls(){
   $$('[data-view],#c-reset,#c-rotate').forEach(button=>button.disabled=!enabled);
   $('#c-rotate').hidden=reduced.matches;
   $('#c-rotate').setAttribute('aria-pressed',String(rotating&&enabled));
-  $('#c-render').setAttribute('aria-pressed',String(!wants3D));
-  $('#c-render').textContent=wants3D?'Рендер':'Открыть 3D';
+  ['#c-render','#c-stage-toggle'].forEach(sel=>{const button=$(sel);button.setAttribute('aria-pressed',String(wants3D));button.textContent=wants3D?(loaded?'Рендер':'Отмена 3D'):'Открыть 3D';});
 }
 function rotate(value){
   rotating=!!value&&!reduced.matches;
@@ -50,6 +53,7 @@ function reveal(){
   aim();updateControls();
 }
 async function load3D(){
+  if(!loaded&&!supports3D()){poster('WebGL 2 недоступен. Рендер, GLB и исходники можно изучить ниже.');return;}
   wants3D=true;updateControls();$('#c-loading').hidden=false;$('#c-model-status').textContent='';
   if(loaded){reveal();return;}
   clearTimeout(timeout);timeout=setTimeout(()=>poster('Модель загружается дольше обычного. Можно открыть 3D повторно; рендер и файлы доступны.'),25000);
@@ -67,10 +71,10 @@ $$('[data-part]').forEach(button=>button.addEventListener('click',()=>choosePart
 $$('[data-view]').forEach(button=>button.addEventListener('click',()=>{rotate(false);view=button.dataset.view;aim();}));
 $('#c-reset').addEventListener('click',()=>choosePart('frame'));
 $('#c-rotate').addEventListener('click',()=>rotate(!rotating));
-$('#c-render').addEventListener('click',()=>wants3D?poster():load3D());
+['#c-render','#c-stage-toggle'].forEach(sel=>$(sel).addEventListener('click',()=>wants3D?poster():load3D()));
 model.addEventListener('load',()=>{loaded=true;reveal();});
 model.addEventListener('error',()=>{loaded=false;if(wants3D)poster('Не удалось загрузить 3D-модель. Рендер, GLB и исходники доступны.');});
 model.addEventListener('camera-change',event=>{if(event.detail.source==='user-interaction'&&rotating)rotate(false);});
 reduced.addEventListener('change',()=>{if(reduced.matches)rotate(false);updateControls();});
 document.addEventListener('visibilitychange',()=>{if(document.hidden)model.removeAttribute('auto-rotate');else if(rotating&&loaded&&wants3D)model.setAttribute('auto-rotate','');});
-load3D();
+poster();

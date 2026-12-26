@@ -1,0 +1,90 @@
+{
+  "ok": true,
+  "pages": 31,
+  "local_references": 714,
+  "types": {
+    "link.href": 105,
+    "a.href": 324,
+    "img.src": 88,
+    "srcset": 31,
+    "script.src": 51,
+    "og:image": 6,
+    "og:url": 3,
+    "iframe.src": 1,
+    "use.href": 8,
+    "css.url": 20,
+    "js.import": 60,
+    "sitemap.loc": 17
+  },
+  "external_domains": {
+    "www.nasa.gov": 1,
+    "github.com": 19,
+    "t.me": 3
+  },
+  "hard_failures": [],
+  "fragment_warnings": [
+    {
+      "source": "web/experiments/studio-atlas/index.html",
+      "kind": "a.href",
+      "reference": "#studio",
+      "line": 26,
+      "problem": "fragment not in static HTML (could be app route)",
+      "target": "web/experiments/studio-atlas/index.html",
+      "fragment": "studio"
+    },
+    {
+      "source": "web/experiments/studio-atlas/index.html",
+      "kind": "a.href",
+      "reference": "#studio",
+      "line": 31,
+      "problem": "fragment not in static HTML (could be app route)",
+      "target": "web/experiments/studio-atlas/index.html",
+      "fragment": "studio"
+    },
+    {
+      "source": "web/experiments/studio-atlas/index.html",
+      "kind": "a.href",
+      "reference": "#engineering",
+      "line": 32,
+      "problem": "fragment not in static HTML (could be app route)",
+      "target": "web/experiments/studio-atlas/index.html",
+      "fragment": "engineering"
+    },
+    {
+      "source": "web/experiments/studio-atlas/index.html",
+      "kind": "a.href",
+      "reference": "#web",
+      "line": 33,
+      "problem": "fragment not in static HTML (could be app route)",
+      "target": "web/experiments/studio-atlas/index.html",
+      "fragment": "web"
+    },
+    {
+      "source": "web/experiments/studio-atlas/index.html",
+      "kind": "a.href",
+      "reference": "#about",
+      "line": 34,
+      "problem": "fragment not in static HTML (could be app route)",
+      "target": "web/experiments/studio-atlas/index.html",
+      "fragment": "about"
+    },
+    {
+      "source": "web/experiments/studio-atlas/index.html",
+      "kind": "a.href",
+      "reference": "#engineering",
+      "line": 137,
+      "problem": "fragment not in static HTML (could be app route)",
+      "target": "web/experiments/studio-atlas/index.html",
+      "fragment": "engineering"
+    },
+    {
+      "source": "web/experiments/studio-atlas/index.html",
+      "kind": "a.href",
+      "reference": "#web",
+      "line": 137,
+      "problem": "fragment not in static HTML (could be app route)",
+      "target": "web/experiments/studio-atlas/index.html",
+      "fragment": "web"
+    }
+  ]
+}

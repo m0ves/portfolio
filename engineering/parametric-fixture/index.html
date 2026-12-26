@@ -4,9 +4,9 @@
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#e9e9e3">
 <meta name="description" content="ALIGN — прототип параметрического кондуктора для ручной сборки небольших изделий. Три CAD-компоновки, интерактивный обзор, STEP и исходный генератор.">
 <title>ALIGN / Параметрический сборочный кондуктор</title>
-<link rel="icon" href="assets/mark.svg" type="image/svg+xml"><link rel="stylesheet" href="style.css">
-<script type="importmap">{"imports":{"three":"../../assets/vendor/three/build/three.module.js","three/addons/":"../../assets/vendor/three/addons/"}}</script>
-<script type="module" src="app.js"></script>
+<link rel="icon" href="assets/mark.svg" type="image/svg+xml"><link rel="stylesheet" href="style.css?v=4ebb72767a5bc3f924f64453">
+<script type="importmap">{"imports":{"./config.mjs":"./config.mjs?v=d2ab15cb18cc4ee95c5623fc","./data.js":"./data.js?v=6c92a91e44d73ccb2e93fbcd","./viewer.js":"./viewer.js?v=e1542571c262a9925e3d13b8","three":"../../assets/vendor/three/build/three.module.js","three/addons/":"../../assets/vendor/three/addons/"}}</script>
+<script type="module" src="app.js?v=de7158ffc63f82197911cbca"></script>
 </head>
 <body>
 <a class="skip" href="#main">К содержанию</a>
@@ -25,7 +25,7 @@
 <div class="quickstats"><div><strong>42</strong><span>тела / версия</span></div><div><strong>03</strong><span>типоразмера</span></div><div><strong>06</strong><span>направляющих</span></div></div>
 </div>
 <figure class="hero-figure">
-<img src="assets/studio-work.webp" width="1000" height="760" fetchpriority="high" alt="Рендер параметрического сборочного кондуктора: тёмная плита, шесть опор, три оранжевых ручки и деревянная условная заготовка">
+<img src="assets/studio-work.webp" width="1000" height="760" fetchpriority="high" alt="Рендер параметрического сборочного кондуктора: тёмная плита, шесть переставляемых узлов, три оранжевых ручки и деревянная условная заготовка">
 <div class="figure-id"><span>ALIGN / A360</span><span>01 — Рабочая компоновка</span></div>
 <figcaption>Концепт ручной сборки. Заготовка показана только для масштаба и не входит в CAD-комплект.</figcaption>
 </figure>
@@ -38,18 +38,18 @@
 <div class="lab">
 <div class="visual">
 <div class="view-head"><span class="status"><span class="dot"></span><span id="view-status" role="status">Студийный рендер</span></span><span id="visual-id">A360 / STUDIO</span></div>
-<div class="viewer" id="viewer">
+<div class="viewer" id="viewer" aria-busy="false">
 <img id="poster" src="assets/studio-work.webp" width="1000" height="760" alt="Студийный вариант кондуктора с условной заготовкой" loading="lazy">
 <div id="canvas-host" hidden></div>
 <div class="view-overlay" id="overlay"><button class="button primary" id="activate">Открыть 3D <span>↗</span></button><span>GLB · локальная загрузка</span></div>
 </div>
 <div class="controls" id="controls" hidden>
-<button type="button" id="iso" class="view-btn">Изометрия</button><button type="button" id="top" class="view-btn">Сверху</button>
+<button type="button" id="iso" class="view-btn">Изометрия</button><button type="button" id="top" class="view-btn">Сверху</button><button type="button" id="close-viewer" class="view-btn">Закрыть 3D</button>
 <label class="slider"><span>Разборка <output id="explode-value">0%</output></span><input id="explode" type="range" min="0" max="100" step="5" value="0" aria-label="Визуальная разборка"></label>
 <label class="slider"><span>Отвод винтов <output id="release-value">0 мм</output></span><input id="release" type="range" min="0" max="8" step="4" value="0" aria-label="Отвод прижимов"></label>
 </div><p id="viewer-note" class="viewer-note">Включение 3D не требуется для просмотра размеров и скачивания исходников. При недоступном WebGL останется рендер.</p>
 </div>
-<aside class="spec-panel" aria-label="Параметры исполнения">
+<section class="spec-panel" aria-label="Параметры исполнения">
 <p class="eyebrow">Выберите размер</p>
 <div id="variants" class="variants" role="group" aria-label="Типоразмер">
 <button class="variant" data-case="compact" aria-pressed="false"><span>A280 <small>COMPACT</small></span><b>280 × 200</b></button>
@@ -60,7 +60,7 @@
 <div class="download-row"><a class="button dark" id="step" href="examples/studio/assembly.step" download>Скачать STEP <span>↓</span></a><a class="button outline" id="unique" href="examples/studio/unique-parts.zip" download>STL по SKU <span>↓</span></a></div>
 <div class="download-small"><a id="all-stl" href="examples/studio/parts.zip" download>STL всех деталей</a><a id="bom" href="examples/studio/bom.csv" download>BOM / CSV</a><a id="qa" href="examples/studio/verification.json">QA / JSON</a></div>
 <p class="fine">STL — справочные модели отдельных деталей; размещение и технология изготовления требуют отдельной проверки. Резьбы показаны гладкими номинальными поверхностями.</p>
-</aside>
+</section>
 </div>
 </section>
 <section class="wrap mechanism" id="mechanism">
@@ -84,20 +84,20 @@
 <div class="config-card">
 <p class="eyebrow">Подготовить свой JSON</p><form id="config-form" novalidate>
 <div class="fieldgrid">
-<label>Ширина плиты, мм<input name="base_width_mm" type="number" step="1" value="360" min="250" max="520"></label>
-<label>Глубина плиты, мм<input name="base_depth_mm" type="number" step="1" value="260" min="190" max="390"></label>
-<label>Толщина плиты, мм<input name="base_thickness_mm" type="number" step="1" value="14" min="10" max="20"></label>
-<label>Ширина детали, мм<input name="work_width_mm" type="number" step="1" value="176" min="100" max="360"></label>
-<label>Глубина детали, мм<input name="work_depth_mm" type="number" step="1" value="124" min="70" max="230"></label>
-<label>Высота детали, мм<input name="work_height_mm" type="number" step="1" value="35" min="28" max="60"></label>
-<label>Исходный вылет, мм<input name="reach_mm" type="number" step="1" value="30" min="25" max="34"></label>
+<label>Ширина плиты, мм<input name="base_width_mm" type="number" step="any" value="360" min="250" max="520"></label>
+<label>Глубина плиты, мм<input name="base_depth_mm" type="number" step="any" value="260" min="190" max="390"></label>
+<label>Толщина плиты, мм<input name="base_thickness_mm" type="number" step="any" value="14" min="10" max="20"></label>
+<label>Ширина детали, мм<input name="work_width_mm" type="number" step="any" value="176" min="100" max="360"></label>
+<label>Глубина детали, мм<input name="work_depth_mm" type="number" step="any" value="124" min="70" max="230"></label>
+<label>Высота детали, мм<input name="work_height_mm" type="number" step="any" value="35" min="28" max="60"></label>
+<label>Исходный вылет, мм<input name="reach_mm" type="number" step="any" value="30" min="25" max="34"></label>
 </div>
 <p id="form-status" role="status">Параметры готовы. Для построения нового CAD запустите Python локально.</p>
 <div class="form-actions"><button class="button primary" type="submit">Скачать JSON <span>↓</span></button><button class="link-button" id="restore" type="button">Из выбранной версии</button></div>
 </form>
 <p class="fine">Редактор проверяет входные диапазоны, но не создаёт CAD в браузере. Визуализация выше показывает три действительно построенных варианта.</p>
 </div></div></section>
-<section class="wrap final"><h2>Границы проверки</h2><p>Цифровые проверки: объёмные пересечения, перестановка винтов в трёх точках, измерение контактных плоскостей, независимое чтение STEP в FreeCAD и топология STL. Не подтверждены прочность, допускаемые усилия, реальные допуски резьбы, выбор технологии и физическая сборка.</p><div><a href="verification/freecad-results.json">Отчёт FreeCAD ↗</a><a href="verification/mesh-results.json">Проверка сеток ↗</a><a href="verification/README.md">Протокол приёмки ↗</a></div></section>
+<section class="wrap final"><h2>Границы проверки</h2><p>Цифровые проверки: объёмные пересечения, отдельный и одновременный отвод винтов в контрольных позициях, измерение контактных плоскостей, независимое чтение STEP в FreeCAD и топология STL. Не подтверждены прочность, допускаемые усилия, реальные допуски резьбы, выбор технологии и физическая сборка.</p><div><a href="verification/freecad-results.json">Отчёт FreeCAD ↗</a><a href="verification/mesh-results.json">Проверка сеток ↗</a><a href="verification/README.md">Протокол приёмки ↗</a><a href="verification/geometry-stress.json">Граничные конфигурации ↗</a></div></section>
 </main>
 <footer class="wrap footer"><div class="identity"><img src="assets/mark.svg" width="28" height="28" alt=""><b>ALIGN</b></div><span>Независимый демонстрационный проект · 2026</span><a href="../../">← Все проекты</a></footer>
 </body></html>

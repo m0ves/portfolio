@@ -1,0 +1,95 @@
+{
+  "passed": 8,
+  "total": 8,
+  "results": [
+    {
+      "path": "web/operations-studio/",
+      "ok": true,
+      "mapped_requests": 4,
+      "stale_requests": [],
+      "stale_server_requests": [],
+      "webgl": false,
+      "errors": [],
+      "http": [],
+      "relevant_warnings": []
+    },
+    {
+      "path": "web/forma-configurator/",
+      "ok": true,
+      "mapped_requests": 4,
+      "stale_requests": [],
+      "stale_server_requests": [],
+      "webgl": true,
+      "errors": [],
+      "http": [],
+      "relevant_warnings": []
+    },
+    {
+      "path": "web/lighting-lab/",
+      "ok": true,
+      "mapped_requests": 3,
+      "stale_requests": [],
+      "stale_server_requests": [],
+      "webgl": true,
+      "errors": [],
+      "http": [],
+      "relevant_warnings": []
+    },
+    {
+      "path": "web/strata-atlas/",
+      "ok": true,
+      "mapped_requests": 3,
+      "stale_requests": [],
+      "stale_server_requests": [],
+      "webgl": true,
+      "errors": [],
+      "http": [],
+      "relevant_warnings": []
+    },
+    {
+      "path": "engineering/parametric-enclosure/",
+      "ok": true,
+      "mapped_requests": 2,
+      "stale_requests": [],
+      "stale_server_requests": [],
+      "webgl": true,
+      "errors": [],
+      "http": [],
+      "relevant_warnings": []
+    },
+    {
+      "path": "engineering/parametric-workshop/",
+      "ok": true,
+      "mapped_requests": 2,
+      "stale_requests": [],
+      "stale_server_requests": [],
+      "webgl": true,
+      "errors": [],
+      "http": [],
+      "relevant_warnings": []
+    },
+    {
+      "path": "engineering/parametric-fixture/",
+      "ok": true,
+      "mapped_requests": 3,
+      "stale_requests": [],
+      "stale_server_requests": [],
+      "webgl": true,
+      "errors": [],
+      "http": [],
+      "relevant_warnings": []
+    },
+    {
+      "path": "engineering/parametric-retail/",
+      "ok": true,
+      "mapped_requests": 3,
+      "stale_requests": [],
+      "stale_server_requests": [],
+      "webgl": true,
+      "errors": [],
+      "http": [],
+      "relevant_warnings": []
+    }
+  ],
+  "limitations": "Software Chromium, local HTTP, no physical GPU"
+}

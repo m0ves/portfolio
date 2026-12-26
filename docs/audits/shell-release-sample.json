@@ -1,0 +1,911 @@
+{
+  "engine": "Headless Chromium, ANGLE SwiftShader, project-prefix local HTTP",
+  "probes": [
+    {
+      "page": "home",
+      "width": 390,
+      "metrics": {
+        "width": 390,
+        "scrollWidth": 390,
+        "heading": "Сайты, 3D и инструменты\nпод вашу задачу.",
+        "dcl": 145,
+        "html": 22359,
+        "resourceBytes": 291233,
+        "fcp": 200,
+        "lcp": 200,
+        "lcpElement": "IMG",
+        "cls": 0,
+        "longtask": 89,
+        "resources": [
+          {
+            "path": "shared/fonts/onest.woff2",
+            "bytes": 84336,
+            "initiator": "link"
+          },
+          {
+            "path": "shared/common.css",
+            "bytes": 9171,
+            "initiator": "link"
+          },
+          {
+            "path": "site.css",
+            "bytes": 35213,
+            "initiator": "link"
+          },
+          {
+            "path": "shared/common.js",
+            "bytes": 9845,
+            "initiator": "script"
+          },
+          {
+            "path": "site.js",
+            "bytes": 14904,
+            "initiator": "script"
+          },
+          {
+            "path": "web/forma-configurator/preview.webp",
+            "bytes": 37304,
+            "initiator": "img"
+          },
+          {
+            "path": "shared/fonts/portfolio-brand.woff2",
+            "bytes": 5328,
+            "initiator": "css"
+          },
+          {
+            "path": "assets/tall-light-480.webp",
+            "bytes": 5230,
+            "initiator": "img"
+          },
+          {
+            "path": "assets/camera-studio-480.webp",
+            "bytes": 14000,
+            "initiator": "img"
+          },
+          {
+            "path": "assets/case-lumen.webp",
+            "bytes": 19242,
+            "initiator": "img"
+          },
+          {
+            "path": "assets/case-ops.webp",
+            "bytes": 35352,
+            "initiator": "img"
+          },
+          {
+            "path": "assets/case-align.webp",
+            "bytes": 10670,
+            "initiator": "img"
+          },
+          {
+            "path": "assets/case-tessera.webp",
+            "bytes": 10638,
+            "initiator": "img"
+          }
+        ],
+        "external": [],
+        "overflow": [
+          [
+            "A",
+            "",
+            "proof-piece proof-cad"
+          ],
+          [
+            "DIV",
+            "",
+            "proof-image"
+          ],
+          [
+            "IMG",
+            "",
+            ""
+          ],
+          [
+            "SPAN",
+            "",
+            "proof-open"
+          ],
+          [
+            "DIV",
+            "",
+            "proof-caption"
+          ],
+          [
+            "STRONG",
+            "",
+            ""
+          ],
+          [
+            "SPAN",
+            "",
+            ""
+          ],
+          [
+            "A",
+            "",
+            "proof-piece proof-visual"
+          ],
+          [
+            "DIV",
+            "",
+            "proof-image"
+          ],
+          [
+            "IMG",
+            "",
+            ""
+          ],
+          [
+            "SPAN",
+            "",
+            "proof-open"
+          ],
+          [
+            "DIV",
+            "",
+            "proof-caption"
+          ]
+        ]
+      },
+      "axe": [],
+      "dialogs": {
+        "menu": [],
+        "brief": []
+      },
+      "errors": [],
+      "broken": []
+    },
+    {
+      "page": "web",
+      "width": 390,
+      "metrics": {
+        "width": 390,
+        "scrollWidth": 390,
+        "heading": "WEB.",
+        "dcl": 115.5,
+        "html": 9203,
+        "resourceBytes": 312298,
+        "fcp": 172,
+        "lcp": 172,
+        "lcpElement": "H1",
+        "cls": 0,
+        "longtask": 0,
+        "resources": [
+          {
+            "path": "shared/common.css",
+            "bytes": 9171,
+            "initiator": "link"
+          },
+          {
+            "path": "web/style.css",
+            "bytes": 13643,
+            "initiator": "link"
+          },
+          {
+            "path": "web/app.js",
+            "bytes": 14065,
+            "initiator": "script"
+          },
+          {
+            "path": "shared/common.js",
+            "bytes": 9845,
+            "initiator": "script"
+          },
+          {
+            "path": "shared/fonts/onest.woff2",
+            "bytes": 84336,
+            "initiator": "css"
+          },
+          {
+            "path": "shared/fonts/portfolio-display.woff2",
+            "bytes": 163000,
+            "initiator": "css"
+          },
+          {
+            "path": "shared/fonts/portfolio-brand.woff2",
+            "bytes": 5328,
+            "initiator": "css"
+          },
+          {
+            "path": "web/forma-configurator/",
+            "bytes": 12910,
+            "initiator": "iframe"
+          }
+        ],
+        "external": [],
+        "overflow": [
+          [
+            "BUTTON",
+            "",
+            ""
+          ],
+          [
+            "STRONG",
+            "",
+            ""
+          ],
+          [
+            "SPAN",
+            "",
+            ""
+          ],
+          [
+            "BUTTON",
+            "",
+            ""
+          ],
+          [
+            "STRONG",
+            "",
+            ""
+          ],
+          [
+            "SPAN",
+            "",
+            ""
+          ],
+          [
+            "BUTTON",
+            "",
+            ""
+          ],
+          [
+            "STRONG",
+            "",
+            ""
+          ],
+          [
+            "SPAN",
+            "",
+            ""
+          ],
+          [
+            "BUTTON",
+            "",
+            ""
+          ],
+          [
+            "STRONG",
+            "",
+            ""
+          ],
+          [
+            "SPAN",
+            "",
+            ""
+          ]
+        ]
+      },
+      "axe": [],
+      "dialogs": {
+        "brief": []
+      },
+      "errors": [],
+      "broken": []
+    },
+    {
+      "page": "engineering",
+      "width": 390,
+      "metrics": {
+        "width": 390,
+        "scrollWidth": 390,
+        "heading": "ГЕОМЕТРИЯ",
+        "dcl": 73.19999999995343,
+        "html": 13452,
+        "resourceBytes": 310080,
+        "fcp": 92,
+        "lcp": 92,
+        "lcpElement": "IMG",
+        "cls": 0,
+        "longtask": 0,
+        "resources": [
+          {
+            "path": "shared/common.css",
+            "bytes": 9171,
+            "initiator": "link"
+          },
+          {
+            "path": "engineering/style.css",
+            "bytes": 13305,
+            "initiator": "link"
+          },
+          {
+            "path": "shared/common.js",
+            "bytes": 9845,
+            "initiator": "script"
+          },
+          {
+            "path": "assets/tall-studio-960.webp",
+            "bytes": 13280,
+            "initiator": "img"
+          },
+          {
+            "path": "engineering/app.js",
+            "bytes": 10959,
+            "initiator": "script"
+          },
+          {
+            "path": "shared/fonts/onest.woff2",
+            "bytes": 84336,
+            "initiator": "css"
+          },
+          {
+            "path": "shared/fonts/portfolio-display.woff2",
+            "bytes": 163000,
+            "initiator": "css"
+          },
+          {
+            "path": "shared/fonts/portfolio-brand.woff2",
+            "bytes": 5328,
+            "initiator": "css"
+          },
+          {
+            "path": "engineering/parametric-tank-generator/examples/tall.json",
+            "bytes": 856,
+            "initiator": "fetch"
+          }
+        ],
+        "external": [],
+        "overflow": []
+      },
+      "axe": [],
+      "dialogs": {
+        "proof": []
+      },
+      "errors": [],
+      "broken": []
+    },
+    {
+      "page": "home",
+      "width": 1440,
+      "metrics": {
+        "width": 1440,
+        "scrollWidth": 1440,
+        "heading": "Сайты, 3D и инструменты\nпод вашу задачу.",
+        "dcl": 110.5,
+        "html": 22359,
+        "resourceBytes": 333653,
+        "fcp": 148,
+        "lcp": 148,
+        "lcpElement": "H1",
+        "cls": 0.00027413691767939815,
+        "longtask": 0,
+        "resources": [
+          {
+            "path": "shared/fonts/onest.woff2",
+            "bytes": 84336,
+            "initiator": "link"
+          },
+          {
+            "path": "shared/common.css",
+            "bytes": 9171,
+            "initiator": "link"
+          },
+          {
+            "path": "site.css",
+            "bytes": 35213,
+            "initiator": "link"
+          },
+          {
+            "path": "web/forma-configurator/preview.webp",
+            "bytes": 37304,
+            "initiator": "img"
+          },
+          {
+            "path": "site.js",
+            "bytes": 14904,
+            "initiator": "script"
+          },
+          {
+            "path": "shared/common.js",
+            "bytes": 9845,
+            "initiator": "script"
+          },
+          {
+            "path": "shared/fonts/portfolio-brand.woff2",
+            "bytes": 5328,
+            "initiator": "css"
+          },
+          {
+            "path": "assets/tall-light-480.webp",
+            "bytes": 5230,
+            "initiator": "img"
+          },
+          {
+            "path": "assets/case-lumen.webp",
+            "bytes": 19242,
+            "initiator": "img"
+          },
+          {
+            "path": "assets/camera-studio-960.webp",
+            "bytes": 36868,
+            "initiator": "img"
+          },
+          {
+            "path": "assets/case-ops.webp",
+            "bytes": 35352,
+            "initiator": "img"
+          },
+          {
+            "path": "assets/case-align.webp",
+            "bytes": 10670,
+            "initiator": "img"
+          },
+          {
+            "path": "assets/case-tessera.webp",
+            "bytes": 10638,
+            "initiator": "img"
+          },
+          {
+            "path": "assets/wide-light-480.webp",
+            "bytes": 5552,
+            "initiator": "img"
+          },
+          {
+            "path": "assets/camera-studio-480.webp",
+            "bytes": 14000,
+            "initiator": "img"
+          }
+        ],
+        "external": [],
+        "overflow": []
+      },
+      "axe": [],
+      "dialogs": {},
+      "errors": [],
+      "broken": []
+    },
+    {
+      "page": "web",
+      "width": 1440,
+      "metrics": {
+        "width": 1440,
+        "scrollWidth": 1440,
+        "heading": "WEB.",
+        "dcl": 95.5999999998603,
+        "html": 9203,
+        "resourceBytes": 312298,
+        "fcp": 116,
+        "lcp": 116,
+        "lcpElement": "H1",
+        "cls": 0,
+        "longtask": 0,
+        "resources": [
+          {
+            "path": "shared/common.css",
+            "bytes": 9171,
+            "initiator": "link"
+          },
+          {
+            "path": "web/style.css",
+            "bytes": 13643,
+            "initiator": "link"
+          },
+          {
+            "path": "shared/common.js",
+            "bytes": 9845,
+            "initiator": "script"
+          },
+          {
+            "path": "web/app.js",
+            "bytes": 14065,
+            "initiator": "script"
+          },
+          {
+            "path": "shared/fonts/portfolio-display.woff2",
+            "bytes": 163000,
+            "initiator": "css"
+          },
+          {
+            "path": "shared/fonts/onest.woff2",
+            "bytes": 84336,
+            "initiator": "css"
+          },
+          {
+            "path": "shared/fonts/portfolio-brand.woff2",
+            "bytes": 5328,
+            "initiator": "css"
+          },
+          {
+            "path": "web/forma-configurator/",
+            "bytes": 12910,
+            "initiator": "iframe"
+          }
+        ],
+        "external": [],
+        "overflow": []
+      },
+      "axe": [],
+      "dialogs": {},
+      "errors": [],
+      "broken": []
+    },
+    {
+      "page": "engineering",
+      "width": 1440,
+      "metrics": {
+        "width": 1440,
+        "scrollWidth": 1440,
+        "heading": "ГЕОМЕТРИЯ",
+        "dcl": 92,
+        "html": 13452,
+        "resourceBytes": 319868,
+        "fcp": 136,
+        "lcp": 136,
+        "lcpElement": "IMG",
+        "cls": 0.004928014081790124,
+        "longtask": 0,
+        "resources": [
+          {
+            "path": "shared/common.css",
+            "bytes": 9171,
+            "initiator": "link"
+          },
+          {
+            "path": "engineering/style.css",
+            "bytes": 13305,
+            "initiator": "link"
+          },
+          {
+            "path": "shared/common.js",
+            "bytes": 9845,
+            "initiator": "script"
+          },
+          {
+            "path": "assets/tall-studio-1440.webp",
+            "bytes": 23068,
+            "initiator": "img"
+          },
+          {
+            "path": "engineering/app.js",
+            "bytes": 10959,
+            "initiator": "script"
+          },
+          {
+            "path": "shared/fonts/portfolio-brand.woff2",
+            "bytes": 5328,
+            "initiator": "css"
+          },
+          {
+            "path": "shared/fonts/onest.woff2",
+            "bytes": 84336,
+            "initiator": "css"
+          },
+          {
+            "path": "shared/fonts/portfolio-display.woff2",
+            "bytes": 163000,
+            "initiator": "css"
+          },
+          {
+            "path": "engineering/parametric-tank-generator/examples/tall.json",
+            "bytes": 856,
+            "initiator": "fetch"
+          }
+        ],
+        "external": [],
+        "overflow": []
+      },
+      "axe": [],
+      "dialogs": {},
+      "errors": [],
+      "broken": []
+    }
+  ],
+  "throttled": [
+    {
+      "page": "home",
+      "metrics": {
+        "width": 390,
+        "scrollWidth": 390,
+        "heading": "Сайты, 3D и инструменты\nпод вашу задачу.",
+        "dcl": 1475.1999999999534,
+        "html": 22359,
+        "resourceBytes": 215331,
+        "fcp": 1536,
+        "lcp": 1536,
+        "lcpElement": "IMG",
+        "cls": 0,
+        "longtask": 376,
+        "resources": [
+          {
+            "path": "shared/fonts/onest.woff2",
+            "bytes": 84336,
+            "initiator": "link"
+          },
+          {
+            "path": "shared/common.css",
+            "bytes": 9171,
+            "initiator": "link"
+          },
+          {
+            "path": "site.css",
+            "bytes": 35213,
+            "initiator": "link"
+          },
+          {
+            "path": "shared/common.js",
+            "bytes": 9845,
+            "initiator": "script"
+          },
+          {
+            "path": "site.js",
+            "bytes": 14904,
+            "initiator": "script"
+          },
+          {
+            "path": "web/forma-configurator/preview.webp",
+            "bytes": 37304,
+            "initiator": "img"
+          },
+          {
+            "path": "shared/fonts/portfolio-brand.woff2",
+            "bytes": 5328,
+            "initiator": "css"
+          },
+          {
+            "path": "assets/tall-light-480.webp",
+            "bytes": 5230,
+            "initiator": "img"
+          },
+          {
+            "path": "assets/camera-studio-480.webp",
+            "bytes": 14000,
+            "initiator": "img"
+          }
+        ],
+        "external": [],
+        "overflow": [
+          [
+            "A",
+            "",
+            "proof-piece proof-cad"
+          ],
+          [
+            "DIV",
+            "",
+            "proof-image"
+          ],
+          [
+            "IMG",
+            "",
+            ""
+          ],
+          [
+            "SPAN",
+            "",
+            "proof-open"
+          ],
+          [
+            "DIV",
+            "",
+            "proof-caption"
+          ],
+          [
+            "STRONG",
+            "",
+            ""
+          ],
+          [
+            "SPAN",
+            "",
+            ""
+          ],
+          [
+            "A",
+            "",
+            "proof-piece proof-visual"
+          ],
+          [
+            "DIV",
+            "",
+            "proof-image"
+          ],
+          [
+            "IMG",
+            "",
+            ""
+          ],
+          [
+            "SPAN",
+            "",
+            "proof-open"
+          ],
+          [
+            "DIV",
+            "",
+            "proof-caption"
+          ]
+        ]
+      },
+      "condition": "150 ms latency, 200 kB/s downstream, 4x CPU, 5.5s settle"
+    },
+    {
+      "page": "web",
+      "metrics": {
+        "width": 390,
+        "scrollWidth": 390,
+        "heading": "WEB.",
+        "dcl": 701.5,
+        "html": 9203,
+        "resourceBytes": 312298,
+        "fcp": 696,
+        "lcp": 696,
+        "lcpElement": "H1",
+        "cls": 0.008746592591766692,
+        "longtask": 133,
+        "resources": [
+          {
+            "path": "shared/common.css",
+            "bytes": 9171,
+            "initiator": "link"
+          },
+          {
+            "path": "web/style.css",
+            "bytes": 13643,
+            "initiator": "link"
+          },
+          {
+            "path": "shared/common.js",
+            "bytes": 9845,
+            "initiator": "script"
+          },
+          {
+            "path": "web/app.js",
+            "bytes": 14065,
+            "initiator": "script"
+          },
+          {
+            "path": "shared/fonts/onest.woff2",
+            "bytes": 84336,
+            "initiator": "css"
+          },
+          {
+            "path": "shared/fonts/portfolio-display.woff2",
+            "bytes": 163000,
+            "initiator": "css"
+          },
+          {
+            "path": "shared/fonts/portfolio-brand.woff2",
+            "bytes": 5328,
+            "initiator": "css"
+          },
+          {
+            "path": "web/forma-configurator/",
+            "bytes": 12910,
+            "initiator": "iframe"
+          }
+        ],
+        "external": [],
+        "overflow": [
+          [
+            "BUTTON",
+            "",
+            ""
+          ],
+          [
+            "STRONG",
+            "",
+            ""
+          ],
+          [
+            "SPAN",
+            "",
+            ""
+          ],
+          [
+            "BUTTON",
+            "",
+            ""
+          ],
+          [
+            "STRONG",
+            "",
+            ""
+          ],
+          [
+            "SPAN",
+            "",
+            ""
+          ],
+          [
+            "BUTTON",
+            "",
+            ""
+          ],
+          [
+            "STRONG",
+            "",
+            ""
+          ],
+          [
+            "SPAN",
+            "",
+            ""
+          ],
+          [
+            "BUTTON",
+            "",
+            ""
+          ],
+          [
+            "STRONG",
+            "",
+            ""
+          ],
+          [
+            "SPAN",
+            "",
+            ""
+          ]
+        ]
+      },
+      "condition": "150 ms latency, 200 kB/s downstream, 4x CPU, 5.5s settle"
+    },
+    {
+      "page": "engineering",
+      "metrics": {
+        "width": 390,
+        "scrollWidth": 390,
+        "heading": "ГЕОМЕТРИЯ",
+        "dcl": 731.6999999999534,
+        "html": 13452,
+        "resourceBytes": 310080,
+        "fcp": 728,
+        "lcp": 728,
+        "lcpElement": "IMG",
+        "cls": 0.0007799057859615658,
+        "longtask": 65,
+        "resources": [
+          {
+            "path": "shared/common.css",
+            "bytes": 9171,
+            "initiator": "link"
+          },
+          {
+            "path": "engineering/style.css",
+            "bytes": 13305,
+            "initiator": "link"
+          },
+          {
+            "path": "shared/common.js",
+            "bytes": 9845,
+            "initiator": "script"
+          },
+          {
+            "path": "engineering/app.js",
+            "bytes": 10959,
+            "initiator": "script"
+          },
+          {
+            "path": "assets/tall-studio-960.webp",
+            "bytes": 13280,
+            "initiator": "img"
+          },
+          {
+            "path": "shared/fonts/portfolio-brand.woff2",
+            "bytes": 5328,
+            "initiator": "css"
+          },
+          {
+            "path": "shared/fonts/onest.woff2",
+            "bytes": 84336,
+            "initiator": "css"
+          },
+          {
+            "path": "shared/fonts/portfolio-display.woff2",
+            "bytes": 163000,
+            "initiator": "css"
+          },
+          {
+            "path": "engineering/parametric-tank-generator/examples/tall.json",
+            "bytes": 856,
+            "initiator": "fetch"
+          }
+        ],
+        "external": [],
+        "overflow": []
+      },
+      "condition": "150 ms latency, 200 kB/s downstream, 4x CPU, 5.5s settle"
+    }
+  ]
+}

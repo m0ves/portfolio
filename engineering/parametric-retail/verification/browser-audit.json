@@ -1,0 +1,794 @@
+{
+  "checks": [
+    {
+      "name": "1440 layout",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "1440 poster axe-core",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "selected atelier",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "one active canvas",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "1440 assembled within projection",
+      "passed": true,
+      "detail": {
+        "vertices": 83680,
+        "outside": 0,
+        "maxX": 0.347830178728472,
+        "maxY": 0.9375568557558479,
+        "width": 841,
+        "height": 525,
+        "aspect": 1.601904761904762
+      }
+    },
+    {
+      "name": "1440 3D axe-core",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "1440 exploded within projection",
+      "passed": true,
+      "detail": {
+        "vertices": 83680,
+        "outside": 0,
+        "maxX": 0.3926054535773696,
+        "maxY": 0.8765870011380593,
+        "width": 841,
+        "height": 525,
+        "aspect": 1.601904761904762
+      }
+    },
+    {
+      "name": "resize to 390 exploded within projection",
+      "passed": true,
+      "detail": {
+        "vertices": 83680,
+        "outside": 0,
+        "maxX": 0.4716874092265255,
+        "maxY": 0.8765870011380593,
+        "width": 356,
+        "height": 267,
+        "aspect": 1.3333333333333333
+      }
+    },
+    {
+      "name": "resize to 1440 exploded within projection",
+      "passed": true,
+      "detail": {
+        "vertices": 83680,
+        "outside": 0,
+        "maxX": 0.3926054535773696,
+        "maxY": 0.8765870011380593,
+        "width": 841,
+        "height": 525,
+        "aspect": 1.601904761904762
+      }
+    },
+    {
+      "name": "1440 front within projection",
+      "passed": true,
+      "detail": {
+        "vertices": 83680,
+        "outside": 0,
+        "maxX": 0.3729496383108255,
+        "maxY": 0.750276661614313,
+        "width": 841,
+        "height": 525,
+        "aspect": 1.601904761904762
+      }
+    },
+    {
+      "name": "filter part selector",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "keyboard part detail",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "hidden selection reset",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "1440 closed",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "GPU disposed flag",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "close keyboard focus",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "390 layout",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "390 poster axe-core",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "selected atelier",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "one active canvas",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "390 assembled within projection",
+      "passed": true,
+      "detail": {
+        "vertices": 83680,
+        "outside": 0,
+        "maxX": 0.41789311472949286,
+        "maxY": 0.9375568557558479,
+        "width": 356,
+        "height": 267,
+        "aspect": 1.3333333333333333
+      }
+    },
+    {
+      "name": "390 3D axe-core",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "390 exploded within projection",
+      "passed": true,
+      "detail": {
+        "vertices": 83680,
+        "outside": 0,
+        "maxX": 0.4716874092265255,
+        "maxY": 0.8765870011380593,
+        "width": 356,
+        "height": 267,
+        "aspect": 1.3333333333333333
+      }
+    },
+    {
+      "name": "390 front within projection",
+      "passed": true,
+      "detail": {
+        "vertices": 83680,
+        "outside": 0,
+        "maxX": 0.4480723511705776,
+        "maxY": 0.750276661614313,
+        "width": 356,
+        "height": 267,
+        "aspect": 1.3333333333333333
+      }
+    },
+    {
+      "name": "filter part selector",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "keyboard part detail",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "hidden selection reset",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "390 closed",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "GPU disposed flag",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "close keyboard focus",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "cancel pending 3D",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "mismatched GLB fallback",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "selected compact",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "one active canvas",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "reopen correct compact within projection",
+      "passed": true,
+      "detail": {
+        "vertices": 65312,
+        "outside": 0,
+        "maxX": 0.42445591284136924,
+        "maxY": 0.9426310197991934,
+        "width": 356,
+        "height": 267,
+        "aspect": 1.3333333333333333
+      }
+    },
+    {
+      "name": "decimal browser validity",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "custom editor preserved",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "reset applies selected gallery",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "invalid field announced",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "320 layout",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "selected atelier",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "one active canvas",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "320 assembled within projection",
+      "passed": true,
+      "detail": {
+        "vertices": 83680,
+        "outside": 0,
+        "maxX": 0.4169190049049485,
+        "maxY": 0.9375568557558479,
+        "width": 286,
+        "height": 214,
+        "aspect": 1.3364485981308412
+      }
+    },
+    {
+      "name": "320 exploded within projection",
+      "passed": true,
+      "detail": {
+        "vertices": 83680,
+        "outside": 0,
+        "maxX": 0.4705879047761139,
+        "maxY": 0.8765870011380593,
+        "width": 286,
+        "height": 214,
+        "aspect": 1.3364485981308412
+      }
+    },
+    {
+      "name": "320 front within projection",
+      "passed": true,
+      "detail": {
+        "vertices": 83680,
+        "outside": 0,
+        "maxX": 0.44702789347554117,
+        "maxY": 0.750276661614313,
+        "width": 286,
+        "height": 214,
+        "aspect": 1.3364485981308412
+      }
+    },
+    {
+      "name": "filter part selector",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "keyboard part detail",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "hidden selection reset",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "320 closed",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "GPU disposed flag",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "close keyboard focus",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "768 layout",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "selected atelier",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "one active canvas",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "768 assembled within projection",
+      "passed": true,
+      "detail": {
+        "vertices": 83680,
+        "outside": 0,
+        "maxX": 0.41719312626260924,
+        "maxY": 0.9375568557558479,
+        "width": 398,
+        "height": 298,
+        "aspect": 1.3355704697986577
+      }
+    },
+    {
+      "name": "768 exploded within projection",
+      "passed": true,
+      "detail": {
+        "vertices": 83680,
+        "outside": 0,
+        "maxX": 0.47089731306366694,
+        "maxY": 0.8765870011380593,
+        "width": 398,
+        "height": 298,
+        "aspect": 1.3355704697986577
+      }
+    },
+    {
+      "name": "768 front within projection",
+      "passed": true,
+      "detail": {
+        "vertices": 83680,
+        "outside": 0,
+        "maxX": 0.44732181121886794,
+        "maxY": 0.750276661614313,
+        "width": 398,
+        "height": 298,
+        "aspect": 1.3355704697986577
+      }
+    },
+    {
+      "name": "filter part selector",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "keyboard part detail",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "hidden selection reset",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "768 closed",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "GPU disposed flag",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "close keyboard focus",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "no unhandled page errors",
+      "passed": true,
+      "detail": []
+    }
+  ],
+  "axe": [
+    {
+      "label": "1440 poster",
+      "violations": [],
+      "passes": 27,
+      "incomplete": [
+        "color-contrast"
+      ]
+    },
+    {
+      "label": "1440 3D",
+      "violations": [],
+      "passes": 28,
+      "incomplete": [
+        "aria-prohibited-attr",
+        "color-contrast"
+      ]
+    },
+    {
+      "label": "390 poster",
+      "violations": [],
+      "passes": 27,
+      "incomplete": [
+        "color-contrast"
+      ]
+    },
+    {
+      "label": "390 3D",
+      "violations": [],
+      "passes": 28,
+      "incomplete": [
+        "aria-prohibited-attr",
+        "color-contrast"
+      ]
+    }
+  ],
+  "projection": [
+    {
+      "label": "1440 assembled",
+      "vertices": 83680,
+      "outside": 0,
+      "maxX": 0.347830178728472,
+      "maxY": 0.9375568557558479,
+      "width": 841,
+      "height": 525,
+      "aspect": 1.601904761904762
+    },
+    {
+      "label": "1440 exploded",
+      "vertices": 83680,
+      "outside": 0,
+      "maxX": 0.3926054535773696,
+      "maxY": 0.8765870011380593,
+      "width": 841,
+      "height": 525,
+      "aspect": 1.601904761904762
+    },
+    {
+      "label": "resize to 390 exploded",
+      "vertices": 83680,
+      "outside": 0,
+      "maxX": 0.4716874092265255,
+      "maxY": 0.8765870011380593,
+      "width": 356,
+      "height": 267,
+      "aspect": 1.3333333333333333
+    },
+    {
+      "label": "resize to 1440 exploded",
+      "vertices": 83680,
+      "outside": 0,
+      "maxX": 0.3926054535773696,
+      "maxY": 0.8765870011380593,
+      "width": 841,
+      "height": 525,
+      "aspect": 1.601904761904762
+    },
+    {
+      "label": "1440 front",
+      "vertices": 83680,
+      "outside": 0,
+      "maxX": 0.3729496383108255,
+      "maxY": 0.750276661614313,
+      "width": 841,
+      "height": 525,
+      "aspect": 1.601904761904762
+    },
+    {
+      "label": "390 assembled",
+      "vertices": 83680,
+      "outside": 0,
+      "maxX": 0.41789311472949286,
+      "maxY": 0.9375568557558479,
+      "width": 356,
+      "height": 267,
+      "aspect": 1.3333333333333333
+    },
+    {
+      "label": "390 exploded",
+      "vertices": 83680,
+      "outside": 0,
+      "maxX": 0.4716874092265255,
+      "maxY": 0.8765870011380593,
+      "width": 356,
+      "height": 267,
+      "aspect": 1.3333333333333333
+    },
+    {
+      "label": "390 front",
+      "vertices": 83680,
+      "outside": 0,
+      "maxX": 0.4480723511705776,
+      "maxY": 0.750276661614313,
+      "width": 356,
+      "height": 267,
+      "aspect": 1.3333333333333333
+    },
+    {
+      "label": "reopen correct compact",
+      "vertices": 65312,
+      "outside": 0,
+      "maxX": 0.42445591284136924,
+      "maxY": 0.9426310197991934,
+      "width": 356,
+      "height": 267,
+      "aspect": 1.3333333333333333
+    },
+    {
+      "label": "320 assembled",
+      "vertices": 83680,
+      "outside": 0,
+      "maxX": 0.4169190049049485,
+      "maxY": 0.9375568557558479,
+      "width": 286,
+      "height": 214,
+      "aspect": 1.3364485981308412
+    },
+    {
+      "label": "320 exploded",
+      "vertices": 83680,
+      "outside": 0,
+      "maxX": 0.4705879047761139,
+      "maxY": 0.8765870011380593,
+      "width": 286,
+      "height": 214,
+      "aspect": 1.3364485981308412
+    },
+    {
+      "label": "320 front",
+      "vertices": 83680,
+      "outside": 0,
+      "maxX": 0.44702789347554117,
+      "maxY": 0.750276661614313,
+      "width": 286,
+      "height": 214,
+      "aspect": 1.3364485981308412
+    },
+    {
+      "label": "768 assembled",
+      "vertices": 83680,
+      "outside": 0,
+      "maxX": 0.41719312626260924,
+      "maxY": 0.9375568557558479,
+      "width": 398,
+      "height": 298,
+      "aspect": 1.3355704697986577
+    },
+    {
+      "label": "768 exploded",
+      "vertices": 83680,
+      "outside": 0,
+      "maxX": 0.47089731306366694,
+      "maxY": 0.8765870011380593,
+      "width": 398,
+      "height": 298,
+      "aspect": 1.3355704697986577
+    },
+    {
+      "label": "768 front",
+      "vertices": 83680,
+      "outside": 0,
+      "maxX": 0.44732181121886794,
+      "maxY": 0.750276661614313,
+      "width": 398,
+      "height": 298,
+      "aspect": 1.3355704697986577
+    }
+  ],
+  "errors": [],
+  "passed": 64,
+  "total": 64,
+  "before_projection": {
+    "initial-iso": {
+      "vertices": 83680,
+      "outside": 0,
+      "maxX": 0.347830178728472,
+      "maxY": 0.9375568557558479,
+      "width": 841,
+      "height": 525,
+      "aspect": 1.601904761904762
+    },
+    "exploded-iso": {
+      "vertices": 83680,
+      "outside": 0,
+      "maxX": 0.3926054535773696,
+      "maxY": 0.8765870011380593,
+      "width": 841,
+      "height": 525,
+      "aspect": 1.601904761904762
+    },
+    "exploded-mobile": {
+      "vertices": 83680,
+      "outside": 0,
+      "maxX": 0.4716874092265255,
+      "maxY": 0.8765870011380593,
+      "width": 356,
+      "height": 267,
+      "aspect": 1.3333333333333333
+    },
+    "initial-mobile": {
+      "vertices": 83680,
+      "outside": 0,
+      "maxX": 0.41789311472949286,
+      "maxY": 0.9375568557558479,
+      "width": 356,
+      "height": 267,
+      "aspect": 1.3333333333333333
+    },
+    "front-mobile": {
+      "vertices": 83680,
+      "outside": 0,
+      "maxX": 0.4046275851493652,
+      "maxY": 0.8152945281358371,
+      "width": 356,
+      "height": 267,
+      "aspect": 1.3333333333333333
+    }
+  },
+  "after_projection": {
+    "initial-iso": {
+      "vertices": 83680,
+      "outside": 0,
+      "maxX": 0.347830178728472,
+      "maxY": 0.9375568557558479,
+      "width": 841,
+      "height": 525,
+      "aspect": 1.601904761904762
+    },
+    "exploded-iso": {
+      "vertices": 83680,
+      "outside": 0,
+      "maxX": 0.3926054535773696,
+      "maxY": 0.8765870011380593,
+      "width": 841,
+      "height": 525,
+      "aspect": 1.601904761904762
+    },
+    "exploded-mobile": {
+      "vertices": 83680,
+      "outside": 0,
+      "maxX": 0.4716874092265255,
+      "maxY": 0.8765870011380593,
+      "width": 356,
+      "height": 267,
+      "aspect": 1.3333333333333333
+    },
+    "initial-mobile": {
+      "vertices": 83680,
+      "outside": 0,
+      "maxX": 0.41789311472949286,
+      "maxY": 0.9375568557558479,
+      "width": 356,
+      "height": 267,
+      "aspect": 1.3333333333333333
+    },
+    "front-mobile": {
+      "vertices": 83680,
+      "outside": 0,
+      "maxX": 0.4046275851493652,
+      "maxY": 0.8152945281358371,
+      "width": 356,
+      "height": 267,
+      "aspect": 1.3333333333333333
+    }
+  },
+  "before_axe": {
+    "1440/initial": {
+      "violations": [],
+      "passes": 27,
+      "incomplete": [
+        "color-contrast"
+      ]
+    },
+    "1440/3d": {
+      "violations": [],
+      "passes": 28,
+      "incomplete": [
+        "aria-prohibited-attr",
+        "color-contrast"
+      ]
+    },
+    "390/initial": {
+      "violations": [],
+      "passes": 27,
+      "incomplete": [
+        "color-contrast"
+      ]
+    },
+    "390/3d": {
+      "violations": [],
+      "passes": 28,
+      "incomplete": [
+        "aria-prohibited-attr",
+        "color-contrast"
+      ]
+    }
+  },
+  "after_axe": {
+    "1440/initial": {
+      "violations": [],
+      "passes": 27,
+      "incomplete": [
+        "color-contrast"
+      ]
+    },
+    "1440/3d": {
+      "violations": [],
+      "passes": 28,
+      "incomplete": [
+        "aria-prohibited-attr",
+        "color-contrast"
+      ]
+    },
+    "390/initial": {
+      "violations": [],
+      "passes": 27,
+      "incomplete": [
+        "color-contrast"
+      ]
+    },
+    "390/3d": {
+      "violations": [],
+      "passes": 28,
+      "incomplete": [
+        "aria-prohibited-attr",
+        "color-contrast"
+      ]
+    }
+  },
+  "limitations": "Real Chromium/ANGLE SwiftShader over local project-prefix HTTP; dimensions emulate mobile, not physical devices or full WCAG compliance."
+}

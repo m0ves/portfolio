@@ -2,16 +2,17 @@ import { WIDTHS,DEPTHS,WOODS,FRAMES,BASES,MODULES,HEIGHT,createDefault,normalize
 import { makeDiagram } from './preview.mjs';
 
 const $=id=>document.getElementById(id);
-const money=n=>new Intl.NumberFormat('ru-RU',{style:'currency',currency:'RUB',maximumFractionDigits:0}).format(n);
+const currency=new Intl.NumberFormat('ru-RU',{style:'currency',currency:'RUB',maximumFractionDigits:0});
+const money=n=>currency.format(n);
 const defaultKey=JSON.stringify(createDefault());
-let state=fromURL(location.href),current=derive(state),preview=null,loadState='idle',rendered=null,webglUnavailable=false;
+let state=fromURL(location.href),current=derive(state),preview=null,loadState='idle',webglUnavailable=false,posterFailed=false;
 const form=$('config-form');
 const host=$('canvas-host');
 const poster=$('poster'),fallback=$('fallback');
 const enable=$('enable-3d');
 const viewButtons=[...document.querySelectorAll('[data-view]')],zoomButtons=[...document.querySelectorAll('[data-zoom]')];
 const dialog=$('kit-dialog');
-let previousFocus=null;
+let previousFocus=null,importEpoch=0;
 
 function radio(name,value,content,ariaLabel){
   const label=document.createElement('label');
@@ -60,12 +61,14 @@ function setViewButtons(mode){
 function refreshFallback(force=false){
   if (loadState==='ready'&&!force) return;
   const defaultState=JSON.stringify(state)===defaultKey;
-  poster.hidden=!defaultState||force;
-  fallback.hidden=defaultState&&!force;
+  poster.hidden=!defaultState||force||posterFailed;
+  fallback.hidden=defaultState&&!force&&!posterFailed;
   if(!fallback.hidden)fallback.innerHTML=makeDiagram(state);
-  $('stage-status').textContent=webglUnavailable?'Схема · без WebGL':(loadState==='loading'?'Загрузка 3D…':defaultState?'Изображение':'Актуальная схема');
+  $('stage-status').textContent=webglUnavailable?'Схема · без WebGL':(loadState==='loading'?'Загрузка 3D…':defaultState&&!posterFailed?'Изображение':'Актуальная схема');
 }
-poster.addEventListener('error',()=>{if(loadState!=='ready'){poster.hidden=true;fallback.hidden=false;fallback.innerHTML=makeDiagram(state);$('stage-status').textContent='Актуальная схема';}});
+function handlePosterError(){posterFailed=true;if(loadState!=='ready')refreshFallback(true);}
+poster.addEventListener('error',handlePosterError);
+if(poster.complete&&!poster.naturalWidth)posterFailed=true;
 function refreshBill(){
   const target=$('kit-items');
   const fragment=document.createDocumentFragment();
@@ -95,9 +98,9 @@ function update(config,{syncURL=false}={}){
   $('stage').dataset.config=JSON.stringify(state);
   $('stage').dataset.estimate=String(current.bill.total);
   refreshBill();
-  if(loadState==='ready'&&preview){preview.setConfig(state);rendered=JSON.stringify(state);}
+  if(loadState==='ready'&&preview)preview.setConfig(state);
   else refreshFallback();
-  if(syncURL)try{history.replaceState(null,'',toURL(state,location.href));}catch{/* Embedded views may restrict history. */}
+  if(syncURL)try{const next=new URL(toURL(state,location.href));next.hash=location.hash;history.replaceState(null,'',next.href);}catch{/* Embedded views may restrict history. */}
   if(!$('share-feedback').hidden)$('share-url').value=toURL(state,location.href);
 }
 function setControlsReady(ready){for(const btn of [...viewButtons,...zoomButtons])btn.disabled=!ready;$('reset-view').disabled=!ready;}
@@ -115,26 +118,26 @@ async function start3D(){
       onViewChange:setViewButtons,
       onTextureError:()=>report('Фактура не загрузилась; геометрия доступна.'),
       onContextLost:()=>{
-        loadState='lost';host.hidden=true;webglUnavailable=true;setControlsReady(false);refreshFallback(true);
-        $('stage-help').textContent='Графический контекст потерян, схема доступна';enable.disabled=true;
-      },
-      onContextRestored:()=>{
-        loadState='ready';host.hidden=false;fallback.hidden=true;poster.hidden=true;webglUnavailable=false;
-        $('stage-status').textContent='3D / LIVE';$('stage-help').textContent='Перетащите для вращения';setControlsReady(true);
-        preview?.setConfig(state);
+        // Explicit recovery is available immediately, including when a device never
+        // restores the old context. Preserve domain state and dispose the old view.
+        const wasFocused=host.contains(document.activeElement);const old=preview;preview=null;old?.dispose();
+        loadState='failed';host.hidden=true;webglUnavailable=true;setControlsReady(false);setViewButtons('orbit');refreshFallback(true);
+        $('stage-help').textContent='Графический контекст потерян, схема доступна';
+        enable.disabled=false;enable.setAttribute('aria-pressed','false');enable.title='Повторить попытку 3D';
+        if(wasFocused)enable.focus({preventScroll:true});
+        report('Графический контекст потерян. Можно повторно включить модель; размеры и спецификация доступны.');
       }
     });
     loadState='ready';webglUnavailable=false;host.hidden=false;poster.hidden=true;fallback.hidden=true;enable.disabled=false;enable.setAttribute('aria-pressed','true');enable.title='Переключиться на размерную схему';
     $('stage-status').textContent='3D / LIVE';$('stage-help').textContent='Перетащите для вращения';setControlsReady(true);
     if(before!==JSON.stringify(state))preview.setConfig(state);
-    rendered=JSON.stringify(state);
     performance.mark('forma-live-ready');performance.measure('forma-live-load','forma-live-start','forma-live-ready');
     // Keep focus on the explicitly activated button so keyboard users stay oriented.
   }catch(err){
     // Graphics may be disabled or a local asset unavailable. The domain, estimate,
     // imports/exports and an accurate diagram remain available without WebGL.
     loadState='failed';webglUnavailable=true;host.hidden=true;preview?.dispose();preview=null;
-    enable.disabled=false;enable.removeAttribute('aria-pressed');enable.title='Повторить попытку 3D';
+    enable.disabled=false;enable.setAttribute('aria-pressed','false');enable.title='Повторить попытку 3D';
     $('stage-help').textContent='3D недоступно · схема обновляется';setControlsReady(false);refreshFallback(true);
     report('3D не запустилось. Размеры и спецификация доступны.'); 
   }finally{enable.removeAttribute('aria-busy');}
@@ -176,11 +179,14 @@ $('download-csv').addEventListener('click',()=>download(current.code+'.csv',bill
 $('import-button').addEventListener('click',()=>$('import-file').click());
 $('import-file').addEventListener('change',async()=>{
   const file=$('import-file').files?.[0];if(!file)return;
+  const epoch=++importEpoch;
   try{
     if(file.size>65536)throw new Error('Файл слишком большой.');
-    const config=importConfiguration(await file.text());update(config,{syncURL:true});report('Комплект загружен, стоимость пересчитана.');
-  }catch(e){report(e.message||'Не удалось открыть комплект.',true);}
-  finally{$('import-file').value='';}
+    const config=importConfiguration(await file.text());
+    if(epoch!==importEpoch)return;
+    update(config,{syncURL:true});report('Комплект загружен, стоимость пересчитана.');
+  }catch(e){if(epoch===importEpoch)report(e.message||'Не удалось открыть комплект.',true);}
+  finally{if(epoch===importEpoch)$('import-file').value='';}
 });
 $('share-button').addEventListener('click',async()=>{
   const url=toURL(state,location.href);

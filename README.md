@@ -169,15 +169,19 @@ build-tools/                    Исходные сцены Blender и гене�
 python build-tools/version-assets.py
 ```
 
-Скрипт работает только с текущими страницами портфолио; архивы и пять исходных демо сохраняются. Режим `--check` проверяет версии без изменения файлов и выполняется перед публикацией.
+Скрипт обрабатывает 31 публичную страницу: сохраняет оформление, версионирует локальные CSS и подключаемые JS, а также формирует import map для собственных ES-модулей. Исходные модули, vendor и бинарные модели не изменяются. Режим `--check` проверяет версии без записи и входит в сборку. Новые CSS/JS загружаются с контрольным ключом хеша; динамические JSON, от которых зависит геометрия, запрашиваются с повторной проверкой кеша.
 
-[GitHub Actions workflow](.github/workflows/pages.yml) проверяет синтаксис JavaScript новой оболочки и публикует статику в GitHub Pages при push в `main`. Источник Pages — **GitHub Actions**. Серверной части нет.
+[GitHub Actions workflow](.github/workflows/pages.yml) проверяет синтаксис, локальные ресурсы, контрольные суммы CAD и детерминированные тесты приложений, затем публикует статику в GitHub Pages при push в `main`. Для расширенной проверки предусмотрены ручные [браузерный аудит](.github/workflows/portfolio-browser-audit.yml) и [CAD-аудит](.github/workflows/portfolio-cad-audit.yml). Источник Pages — **GitHub Actions**. Серверной части нет.
+
+## Независимый аудит
+
+[Измерения, выявленные дефекты, исправления и ограничения](docs/portfolio-audit-dec27.md) · [Карта 17 основных страниц](sitemap.xml).
 
 ## Зависимости и материалы
 
 - **[Three.js](https://threejs.org/)**, локальная версия 0.187.0, MIT: [лицензия](assets/vendor/three/LICENSE), [контракт сцены](shared/orbit-scene.README.md).
 - **[`<model-viewer>`](https://github.com/google/model-viewer)**, локальная копия 4.4.0, Apache License 2.0: [лицензия](assets/vendor/LICENSE).
-- **Onest** и **Unbounded**, локальные переменные шрифты из [Google Fonts](https://github.com/google/fonts), SIL Open Font License: [Onest](shared/fonts/OFL-Onest.txt), [Unbounded](shared/fonts/OFL-Unbounded.txt).
+- **Onest** и **Unbounded**, локальные переменные шрифты из [Google Fonts](https://github.com/google/fonts), SIL Open Font License: [Onest](shared/fonts/OFL-Onest.txt), [Unbounded](shared/fonts/OFL-Unbounded.txt). Производные поднаборы Portfolio Brand/Display получены из оригинального Unbounded ([скрипт](build-tools/derive-fonts.py)); исходный шрифт и лицензия сохранены.
 - Лицензии библиотек и шрифтов относятся к соответствующим зависимостям, а не автоматически ко всем материалам портфолио.
 - [Референсы клиентской главной](docs/client-landing-references.md) · [Принципы архивной версии Orbital](docs/spatial-exhibition.md) · [Референсы предыдущего дизайна](docs/design-directions.md). Чужие бренды, 3D-ассеты и тексты не используются как наши работы.
 

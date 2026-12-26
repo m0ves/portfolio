@@ -58,3 +58,73 @@ test('share URL preserves base path and config, invalid URL falls back',()=>{
   const c={...defaultFor(catalog,'mira'),kelvin:2200,brightness:9};
   const u=encodeURL(catalog,c,'https://example.test/portfolio/web/lighting-lab/?x=1');assert.equal(new URL(u).pathname,'/portfolio/web/lighting-lab/');assert.equal(new URL(u).hash,'#lab');assert.deepEqual(decodeURL(catalog,u),c);assert.equal(decodeURL(catalog,'https://example.test/?lumen=abc'),null);
 });
+
+test('Starting prices are exact minima for each product even when a catalog premium changes',async()=>{
+  const {startingPrice}=await import('../domain.mjs');
+  for(const p of catalog.products){
+    let min=Infinity;
+    for(const s of p.sizes)for(const shade of catalog.shades)for(const metal of catalog.metals)for(const l of catalog.light){
+      min=Math.min(min,total(catalog,{product:p.id,size:s.id,shade:shade.id,metal:metal.id,kelvin:l.kelvin,brightness:0}));
+    }
+    assert.equal(startingPrice(catalog,p.id),min);
+  }
+  const edited=structuredClone(catalog);edited.shades.forEach(x=>x.premium+=777);
+  assert.equal(startingPrice(edited,'mira'),24500+777);
+});
+test('Recover valid deduplicated comparisons even when current state is corrupted',()=>{
+  const m=defaultFor(catalog,'mira'),t=defaultFor(catalog,'terra'),v=defaultFor(catalog,'vesper');
+  const recovered=restore(catalog,JSON.stringify({schema:1,config:{...m,brightness:999},compare:[null,{bad:true},m,m,t,v]}));
+  assert.deepEqual(recovered,{config:m,list:[m,t,v]});
+});
+test('Reject inherited fields and cap malformed shared payloads',()=>{
+  const c=defaultFor(catalog,'mira');
+  assert.throws(()=>normalize(catalog,Object.create(c)),/обязательными/);
+  assert.deepEqual(defaultFor(catalog,'constructor'),c);
+  assert.equal(decodeURL(catalog,'https://example.test/?lumen='+encodeURIComponent(JSON.stringify({...c,note:'x'.repeat(5000)}))),null);
+});
+test('CSV preserves the optional project comment without a spreadsheet formula injection',()=>{
+  const c=defaultFor(catalog,'mira');
+  const malicious=' =HYPERLINK("https://example.test","open")';
+  const csvText=csv(catalog,c,malicious);
+  const prefix='"Комментарий";"'+String.fromCharCode(39);
+  assert.ok(csvText.includes(prefix+malicious.replaceAll('"','""')+'"'));
+  for(const mark of ['=SUM(1;2)','+1+2','-1+2','@x','\t=1','\r=1','\n=1']){
+    assert.ok(csv(catalog,c,mark).includes(prefix+mark.replaceAll('"','""')));
+  }
+  assert.ok(csv(catalog,c,'Спальня, тёплый свет').includes('"Комментарий";"Спальня, тёплый свет"'));
+  assert.ok(!csv(catalog,c,'').includes('"Комментарий"'));
+  assert.equal(specification(catalog,c,malicious).comment,malicious);
+});
+
+test('Actual Three.js geometry has finite normals, exact envelopes and no zero-area lathe faces in all six sizes',async()=>{
+  const {geometryFor}=await import('../scene.mjs');
+  const THREE=await import('../../../assets/vendor/three/build/three.module.js');
+  const target={mira:11136,vesper:7680,terra:8640};let totalMeshes=0,totalFaces=0;
+  for(const p of catalog.products)for(const s of p.sizes){
+    const c={...defaultFor(catalog,p.id),size:s.id},g=geometryFor(catalog,c);
+    const box=new THREE.Box3().setFromObject(g),size3=box.getSize(new THREE.Vector3());
+    assert(Math.abs(Math.max(size3.x,size3.z)*1000-s.diameter)<.001);
+    assert(Math.abs(size3.y*1000-s.height)<.001);assert(Math.abs(box.min.y)<1e-8);
+    let faces=0;
+    for(const mesh of g.children){
+      totalMeshes++;
+      const pos=mesh.geometry.getAttribute('position'),normal=mesh.geometry.getAttribute('normal'),index=mesh.geometry.getIndex();
+      assert(pos.array.every(Number.isFinite));assert(normal.array.every(Number.isFinite));
+      const a=new THREE.Vector3(),b=new THREE.Vector3(),c0=new THREE.Vector3();
+      for(let i=0;i<index.count;i+=3){
+        a.fromBufferAttribute(pos,index.getX(i));b.fromBufferAttribute(pos,index.getX(i+1));c0.fromBufferAttribute(pos,index.getX(i+2));
+        assert(b.sub(a).cross(c0.sub(a)).lengthSq()>1e-22,'zero-area triangle');
+        faces++;
+      }
+    }
+    assert.equal(faces,target[p.id]);totalFaces+=faces;
+    if(p.id==='mira'){
+      const base=new THREE.Box3().setFromObject(g.getObjectByName('Основание'));
+      const pad=new THREE.Box3().setFromObject(g.getObjectByName('Противоскользящая прокладка'));
+      assert(Math.abs(pad.min.y)<1e-8&&Math.abs(base.min.y-pad.max.y)<1e-8);
+      assert(pad.max.x<base.max.x&&pad.max.z<base.max.z,'annular pad within base footprint');
+    }
+    g.traverse(o=>{if(o.isMesh)o.geometry.dispose();});Object.values(g.userData.materials).forEach(m=>m.dispose());
+  }
+  console.log('Six-size geometry: '+totalMeshes+' meshes, '+totalFaces+' nondegenerate indexed faces.');
+});

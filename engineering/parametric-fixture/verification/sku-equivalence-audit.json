@@ -1,0 +1,36 @@
+{
+  "cases": {
+    "compact": {
+      "instances": 42,
+      "sku_count": 11,
+      "repeated_instances": 31,
+      "matched": 31,
+      "boolean_calls": 31,
+      "max_symdiff_mm3": 1.1368683772161603e-13,
+      "misses": [],
+      "pass_": true
+    },
+    "studio": {
+      "instances": 42,
+      "sku_count": 11,
+      "repeated_instances": 31,
+      "matched": 31,
+      "boolean_calls": 31,
+      "max_symdiff_mm3": 1.8189894035458565e-12,
+      "misses": [],
+      "pass_": true
+    },
+    "wide": {
+      "instances": 42,
+      "sku_count": 11,
+      "repeated_instances": 31,
+      "matched": 31,
+      "boolean_calls": 31,
+      "max_symdiff_mm3": 7.275957614183426e-12,
+      "misses": [],
+      "pass_": true
+    }
+  },
+  "all_pass": true,
+  "method": "Analytic common volume after translation/min-normalization and one of 24 right-handed orthogonal rotations; repeated CAD parts correspond to a representative SKU."
+}

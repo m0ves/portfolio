@@ -1,0 +1,1412 @@
+{
+  "checks": [
+    {
+      "name": "1440 layout",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "1440 poster axe-core",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "selected studio",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "one active canvas",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "1440 assembled within projection",
+      "passed": true,
+      "detail": {
+        "vertices": 32266,
+        "outside": 0,
+        "maxX": 0.6796238567542884,
+        "maxY": 0.6618674528608577,
+        "width": 855,
+        "height": 648,
+        "aspect": 1.3194444444444444
+      }
+    },
+    {
+      "name": "1440 3D axe-core",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "1440 exploded within projection",
+      "passed": true,
+      "detail": {
+        "vertices": 32266,
+        "outside": 0,
+        "maxX": 0.6187524775515126,
+        "maxY": 0.8013405363203354,
+        "width": 855,
+        "height": 648,
+        "aspect": 1.3194444444444444
+      }
+    },
+    {
+      "name": "resize to 390 exploded within projection",
+      "passed": true,
+      "detail": {
+        "vertices": 32266,
+        "outside": 0,
+        "maxX": 0.6191105519019475,
+        "maxY": 0.8013405363203354,
+        "width": 360,
+        "height": 273,
+        "aspect": 1.3186813186813187
+      }
+    },
+    {
+      "name": "resize to 1440 exploded within projection",
+      "passed": true,
+      "detail": {
+        "vertices": 32266,
+        "outside": 0,
+        "maxX": 0.6187524775515126,
+        "maxY": 0.8013405363203354,
+        "width": 855,
+        "height": 648,
+        "aspect": 1.3194444444444444
+      }
+    },
+    {
+      "name": "1440 released within projection",
+      "passed": true,
+      "detail": {
+        "vertices": 32266,
+        "outside": 0,
+        "maxX": 0.6680142528207741,
+        "maxY": 0.6640411538735801,
+        "width": 855,
+        "height": 648,
+        "aspect": 1.3194444444444444
+      }
+    },
+    {
+      "name": "1440 top within projection",
+      "passed": true,
+      "detail": {
+        "vertices": 32266,
+        "outside": 0,
+        "maxX": 0.5455055384455118,
+        "maxY": 0.5616353071376482,
+        "width": 855,
+        "height": 648,
+        "aspect": 1.3194444444444444
+      }
+    },
+    {
+      "name": "1440 closed",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "GPU disposed flag",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "close keyboard focus",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "390 layout",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "390 poster axe-core",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "selected studio",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "one active canvas",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "390 assembled within projection",
+      "passed": true,
+      "detail": {
+        "vertices": 32266,
+        "outside": 0,
+        "maxX": 0.6800171575973173,
+        "maxY": 0.6618674528608577,
+        "width": 360,
+        "height": 273,
+        "aspect": 1.3186813186813187
+      }
+    },
+    {
+      "name": "390 3D axe-core",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "390 exploded within projection",
+      "passed": true,
+      "detail": {
+        "vertices": 32266,
+        "outside": 0,
+        "maxX": 0.6191105519019475,
+        "maxY": 0.8013405363203354,
+        "width": 360,
+        "height": 273,
+        "aspect": 1.3186813186813187
+      }
+    },
+    {
+      "name": "390 released within projection",
+      "passed": true,
+      "detail": {
+        "vertices": 32266,
+        "outside": 0,
+        "maxX": 0.6684008351430083,
+        "maxY": 0.6640411538735801,
+        "width": 360,
+        "height": 273,
+        "aspect": 1.3186813186813187
+      }
+    },
+    {
+      "name": "390 top within projection",
+      "passed": true,
+      "detail": {
+        "vertices": 32266,
+        "outside": 0,
+        "maxX": 0.545821224521001,
+        "maxY": 0.5616353071376482,
+        "width": 360,
+        "height": 273,
+        "aspect": 1.3186813186813187
+      }
+    },
+    {
+      "name": "390 closed",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "GPU disposed flag",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "close keyboard focus",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "cancel pending 3D",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "mismatched GLB fallback",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "selected compact",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "one active canvas",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "reopen correct compact within projection",
+      "passed": true,
+      "detail": {
+        "vertices": 32266,
+        "outside": 0,
+        "maxX": 0.6612855145064082,
+        "maxY": 0.6776679438569629,
+        "width": 360,
+        "height": 273,
+        "aspect": 1.3186813186813187
+      }
+    },
+    {
+      "name": "decimal browser validity",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "decimal JSON download",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "320 layout",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "selected studio",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "one active canvas",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "320 assembled within projection",
+      "passed": true,
+      "detail": {
+        "vertices": 32266,
+        "outside": 0,
+        "maxX": 0.6802748374599915,
+        "maxY": 0.6618674528608577,
+        "width": 290,
+        "height": 220,
+        "aspect": 1.3181818181818181
+      }
+    },
+    {
+      "name": "320 exploded within projection",
+      "passed": true,
+      "detail": {
+        "vertices": 32266,
+        "outside": 0,
+        "maxX": 0.6193451523384392,
+        "maxY": 0.8013405363203354,
+        "width": 290,
+        "height": 220,
+        "aspect": 1.3181818181818181
+      }
+    },
+    {
+      "name": "320 released within projection",
+      "passed": true,
+      "detail": {
+        "vertices": 32266,
+        "outside": 0,
+        "maxX": 0.6686541132161963,
+        "maxY": 0.6640411538735801,
+        "width": 290,
+        "height": 220,
+        "aspect": 1.3181818181818181
+      }
+    },
+    {
+      "name": "320 top within projection",
+      "passed": true,
+      "detail": {
+        "vertices": 32266,
+        "outside": 0,
+        "maxX": 0.5460280533290801,
+        "maxY": 0.5616353071376482,
+        "width": 290,
+        "height": 220,
+        "aspect": 1.3181818181818181
+      }
+    },
+    {
+      "name": "320 closed",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "GPU disposed flag",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "close keyboard focus",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "768 layout",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "selected studio",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "one active canvas",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "768 assembled within projection",
+      "passed": true,
+      "detail": {
+        "vertices": 32266,
+        "outside": 0,
+        "maxX": 0.679300595787415,
+        "maxY": 0.6618674528608577,
+        "width": 730,
+        "height": 553,
+        "aspect": 1.3200723327305606
+      }
+    },
+    {
+      "name": "768 exploded within projection",
+      "passed": true,
+      "detail": {
+        "vertices": 32266,
+        "outside": 0,
+        "maxX": 0.6184581698662236,
+        "maxY": 0.8013405363203354,
+        "width": 730,
+        "height": 553,
+        "aspect": 1.3200723327305606
+      }
+    },
+    {
+      "name": "768 released within projection",
+      "passed": true,
+      "detail": {
+        "vertices": 32266,
+        "outside": 0,
+        "maxX": 0.6676965139257869,
+        "maxY": 0.6640411538735801,
+        "width": 730,
+        "height": 553,
+        "aspect": 1.3200723327305606
+      }
+    },
+    {
+      "name": "768 top within projection",
+      "passed": true,
+      "detail": {
+        "vertices": 32266,
+        "outside": 0,
+        "maxX": 0.5452460704382601,
+        "maxY": 0.5616353071376482,
+        "width": 730,
+        "height": 553,
+        "aspect": 1.3200723327305606
+      }
+    },
+    {
+      "name": "768 closed",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "GPU disposed flag",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "close keyboard focus",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "no unhandled page errors",
+      "passed": true,
+      "detail": []
+    }
+  ],
+  "axe": [
+    {
+      "label": "1440 poster",
+      "violations": [],
+      "passes": 24,
+      "incomplete": [
+        "color-contrast"
+      ]
+    },
+    {
+      "label": "1440 3D",
+      "violations": [],
+      "passes": 25,
+      "incomplete": [
+        "color-contrast"
+      ]
+    },
+    {
+      "label": "390 poster",
+      "violations": [],
+      "passes": 24,
+      "incomplete": [
+        "color-contrast"
+      ]
+    },
+    {
+      "label": "390 3D",
+      "violations": [],
+      "passes": 25,
+      "incomplete": [
+        "color-contrast"
+      ]
+    }
+  ],
+  "projection": [
+    {
+      "label": "1440 assembled",
+      "vertices": 32266,
+      "outside": 0,
+      "maxX": 0.6796238567542884,
+      "maxY": 0.6618674528608577,
+      "width": 855,
+      "height": 648,
+      "aspect": 1.3194444444444444
+    },
+    {
+      "label": "1440 exploded",
+      "vertices": 32266,
+      "outside": 0,
+      "maxX": 0.6187524775515126,
+      "maxY": 0.8013405363203354,
+      "width": 855,
+      "height": 648,
+      "aspect": 1.3194444444444444
+    },
+    {
+      "label": "resize to 390 exploded",
+      "vertices": 32266,
+      "outside": 0,
+      "maxX": 0.6191105519019475,
+      "maxY": 0.8013405363203354,
+      "width": 360,
+      "height": 273,
+      "aspect": 1.3186813186813187
+    },
+    {
+      "label": "resize to 1440 exploded",
+      "vertices": 32266,
+      "outside": 0,
+      "maxX": 0.6187524775515126,
+      "maxY": 0.8013405363203354,
+      "width": 855,
+      "height": 648,
+      "aspect": 1.3194444444444444
+    },
+    {
+      "label": "1440 released",
+      "vertices": 32266,
+      "outside": 0,
+      "maxX": 0.6680142528207741,
+      "maxY": 0.6640411538735801,
+      "width": 855,
+      "height": 648,
+      "aspect": 1.3194444444444444
+    },
+    {
+      "label": "1440 top",
+      "vertices": 32266,
+      "outside": 0,
+      "maxX": 0.5455055384455118,
+      "maxY": 0.5616353071376482,
+      "width": 855,
+      "height": 648,
+      "aspect": 1.3194444444444444
+    },
+    {
+      "label": "390 assembled",
+      "vertices": 32266,
+      "outside": 0,
+      "maxX": 0.6800171575973173,
+      "maxY": 0.6618674528608577,
+      "width": 360,
+      "height": 273,
+      "aspect": 1.3186813186813187
+    },
+    {
+      "label": "390 exploded",
+      "vertices": 32266,
+      "outside": 0,
+      "maxX": 0.6191105519019475,
+      "maxY": 0.8013405363203354,
+      "width": 360,
+      "height": 273,
+      "aspect": 1.3186813186813187
+    },
+    {
+      "label": "390 released",
+      "vertices": 32266,
+      "outside": 0,
+      "maxX": 0.6684008351430083,
+      "maxY": 0.6640411538735801,
+      "width": 360,
+      "height": 273,
+      "aspect": 1.3186813186813187
+    },
+    {
+      "label": "390 top",
+      "vertices": 32266,
+      "outside": 0,
+      "maxX": 0.545821224521001,
+      "maxY": 0.5616353071376482,
+      "width": 360,
+      "height": 273,
+      "aspect": 1.3186813186813187
+    },
+    {
+      "label": "reopen correct compact",
+      "vertices": 32266,
+      "outside": 0,
+      "maxX": 0.6612855145064082,
+      "maxY": 0.6776679438569629,
+      "width": 360,
+      "height": 273,
+      "aspect": 1.3186813186813187
+    },
+    {
+      "label": "320 assembled",
+      "vertices": 32266,
+      "outside": 0,
+      "maxX": 0.6802748374599915,
+      "maxY": 0.6618674528608577,
+      "width": 290,
+      "height": 220,
+      "aspect": 1.3181818181818181
+    },
+    {
+      "label": "320 exploded",
+      "vertices": 32266,
+      "outside": 0,
+      "maxX": 0.6193451523384392,
+      "maxY": 0.8013405363203354,
+      "width": 290,
+      "height": 220,
+      "aspect": 1.3181818181818181
+    },
+    {
+      "label": "320 released",
+      "vertices": 32266,
+      "outside": 0,
+      "maxX": 0.6686541132161963,
+      "maxY": 0.6640411538735801,
+      "width": 290,
+      "height": 220,
+      "aspect": 1.3181818181818181
+    },
+    {
+      "label": "320 top",
+      "vertices": 32266,
+      "outside": 0,
+      "maxX": 0.5460280533290801,
+      "maxY": 0.5616353071376482,
+      "width": 290,
+      "height": 220,
+      "aspect": 1.3181818181818181
+    },
+    {
+      "label": "768 assembled",
+      "vertices": 32266,
+      "outside": 0,
+      "maxX": 0.679300595787415,
+      "maxY": 0.6618674528608577,
+      "width": 730,
+      "height": 553,
+      "aspect": 1.3200723327305606
+    },
+    {
+      "label": "768 exploded",
+      "vertices": 32266,
+      "outside": 0,
+      "maxX": 0.6184581698662236,
+      "maxY": 0.8013405363203354,
+      "width": 730,
+      "height": 553,
+      "aspect": 1.3200723327305606
+    },
+    {
+      "label": "768 released",
+      "vertices": 32266,
+      "outside": 0,
+      "maxX": 0.6676965139257869,
+      "maxY": 0.6640411538735801,
+      "width": 730,
+      "height": 553,
+      "aspect": 1.3200723327305606
+    },
+    {
+      "label": "768 top",
+      "vertices": 32266,
+      "outside": 0,
+      "maxX": 0.5452460704382601,
+      "maxY": 0.5616353071376482,
+      "width": 730,
+      "height": 553,
+      "aspect": 1.3200723327305606
+    }
+  ],
+  "errors": [],
+  "passed": 54,
+  "total": 54,
+  "before_projection": {
+    "initial-iso": {
+      "vertices": 32266,
+      "outside": 0,
+      "maxX": 0.7736560475175156,
+      "maxY": 0.7802824163184109,
+      "width": 855,
+      "height": 648,
+      "aspect": 1.3194444444444444
+    },
+    "exploded-iso": {
+      "vertices": 32266,
+      "outside": 534,
+      "maxX": 0.8915331964228471,
+      "maxY": 1.144892172201602,
+      "width": 855,
+      "height": 648,
+      "aspect": 1.3194444444444444
+    },
+    "exploded-mobile": {
+      "vertices": 32266,
+      "outside": 534,
+      "maxX": 0.8920491299855917,
+      "maxY": 1.144892172201602,
+      "width": 360,
+      "height": 273,
+      "aspect": 1.3186813186813187
+    },
+    "initial-mobile": {
+      "vertices": 32266,
+      "outside": 0,
+      "maxX": 0.7741037651376066,
+      "maxY": 0.7802824163184109,
+      "width": 360,
+      "height": 273,
+      "aspect": 1.3186813186813187
+    },
+    "top-mobile": {
+      "vertices": 32266,
+      "outside": 0,
+      "maxX": 0.6263034557358916,
+      "maxY": 0.6290941764946021,
+      "width": 360,
+      "height": 273,
+      "aspect": 1.3186813186813187
+    },
+    "release-mobile": {
+      "vertices": 32266,
+      "outside": 0,
+      "maxX": 0.6263034557358916,
+      "maxY": 0.6674954553452236,
+      "width": 360,
+      "height": 273,
+      "aspect": 1.3186813186813187
+    }
+  },
+  "after_projection": {
+    "initial-iso": {
+      "vertices": 32266,
+      "outside": 0,
+      "maxX": 0.6796238567542884,
+      "maxY": 0.6618674528608577,
+      "width": 855,
+      "height": 648,
+      "aspect": 1.3194444444444444
+    },
+    "exploded-iso": {
+      "vertices": 32266,
+      "outside": 0,
+      "maxX": 0.6187524775515126,
+      "maxY": 0.8013405363203354,
+      "width": 855,
+      "height": 648,
+      "aspect": 1.3194444444444444
+    },
+    "exploded-mobile": {
+      "vertices": 32266,
+      "outside": 0,
+      "maxX": 0.6191105519019475,
+      "maxY": 0.8013405363203354,
+      "width": 360,
+      "height": 273,
+      "aspect": 1.3186813186813187
+    },
+    "initial-mobile": {
+      "vertices": 32266,
+      "outside": 0,
+      "maxX": 0.6800171575973175,
+      "maxY": 0.6618674528608575,
+      "width": 360,
+      "height": 273,
+      "aspect": 1.3186813186813187
+    },
+    "top-mobile": {
+      "vertices": 32266,
+      "outside": 0,
+      "maxX": 0.5515221071731505,
+      "maxY": 0.5509273185812547,
+      "width": 360,
+      "height": 273,
+      "aspect": 1.3186813186813187
+    },
+    "release-mobile": {
+      "vertices": 32266,
+      "outside": 0,
+      "maxX": 0.5458212245210103,
+      "maxY": 0.5616353071376501,
+      "width": 360,
+      "height": 273,
+      "aspect": 1.3186813186813187
+    }
+  },
+  "before_axe": {
+    "1440/initial": {
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+          "nodes": [
+            {
+              "target": [
+                ".quickstats > div:nth-child(1) > span"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.45 (foreground color: #607175, background color: #f0f0ea, font size: 8.3pt (11px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                ".quickstats > div:nth-child(2) > span"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.45 (foreground color: #607175, background color: #f0f0ea, font size: 8.3pt (11px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                ".quickstats > div:nth-child(3) > span"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.45 (foreground color: #607175, background color: #f0f0ea, font size: 8.3pt (11px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                "#studio > .sectionhead > p"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.45 (foreground color: #607175, background color: #f0f0ea, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                "#viewer-note"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.45 (foreground color: #607175, background color: #f0f0ea, font size: 8.3pt (11px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                "button[data-case=\"compact\"] > span > small"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.13 (foreground color: #607175, background color: #e7e8e0, font size: 6.8pt (9px), font weight: bold). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                "button[data-case=\"wide\"] > span > small"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.13 (foreground color: #607175, background color: #e7e8e0, font size: 6.8pt (9px), font weight: bold). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                "div:nth-child(1) > dt"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.13 (foreground color: #607175, background color: #e7e8e0, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                "div:nth-child(2) > dt"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.13 (foreground color: #607175, background color: #e7e8e0, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                "div:nth-child(3) > dt"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.13 (foreground color: #607175, background color: #e7e8e0, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                "div:nth-child(4) > dt"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.13 (foreground color: #607175, background color: #e7e8e0, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                "div:nth-child(5) > dt"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.13 (foreground color: #607175, background color: #e7e8e0, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                "aside > .fine"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.13 (foreground color: #607175, background color: #e7e8e0, font size: 8.3pt (11px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                "#mechanism > .sectionhead > p"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.45 (foreground color: #607175, background color: #f0f0ea, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                ".exploded > figcaption"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.65 (foreground color: #607175, background color: #dadbd2, font size: 8.3pt (11px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                "article:nth-child(1) > div > p"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.45 (foreground color: #607175, background color: #f0f0ea, font size: 9.8pt (13px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                "article:nth-child(2) > div > p"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.45 (foreground color: #607175, background color: #f0f0ea, font size: 9.8pt (13px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                "article:nth-child(3) > div > p"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.45 (foreground color: #607175, background color: #f0f0ea, font size: 9.8pt (13px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                "article:nth-child(4) > div > p"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.45 (foreground color: #607175, background color: #f0f0ea, font size: 9.8pt (13px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                "figure:nth-child(1) > figcaption > span"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.9 (foreground color: #607175, background color: #e1e2d9, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                "figure:nth-child(2) > figcaption > span"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.9 (foreground color: #607175, background color: #e1e2d9, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                ".final > p"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.45 (foreground color: #607175, background color: #f0f0ea, font size: 9.8pt (13px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                "footer > span"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.45 (foreground color: #607175, background color: #f0f0ea, font size: 8.3pt (11px), font weight: normal). Expected contrast ratio of 4.5:1"
+            }
+          ]
+        }
+      ],
+      "passes": 24,
+      "incomplete": [
+        "color-contrast"
+      ]
+    },
+    "1440/3d": {
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+          "nodes": [
+            {
+              "target": [
+                ".quickstats > div:nth-child(1) > span"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.45 (foreground color: #607175, background color: #f0f0ea, font size: 8.3pt (11px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                ".quickstats > div:nth-child(2) > span"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.45 (foreground color: #607175, background color: #f0f0ea, font size: 8.3pt (11px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                ".quickstats > div:nth-child(3) > span"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.45 (foreground color: #607175, background color: #f0f0ea, font size: 8.3pt (11px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                "#studio > .sectionhead > p"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.45 (foreground color: #607175, background color: #f0f0ea, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                "#viewer-note"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.45 (foreground color: #607175, background color: #f0f0ea, font size: 8.3pt (11px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                "button[data-case=\"compact\"] > span > small"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.13 (foreground color: #607175, background color: #e7e8e0, font size: 6.8pt (9px), font weight: bold). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                "button[data-case=\"wide\"] > span > small"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.13 (foreground color: #607175, background color: #e7e8e0, font size: 6.8pt (9px), font weight: bold). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                "div:nth-child(1) > dt"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.13 (foreground color: #607175, background color: #e7e8e0, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                "div:nth-child(2) > dt"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.13 (foreground color: #607175, background color: #e7e8e0, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                "div:nth-child(3) > dt"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.13 (foreground color: #607175, background color: #e7e8e0, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                "div:nth-child(4) > dt"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.13 (foreground color: #607175, background color: #e7e8e0, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                "div:nth-child(5) > dt"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.13 (foreground color: #607175, background color: #e7e8e0, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                "aside > .fine"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.13 (foreground color: #607175, background color: #e7e8e0, font size: 8.3pt (11px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                "#mechanism > .sectionhead > p"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.45 (foreground color: #607175, background color: #f0f0ea, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                ".exploded > figcaption"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.65 (foreground color: #607175, background color: #dadbd2, font size: 8.3pt (11px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                "article:nth-child(1) > div > p"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.45 (foreground color: #607175, background color: #f0f0ea, font size: 9.8pt (13px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                "article:nth-child(2) > div > p"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.45 (foreground color: #607175, background color: #f0f0ea, font size: 9.8pt (13px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                "article:nth-child(3) > div > p"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.45 (foreground color: #607175, background color: #f0f0ea, font size: 9.8pt (13px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                "article:nth-child(4) > div > p"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.45 (foreground color: #607175, background color: #f0f0ea, font size: 9.8pt (13px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                "figure:nth-child(1) > figcaption > span"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.9 (foreground color: #607175, background color: #e1e2d9, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                "figure:nth-child(2) > figcaption > span"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.9 (foreground color: #607175, background color: #e1e2d9, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                ".final > p"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.45 (foreground color: #607175, background color: #f0f0ea, font size: 9.8pt (13px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                "footer > span"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.45 (foreground color: #607175, background color: #f0f0ea, font size: 8.3pt (11px), font weight: normal). Expected contrast ratio of 4.5:1"
+            }
+          ]
+        }
+      ],
+      "passes": 25,
+      "incomplete": [
+        "color-contrast"
+      ]
+    },
+    "390/initial": {
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+          "nodes": [
+            {
+              "target": [
+                ".quickstats > div:nth-child(1) > span"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.45 (foreground color: #607175, background color: #f0f0ea, font size: 7.5pt (10px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                ".quickstats > div:nth-child(2) > span"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.45 (foreground color: #607175, background color: #f0f0ea, font size: 7.5pt (10px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                ".quickstats > div:nth-child(3) > span"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.45 (foreground color: #607175, background color: #f0f0ea, font size: 7.5pt (10px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                "#studio > .sectionhead > p"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.45 (foreground color: #607175, background color: #f0f0ea, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                "#viewer-note"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.45 (foreground color: #607175, background color: #f0f0ea, font size: 8.3pt (11px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                "button[data-case=\"compact\"] > span > small"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.13 (foreground color: #607175, background color: #e7e8e0, font size: 6.8pt (9px), font weight: bold). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                "button[data-case=\"wide\"] > span > small"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.13 (foreground color: #607175, background color: #e7e8e0, font size: 6.8pt (9px), font weight: bold). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                "div:nth-child(1) > dt"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.13 (foreground color: #607175, background color: #e7e8e0, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                "div:nth-child(2) > dt"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.13 (foreground color: #607175, background color: #e7e8e0, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                "div:nth-child(3) > dt"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.13 (foreground color: #607175, background color: #e7e8e0, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                "div:nth-child(4) > dt"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.13 (foreground color: #607175, background color: #e7e8e0, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                "div:nth-child(5) > dt"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.13 (foreground color: #607175, background color: #e7e8e0, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                "aside > .fine"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.13 (foreground color: #607175, background color: #e7e8e0, font size: 8.3pt (11px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                "#mechanism > .sectionhead > p"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.45 (foreground color: #607175, background color: #f0f0ea, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                ".exploded > figcaption"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.65 (foreground color: #607175, background color: #dadbd2, font size: 8.3pt (11px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                "article:nth-child(1) > div > p"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.45 (foreground color: #607175, background color: #f0f0ea, font size: 9.8pt (13px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                "article:nth-child(2) > div > p"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.45 (foreground color: #607175, background color: #f0f0ea, font size: 9.8pt (13px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                "article:nth-child(3) > div > p"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.45 (foreground color: #607175, background color: #f0f0ea, font size: 9.8pt (13px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                "article:nth-child(4) > div > p"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.45 (foreground color: #607175, background color: #f0f0ea, font size: 9.8pt (13px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                "figure:nth-child(1) > figcaption > span"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.9 (foreground color: #607175, background color: #e1e2d9, font size: 7.5pt (10px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                "figure:nth-child(2) > figcaption > span"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.9 (foreground color: #607175, background color: #e1e2d9, font size: 7.5pt (10px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                ".final > p"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.45 (foreground color: #607175, background color: #f0f0ea, font size: 9.8pt (13px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                "footer > span"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.45 (foreground color: #607175, background color: #f0f0ea, font size: 8.3pt (11px), font weight: normal). Expected contrast ratio of 4.5:1"
+            }
+          ]
+        }
+      ],
+      "passes": 24,
+      "incomplete": [
+        "color-contrast"
+      ]
+    },
+    "390/3d": {
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+          "nodes": [
+            {
+              "target": [
+                ".quickstats > div:nth-child(1) > span"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.45 (foreground color: #607175, background color: #f0f0ea, font size: 7.5pt (10px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                ".quickstats > div:nth-child(2) > span"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.45 (foreground color: #607175, background color: #f0f0ea, font size: 7.5pt (10px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                ".quickstats > div:nth-child(3) > span"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.45 (foreground color: #607175, background color: #f0f0ea, font size: 7.5pt (10px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                "#studio > .sectionhead > p"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.45 (foreground color: #607175, background color: #f0f0ea, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                "#viewer-note"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.45 (foreground color: #607175, background color: #f0f0ea, font size: 8.3pt (11px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                "button[data-case=\"compact\"] > span > small"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.13 (foreground color: #607175, background color: #e7e8e0, font size: 6.8pt (9px), font weight: bold). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                "button[data-case=\"wide\"] > span > small"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.13 (foreground color: #607175, background color: #e7e8e0, font size: 6.8pt (9px), font weight: bold). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                "div:nth-child(1) > dt"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.13 (foreground color: #607175, background color: #e7e8e0, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                "div:nth-child(2) > dt"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.13 (foreground color: #607175, background color: #e7e8e0, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                "div:nth-child(3) > dt"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.13 (foreground color: #607175, background color: #e7e8e0, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                "div:nth-child(4) > dt"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.13 (foreground color: #607175, background color: #e7e8e0, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                "div:nth-child(5) > dt"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.13 (foreground color: #607175, background color: #e7e8e0, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                "aside > .fine"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.13 (foreground color: #607175, background color: #e7e8e0, font size: 8.3pt (11px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                "#mechanism > .sectionhead > p"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.45 (foreground color: #607175, background color: #f0f0ea, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                ".exploded > figcaption"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.65 (foreground color: #607175, background color: #dadbd2, font size: 8.3pt (11px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                "article:nth-child(1) > div > p"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.45 (foreground color: #607175, background color: #f0f0ea, font size: 9.8pt (13px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                "article:nth-child(2) > div > p"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.45 (foreground color: #607175, background color: #f0f0ea, font size: 9.8pt (13px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                "article:nth-child(3) > div > p"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.45 (foreground color: #607175, background color: #f0f0ea, font size: 9.8pt (13px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                "article:nth-child(4) > div > p"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.45 (foreground color: #607175, background color: #f0f0ea, font size: 9.8pt (13px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                "figure:nth-child(1) > figcaption > span"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.9 (foreground color: #607175, background color: #e1e2d9, font size: 7.5pt (10px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                "figure:nth-child(2) > figcaption > span"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.9 (foreground color: #607175, background color: #e1e2d9, font size: 7.5pt (10px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                ".final > p"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.45 (foreground color: #607175, background color: #f0f0ea, font size: 9.8pt (13px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                "footer > span"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.45 (foreground color: #607175, background color: #f0f0ea, font size: 8.3pt (11px), font weight: normal). Expected contrast ratio of 4.5:1"
+            }
+          ]
+        }
+      ],
+      "passes": 25,
+      "incomplete": [
+        "color-contrast"
+      ]
+    }
+  },
+  "after_axe": {
+    "1440/initial": {
+      "violations": [],
+      "passes": 24,
+      "incomplete": [
+        "color-contrast"
+      ]
+    },
+    "1440/3d": {
+      "violations": [],
+      "passes": 25,
+      "incomplete": [
+        "color-contrast"
+      ]
+    },
+    "390/initial": {
+      "violations": [],
+      "passes": 24,
+      "incomplete": [
+        "color-contrast"
+      ]
+    },
+    "390/3d": {
+      "violations": [],
+      "passes": 25,
+      "incomplete": [
+        "color-contrast"
+      ]
+    }
+  },
+  "limitations": "Real Chromium/ANGLE SwiftShader over local project-prefix HTTP; dimensions emulate mobile, not physical devices or full WCAG compliance."
+}

@@ -1,0 +1,16 @@
+CAD dependency cache unavailable; cache files not saved.
+See also issue https://github.com/mozman/ezdxf/issues/923.
+test_boolean_and_numeric_exception_contract (__main__.Audit.test_boolean_and_numeric_exception_contract) ... ok
+test_domain_parity (__main__.Audit.test_domain_parity) ... ok
+test_failed_step_keeps_existing_empty_directory (__main__.Audit.test_failed_step_keeps_existing_empty_directory) ... cadquery/utils.py:82: FutureWarning: save will be removed in the next release.
+  warn(f"{f.__name__} will be removed in the next release.", FutureWarning)
+ok
+test_new_simultaneous_gate (__main__.Audit.test_new_simultaneous_gate) ... ok
+test_nonempty_and_file_destinations_not_modified (__main__.Audit.test_nonempty_and_file_destinations_not_modified) ... ok
+test_unique_zip_atomic_no_clobber (__main__.Audit.test_unique_zip_atomic_no_clobber) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 18.447s
+
+OK
+ALIGN domain: 1216 cases, 252 accepted / 964 rejected, parity

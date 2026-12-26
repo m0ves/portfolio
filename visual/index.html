@@ -7,10 +7,10 @@
   <meta name="description" content="FORM 01 / Optical study. Авторский 3D-этюд Евгения Молдованова: предметное моделирование, материалы и студийный свет. Рендер, интерактивная модель и исходная сцена.">
   <title>FORM 01 · 3D-графика — Молдованов</title>
   <link rel="icon" href="../assets/mark.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="../shared/common.css?v=428f5ecd6a59136db5df260f">
-  <link rel="stylesheet" href="style.css?v=bf1b8548282b5af86f11ca38">
-  <script src="../shared/common.js?v=809642045de72012dabfdc99" defer></script>
-  <script src="app.js?v=0da5089cf21a7f37e3f451d1" defer></script>
+  <link rel="stylesheet" href="../shared/common.css?v=8b410a61dcf94b93283ddc10">
+  <link rel="stylesheet" href="style.css?v=7cee0c3b665167f7df283514">
+  <script src="../shared/common.js?v=af2dec22994bfca80c3b6ef0" defer></script>
+  <script src="app.js?v=3f1395cd5c8decde8a9f34f9" defer></script>
 </head>
 <body class="visual-page" data-category="visual">
   <header id="global-nav"></header>
@@ -45,10 +45,10 @@
     </section>
   </main>
 
-  <dialog class="render-viewer" id="render-viewer" aria-labelledby="viewer-title">
+  <dialog class="render-viewer" id="render-viewer" aria-labelledby="viewer-title" aria-describedby="viewer-instructions">
     <div class="viewer-toolbar"><h2 id="viewer-title">FORM 01 <span>/ Рендер в деталях</span></h2><button type="button" id="viewer-close" aria-label="Закрыть увеличенный рендер">Закрыть <span aria-hidden="true">×</span></button></div>
     <div class="viewer-canvas" id="viewer-canvas"><img id="viewer-image" src="../assets/camera-studio.webp" alt="Полный исходный рендер FORM 01 с управляемым увеличением" width="2400" height="1700" draggable="false"></div>
-    <div class="viewer-bottom"><label for="viewer-zoom">Масштаб <output id="viewer-scale" for="viewer-zoom">100%</output></label><input id="viewer-zoom" type="range" min="100" max="250" value="100" step="5"><button type="button" id="viewer-reset">Весь кадр</button><p>Потяните кадр, чтобы рассмотреть детали.</p></div>
+    <div class="viewer-bottom"><label for="viewer-zoom">Масштаб <output id="viewer-scale" for="viewer-zoom">100%</output></label><input id="viewer-zoom" type="range" min="100" max="250" value="100" step="5"><button type="button" id="viewer-reset">Весь кадр</button><p id="viewer-instructions">Перетаскивайте кадр или используйте стрелки; + и − меняют масштаб, 0 возвращает весь кадр.</p></div>
   </dialog>
 </body>
 </html>

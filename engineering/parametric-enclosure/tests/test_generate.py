@@ -5,6 +5,8 @@ import unittest
 ROOT=Path(__file__).resolve().parents[1]
 sys.path.insert(0,str(ROOT))
 from generate import validate,build,validate_geometry,ConfigError
+from unittest.mock import patch
+import generate as module
 
 def read(name="compact"):
     return json.loads((ROOT/"examples"/(name+".json")).read_text())
@@ -60,4 +62,32 @@ class Contract(unittest.TestCase):
             result=subprocess.run([sys.executable,str(ROOT/"generate.py"),str(ROOT/"examples"/"compact.json"),"--out",d],capture_output=True)
             self.assertEqual(result.returncode,4)
             self.assertEqual(p.read_text(),"unchanged")
+    def test_huge_integer_rejected_cleanly(self): self.assert_reject(lambda c:c.update(width=10**400))
+    def test_existing_file_and_symlink_are_not_output_dirs(self):
+        with tempfile.TemporaryDirectory() as d:
+            base=Path(d); keep=base/"keep.txt";keep.write_text("unchanged")
+            empty=base/"empty";empty.mkdir();link=base/"link";outs=[keep]
+            try:
+                link.symlink_to(empty,target_is_directory=True)
+            except OSError:
+                # Windows without Developer Mode may deny symlink creation.
+                pass
+            else:
+                outs.append(link)
+            for out in outs:
+                run=subprocess.run([sys.executable,str(ROOT/"generate.py"),str(ROOT/"examples"/"compact.json"),"--out",str(out)],capture_output=True,text=True)
+                self.assertEqual(run.returncode,4,run.stderr)
+                self.assertNotIn("Traceback",run.stderr)
+            self.assertEqual(keep.read_text(),"unchanged");self.assertFalse(any(empty.iterdir()))
+    def test_step_reimport_failure_does_not_publish_partial_package(self):
+        with tempfile.TemporaryDirectory() as d:
+            base=Path(d);out=base/"out";out.mkdir()
+            with patch.object(sys,"argv",[str(ROOT/"generate.py"),str(ROOT/"examples"/"compact.json"),"--out",str(out)]), patch.object(module,"reimport_step",return_value={"passed":False}):
+                self.assertEqual(module.main(),5)
+            self.assertFalse(any(out.iterdir()))
+            self.assertEqual(list(base.iterdir()),[out])
+    def test_minimum_body_new_geometry(self):
+        c=read("compact");c.update(width=130,depth=100,height=48,base=3,wall=3,lid=2.4,panel=2.4,clearance=.15,front=[],rear=[])
+        c["vent"].update(banks=0,slots=0);c["tray"].update(pitch_x=50,pitch_y=35,thickness=1.8,standoff=5)
+        v,parts=build(c);self.assertTrue(validate_geometry(v,parts)["passed"])
 if __name__=="__main__":unittest.main(verbosity=2)

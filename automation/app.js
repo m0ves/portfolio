@@ -32,6 +32,7 @@
   const state={scenario:'intake',choice:null,detail:null,node:0};
   const icons=['?','+','=','✓'];
   function button(text,handler){const el=document.createElement('button');el.type='button';el.textContent=text;el.addEventListener('click',handler);return el;}
+  function focusFirstReply(){ $('#replies button')?.focus(); }
   function activeChoice(){const scenario=scenarios[state.scenario];return scenario.choices[state.choice] || Object.values(scenario.choices)[0];}
   function showNode(index){
     state.node=index;
@@ -64,14 +65,19 @@
     $('#replies').replaceChildren(...scenario.details.map(label=>button(label,()=>selectDetail(label))));
     $('#chat-progress').textContent='Остался один ответ';
     updateResult();updateRoute();
+    focusFirstReply();
   }
   function selectDetail(label){
     state.detail=label;state.node=2;
     $('#detail-answer').textContent=label;$('#detail-message').hidden=false;
     $('#final-answer').textContent='Вводные собраны. Карточка готова: '+activeChoice().next.toLowerCase()+'.';$('#final-message').hidden=false;
-    $('#replies').replaceChildren(button('Посмотреть карточку',()=>$('#result-title').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',block:'center'})));
+    $('#replies').replaceChildren(button('Посмотреть карточку',()=>{
+      $('#result-title').focus({preventScroll:true});
+      $('#result-title').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',block:'center'});
+    }));
     $('#chat-progress').textContent='Разговор завершён';
     updateResult();updateRoute();
+    focusFirstReply();
   }
   function updateResult(){
     const scenario=scenarios[state.scenario],choice=activeChoice();
@@ -94,9 +100,9 @@
   document.querySelectorAll('[data-scenario]').forEach(el=>el.addEventListener('click',()=>{
     state.scenario=el.dataset.scenario;
     document.querySelectorAll('[data-scenario]').forEach(other=>{const active=other===el;other.classList.toggle('is-active',active);other.setAttribute('aria-pressed',String(active));});
-    reset();$('#conversation').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',block:'start'});
+    reset();$('#conversation-title').focus({preventScroll:true});$('#conversation').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',block:'start'});
   }));
-  $('#reset-chat').addEventListener('click',reset);
+  $('#reset-chat').addEventListener('click',()=>{reset();focusFirstReply();});
   $('#download-result').addEventListener('click',()=>{
     if(!state.detail) return;
     const scenario=scenarios[state.scenario],choice=activeChoice();

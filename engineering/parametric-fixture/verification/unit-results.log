@@ -1,4 +1,4 @@
-Cannot create cache home directory: '/home/agent/.cache/ezdxf', cache files will not be saved.
+CAD dependency cache unavailable; cache files not saved.
 See also issue https://github.com/mozman/ezdxf/issues/923.
 test_15_distinct_parameter_geometry (__main__.Geometry.test_15_distinct_parameter_geometry) ... ok
 test_16_positive_overlap_rejected (__main__.Geometry.test_16_positive_overlap_rejected) ... ok
@@ -22,6 +22,6 @@ test_13_insufficient_Y (__main__.Inputs.test_13_insufficient_Y) ... ok
 test_14_numeric_float_accepted (__main__.Inputs.test_14_numeric_float_accepted) ... ok
 
 ----------------------------------------------------------------------
-Ran 20 tests in 9.101s
+Ran 20 tests in 8.078s
 
 OK

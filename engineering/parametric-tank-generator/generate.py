@@ -1,5 +1,5 @@
 """Generate named solids and STEP for a demonstration family of reservoirs."""
-import argparse, itertools, json, math, sys
+import argparse, itertools, json, math, os, shutil, sys, tempfile
 from pathlib import Path
 import cadquery as cq
 
@@ -31,25 +31,52 @@ def outline(port):
     k,r=port["kind"],port["size"]
     return math.hypot(r/2,r*.46) if k=="lid" else (r+8 if k in {"tower","cap"} else r)
 
+def bounded(value, lo, hi, label):
+    # Compare against a bounded interval *before* converting huge JSON integers
+    # to double precision. Booleans must not masquerade as dimensions.
+    if type(value) not in (int,float) or not lo <= value <= hi or not math.isfinite(value):
+        raise ValueError(f"{label}: число от {lo:g} до {hi:g}")
+    return value
+
+
 def check_inputs(p):
-    for k in ("length","width","height","corner_radius","wall"):
-        if type(p[k]) not in (int,float) or not math.isfinite(p[k]) or p[k]<=0:
-            raise ValueError(f"{k}: нужно положительное число")
-    L,W,H,R,t=(p[k] for k in ("length","width","height","corner_radius","wall"))
-    if not (L>=420 and W>=200 and H>=150 and 1<=t<=10 and t+5<R<min(W,H)/2-12):
-        raise ValueError("Габариты вне диапазона демонстрационного шаблона")
+    required={"length","width","height","corner_radius","wall"}
+    optional={"trim_rings","mounts","side_cap","end_plug","top"}
+    if not isinstance(p,dict) or not required<=p.keys() or not p.keys()<=required|optional:
+        raise ValueError("JSON: обязательные размеры и только документированные ключи")
+    L=bounded(p["length"],420,5000,"length")
+    W=bounded(p["width"],200,5000,"width")
+    H=bounded(p["height"],150,5000,"height")
+    t=bounded(p["wall"],1,10,"wall")
+    R=bounded(p["corner_radius"],11,min(W,H)/2-12,"corner_radius")
+    # The inset ring uses R-10.5, which failed in OCCT for the old R=7
+    # accepted by the preliminary range. Leave at least 0.5 mm radius.
+    if not(t+5<R<min(W,H)/2-12):
+        raise ValueError("corner_radius: wall+5 < R < min(width,height)/2−12")
     for k in ("trim_rings","mounts","side_cap","end_plug"):
         if type(p.get(k,False)) is not bool: raise ValueError(f"{k}: ожидается true/false")
-    if len(p.get("top",[]))>24: raise ValueError("Не более 24 верхних узлов")
+    if p.get("side_cap"):
+        z=H*.71
+        # The cutter is normal to the flat side. On curvature the original
+        # t+2 cutter did not traverse the shell and the bore could be blocked.
+        if z-39<R or z+39>H-R:
+            raise ValueError("side_cap: посадочная окружность должна целиком лежать на плоской боковине")
+        if not p.get("trim_rings") and z-39 < H*.46+2.4:
+            raise ValueError("side_cap: посадочная окружность пересекает декоративный продольный шов")
+    top=p.get("top",[])
+    if not isinstance(top,list) or len(top)>24:
+        raise ValueError("top: массив из не более 24 верхних узлов")
     zones=[]
-    for i,port in enumerate(p.get("top",[]),1):
-        for k in ("u","y","size"):
-            if type(port[k]) not in (int,float) or not math.isfinite(port[k]):
-                raise ValueError(f"Верхний узел {i}: неверное число {k}")
-        k,s=port["kind"],port["size"]
-        if k not in {"lid","flange","tower","cap","port"}: raise ValueError(f"Неизвестный узел {k}")
-        if not (8 if k=="port" else 24)<=s<=83: raise ValueError(f"Неверный размер узла {i}")
-        x,y=(port["u"]-.5)*L,port["y"]
+    for i,port in enumerate(top,1):
+        if not isinstance(port,dict) or set(port)!={"kind","u","y","size"}:
+            raise ValueError(f"Верхний узел {i}: ожидаются kind, u, y, size")
+        k=port["kind"]
+        if not isinstance(k,str) or k not in {"lid","flange","tower","cap","port"}:
+            raise ValueError(f"Верхний узел {i}: неизвестный kind")
+        s=bounded(port["size"],8 if k=="port" else 24,83,f"Верхний узел {i}.size")
+        u=bounded(port["u"],0,1,f"Верхний узел {i}.u")
+        y=bounded(port["y"],-W/2,W/2,f"Верхний узел {i}.y")
+        x=(u-.5)*L
         a,b=((s/2,s*.46) if k=="lid" else (outline(port),outline(port)))
         if abs(x)+a>L/2-(46 if p.get("trim_rings") else 8) or abs(y)+b>W/2-R-2:
             raise ValueError(f"Узел {i} не помещается на плоской части крышки")
@@ -57,6 +84,7 @@ def check_inputs(p):
             if abs(x-xx)<a+aa+2 and abs(y-yy)<b+bb+2:
                 raise ValueError(f"Узлы {j} и {i} слишком близко")
         zones.append((i,x,y,a,b))
+
 
 def build(p):
     check_inputs(p)
@@ -177,9 +205,55 @@ def verify(parts, p):
     dims=[bb.xlen,bb.ylen,bb.zlen]
     if any(abs(a-p[k])>1e-4 for a,k in zip(dims,("length","width","height"))):
         raise ValueError("Не совпадают габариты корпуса")
+    # Verify the actual shell openness, not the top-node count. These
+    # probes concern only openings in the shell, not hydraulic function.
+    L,W,H,R,t=(p[k] for k in ("length","width","height","corner_radius","wall"))
+    probes=[]
+    def probe(name,tool):
+        residual=abs(body.intersect(tool).Volume())
+        probes.append({"opening":name,"residual_mm3":residual,"pass":residual<=.001})
+    for i,q in enumerate(p.get("top",[]),1):
+        k,s=q["kind"],q["size"]
+        x,y=(q["u"]-.5)*L,q["y"]
+        if k=="lid":
+            tool=plate(s*.62-.2,s*.55-.2,t+2,2.9,x,y,H-t-1)
+        else:
+            bore=s*(.39 if k=="port" else (.61 if k=="flange" else .50))
+            tool=cyl(bore-.1,t+2,x,y,H-t-1)
+        probe(f"top-{i:02d}-{k}",tool)
+    if p.get("side_cap"):
+        # A long cylinder covers any curved-shell residual that the old
+        # nominal-thickness cutter failed to remove.
+        probe("side-cap",cyl(19.8,R+t+3,L*.15,-W/2-1,H*.71,(0,1,0)))
+    if any(not q["pass"] for q in probes):
+        raise ValueError(f"Перекрытые отверстия оболочки, мм³: {[q for q in probes if not q['pass']]}")
     return {"solids":len(parts),"body_mm":[round(v,5) for v in dims],
             "pairs_tested":len(pairs),"collisions":collisions,
-            "total_volume_mm3":round(sum(s.Volume() for _,s,_ in parts),3)}
+            "total_volume_mm3":round(sum(s.Volume() for _,s,_ in parts),3),
+            "shell_opening_probes":probes,
+            "scope":"Demonstration geometry only; no pressure or manufacturing certification."}
+
+def bounds(s):
+    b=s.BoundingBox()
+    return [b.xmin,b.ymin,b.zmin,b.xmax,b.ymax,b.zmax]
+
+def reimport_step(path,parts,report):
+    solids=cq.importers.importStep(str(path)).solids().vals()
+    if len(solids)!=len(parts) or not all(s.isValid() for s in solids): raise ValueError("Проверка импорта STEP не пройдена")
+    remain=[(s.Volume(),bounds(s)) for s in solids]
+    max_v=max_b=0.0
+    for name,s,_ in parts:
+        v,b=s.Volume(),bounds(s)
+        matches=[(i,abs(vi-v),max(abs(x-y) for x,y in zip(b,bi))) for i,(vi,bi) in enumerate(remain)
+                 if abs(vi-v)<=.05 and max(abs(x-y) for x,y in zip(b,bi))<=1e-4]
+        if len(matches)!=1: raise ValueError(f"Не совпадают объём и положение STEP-тела {name}")
+        i,dv,db=matches[0]
+        remain.pop(i);max_v=max(max_v,dv);max_b=max(max_b,db)
+    dv=abs(sum(s.Volume() for s in solids)-report["total_volume_mm3"])
+    if dv>0.05: raise ValueError(f"Изменилась суммарная геометрия STEP: {dv:.3f} мм³")
+    return {"step_reopened_valid":len(solids),"step_volume_delta_mm3":round(dv,4),
+            "step_max_body_volume_delta_mm3":max_v,"step_max_body_bbox_delta_mm":max_b}
+
 
 def write_mesh(parts,path):
     out=[]
@@ -194,23 +268,44 @@ def main():
     parser.add_argument("--mesh",type=Path,help="optional tessellation for the demonstration render")
     args=parser.parse_args()
     try:
+        targets=[args.output,args.output.with_suffix(".check.json")]
+        if args.mesh: targets.append(args.mesh)
+        paths=[x.resolve() for x in targets]
+        if len(set(paths))!=len(paths) or args.config.resolve() in paths:
+            raise ValueError("Входной JSON, STEP, отчёт и mesh должны быть разными файлами")
+        if any(os.path.lexists(x) for x in targets):
+            raise ValueError("Результат уже существует; укажите новое имя файла")
         p=json.loads(args.config.read_text(encoding="utf-8-sig"))
         parts=build(p)
         report=verify(parts,p)
-        args.output.parent.mkdir(parents=True,exist_ok=True)
-        a=cq.Assembly(name=args.output.stem)
-        for n,s,c in parts: a.add(s,name=n,color=cq.Color(*c))
-        a.export(str(args.output),exportType="STEP")
-        solids=cq.importers.importStep(str(args.output)).solids().vals()
-        if len(solids)!=len(parts) or not all(s.isValid() for s in solids): raise ValueError("Проверка импорта STEP не пройдена")
-        dv=abs(sum(s.Volume() for s in solids)-report["total_volume_mm3"])
-        if dv>0.05: raise ValueError(f"Изменилась суммарная геометрия STEP: {dv:.3f} мм³")
-        report["step_reopened_valid"]=len(solids)
-        report["step_volume_delta_mm3"]=round(dv,4)
-        args.output.with_suffix(".check.json").write_text(json.dumps(report,indent=2),encoding="utf-8")
-        if args.mesh: write_mesh(parts,args.mesh)
+        # Keep the known-good outputs untouched until all checks pass.
+        with tempfile.TemporaryDirectory(prefix="tank-validated-") as work:
+            stage=Path(work)
+            staged=[stage/"assembly.step",stage/"assembly.check.json"]
+            a=cq.Assembly(name=args.output.stem)
+            for n,s,c in parts: a.add(s,name=n,color=cq.Color(*c))
+            a.export(str(staged[0]),exportType="STEP")
+            report.update(reimport_step(staged[0],parts,report))
+            staged[1].write_text(json.dumps(report,indent=2),encoding="utf-8")
+            if args.mesh:
+                staged.append(stage/"mesh.json")
+                write_mesh(parts,staged[-1])
+            created=[]
+            try:
+                for source,target in zip(staged,targets):
+                    target.parent.mkdir(parents=True,exist_ok=True)
+                    # Exclusive create also protects against a race after the
+                    # preliminary existence check, unlike ordinary write_text.
+                    with source.open("rb") as src,target.open("xb") as dst:
+                        created.append(target)
+                        shutil.copyfileobj(src,dst)
+            except Exception:
+                for target in created: target.unlink(missing_ok=True)
+                raise
         print(json.dumps(report,ensure_ascii=False))
-    except (ValueError,TypeError,KeyError,AttributeError) as exc:
-        print(f"Ошибка: {exc}",file=sys.stderr);return 2
+    except Exception as exc:
+        # CLI boundary: invalid JSON, file failures and OCCT modeling errors
+        # are all controlled nonzero exits with type and diagnostic.
+        print(f"Ошибка ({type(exc).__name__}): {exc}",file=sys.stderr);return 2
     return 0
 if __name__=="__main__": raise SystemExit(main())

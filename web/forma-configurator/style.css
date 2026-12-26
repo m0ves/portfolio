@@ -1,5 +1,5 @@
 @font-face{font-family:Onest;src:url("../../shared/fonts/onest.woff2") format("woff2");font-style:normal;font-weight:100 900;font-display:swap}
-:root{color-scheme:light;--paper:#f5f2ec;--panel:#faf9f5;--ink:#262920;--sub:#62675b;--line:#d6d5ca;--green:#25362c;--olive:#b6b8a4;--accent:#a75f41;--stage:#e5e2d9;--sans:Onest,"Segoe UI",Arial,sans-serif;--serif:Georgia,"Times New Roman",serif}
+:root{color-scheme:light;--paper:#f5f2ec;--panel:#faf9f5;--ink:#262920;--sub:#62675b;--line:#d6d5ca;--green:#25362c;--olive:#b6b8a4;--accent:#995437;--stage:#e5e2d9;--sans:Onest,"Segoe UI",Arial,sans-serif;--serif:Georgia,"Times New Roman",serif}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
 body{margin:0;color:var(--ink);font:400 14px/1.5 var(--sans);background:var(--paper)}
@@ -170,3 +170,38 @@ dialog::backdrop{background:#1d211d8c;backdrop-filter:blur(3px)}
 @media(max-width:720px){.compact-estimate{font-size:17px}.mobile-model-link{display:block;text-align:right;font-size:12px;padding:8px 0;color:var(--green);text-decoration:underline;text-underline-offset:3px}.visual-footnote span:last-child{text-align:right}}
 @media(max-width:365px){.visual-footnote span:last-child{text-align:left}.compact-estimate{font-size:15px}}
 @media(max-width:720px){.poster{object-fit:contain;object-position:center 0;background:#e6e3db}}
+
+/* Keep the model itself unobstructed, especially at narrow widths. In the previous
+   stage overlay the right/front foot and poster legs were behind the toolbar. */
+.stage{display:flex;flex-direction:column;aspect-ratio:auto;min-height:0;background:#e6e3db}
+.stage-backdrop{display:none}
+.surface{position:relative;inset:auto;flex:none;width:100%;aspect-ratio:1.2;min-height:0;background:radial-gradient(ellipse at 38% 25%,#f0ece1 0%,#e0ddd4 60%,#d1d1c8 100%)}
+.poster{object-fit:contain;object-position:center;background:#e6e3db}
+.camera-controls{position:static;inset:auto;flex:none;width:100%;margin:0;justify-content:center;gap:6px;padding:6px;background:#f8f6f0;border:0;border-top:1px solid #d4d3c7;border-radius:0;box-shadow:none}
+.camera-button{min-width:44px;height:44px}
+.camera-button:first-child{min-width:66px}
+.stage-caption{position:static;inset:auto;flex:none;background:#f5f2eb;min-height:42px}
+.stage-caption>span:first-child{min-width:0;max-width:60%;white-space:normal}
+@media(min-width:1250px){.stage{min-height:0;aspect-ratio:auto}}
+@media(max-width:970px){.stage{min-height:0;aspect-ratio:auto}}
+@media(max-width:720px){
+ .stage{aspect-ratio:auto;min-height:0}
+ .surface{aspect-ratio:1.15}
+ .camera-controls{padding:5px;gap:4px}
+ .stage-caption{font-size:11px;gap:7px;padding:9px 10px}
+ .stage-caption>span:first-child{max-width:56%}
+ .visual-footnote{font-size:11px}
+ .secondary-actions button,.mobile-model-link,.text-button{min-height:44px;display:inline-flex;align-items:center}
+ .mobile-model-link{justify-content:flex-end}
+ .module-info small{font-size:11px}
+ .segment label span{height:44px}
+ .close-button{min-width:44px;min-height:44px}
+}
+@media(max-width:365px){
+ .camera-controls{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:2px}
+ .camera-button,.camera-button:first-child{min-width:0;width:100%;height:44px;padding:0 2px}
+ .camera-button:first-child{gap:2px;font-size:11px}.camera-symbol{font-size:13px}
+ .stage-caption{flex-wrap:wrap;justify-content:space-between;font-size:10px}
+ .stage-caption>span:first-child{max-width:none;flex:1 1 100%}
+ .stage-dim{flex:1 1 100%}
+}

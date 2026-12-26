@@ -1,0 +1,78 @@
+[
+  {
+    "id": "photo-1608198093002-ad4e005484ec",
+    "url": "https://images.unsplash.com/photo-1608198093002-ad4e005484ec?auto=format&fit=crop&w=1200&q=80",
+    "status": "ok",
+    "size": [
+      1200,
+      675
+    ],
+    "bytes": 152116,
+    "file": "photo-1608198093002-ad4e005484ec.webp",
+    "license": "https://unsplash.com/license",
+    "origin": "Ordinary Unsplash photo URL already referenced by pinned baseline; creator/model release not separately verified"
+  },
+  {
+    "id": "photo-1509440159596-0249088772ff",
+    "url": "https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=1600&q=80",
+    "status": "ok",
+    "size": [
+      1600,
+      1064
+    ],
+    "bytes": 402022,
+    "file": "photo-1509440159596-0249088772ff.webp",
+    "license": "https://unsplash.com/license",
+    "origin": "Ordinary Unsplash photo URL already referenced by pinned baseline; creator/model release not separately verified"
+  },
+  {
+    "id": "photo-1602505938589-3a2c8bc49181",
+    "url": "https://images.unsplash.com/photo-1602505938589-3a2c8bc49181?auto=format&fit=crop&w=1200&q=80",
+    "status": "ok",
+    "size": [
+      600,
+      900
+    ],
+    "bytes": 24890,
+    "file": "photo-1602505938589-3a2c8bc49181.webp",
+    "license": "https://unsplash.com/license",
+    "origin": "Ordinary Unsplash photo URL already referenced by pinned baseline; creator/model release not separately verified"
+  },
+  {
+    "id": "photo-1771556621626-353ce8ecb5e9",
+    "status": "ok",
+    "name": "tart",
+    "source": "https://unsplash.com/photos/berry-tart-with-red-glaze-and-mint-leaves-sE8YNvc-xlU",
+    "author": "Diana Díaz",
+    "url": "https://images.unsplash.com/photo-1771556621626-353ce8ecb5e9?auto=format&fit=crop&w=800&q=80",
+    "size": [
+      534,
+      800
+    ],
+    "bytes": 29240,
+    "file": "photo-1771556621626-353ce8ecb5e9.webp",
+    "license": "https://unsplash.com/license",
+    "origin": "New replacement verified on linked public Unsplash photo page"
+  },
+  {
+    "id": "photo-1554475659-9fd915c8f156",
+    "status": "ok",
+    "name": "baguette",
+    "source": "https://unsplash.com/photos/baguette-bread-bph0kUmAoXc",
+    "author": "Mae Mu",
+    "url": "https://images.unsplash.com/photo-1554475659-9fd915c8f156?auto=format&fit=crop&w=800&q=80",
+    "size": [
+      640,
+      800
+    ],
+    "bytes": 47334,
+    "file": "photo-1554475659-9fd915c8f156.webp",
+    "license": "https://unsplash.com/license",
+    "origin": "New replacement verified on linked public Unsplash photo page"
+  },
+  {
+    "file": "mark.svg",
+    "bytes": 241,
+    "origin": "Original vector authored for this repair; no stock image/AI generation or external font dependency."
+  }
+]

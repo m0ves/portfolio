@@ -1,0 +1,359 @@
+{
+  "engine": "Chromium local project-prefix, emulated viewports and DPR (720 CSS px/DPR 2 is 1440 physical at 200% equivalent, not native browser zoom).",
+  "passed": 65,
+  "total": 65,
+  "checks": [
+    {
+      "name": "malformed hash constructor routes to canonical board",
+      "ok": true
+    },
+    {
+      "name": "malformed hash __proto__ routes to canonical board",
+      "ok": true
+    },
+    {
+      "name": "malformed hash toString routes to canonical board",
+      "ok": true
+    },
+    {
+      "name": "browser back restores registry state",
+      "ok": true
+    },
+    {
+      "name": "browser forward restores analytics state",
+      "ok": true
+    },
+    {
+      "name": "cross-year due date includes 2027 visible and in title",
+      "ok": true
+    },
+    {
+      "name": "storage event is visible before a stale write",
+      "ok": true
+    },
+    {
+      "name": "drawer warns that stale update is in memory",
+      "ok": true
+    },
+    {
+      "name": "newer persisted copy not overwritten",
+      "ok": true
+    },
+    {
+      "name": "conflicting in-memory copy still downloadable",
+      "ok": true
+    },
+    {
+      "name": "cancel recovery leaves conflicting workspace intact",
+      "ok": true
+    },
+    {
+      "name": "explicit recovery loads latest saved data and clears warning",
+      "ok": true
+    },
+    {
+      "name": "deleted order number not reused",
+      "ok": true
+    },
+    {
+      "name": "100/70-character unbroken input dialog 320",
+      "ok": true,
+      "detail": [
+        319,
+        319
+      ]
+    },
+    {
+      "name": "current stage explicit for assistive tech 320",
+      "ok": true
+    },
+    {
+      "name": "dependency filter matches and preserves clean form focus 320",
+      "ok": true
+    },
+    {
+      "name": "checked hidden dependency still counted 320",
+      "ok": true
+    },
+    {
+      "name": "filtered checked dependency persisted 320",
+      "ok": true
+    },
+    {
+      "name": "long input board no page overflow 320 DPR1",
+      "ok": true,
+      "detail": [
+        320,
+        320
+      ]
+    },
+    {
+      "name": "long input registry no page overflow 320 DPR1",
+      "ok": true,
+      "detail": [
+        320,
+        320
+      ]
+    },
+    {
+      "name": "long input analytics no page overflow 320 DPR1",
+      "ok": true,
+      "detail": [
+        320,
+        320
+      ]
+    },
+    {
+      "name": "100/70-character unbroken input dialog 390",
+      "ok": true,
+      "detail": [
+        389,
+        389
+      ]
+    },
+    {
+      "name": "current stage explicit for assistive tech 390",
+      "ok": true
+    },
+    {
+      "name": "dependency filter matches and preserves clean form focus 390",
+      "ok": true
+    },
+    {
+      "name": "checked hidden dependency still counted 390",
+      "ok": true
+    },
+    {
+      "name": "filtered checked dependency persisted 390",
+      "ok": true
+    },
+    {
+      "name": "long input board no page overflow 390 DPR1",
+      "ok": true,
+      "detail": [
+        390,
+        390
+      ]
+    },
+    {
+      "name": "long input registry no page overflow 390 DPR1",
+      "ok": true,
+      "detail": [
+        390,
+        390
+      ]
+    },
+    {
+      "name": "long input analytics no page overflow 390 DPR1",
+      "ok": true,
+      "detail": [
+        390,
+        390
+      ]
+    },
+    {
+      "name": "100/70-character unbroken input dialog 720",
+      "ok": true,
+      "detail": [
+        489,
+        489
+      ]
+    },
+    {
+      "name": "current stage explicit for assistive tech 720",
+      "ok": true
+    },
+    {
+      "name": "dependency filter matches and preserves clean form focus 720",
+      "ok": true
+    },
+    {
+      "name": "checked hidden dependency still counted 720",
+      "ok": true
+    },
+    {
+      "name": "filtered checked dependency persisted 720",
+      "ok": true
+    },
+    {
+      "name": "long input board no page overflow 720 DPR2",
+      "ok": true,
+      "detail": [
+        720,
+        720
+      ]
+    },
+    {
+      "name": "long input registry no page overflow 720 DPR2",
+      "ok": true,
+      "detail": [
+        720,
+        720
+      ]
+    },
+    {
+      "name": "long input analytics no page overflow 720 DPR2",
+      "ok": true,
+      "detail": [
+        720,
+        720
+      ]
+    },
+    {
+      "name": "100/70-character unbroken input dialog 768",
+      "ok": true,
+      "detail": [
+        489,
+        489
+      ]
+    },
+    {
+      "name": "current stage explicit for assistive tech 768",
+      "ok": true
+    },
+    {
+      "name": "dependency filter matches and preserves clean form focus 768",
+      "ok": true
+    },
+    {
+      "name": "checked hidden dependency still counted 768",
+      "ok": true
+    },
+    {
+      "name": "filtered checked dependency persisted 768",
+      "ok": true
+    },
+    {
+      "name": "long input board no page overflow 768 DPR1",
+      "ok": true,
+      "detail": [
+        768,
+        768
+      ]
+    },
+    {
+      "name": "long input registry no page overflow 768 DPR1",
+      "ok": true,
+      "detail": [
+        768,
+        768
+      ]
+    },
+    {
+      "name": "long input analytics no page overflow 768 DPR1",
+      "ok": true,
+      "detail": [
+        768,
+        768
+      ]
+    },
+    {
+      "name": "100/70-character unbroken input dialog 1440",
+      "ok": true,
+      "detail": [
+        489,
+        489
+      ]
+    },
+    {
+      "name": "current stage explicit for assistive tech 1440",
+      "ok": true
+    },
+    {
+      "name": "dependency filter matches and preserves clean form focus 1440",
+      "ok": true
+    },
+    {
+      "name": "checked hidden dependency still counted 1440",
+      "ok": true
+    },
+    {
+      "name": "filtered checked dependency persisted 1440",
+      "ok": true
+    },
+    {
+      "name": "long input board no page overflow 1440 DPR1",
+      "ok": true,
+      "detail": [
+        1440,
+        1440
+      ]
+    },
+    {
+      "name": "long input registry no page overflow 1440 DPR1",
+      "ok": true,
+      "detail": [
+        1440,
+        1440
+      ]
+    },
+    {
+      "name": "long input analytics no page overflow 1440 DPR1",
+      "ok": true,
+      "detail": [
+        1440,
+        1440
+      ]
+    },
+    {
+      "name": "maximum multilingual snapshot exceeds old 1MiB gate but fits new 2MiB gate",
+      "ok": true,
+      "detail": 1206479
+    },
+    {
+      "name": "max valid file imported through actual chooser",
+      "ok": true
+    },
+    {
+      "name": "new-order control explains limit before input",
+      "ok": true
+    },
+    {
+      "name": "maximum multibyte copy survives real reload",
+      "ok": true
+    },
+    {
+      "name": "max dataset search filters unambiguously",
+      "ok": true
+    },
+    {
+      "name": "41st dependency rejected by real control",
+      "ok": true
+    },
+    {
+      "name": "valid subsequent dependency edit clears error",
+      "ok": true
+    },
+    {
+      "name": "max 200-row registry rendered",
+      "ok": true
+    },
+    {
+      "name": "actual max JSON export preserves all string and graph data",
+      "ok": true,
+      "detail": 1206508
+    },
+    {
+      "name": "denied local storage warns and memory remains usable",
+      "ok": true
+    },
+    {
+      "name": "memory-only copy actually downloadable",
+      "ok": true
+    },
+    {
+      "name": "no uncaught page/console/HTTP/external errors",
+      "ok": true,
+      "detail": []
+    }
+  ],
+  "metrics": {
+    "max_dataset": {
+      "orders": 200,
+      "bytes_after_reload": 1206508,
+      "dcl_ms": 249.4000000001397,
+      "search_automation_ms": 62.7
+    }
+  },
+  "issues": []
+}

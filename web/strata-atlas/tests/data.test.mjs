@@ -1,7 +1,7 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import {LEVELS,wallSegments,planSvg,levelOf} from "../src/data.mjs";
-import {initialState,reduce,matchingLevels,makeBrief} from "../src/state.mjs";
+import {LEVELS,wallSegments,planSvg,levelOf,terraceOf} from "../src/data.mjs";
+import {initialState,reduce,matchingLevels,makeBrief,viewQuery,viewFromQuery} from "../src/state.mjs";
 for(const l of LEVELS){
  test(l.id+" schematic sections exactly tile interior envelope",()=>{
   assert.equal(l.rooms.length,6);
@@ -43,3 +43,27 @@ test("filters and selections are independent, brief derives exact data",()=>{
  s=reduce(s,{type:"toggle",id:"garden"});assert.deepEqual(s.selection,["sky"]);assert.equal(levelOf("sky").bedrooms,2);
 });
 test("unknown reducer events do not corrupt state",()=>{const s=initialState();assert.equal(reduce(s,{type:"mode",mode:"bad"}),s);assert.equal(reduce(s,{type:"level",id:"bad"}),s);assert.equal(reduce(s,{type:"filter",filter:"bad"}),s);assert.equal(reduce(s,{type:"toggle",id:"bad"}),s)});
+
+test("query deep links restore exact canonical view and never expose local selection",()=>{
+ let s=initialState(["sky"],"?level=canopy&room=bedroom2&mode=floor&bedrooms=2&other=keep");
+ assert.deepEqual(s,{level:"canopy",room:"bedroom2",mode:"floor",filter:"2",selection:["sky"]});
+ const query=viewQuery(s,"other=keep&selection=unrelated");
+ const q=new URLSearchParams(query);
+ assert.equal(q.get("other"),"keep");assert.equal(q.get("level"),"canopy");assert.equal(q.get("room"),"bedroom2");assert.equal(q.get("mode"),"floor");
+ assert.equal(q.get("selection"),"unrelated"); // unrelated caller params preserved; never written by application.
+ assert.deepEqual(viewFromQuery(s,query),s);
+ assert.deepEqual(initialState(["sky"],"?level=constructor&room=bedroom2&mode=__proto__&bedrooms=3"),initialState(["sky"]));
+});
+test("default view removes owned query fields while preserving unrelated params",()=>{
+ assert.equal(viewQuery(initialState(),"level=bad&room=bad&mode=x&bedrooms=banana&source=demo"),"source=demo");
+});
+for(const l of LEVELS)test(l.id+" terrace footprint agrees with the canonical area and both visual dimensions",()=>{
+ const t=terraceOf(l);
+ assert.equal(t.x1-t.x0,t.width);
+ assert.ok(Math.abs((t.z1-t.z0)*t.width-l.terrace)<1e-8);
+ assert.equal(t.z0,l.depth/2);
+ const svg=planSvg(l,l.rooms[0].id,false);
+ assert.equal([...svg.matchAll(/data-plan-room=/g)].length,l.rooms.length);
+ assert.ok(svg.includes('Терраса · '));
+ assert.ok(!planSvg(l,null,true).includes('data-plan-room='));
+});

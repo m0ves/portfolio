@@ -29,8 +29,8 @@ export function makeDiagram(input) {
     for(const sign of [-1,1])bodies.push(rect(x1+sign*.307*s-.0165*s,y+.011*s,.033*s,.087*s,metal));
     bodies.push(rect(x1-.38*s,y-.011*s,.760*s,.022*s,wood.color));
   }
-  if(c.modules.includes('tray'))bodies.push(rect(x1-Math.min(.91,w-.32)*s/2,top+.061*s,Math.min(.91,w-.32)*s,.056*s,metal,'stroke-dasharray="3 2" opacity=".65"'));
-  if(c.modules.includes('drawer'))bodies.push(rect(x1+w*.225*s-.16*s,top+.045*s,.32*s,.073*s,metal));
+  if(c.modules.includes('tray'))bodies.push(rect(x1-Math.min(.91,w-.32)*s/2,top+.079*s,Math.min(.91,w-.32)*s,.056*s,metal,'stroke-dasharray="3 2" opacity=".65"'));
+  if(c.modules.includes('drawer'))bodies.push(rect(x1+w*.225*s-.16*s,top+.0545*s,.32*s,.073*s,metal));
   // Plan: surface and visible riser, dashed underside locations.
   bodies.push(rect(planX,planY,w*s,d*s,wood.color));
   if(c.modules.includes('tray')){

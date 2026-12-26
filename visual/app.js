@@ -6,7 +6,19 @@
   const stage = $('#study-stage');
   const status = $('#scene-status');
   const modeButtons = [...document.querySelectorAll('button[data-mode]')];
-  let mode = 'render', modelReady = false, modulePromise, loadTimer;
+  let mode = 'render', modelReady = false, modulePromise, loadTimer, gpuAvailable;
+  const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
+  function supports3D() {
+    if(gpuAvailable === true) return true;
+    try {
+      const testCanvas = document.createElement('canvas');
+      const gl = testCanvas.getContext('webgl2');
+      if(!gl) return false;
+      gl.getExtension('WEBGL_lose_context')?.loseContext();
+      gpuAvailable = true;
+      return true;
+    } catch { return false; }
+  }
   const defaultOrbit = '35deg 70deg 110%';
 
   function showMode(next) {
@@ -17,7 +29,7 @@
     render.hidden = active3D;
     model.hidden = !active3D;
     $('#render-detail').hidden = mode === 'model';
-    $('#model-spin').hidden = mode !== 'model';
+    $('#model-spin').hidden = mode !== 'model' || reducedMotion.matches;
     $('#model-reset').hidden = mode !== 'model';
     $('#model-spin').disabled = !modelReady;
     $('#model-reset').disabled = !modelReady;
@@ -40,6 +52,7 @@
 
   async function activate3D() {
     status.textContent = '';
+    if(!modelReady && !supports3D()) {modelError('WebGL 2 недоступен. Рендер можно рассмотреть и скачать; 3D-модель доступна в GLB.');return;}
     showMode('model');
     if(modelReady) return;
     $('#scene-loading').hidden = false;
@@ -83,9 +96,16 @@
     status.textContent = 'Исходный ракурс восстановлен.';
   });
   $('#model-spin').addEventListener('click',event => {
-    const enabled = event.currentTarget.getAttribute('aria-pressed') !== 'true';
+    const enabled = !reducedMotion.matches && event.currentTarget.getAttribute('aria-pressed') !== 'true';
     event.currentTarget.setAttribute('aria-pressed',String(enabled));
     model.autoRotate = enabled;
+  });
+  reducedMotion.addEventListener('change',()=> {
+    if(reducedMotion.matches){ model.autoRotate = false; $('#model-spin').setAttribute('aria-pressed','false'); }
+    showMode(mode);
+  });
+  document.addEventListener('visibilitychange',()=> {
+    if(document.hidden){ model.autoRotate = false; $('#model-spin').setAttribute('aria-pressed','false'); }
   });
   const fullscreen = $('#stage-fullscreen');
   if(!document.fullscreenEnabled) fullscreen.hidden = true;
@@ -101,10 +121,16 @@
   const viewer = $('#render-viewer'), canvas = $('#viewer-canvas'), image = $('#viewer-image'), zoomInput = $('#viewer-zoom');
   const state = {zoom:1,x:0,y:0,drag:null};
   let returnFocus;
-  function updateViewer() {
+  function fittedImage() {
     const box = canvas.getBoundingClientRect();
-    const limitX = box.width * (state.zoom - 1) / 2;
-    const limitY = box.height * (state.zoom - 1) / 2;
+    const width = image.naturalWidth || 2400, height = image.naturalHeight || 1700;
+    const fit = Math.min(box.width/width,box.height/height);
+    return {box,width:width*fit,height:height*fit};
+  }
+  function updateViewer() {
+    const fit = fittedImage();
+    const limitX = Math.max(0,(fit.width*state.zoom-fit.box.width)/2);
+    const limitY = Math.max(0,(fit.height*state.zoom-fit.box.height)/2);
     state.x = Math.min(limitX,Math.max(-limitX,state.x));
     state.y = Math.min(limitY,Math.max(-limitY,state.y));
     image.style.setProperty('--zoom',String(state.zoom));
@@ -123,8 +149,8 @@
     returnFocus = document.activeElement;
     viewer.showModal();
     document.body.style.overflow = 'hidden';
-    const box = canvas.getBoundingClientRect();
-    state.zoom = zoom;state.x = (.5-x)*box.width*zoom;state.y = (.5-y)*box.height*zoom;
+    const fit = fittedImage();
+    state.zoom = zoom;state.x = (.5-x)*fit.width*zoom;state.y = (.5-y)*fit.height*zoom;
     updateViewer();
     $('#viewer-close').focus();
   }

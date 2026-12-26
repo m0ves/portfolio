@@ -195,7 +195,7 @@ export async function createOrbitScene(container,{onReady,onError,onInteract}={}
   const canvas=renderer.domElement;canvas.setAttribute('aria-label','Интерактивный 3D-экспонат. Перетаскивайте для вращения, колесо или два пальца — масштаб.');canvas.tabIndex=0;
   Object.assign(canvas.style,{width:'100%',height:'100%',display:'block',outlineOffset:'-4px',touchAction:'none',opacity:'0'});container.appendChild(canvas);
   renderer.setPixelRatio(Math.min(window.devicePixelRatio||1,1.5));renderer.setClearColor(BLACK,1);renderer.outputColorSpace=THREE.SRGBColorSpace;
-  renderer.toneMapping=THREE.ACESFilmicToneMapping;renderer.toneMappingExposure=1.12;renderer.shadowMap.enabled=true;renderer.shadowMap.type=THREE.PCFSoftShadowMap;renderer.shadowMap.autoUpdate=false;
+  renderer.toneMapping=THREE.ACESFilmicToneMapping;renderer.toneMappingExposure=1.12;renderer.shadowMap.enabled=true;renderer.shadowMap.type=THREE.PCFShadowMap;renderer.shadowMap.autoUpdate=false;
   const scene=new THREE.Scene();scene.background=new THREE.Color(BLACK);scene.fog=new THREE.Fog(BLACK,12,25);
   const camera=new THREE.PerspectiveCamera(33,1,.02,50);camera.position.set(3,1.8,5);
   const controls=new OrbitControls(camera,canvas);controls.enablePan=false;controls.enableDamping=true;controls.dampingFactor=.075;controls.rotateSpeed=.55;controls.zoomSpeed=.6;controls.minPolarAngle=.13;controls.maxPolarAngle=Math.PI*.84;controls.autoRotateSpeed=.32;

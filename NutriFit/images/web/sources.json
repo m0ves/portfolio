@@ -1,0 +1,274 @@
+[
+  {
+    "file": "background-960.webp",
+    "source": "../background.jpg",
+    "source_sha_status": "Present in pinned repository cf87ba036ffa41807e4e7739542ce9ad531962b1; original file retained unchanged",
+    "original_size": [
+      1400,
+      1400
+    ],
+    "original_bytes": 305333,
+    "size": [
+      960,
+      960
+    ],
+    "bytes": 82550,
+    "origin": "WebP derivative of existing local asset; no new external source; underlying license not verified by this audit."
+  },
+  {
+    "file": "feature-01-1000.webp",
+    "source": "../2149099817 (1).jpg",
+    "source_sha_status": "Present in pinned repository cf87ba036ffa41807e4e7739542ce9ad531962b1; original file retained unchanged",
+    "original_size": [
+      2000,
+      1333
+    ],
+    "original_bytes": 1712999,
+    "size": [
+      1000,
+      667
+    ],
+    "bytes": 52164,
+    "origin": "WebP derivative of existing local asset; no new external source; underlying license not verified by this audit."
+  },
+  {
+    "file": "feature-01-480.webp",
+    "source": "../2149099817 (1).jpg",
+    "source_sha_status": "Present in pinned repository cf87ba036ffa41807e4e7739542ce9ad531962b1; original file retained unchanged",
+    "original_size": [
+      2000,
+      1333
+    ],
+    "original_bytes": 1712999,
+    "size": [
+      480,
+      320
+    ],
+    "bytes": 17646,
+    "origin": "WebP derivative of existing local asset; no new external source; underlying license not verified by this audit."
+  },
+  {
+    "file": "feature-02-1000.webp",
+    "source": "../top-view-plate-with-rice-mussels.jpg",
+    "source_sha_status": "Present in pinned repository cf87ba036ffa41807e4e7739542ce9ad531962b1; original file retained unchanged",
+    "original_size": [
+      6000,
+      4000
+    ],
+    "original_bytes": 14097262,
+    "size": [
+      1000,
+      667
+    ],
+    "bytes": 94736,
+    "origin": "WebP derivative of existing local asset; no new external source; underlying license not verified by this audit."
+  },
+  {
+    "file": "feature-02-480.webp",
+    "source": "../top-view-plate-with-rice-mussels.jpg",
+    "source_sha_status": "Present in pinned repository cf87ba036ffa41807e4e7739542ce9ad531962b1; original file retained unchanged",
+    "original_size": [
+      6000,
+      4000
+    ],
+    "original_bytes": 14097262,
+    "size": [
+      480,
+      320
+    ],
+    "bytes": 25466,
+    "origin": "WebP derivative of existing local asset; no new external source; underlying license not verified by this audit."
+  },
+  {
+    "file": "feature-03-1000.webp",
+    "source": "../onesave-day-jDU0rBl9_mk-unsplash.jpg",
+    "source_sha_status": "Present in pinned repository cf87ba036ffa41807e4e7739542ce9ad531962b1; original file retained unchanged",
+    "original_size": [
+      3456,
+      5184
+    ],
+    "original_bytes": 2845857,
+    "size": [
+      800,
+      1200
+    ],
+    "bytes": 56390,
+    "origin": "WebP derivative of existing local asset; no new external source; underlying license not verified by this audit."
+  },
+  {
+    "file": "feature-03-480.webp",
+    "source": "../onesave-day-jDU0rBl9_mk-unsplash.jpg",
+    "source_sha_status": "Present in pinned repository cf87ba036ffa41807e4e7739542ce9ad531962b1; original file retained unchanged",
+    "original_size": [
+      3456,
+      5184
+    ],
+    "original_bytes": 2845857,
+    "size": [
+      480,
+      720
+    ],
+    "bytes": 28310,
+    "origin": "WebP derivative of existing local asset; no new external source; underlying license not verified by this audit."
+  },
+  {
+    "file": "feature-04-1000.webp",
+    "source": "../sa.jpg",
+    "source_sha_status": "Present in pinned repository cf87ba036ffa41807e4e7739542ce9ad531962b1; original file retained unchanged",
+    "original_size": [
+      2121,
+      1272
+    ],
+    "original_bytes": 1831805,
+    "size": [
+      1000,
+      600
+    ],
+    "bytes": 38296,
+    "origin": "WebP derivative of existing local asset; no new external source; underlying license not verified by this audit."
+  },
+  {
+    "file": "feature-04-480.webp",
+    "source": "../sa.jpg",
+    "source_sha_status": "Present in pinned repository cf87ba036ffa41807e4e7739542ce9ad531962b1; original file retained unchanged",
+    "original_size": [
+      2121,
+      1272
+    ],
+    "original_bytes": 1831805,
+    "size": [
+      480,
+      288
+    ],
+    "bytes": 14876,
+    "origin": "WebP derivative of existing local asset; no new external source; underlying license not verified by this audit."
+  },
+  {
+    "file": "feature-05-480.webp",
+    "source": "../1.jpg",
+    "source_sha_status": "Present in pinned repository cf87ba036ffa41807e4e7739542ce9ad531962b1; original file retained unchanged",
+    "original_size": [
+      1000,
+      1777
+    ],
+    "original_bytes": 84033,
+    "size": [
+      480,
+      853
+    ],
+    "bytes": 6852,
+    "origin": "WebP derivative of existing local asset; no new external source; underlying license not verified by this audit."
+  },
+  {
+    "file": "feature-05-640.webp",
+    "source": "../1.jpg",
+    "source_sha_status": "Present in pinned repository cf87ba036ffa41807e4e7739542ce9ad531962b1; original file retained unchanged",
+    "original_size": [
+      1000,
+      1777
+    ],
+    "original_bytes": 84033,
+    "size": [
+      640,
+      1137
+    ],
+    "bytes": 9502,
+    "origin": "WebP derivative of existing local asset; no new external source; underlying license not verified by this audit."
+  },
+  {
+    "file": "feature-06-480.webp",
+    "source": "../2.jpg",
+    "source_sha_status": "Present in pinned repository cf87ba036ffa41807e4e7739542ce9ad531962b1; original file retained unchanged",
+    "original_size": [
+      899,
+      1597
+    ],
+    "original_bytes": 119596,
+    "size": [
+      480,
+      853
+    ],
+    "bytes": 12926,
+    "origin": "WebP derivative of existing local asset; no new external source; underlying license not verified by this audit."
+  },
+  {
+    "file": "feature-06-640.webp",
+    "source": "../2.jpg",
+    "source_sha_status": "Present in pinned repository cf87ba036ffa41807e4e7739542ce9ad531962b1; original file retained unchanged",
+    "original_size": [
+      899,
+      1597
+    ],
+    "original_bytes": 119596,
+    "size": [
+      640,
+      1137
+    ],
+    "bytes": 17542,
+    "origin": "WebP derivative of existing local asset; no new external source; underlying license not verified by this audit."
+  },
+  {
+    "file": "feature-07-480.webp",
+    "source": "../3.jpg",
+    "source_sha_status": "Present in pinned repository cf87ba036ffa41807e4e7739542ce9ad531962b1; original file retained unchanged",
+    "original_size": [
+      988,
+      1678
+    ],
+    "original_bytes": 116153,
+    "size": [
+      480,
+      815
+    ],
+    "bytes": 10568,
+    "origin": "WebP derivative of existing local asset; no new external source; underlying license not verified by this audit."
+  },
+  {
+    "file": "feature-07-640.webp",
+    "source": "../3.jpg",
+    "source_sha_status": "Present in pinned repository cf87ba036ffa41807e4e7739542ce9ad531962b1; original file retained unchanged",
+    "original_size": [
+      988,
+      1678
+    ],
+    "original_bytes": 116153,
+    "size": [
+      640,
+      1087
+    ],
+    "bytes": 14294,
+    "origin": "WebP derivative of existing local asset; no new external source; underlying license not verified by this audit."
+  },
+  {
+    "file": "hero-1600.webp",
+    "source": "../flat-lay-fish-vegetables.jpg",
+    "source_sha_status": "Present in pinned repository cf87ba036ffa41807e4e7739542ce9ad531962b1; original file retained unchanged",
+    "original_size": [
+      5760,
+      3840
+    ],
+    "original_bytes": 13942412,
+    "size": [
+      1500,
+      1000
+    ],
+    "bytes": 186052,
+    "origin": "WebP derivative of existing local asset; no new external source; underlying license not verified by this audit."
+  },
+  {
+    "file": "hero-640.webp",
+    "source": "../flat-lay-fish-vegetables.jpg",
+    "source_sha_status": "Present in pinned repository cf87ba036ffa41807e4e7739542ce9ad531962b1; original file retained unchanged",
+    "original_size": [
+      5760,
+      3840
+    ],
+    "original_bytes": 13942412,
+    "size": [
+      640,
+      427
+    ],
+    "bytes": 42980,
+    "origin": "WebP derivative of existing local asset; no new external source; underlying license not verified by this audit."
+  }
+]

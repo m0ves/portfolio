@@ -1,15 +1,15 @@
-import {STATUSES, PRIORITIES, OWNERS, DEPARTMENTS, ownerById, statusById, blockers, overdue, dueSoon, formatDate, dependentsOf, transitionReason, analytics} from './domain.mjs';
+import {STATUSES, PRIORITIES, OWNERS, DEPARTMENTS, ownerById, statusById, blockers, overdue, dueSoon, formatDate, dependentsOf, transitionReason, analytics, compareOrderIds} from './domain.mjs';
 import {icon} from './icons.mjs';
 export const esc=x=>String(x??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c]);
 export const option=(value,label,selected=false)=>'<option value="'+esc(value)+'"'+(selected?' selected':'')+'>'+esc(label)+'</option>';
-const avatar=o=>'<span class="avatar '+esc(o.color)+'" aria-label="'+esc(o.name)+'" title="'+esc(o.name)+'">'+esc(o.initials)+'</span>';
+const avatar=(o,decorative=false)=>'<span class="avatar '+esc(o.color)+'" '+(decorative?'aria-hidden="true"':'role="img" aria-label="'+esc(o.name)+'"')+' title="'+esc(o.name)+'">'+esc(o.initials)+'</span>';
 const shortName=o=>o.id==='nr'?'Не назначен':o.name.split(' ')[0];
-const assignee=o=>'<span class="assignee">'+avatar(o)+'<span>'+esc(shortName(o))+'</span></span>';
+const assignee=o=>'<span class="assignee">'+avatar(o)+'<span aria-hidden="true">'+esc(shortName(o))+'</span></span>';
 const priority=o=>'<span class="priority '+esc(o.priority)+'">'+esc(PRIORITIES.find(p=>p.id===o.priority)?.label)+'</span>';
 const status=o=>{const s=statusById(o.status);return '<span class="status-tag" style="--status:'+s.color+'"><span class="status-dot"></span>'+esc(s.label)+'</span>';};
 const deadline=(state,o)=>{
-  const done=o.status==='done',late=overdue(state,o),soon=dueSoon(state,o);
-  return '<span class="card-date'+(late?' late':!done&&soon?' today':'')+'" title="'+esc(done?'Завершён; плановый срок '+formatDate(o.due):late?'Просрочено: '+formatDate(o.due):'Срок: '+formatDate(o.due))+'">'+icon(done?'check':late?'warning':'calendar',13)+esc(formatDate(o.due))+(late?'<span class="sr">, просрочено</span>':'')+'</span>';
+  const done=o.status==='done',late=overdue(state,o),soon=dueSoon(state,o),fullDate=formatDate(o.due,true),labelDate=formatDate(o.due,o.due.slice(0,4)!==state.referenceDate.slice(0,4));
+  return '<span class="card-date'+(late?' late':!done&&soon?' today':'')+'" title="'+esc(done?'Завершён; плановый срок '+fullDate:late?'Просрочено: '+fullDate:'Срок: '+fullDate)+'">'+icon(done?'check':late?'warning':'calendar',13)+esc(labelDate)+(late?'<span class="sr">, просрочено</span>':'')+'</span>';
 };
 export function renderMetrics(state,filters,view) {
   const a=analytics(state);
@@ -20,7 +20,7 @@ export function renderMetrics(state,filters,view) {
 }
 function renderCard(state,o) {
   const waiting=blockers(state,o);
-  const cardLabel = [o.id,o.title,statusById(o.status).label,'Срок '+formatDate(o.due),overdue(state,o)?'Просрочено':'',PRIORITIES.find(p=>p.id===o.priority).label+' приоритет',ownerById(o.owner).name,waiting.length?'Заблокирован, ждёт '+waiting.map(d=>d.id).join(', '):''].filter(Boolean).join('. ');
+  const cardLabel = [o.id,o.title,statusById(o.status).label,'Срок '+formatDate(o.due,true),overdue(state,o)?'Просрочено':'',PRIORITIES.find(p=>p.id===o.priority).label+' приоритет',ownerById(o.owner).name,waiting.length?'Заблокирован, ждёт '+waiting.map(d=>d.id).join(', '):''].filter(Boolean).join('. ');
   const dependency=waiting.length
     ?'<span class="card-link blocked">'+icon('lock',13)+'<span>Ждёт '+esc(waiting[0].id)+(waiting.length>1?' +'+(waiting.length-1):'')+'</span></span>'
     :o.dependencies.length?'<span class="card-link">'+icon('chain',13)+'<span>Связи готовы · '+o.dependencies.length+'</span></span>':'<span class="card-link-placeholder" aria-hidden="true"></span>';
@@ -28,9 +28,9 @@ function renderCard(state,o) {
 }
 export function renderBoard(state,orders,filters){
   const statuses=filters.status==='all'?STATUSES:STATUSES.filter(s=>s.id===filters.status);
-  return '<div class="board'+(statuses.length===1?' single':'')+'" aria-label="Канбан заказов">'+statuses.map(s=>{
+  return '<div class="board'+(statuses.length===1?' single':'')+'" role="group" aria-label="Канбан заказов">'+statuses.map(s=>{
     const lane=orders.filter(o=>o.status===s.id),total=state.orders.filter(o=>o.status===s.id).length;
-    return '<section class="column" data-lane="'+s.id+'" aria-label="'+s.label+'" style="--status:'+s.color+'"><header class="column-head"><span class="status-dot"></span><h3>'+s.label+'</h3><span class="column-count" aria-label="'+lane.length+' из '+total+'">'+lane.length+(lane.length!==total?'/'+total:'')+'</span></header><div class="lanes">'+(lane.length?lane.map(o=>renderCard(state,o)).join(''):'<div class="empty-column">Нет заказов</div>')+'</div></section>';
+    return '<section class="column" data-lane="'+s.id+'" aria-label="'+s.label+'" style="--status:'+s.color+'"><header class="column-head"><span class="status-dot"></span><h3>'+s.label+'</h3><span class="column-count"><span aria-hidden="true">'+lane.length+(lane.length!==total?'/'+total:'')+'</span><span class="sr">'+lane.length+' из '+total+' заказов</span></span></header><div class="lanes">'+(lane.length?lane.map(o=>renderCard(state,o)).join(''):'<div class="empty-column">Нет заказов</div>')+'</div></section>';
   }).join('')+'</div>';
 }
 export function renderRegistry(state,orders){
@@ -39,9 +39,10 @@ export function renderRegistry(state,orders){
     (!orders.length?'<tr><td colspan="7" class="table-empty">По выбранным условиям заказов нет.</td></tr>':'')+'</tbody></table></div>';
 }
 function dependencyBox(state,id,selected){
-  const candidates=state.orders.filter(o=>o.id!==id).sort((a,b)=>a.id.localeCompare(b.id));
+  const candidates=state.orders.filter(o=>o.id!==id).sort((a,b)=>compareOrderIds(a.id,b.id));
   if(!candidates.length)return '<p class="small-muted">Нет заказов для привязки.</p>';
-  return '<div class="dep-options">'+candidates.map(o=>'<label class="dep-option"><input name="dependency" type="checkbox" value="'+esc(o.id)+'"'+(selected.includes(o.id)?' checked':'')+'><span><span class="code">'+esc(o.id)+'</span> '+esc(o.title)+'<small>'+esc(statusById(o.status).label)+'</small></span></label>').join('')+'</div>';
+  const toolbar=candidates.length>12?'<label class="dependency-filter"><span>Найти зависимость</span><input id="dep-search" type="search" autocomplete="off" placeholder="Номер или название" aria-controls="dep-options"></label>':'';
+  return toolbar+'<p class="dep-selection-count" id="dep-count" role="status">'+selected.length+' / 40 выбрано</p><div class="dep-options" id="dep-options">'+candidates.map(o=>'<label class="dep-option"><input name="dependency" type="checkbox" value="'+esc(o.id)+'"'+(selected.includes(o.id)?' checked':'')+'><span><span class="code">'+esc(o.id)+'</span> '+esc(o.title)+'<small>'+esc(statusById(o.status).label)+'</small></span></label>').join('')+'</div><p class="small-muted" id="dep-empty" hidden>По этому запросу ничего не найдено.</p>';
 }
 export function renderOrderDialog(state,order,notice=''){
   const isNew=!order;
@@ -51,8 +52,8 @@ export function renderOrderDialog(state,order,notice=''){
   const disableReason=nextReason||prevReason;
   const deps=order?dependentsOf(state,o.id):[];
   return '<header class="drawer-head"><div><div class="eyebrow">'+esc(isNew?'НОВЫЙ ЗАКАЗ':o.id+' / '+statusById(o.status).label.toUpperCase())+'</div><h2 id="dialog-title">'+esc(isNew?'Создать заказ':o.title)+'</h2><p>'+esc(isNew?'Новый заказ попадает в план.':o.client)+'</p></div><button type="button" class="icon-button" data-close="order-dialog" aria-label="Закрыть заказ">'+icon('cross')+'</button></header>'+
-   '<div class="drawer-body">'+(notice?'<p class="import-status" role="status">'+esc(notice)+'</p>':'')+
-    (isNew?'':'<section aria-label="Этап заказа"><h3 class="section-label">Этап выполнения</h3><div class="stepper">'+STATUSES.map((s,i)=>'<div class="stepper-step '+(i===stageIdx?'current':i<stageIdx?'past':'')+'">'+esc(s.short)+'</div>').join('')+'</div><div class="transitions">'+
+   '<div class="drawer-body"><p class="warning-panel" data-storage-message role="status" hidden></p>'+(notice?'<p class="import-status" role="status">'+esc(notice)+'</p>':'')+
+    (isNew?'':'<section aria-label="Этап заказа"><h3 class="section-label">Этап выполнения</h3><div class="stepper">'+STATUSES.map((s,i)=>'<div class="stepper-step '+(i===stageIdx?'current':i<stageIdx?'past':'')+'"'+(i===stageIdx?' aria-current="step"':'')+'>'+esc(s.short)+'</div>').join('')+'</div><div class="transitions">'+
     (prev?'<button type="button" class="secondary transition-btn" data-transition="'+prev.id+'"'+(prevReason?' disabled data-rule-disabled="true"':'')+'>'+icon('back',15)+esc(prev.label)+'</button>':'')+
     (next?'<button type="button" class="primary transition-btn" data-transition="'+next.id+'"'+(nextReason?' disabled data-rule-disabled="true"':'')+'>'+esc(next.label)+icon('arrow',15)+'</button>':'')+
     '</div>'+(disableReason?'<p class="reason">'+icon('lock',15)+esc(disableReason)+'</p>':'')+'<p class="reason" id="dirty-note" hidden>'+icon('info',15)+'Сначала сохраните изменения формы.</p></section>')+
@@ -86,7 +87,7 @@ export function renderAnalytics(state) {
   return '<div class="analysis-grid"><section class="analysis-card"><h2>Состояние портфеля</h2><p class="caption">Распределение всех '+a.total+' заказов по этапам.</p><div class="status-summary"><div class="donut" style="background:'+donutGradient(a)+'" role="img" aria-label="Завершено '+a.progress+' процентов"><div class="donut-inner"><strong>'+a.progress+'%</strong><small>готово</small></div></div><div class="legend">'+STATUSES.map(s=>'<div class="legend-row" style="--status:'+s.color+'"><span class="status-dot"></span><span>'+s.label+'</span><strong>'+a.counts[s.id]+'</strong></div>').join('')+'</div></div></section>'+
     '<section class="analysis-card"><h2>Горизонт сроков</h2><p class="caption">Открытые заказы по отношению к дате среза.</p>'+dueBar+'</section>'+
     '<section class="analysis-card wide"><h2>Трудоёмкость по исполнителям</h2><p class="caption">Сумма оценок незавершённых заказов, часы. Это не учёт фактически затраченного времени.</p>'+
-    OWNERS.map(o=>{const h=a.hours[o.id],total=h.queued+h.active+h.review;return '<div class="load-row"><div class="load-name">'+avatar(o)+'<span>'+esc(o.name)+'</span></div><div class="load-track" role="img" aria-label="'+esc(o.name)+': '+total+' ч, в плане '+h.queued+', в работе '+h.active+', приёмка '+h.review+'">'+STATUSES.slice(0,3).map(s=>'<i style="width:'+100*h[s.id]/loadMax+'%;background:'+s.color+'"></i>').join('')+'</div><strong class="load-value">'+total+' ч</strong></div>';}).join('')+
+    OWNERS.map(o=>{const h=a.hours[o.id],total=h.queued+h.active+h.review;return '<div class="load-row"><div class="load-name">'+avatar(o,true)+'<span>'+esc(o.name)+'</span></div><div class="load-track" role="img" aria-label="'+esc(o.name)+': '+total+' ч, в плане '+h.queued+', в работе '+h.active+', приёмка '+h.review+'">'+STATUSES.slice(0,3).map(s=>'<i style="width:'+100*h[s.id]/loadMax+'%;background:'+s.color+'"></i>').join('')+'</div><strong class="load-value">'+total+' ч</strong></div>';}).join('')+
     '<div class="load-legend">'+STATUSES.slice(0,3).map(s=>'<span class="status-tag" style="--status:'+s.color+'"><span class="status-dot"></span>'+s.label+'</span>').join('')+'</div></section>'+
     '<section class="analysis-card wide"><h2>Подразделения</h2><p class="caption">Количество открытых и завершённых заказов.</p><div class="dept-grid">'+DEPARTMENTS.map(d=>{const m=a.departments[d];return '<div class="dept-card"><h3>'+esc(d)+'</h3><strong>'+m.open+'</strong><small>готово '+m.done+' из '+m.total+'</small><div class="track"><i style="width:'+(m.total?100*m.done/m.total:0)+'%;background:#44875c"></i></div></div>';}).join('')+'</div></section>'+
     '<section class="analysis-card wide"><h2>История изменений</h2><p class="caption">До 30 последних событий в рабочей копии. Время в UTC.</p><div class="events">'+(state.events.length?state.events.slice(0,10).map(e=>'<div class="event"><span class="code">'+esc(e.id)+'</span><strong>'+esc(e.text)+'</strong><span class="event-time">'+esc(e.time.slice(0,16).replace('T',' '))+'</span></div>').join(''):'<p class="caption">История пуста.</p>')+'</div></section></div>';

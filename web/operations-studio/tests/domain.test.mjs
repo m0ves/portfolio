@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {demoState} from '../fixture.mjs';
-import {normalize,isDate,daysBetween,analytics,blockers,dependentsOf,overdue,dueSoon,transitionReason,transition,updateOrder,addOrder,deleteOrder,emptyFilters,visibleOrders,safeCSV,exportJSON,exportCSV,parseImport,copyState,STATUSES,SNAPSHOT} from '../domain.mjs';
+import {normalize,isDate,daysBetween,analytics,blockers,dependentsOf,overdue,dueSoon,transitionReason,transition,updateOrder,addOrder,deleteOrder,emptyFilters,visibleOrders,safeCSV,exportJSON,exportCSV,parseImport,copyState,STATUSES,SNAPSHOT,MAX_IMPORT_BYTES,formatDate} from '../domain.mjs';
 import {renderBoard,renderRegistry,renderOrderDialog,renderAnalytics} from '../view.mjs';
 const order=(s,id)=>s.orders.find(o=>o.id===id);
 const get=()=>demoState();
@@ -28,7 +28,7 @@ test('active order with unfinished dependency rejected',()=>assert.throws(()=>up
 test('import graph invariant independent of UI',()=>assert.throws(()=>normalize(mutate(s=>order(s,'OP-1042').status='done')),/до выполнения/));
 test('empty dataset analytics safe (no divide by zero)',()=>{const s=normalize({version:1,referenceDate:SNAPSHOT,orders:[]});const a=analytics(s);assert.equal(a.total,0);assert.equal(a.progress,0);assert.equal(a.openHours,0);assert.match(renderAnalytics(s),/История пуста/);});
 test('invalid version, date, array, order limit, history rejected',()=>{for(const raw of [null,{version:2},mutate(s=>s.referenceDate='2026-02-29'),mutate(s=>s.orders={}),mutate(s=>s.orders=Array.from({length:201},()=>s.orders[0])),mutate(s=>s.events={}),mutate(s=>s.events=[{id:'OP-1042',text:'Hi',time:'fake time'}])])assert.throws(()=>normalize(raw));});
-test('import invalid JSON and oversized input rejected',()=>{assert.throws(()=>parseImport('{xxx'),/JSON/);assert.throws(()=>parseImport('я'.repeat(600000)),/1 МБ/);});
+test('import invalid JSON and oversized input rejected',()=>{assert.throws(()=>parseImport('{xxx'),/JSON/);assert.throws(()=>parseImport('я'.repeat(MAX_IMPORT_BYTES/2+1)),/2 МБ/);});
 test('JSON export/import round trip equal and strips unknown properties',()=>{const s=get(),text=exportJSON(s);assert.deepEqual(parseImport(text),s);const result=normalize({...s,privateTokens:'discard',orders:s.orders.map(o=>({...o,deceptive:'discard'}))});assert.deepEqual(result,s);});
 test('safe CSV defuses spreadsheet formulas and preserves escapes',()=>{assert.equal(safeCSV('=SUM(1,2)'),'"\'=SUM(1,2)"');assert.equal(safeCSV('  @X'),'"\'  @X"');assert.equal(safeCSV('A"B'),'"A""B"');assert.equal(safeCSV('\tcommand'),'"\'\tcommand"');const csv=exportCSV(get());assert(csv.startsWith('\ufeff'));assert(csv.includes('"Оценка, ч"'));assert(csv.includes('"OP-1042"'));assert.equal(csv.trim().split('\r\n').length,16);});
 test('filter search is case insensitive, includes descriptions and precise ID',()=>{const s=get(),f=emptyFilters();assert.deepEqual(visibleOrders(s,{...f,query:'op-1042'}).map(x=>x.id),['OP-1042']);assert(visibleOrders(s,{...f,query:'УПАКОВОЧНЫЙ'}).some(o=>o.id==='OP-1047'));});
@@ -38,3 +38,54 @@ test('rendered HTML escapes stored script-like text and imported names',()=>{con
 test('history bounded to 30 while preserving canonical import',()=>{let s=get();for(let i=0;i<35;i++)s=updateOrder(s,'OP-1045',{estimate:i+1});assert.equal(s.events.length,30);assert.deepEqual(parseImport(exportJSON(s)),s);});
 test('status transition reasons describe rules; clean leaf can advance',()=>{const s=get();assert.equal(transitionReason(s,order(s,'OP-1045'),'active'),'');assert.match(transitionReason(s,order(s,'OP-1042'),'active'),/OP-1033/);});
 test('business graph remains consistent across many legal adjacent moves',()=>{let s=get();for(let i=0;i<160;i++){const o=s.orders[i%s.orders.length],idx=STATUSES.findIndex(x=>x.id===o.status),next=STATUSES[idx+(i%2?1:-1)];if(next&&!transitionReason(s,o,next.id))s=transition(s,o.id,next.id);normalize(s);}assert.equal(s.orders.length,15);});
+
+// Regression cases from independent audit (not generated fixtures).
+test('valid maximum-length multilingual snapshot can be exported and restored',()=>{
+ const seed=get().orders[0];
+ const raw={version:1,referenceDate:SNAPSHOT,orders:Array.from({length:200},(_,i)=>({...seed,id:'OP-'+(10000+i),title:'漢'.repeat(100),client:'漢'.repeat(70),description:'漢'.repeat(1500),status:'queued',dependencies:[]})),events:[]};
+ const state=normalize(raw),text=exportJSON(state);
+ assert(Buffer.byteLength(text)>1024*1024);assert(Buffer.byteLength(text)<MAX_IMPORT_BYTES);
+ assert.deepEqual(parseImport(text),state);
+});
+test('high-water mark survives deletion, history eviction, and v1 export/import',()=>{
+ let s=addOrder(get(),queuedPatch),allocated=s.orders.at(-1).id;
+ s=deleteOrder(s,allocated);
+ for(let i=0;i<35;i++)s=updateOrder(s,'OP-1045',{estimate:i+1});
+ assert(!s.events.some(e=>e.id===allocated));
+ s=parseImport(exportJSON(s));s=addOrder(s,queuedPatch);
+ assert.equal(allocated,'OP-1048');assert.equal(s.orders.at(-1).id,'OP-1049');
+ assert.equal(s.lastOrderNumber,1049);
+});
+test('legacy v1 high-water mark derived from retained historical ID even without live order',()=>{
+ let s=deleteOrder(addOrder(get(),queuedPatch),'OP-1048');delete s.lastOrderNumber;
+ assert.equal(normalize(s).lastOrderNumber,1048);
+ assert.equal(addOrder(normalize(s),queuedPatch).orders.at(-1).id,'OP-1049');
+});
+test('ID ordering is numeric across digit widths and malformed duplicate-padding rejected',()=>{
+ const seed=get().orders[0],raw={version:1,referenceDate:SNAPSHOT,orders:['OP-9999','OP-10000','OP-0001'].map(id=>({...seed,id,status:'queued',dependencies:[]}))};
+ assert.deepEqual(visibleOrders(normalize(raw),{...emptyFilters(),sort:'id'}).map(o=>o.id),['OP-0001','OP-9999','OP-10000']);
+ assert.throws(()=>normalize({...raw,orders:[...raw.orders,{...raw.orders[0],id:'OP-09999'}]}),/номер заказа/);
+});
+test('deadlines from a different reference year include year in card and all accessible deadline labels',()=>{
+ const s=updateOrder(get(),'OP-1045',{due:'2027-12-21'});
+ assert.match(formatDate('2027-12-21',true),/2027/);
+ const html=renderBoard(s,[order(s,'OP-1045')],emptyFilters());
+ assert.match(html,/21 дек\. 2027/);
+ assert.match(html,/Срок 21 дек\. 2027/);
+});
+test('malformed escaped surrogate rejected; valid astral Unicode survives UTF-8 export',()=>{
+ assert.throws(()=>addOrder(get(),{...queuedPatch,title:'\ud800'}),/Некорректное поле/);
+ const s=addOrder(get(),{...queuedPatch,title:'Комплект 🌿'});
+ assert.deepEqual(parseImport(exportJSON(s)),s);
+});
+test('seeded maximum-size DAG and dense prerequisite lists remain consistent under legal moves',()=>{
+ const seed=get().orders[0],orders=Array.from({length:200},(_,i)=>({...seed,id:'OP-'+(10000+i),status:'queued',dependencies:Array.from({length:Math.min(i,40)},(_,j)=>'OP-'+(10000+i-j-1))}));
+ let s=normalize({version:1,referenceDate:SNAPSHOT,orders});
+ assert.equal(analytics(s).blocked,199);
+ // Resolve first three in topological order, then reject going backwards.
+ for(let i=0;i<3;i++)for(const target of ['active','review','done'])s=transition(s,'OP-'+(10000+i),target);
+ assert.equal(analytics(s).completed,3);
+ assert.throws(()=>transition(s,'OP-10000','review'),/зависимый/i);
+ assert.throws(()=>updateOrder(s,'OP-10000',{dependencies:['OP-10199']}),/Циклическая/);
+ assert.deepEqual(parseImport(exportJSON(s)),s);
+});

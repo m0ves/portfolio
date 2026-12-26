@@ -3,24 +3,24 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Клуб единоборств «Стальной Лис»</title>
+    <title>Клуб единоборств «Стальной Лис» — демо</title>
     <!-- Bootstrap 5 -->
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="vendor/bootstrap/bootstrap.min.css?v=c6e9088a8d5ab202745f06f5" rel="stylesheet">
     <!-- Font Awesome для иконок -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <!-- Google Fonts -->
-    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;700&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="style.css">
-</head>
+    <link rel="stylesheet" href="vendor/fontawesome/css/all.min.css?v=b8eb6937afd970383594d695">
+    <!-- Fonts: local licensed WOFF2 assets -->
+    <link href="vendor/fonts/fonts.css?v=11dd58e57ee9b357cce4830a" rel="stylesheet">
+    <link rel="stylesheet" href="style.css?v=d4bc5635705d3fc5f1d70bb5">
+<meta name="description" content="Концепция сайта клуба единоборств. Демонстрационный проект портфолио, не действующая услуга."><meta name="robots" content="noindex, follow"><meta http-equiv="Content-Security-Policy" content="form-action 'none'; object-src 'none'; base-uri 'self'"><link rel="icon" href="assets/mark.svg" type="image/svg+xml"><link rel="stylesheet" href="vendor/legacy-access.css?v=67c562eb9bfa2814071b3b2c"></head>
 <body>
-    <!-- Навигация -->
-    <nav class="navbar navbar-expand-lg fixed-top">
+    <a class="skip-legacy" href="#main-content">К содержанию</a><noscript><p class="demo-noscript">Демонстрационная страница: для интерактивных функций нужен JavaScript. Реальная отправка данных отключена.</p></noscript><!-- Навигация -->
+    <nav class="navbar navbar-expand-lg fixed-top" aria-label="Основная навигация">
         <div class="container">
-            <a class="navbar-brand" href="#">
-                <h1 class="logo-text">СТАЛЬНОЙ <span>ЛИС</span></h1>
+            <a class="navbar-brand" href="#home">
+                <span class="logo-text">СТАЛЬНОЙ <span>ЛИС</span></span>
             </a>
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
-                <i class="fas fa-bars"></i>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-label="Открыть меню" aria-controls="navbarNav" aria-expanded="false">
+                <i class="fas fa-bars" aria-hidden="true"></i>
             </button>
             <div class="collapse navbar-collapse" id="navbarNav">
                 <ul class="navbar-nav ms-auto">
@@ -31,7 +31,7 @@
                         <a class="nav-link" href="#about">О клубе</a>
                     </li>
                     <li class="nav-item">
-                        <a class="nav-link" href="#trainers">Тренеры</a>
+                        <a class="nav-link" href="#trainers">Направления</a>
                     </li>
                     <li class="nav-item">
                         <a class="nav-link" href="#reviews">Отзывы</a>
@@ -45,47 +45,46 @@
     </nav>
 
     <!-- Главный баннер -->
-    <section id="home" class="hero-section">
+    <main id="main-content" tabindex="-1"><section id="home" class="hero-section">
         <div class="hero-overlay">
             <div class="container">
                 <div class="hero-content">
-                    <h2 class="hero-title">СТАЛЬНАЯ ВОЛЯ. ЛИСЬЯ СМЕКАЛКА.</h2>
-                    <p class="hero-subtitle">Профессиональные тренировки по ММА, боксу и борьбе для всех уровней подготовки</p>
-                    <a href="#contact" class="btn btn-accent btn-lg">ЗАПИСАТЬСЯ НА ПРОБНУЮ ТРЕНИРОВКУ</a>
+                    <p class="demo-label">ДЕМО · ВЕБ-КЕЙС ПОРТФОЛИО</p><h1 class="hero-title">СТАЛЬНАЯ ВОЛЯ. ЛИСЬЯ СМЕКАЛКА.</h1>
+                    <p class="hero-subtitle">Концепция клуба единоборств и общей физической подготовки.</p>
+                    <a href="#contact" class="btn btn-accent btn-lg">ПОПРОБОВАТЬ ДЕМО-ЗАПИСЬ</a>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- О клубе -->
     <section id="about" class="about-section">
         <div class="container">
             <div class="row align-items-center">
                 <div class="col-lg-6 mb-4 mb-lg-0">
                     <h2 class="section-title">О КЛУБЕ <span>«СТАЛЬНОЙ ЛИС»</span></h2>
-                    <p class="about-text">Основанный в 2010 году, наш клуб стал домом для сотен бойцов, стремящихся к совершенству в смешанных единоборствах.</p>
-                    <p class="about-text">Мы предлагаем профессиональные тренировки для всех уровней подготовки: от новичков, делающих первые шаги в ММА, до опытных бойцов, готовящихся к турнирам.</p>
-                    
+                    <p class="about-text">Демонстрационная страница спортивного клуба: информационные блоки, направления, галерея и форма записи.</p>
+                    <p class="about-text">В примере показано, как можно представить программы для разных уровней подготовки.</p>
+
                     <!-- Исправленные блоки с иконками inline -->
                     <div class="features">
                         <div class="feature-item d-flex align-items-start">
-                            <i class="fas fa-dumbbell feature-icon me-3"></i>
+                            <i class="fas fa-dumbbell feature-icon me-3" aria-hidden="true"></i>
                             <div>
-                                <h4>Современное оборудование</h4>
+                                <h3 class="h4">Современное оборудование</h3>
                                 <p class="feature-text">Зал площадью 300 м² с профессиональным оборудованием</p>
                             </div>
                         </div>
                         <div class="feature-item d-flex align-items-start">
-                            <i class="fas fa-trophy feature-icon me-3"></i>
+                            <i class="fas fa-trophy feature-icon me-3" aria-hidden="true"></i>
                             <div>
-                                <h4>Опытные тренеры</h4>
+                                <h3 class="h4">Опытные тренеры</h3>
                                 <p class="feature-text">Тренеры с боевым опытом и педагогическим стажем</p>
                             </div>
                         </div>
                         <div class="feature-item d-flex align-items-start">
-                            <i class="fas fa-users feature-icon me-3"></i>
+                            <i class="fas fa-users feature-icon me-3" aria-hidden="true"></i>
                             <div>
-                                <h4>Разные группы</h4>
+                                <h3 class="h4">Разные группы</h3>
                                 <p class="feature-text">Детские, женские, взрослые группы и индивидуальные тренировки</p>
                             </div>
                         </div>
@@ -94,169 +93,152 @@
                 <div class="col-lg-6">
                     <div class="about-image">
                         <!-- Заменил неработающую фотку -->
-                        <img src="https://images.unsplash.com/photo-1536922246289-88c42f957773?ixlib=rb-4.0.3&auto=format&fit=crop&w=2069&q=80" alt="Тренировка в зале ММА" class="img-fluid rounded">
+                        <img src="assets/photo-1536922246289-88c42f957773.webp" alt="Групповая тренировка в спортивном зале" class="img-fluid rounded" decoding="async" loading="lazy" width="1200" height="770">
                     </div>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- Наши тренеры (горизонтальная галерея) -->
     <section id="trainers" class="trainers-section">
         <div class="container">
-            <h2 class="section-title text-center">НАШИ <span>ТРЕНЕРЫ</span></h2>
-            <p class="section-subtitle text-center">Профессионалы с боевым опытом и педагогическим подходом</p>
-            
+            <h2 class="section-title text-center">НАПРАВЛЕНИЯ <span>ТРЕНИРОВОК</span></h2>
+            <p class="section-subtitle text-center">Образцы карточек программ; фотографии иллюстрируют общую спортивную подготовку.</p>
+
             <div class="trainers-gallery">
-                <button class="gallery-btn prev-btn">
-                    <i class="fas fa-chevron-left"></i>
+                <button class="gallery-btn prev-btn" type="button" aria-label="Предыдущая карточка">
+                    <i class="fas fa-chevron-left" aria-hidden="true"></i>
                 </button>
-                
-                <div class="trainers-container">
+
+                <div class="trainers-container" tabindex="0" aria-label="Горизонтальная галерея направлений" role="region">
                     <div class="trainer-card">
                         <div class="trainer-img">
-                            <img src="https://images.unsplash.com/photo-1549476464-37392f717541?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80" alt="Тренер Алексей Петров">
+                            <img src="assets/photo-1549476464-37392f717541.webp" alt="Иллюстрация спортивной тренировки" decoding="async" loading="lazy" width="600" height="900">
                         </div>
                         <div class="trainer-info">
-                            <h3>Алексей Петров</h3>
-                            <p class="trainer-spec">ММА, грэпплинг</p>
-                            <p>Чемпион Европы по ММА, опыт тренерской работы 8 лет</p>
-                            <div class="trainer-achievements">
-                                <span><i class="fas fa-trophy"></i> 15-3 профессиональный рекорд</span>
-                                <span><i class="fas fa-medal"></i> 8 лет тренерской работы</span>
-                            </div>
+                            <h3>Функциональная подготовка</h3>
+                            <p class="trainer-spec">Выносливость и сила</p>
+                            <p>Комплексная работа в спортивном зале.</p>
+                            <div class="trainer-achievements"><span><i class="fas fa-check" aria-hidden="true"></i> Базовая подготовка</span><span><i class="fas fa-check" aria-hidden="true"></i> Разные уровни</span></div>
                         </div>
                     </div>
-                    
+
                     <div class="trainer-card">
                         <div class="trainer-img">
                             <!-- Исправленная фотка -->
-                            <img src="https://images.unsplash.com/photo-1601422407692-ec4eeec1d9b3?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8N3x8JUQxJTgxJUQwJUJGJUQwJUJFJUQxJTgwJUQxJTgyJUQxJTgxJUQwJUJDJUQwJUI1JUQwJUJEfGVufDB8fDB8fHww" alt="Тренер Дмитрий Соколов">
+                            <img src="assets/photo-1601422407692-ec4eeec1d9b3.webp" alt="Иллюстрация спортивной тренировки" decoding="async" loading="lazy" width="1125" height="900">
                         </div>
                         <div class="trainer-info">
-                            <h3>Дмитрий Соколов</h3>
-                            <p class="trainer-spec">Бокс, кикбоксинг</p>
-                            <p>Мастер спорта по боксу, подготовил 5 чемпионов региона</p>
-                            <div class="trainer-achievements">
-                                <span><i class="fas fa-trophy"></i> Мастер спорта</span>
-                                <span><i class="fas fa-medal"></i> 12 лет тренерской работы</span>
-                            </div>
+                            <h3>Группа ОФП</h3>
+                            <p class="trainer-spec">Координация и баланс</p>
+                            <p>Пример программы общей физической подготовки.</p>
+                            <div class="trainer-achievements"><span><i class="fas fa-check" aria-hidden="true"></i> Работа над техникой</span><span><i class="fas fa-check" aria-hidden="true"></i> Групповые занятия</span></div>
                         </div>
                     </div>
-                    
+
                     <div class="trainer-card">
                         <div class="trainer-img">
-                            <img src="https://images.unsplash.com/photo-1599058917212-d750089bc07e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80" alt="Тренер Иван Ковалёв">
+                            <img src="assets/photo-1599058917212-d750089bc07e.webp" alt="Иллюстрация спортивной тренировки" decoding="async" loading="lazy" width="1200" height="802">
                         </div>
                         <div class="trainer-info">
-                            <h3>Иван Ковалёв</h3>
-                            <p class="trainer-spec">Бразильское джиу-джицу</p>
-                            <p>Коричневый пояс по BJJ, победитель международных турниров</p>
-                            <div class="trainer-achievements">
-                                <span><i class="fas fa-trophy"></i> Коричневый пояс BJJ</span>
-                                <span><i class="fas fa-medal"></i> 6 лет тренерской работы</span>
-                            </div>
+                            <h3>Силовая подготовка</h3>
+                            <p class="trainer-spec">Силовая выносливость</p>
+                            <p>Пример программы силовой и круговой подготовки.</p>
+                            <div class="trainer-achievements"><span><i class="fas fa-check" aria-hidden="true"></i> Разные нагрузки</span><span><i class="fas fa-check" aria-hidden="true"></i> Индивидуальный подход</span></div>
                         </div>
                     </div>
-                    
+
                     <div class="trainer-card">
                         <div class="trainer-img">
-                            <img src="https://images.unsplash.com/photo-1594381898411-846e7d193883?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80" alt="Тренер Мария Волкова">
+                            <img src="assets/photo-1594381898411-846e7d193883.webp" alt="Иллюстрация спортивной тренировки" decoding="async" loading="lazy" width="600" height="900">
                         </div>
                         <div class="trainer-info">
-                            <h3>Мария Волкова</h3>
-                            <p class="trainer-spec">Женские группы, самооборона</p>
-                            <p>Чемпионка по тайскому боксу, специалист по женской самообороне</p>
-                            <div class="trainer-achievements">
-                                <span><i class="fas fa-trophy"></i> Чемпионка по тайскому боксу</span>
-                                <span><i class="fas fa-medal"></i> 5 лет тренерской работы</span>
-                            </div>
+                            <h3>Фитнес для начинающих</h3>
+                            <p class="trainer-spec">Базовые упражнения</p>
+                            <p>Постепенное знакомство с упражнениями и движениями.</p>
+                            <div class="trainer-achievements"><span><i class="fas fa-check" aria-hidden="true"></i> Стартовый уровень</span><span><i class="fas fa-check" aria-hidden="true"></i> Общие занятия</span></div>
                         </div>
                     </div>
                 </div>
-                
-                <button class="gallery-btn next-btn">
-                    <i class="fas fa-chevron-right"></i>
+
+                <button class="gallery-btn next-btn" type="button" aria-label="Следующая карточка">
+                    <i class="fas fa-chevron-right" aria-hidden="true"></i>
                 </button>
             </div>
-            
+
             <div class="gallery-dots">
-                <span class="dot active" data-index="0"></span>
-                <span class="dot" data-index="1"></span>
-                <span class="dot" data-index="2"></span>
-                <span class="dot" data-index="3"></span>
+                <button class="dot active" data-index="0" type="button" aria-label="Карточка 1" aria-pressed="true"></button>
+                <button class="dot" data-index="1" type="button" aria-label="Карточка 2" aria-pressed="false"></button>
+                <button class="dot" data-index="2" type="button" aria-label="Карточка 3" aria-pressed="false"></button>
+                <button class="dot" data-index="3" type="button" aria-label="Карточка 4" aria-pressed="false"></button>
             </div>
         </div>
     </section>
 
-    <!-- Отзывы -->
     <section id="reviews" class="reviews-section">
         <div class="container">
-            <h2 class="section-title text-center">ОТЗЫВЫ <span>НАШИХ УЧЕНИКОВ</span></h2>
-            <p class="section-subtitle text-center">Что говорят те, кто уже тренируется в нашем клубе</p>
-            
+            <h2 class="section-title text-center">ПРИМЕРЫ <span>ОТЗЫВОВ</span></h2>
+            <p class="section-subtitle text-center">Условные карточки для демонстрации интерфейса, не реальные отзывы.</p>
+
             <div class="row">
                 <div class="col-md-4 mb-4">
                     <div class="review-card">
                         <div class="review-header">
-                            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=300&q=80" alt="Андрей">
-                            <div class="review-author">
-                                <h4>Андрей</h4>
-                                <p>Тренируется 2 года</p>
+                            <span class="demo-avatar" aria-hidden="true">01</span><div class="review-author">
+                                <h3 class="h4">Пример 1</h3>
+                                <p>Условный отзыв</p>
                             </div>
                         </div>
                         <div class="review-body">
                             <p>«Пришел в клуб без опыта, за 2 года подготовки выиграл свой первый любительский турнир. Отличные тренеры, которые находят подход к каждому!»</p>
-                            <div class="review-rating">
-                                <i class="fas fa-star"></i>
-                                <i class="fas fa-star"></i>
-                                <i class="fas fa-star"></i>
-                                <i class="fas fa-star"></i>
-                                <i class="fas fa-star"></i>
+                            <div class="review-rating" role="img" aria-label="Пример рейтинга: 5 из 5">
+                                <i class="fas fa-star" aria-hidden="true"></i>
+                                <i class="fas fa-star" aria-hidden="true"></i>
+                                <i class="fas fa-star" aria-hidden="true"></i>
+                                <i class="fas fa-star" aria-hidden="true"></i>
+                                <i class="fas fa-star" aria-hidden="true"></i>
                             </div>
                         </div>
                     </div>
                 </div>
-                
+
                 <div class="col-md-4 mb-4">
                     <div class="review-card">
                         <div class="review-header">
-                            <img src="https://plus.unsplash.com/premium_photo-1690587673708-d6ba8a1579a5?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTN8fCVEMCVCNCVEMCVCNSVEMCVCMiVEMSU4MyVEMSU4OCVEMCVCQSVEMCVCMCUyMCVEMCVCMiUyMCVEMCVCRiVEMSU4MCVEMCVCRSVEMSU4NCVEMCVCOCVEMCVCQiVEMSU4Q3xlbnwwfHwwfHx8MA%3D%3D" alt="Екатерина">
-                            <div class="review-author">
-                                <h4>Екатерина</h4>
-                                <p>Тренируется 1 год</p>
+                            <span class="demo-avatar" aria-hidden="true">02</span><div class="review-author">
+                                <h3 class="h4">Пример 2</h3>
+                                <p>Условный отзыв</p>
                             </div>
                         </div>
                         <div class="review-body">
                             <p>«Занимаюсь в женской группе у Марии. Не только научилась основам самообороны, но и улучшила физическую форму. Атмосфера в клубе дружеская и мотивирующая.»</p>
-                            <div class="review-rating">
-                                <i class="fas fa-star"></i>
-                                <i class="fas fa-star"></i>
-                                <i class="fas fa-star"></i>
-                                <i class="fas fa-star"></i>
-                                <i class="fas fa-star"></i>
+                            <div class="review-rating" role="img" aria-label="Пример рейтинга: 5 из 5">
+                                <i class="fas fa-star" aria-hidden="true"></i>
+                                <i class="fas fa-star" aria-hidden="true"></i>
+                                <i class="fas fa-star" aria-hidden="true"></i>
+                                <i class="fas fa-star" aria-hidden="true"></i>
+                                <i class="fas fa-star" aria-hidden="true"></i>
                             </div>
                         </div>
                     </div>
                 </div>
-                
+
                 <div class="col-md-4 mb-4">
                     <div class="review-card">
                         <div class="review-header">
-                            <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=300&q=80" alt="Максим">
-                            <div class="review-author">
-                                <h4>Максим</h4>
-                                <p>Тренируется 3 года</p>
+                            <span class="demo-avatar" aria-hidden="true">03</span><div class="review-author">
+                                <h3 class="h4">Пример 3</h3>
+                                <p>Условный отзыв</p>
                             </div>
                         </div>
                         <div class="review-body">
                             <p>«Тренируюсь у Алексея, готовлюсь к своему первому профессиональному бою. Клуб дает все необходимое: от техники до физической и ментальной подготовки.»</p>
-                            <div class="review-rating">
-                                <i class="fas fa-star"></i>
-                                <i class="fas fa-star"></i>
-                                <i class="fas fa-star"></i>
-                                <i class="fas fa-star"></i>
-                                <i class="fas fa-star"></i>
+                            <div class="review-rating" role="img" aria-label="Пример рейтинга: 5 из 5">
+                                <i class="fas fa-star" aria-hidden="true"></i>
+                                <i class="fas fa-star" aria-hidden="true"></i>
+                                <i class="fas fa-star" aria-hidden="true"></i>
+                                <i class="fas fa-star" aria-hidden="true"></i>
+                                <i class="fas fa-star" aria-hidden="true"></i>
                             </div>
                         </div>
                     </div>
@@ -265,103 +247,86 @@
         </div>
     </section>
 
-    <!-- Контакты -->
     <section id="contact" class="contact-section">
         <div class="container">
             <div class="row">
                 <div class="col-lg-6 mb-4 mb-lg-0">
                     <h2 class="section-title">КОНТАКТЫ <span>И РАСПИСАНИЕ</span></h2>
-                    <p class="contact-text">Расписание тренировок индивидуально для каждой группы и тренера. Позвоните нам или оставьте заявку, чтобы узнать подробности и записаться на пробную тренировку.</p>
-                    
+                    <p class="contact-text">Пример блока контактов и записи. Сайт не является действующим клубом; расписание и направление показаны условно.</p>
+
                     <div class="contact-info">
                         <div class="contact-item d-flex align-items-start">
-                            <i class="fas fa-map-marker-alt contact-icon me-3"></i>
+                            <i class="fas fa-map-marker-alt contact-icon me-3" aria-hidden="true"></i>
                             <div>
-                                <h4>Адрес</h4>
-                                <p>г. Москва, ул. Спортивная, д. 15</p>
+                                <h3 class="h4">Адрес</h3>
+                                <p>Адрес не подключён (демо)</p>
                             </div>
                         </div>
                         <div class="contact-item d-flex align-items-start">
-                            <i class="fas fa-phone contact-icon me-3"></i>
+                            <i class="fas fa-phone contact-icon me-3" aria-hidden="true"></i>
                             <div>
-                                <h4>Телефон</h4>
-                                <p>+7 (495) 123-45-67</p>
+                                <h3 class="h4">Телефон</h3>
+                                <p>Телефон не подключён (демо)</p>
                             </div>
                         </div>
                         <div class="contact-item d-flex align-items-start">
-                            <i class="fas fa-clock contact-icon me-3"></i>
+                            <i class="fas fa-clock contact-icon me-3" aria-hidden="true"></i>
                             <div>
-                                <h4>Время работы</h4>
+                                <h3 class="h4">Время работы</h3>
                                 <p>Пн-Пт: 7:00 - 23:00<br>Сб-Вс: 9:00 - 21:00</p>
                             </div>
                         </div>
                     </div>
                 </div>
-                
+
                 <div class="col-lg-6">
                     <div class="contact-form">
-                        <h3>ОСТАВИТЬ ЗАЯВКУ</h3>
-                        <form id="contactForm">
-                            <div class="mb-3">
-                                <input type="text" class="form-control dark-select" placeholder="Ваше имя" required>
-                            </div>
-                            <div class="mb-3">
-                                <input type="tel" class="form-control dark-select" placeholder="Ваш телефон" required>
-                            </div>
-                            <div class="mb-3">
-                                <!-- Выпадающий список с темным фоном -->
-                                <select class="form-control dark-select">
-                                    <option>Выберите направление</option>
-                                    <option>ММА</option>
-                                    <option>Бокс</option>
-                                    <option>Бразильское джиу-джицу</option>
-                                    <option>Женская самооборона</option>
-                                    <option>Детская группа</option>
-                                </select>
-                            </div>
-                            <button type="submit" class="btn btn-accent w-100">ОТПРАВИТЬ ЗАЯВКУ</button>
-                        </form>
+                        <h3>ДЕМО-ЗАПИСЬ</h3>
+                        <form id="contactForm"><p class="demo-muted">Введите условные данные. Ничего не отправляется и не сохраняется.</p>
+<div class="mb-3"><label class="form-label" for="sfName">Имя (пример)</label><input id="sfName" type="text" class="form-control dark-select" placeholder="Тест" autocomplete="off" maxlength="80" required></div>
+<div class="mb-3"><label class="form-label" for="sfPhone">Телефон (пример)</label><input id="sfPhone" type="tel" class="form-control dark-select" placeholder="+7 000 000-00-00" autocomplete="off" maxlength="25" required></div>
+<div class="mb-3"><label class="form-label" for="sfDirection">Направление</label><select id="sfDirection" class="form-control dark-select" required><option value="">Выберите направление</option><option>ММА</option><option>Бокс</option><option>ОФП</option><option>Фитнес</option></select></div>
+<button type="submit" class="btn btn-accent w-100" disabled>ПРОВЕРИТЬ ДЕМО-ЗАПИСЬ</button><p class="demo-status" id="sfStatus" role="status" aria-live="polite"></p></form>
                     </div>
                 </div>
             </div>
         </div>
     </section>
 
+    </main><!-- О клубе -->
+    <!-- Наши тренеры (горизонтальная галерея) -->
+    <!-- Отзывы -->
+    <!-- Контакты -->
     <!-- Футер -->
     <footer class="footer">
         <div class="container">
             <div class="row">
                 <div class="col-lg-4 mb-4 mb-lg-0">
-                    <h1 class="logo-text">СТАЛЬНОЙ <span>ЛИС</span></h1>
+                    <span class="logo-text">СТАЛЬНОЙ <span>ЛИС</span></span>
                     <p class="footer-text">Профессиональный клуб смешанных единоборств. Развиваем тело и дух с 2010 года.</p>
                 </div>
                 <div class="col-lg-4 mb-4 mb-lg-0">
-                    <h4>Быстрые ссылки</h4>
+                    <h2 class="h4">Быстрые ссылки</h2>
                     <ul class="footer-links">
                         <li><a href="#home">Главная</a></li>
                         <li><a href="#about">О клубе</a></li>
-                        <li><a href="#trainers">Тренеры</a></li>
+                        <li><a href="#trainers">Направления</a></li>
                         <li><a href="#reviews">Отзывы</a></li>
                         <li><a href="#contact">Контакты</a></li>
                     </ul>
                 </div>
                 <div class="col-lg-4">
-                    <h4>Мы в социальных сетях</h4>
-                    <div class="social-links">
-                        <a href="#"><i class="fab fa-vk"></i></a>
-                        <a href="#"><i class="fab fa-telegram"></i></a>
-                        <a href="#"><i class="fab fa-instagram"></i></a>
-                        <a href="#"><i class="fab fa-youtube"></i></a>
-                    </div>
-                    <p class="footer-text mt-3">© 2023 Клуб единоборств «Стальной Лис». Все права защищены.</p>
+                    <h2 class="h4">Мы в социальных сетях</h2>
+                    <div class="social-links"><p class="small demo-muted">Соцсети в демоверсии не подключены.</p></div>
+                    <p class="footer-text mt-3">Демонстрационная концепция клуба.</p>
                 </div>
             </div>
         </div>
-    </footer>
+    <div class="demo-footer"><span>Демо-проект · данные и отзывы условные</span><a href="../web/?project=steelfox">← Портфолио</a></div></footer>
 
     <!-- Bootstrap JS -->
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="vendor/bootstrap/bootstrap.bundle.min.js?v=ee75315629808505fdd0a6f8"></script>
     <!-- Собственный JS -->
-    <script src="script.js"></script>
+    <script src="script.js?v=b6b50f4d04eff5e2c696cc6d"></script>
 </body>
 </html>

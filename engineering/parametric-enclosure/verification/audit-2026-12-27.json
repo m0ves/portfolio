@@ -1,0 +1,1880 @@
+{
+  "audit_date_local": "2026-12-27",
+  "baseline_revision": "cf87ba036ffa41807e4e7739542ce9ad531962b1",
+  "scope": "Civilian CAD demonstration only. No physical load, fabrication, pressure or KOMPAS native certification.",
+  "unit_tests": {
+    "passed": 26,
+    "total": 26,
+    "test_names": [
+      "test_bool_width (test_generate.Contract.test_bool_width)",
+      "test_cli_rejects_bad_json (test_generate.Contract.test_cli_rejects_bad_json)",
+      "test_crossed_vent (test_generate.Contract.test_crossed_vent)",
+      "test_examples (test_generate.Contract.test_examples)",
+      "test_existing_file_and_symlink_are_not_output_dirs (test_generate.Contract.test_existing_file_and_symlink_are_not_output_dirs)",
+      "test_extra_field (test_generate.Contract.test_extra_field)",
+      "test_huge_integer_rejected_cleanly (test_generate.Contract.test_huge_integer_rejected_cleanly)",
+      "test_low_cavity (test_generate.Contract.test_low_cavity)",
+      "test_minimum_body_new_geometry (test_generate.Contract.test_minimum_body_new_geometry)",
+      "test_missing_field (test_generate.Contract.test_missing_field)",
+      "test_nan (test_generate.Contract.test_nan)",
+      "test_negative (test_generate.Contract.test_negative)",
+      "test_non_catalog (test_generate.Contract.test_non_catalog)",
+      "test_port_boss (test_generate.Contract.test_port_boss)",
+      "test_port_edge (test_generate.Contract.test_port_edge)",
+      "test_port_overlap (test_generate.Contract.test_port_overlap)",
+      "test_port_radius (test_generate.Contract.test_port_radius)",
+      "test_refuses_overwrite (test_generate.Contract.test_refuses_overwrite)",
+      "test_step_reimport_failure_does_not_publish_partial_package (test_generate.Contract.test_step_reimport_failure_does_not_publish_partial_package)",
+      "test_too_high_tray (test_generate.Contract.test_too_high_tray)",
+      "test_too_wide_tray (test_generate.Contract.test_too_wide_tray)",
+      "test_unknown_port (test_generate.Contract.test_unknown_port)",
+      "test_vent_boss (test_generate.Contract.test_vent_boss)",
+      "test_vent_edge (test_generate.Contract.test_vent_edge)",
+      "test_zero_bank (test_generate.Contract.test_zero_bank)",
+      "test_zero_clearance (test_generate.Contract.test_zero_clearance)"
+    ]
+  },
+  "published_examples_unchanged": {
+    "engineering/parametric-enclosure/assets/compact.webp": {
+      "sha256": "6d4c01b1b545a8d7cc9379a4a07eb7814d63b383d8884e2dc792616fe04571ba",
+      "bytes": 70314,
+      "same_as_baseline": true
+    },
+    "engineering/parametric-enclosure/assets/service.webp": {
+      "sha256": "2e8a7dbe71d9f37f9c33b3f074c6bf4cc348ca3e684b267b4892117a7545731e",
+      "bytes": 54370,
+      "same_as_baseline": true
+    },
+    "engineering/parametric-enclosure/assets/wide.webp": {
+      "sha256": "a016f3371a496e97b682cd2a261cf20e06bbb9d62ea50e195f97a2dff3a8d18d",
+      "bytes": 70674,
+      "same_as_baseline": true
+    },
+    "engineering/parametric-enclosure/assets/wide_exploded.webp": {
+      "sha256": "dd4f5a805ff1ab37e2cb706330819111cc54f2cef7654d7c257d7e304c5bf565",
+      "bytes": 103068,
+      "same_as_baseline": true
+    },
+    "engineering/parametric-enclosure/examples/compact/assembly.glb": {
+      "sha256": "026e9da0e0dd2792d448d4360461da63d39e2fdaa796f4d0bdd1c3657cdf73d6",
+      "bytes": 1266540,
+      "same_as_baseline": true
+    },
+    "engineering/parametric-enclosure/examples/compact/assembly.step": {
+      "sha256": "34a509c1d11c2303942e4405ad62506ebbba097807deba54faee277cfdf06d5e",
+      "bytes": 1509548,
+      "same_as_baseline": true
+    },
+    "engineering/parametric-enclosure/examples/compact/bom.csv": {
+      "sha256": "fa6a61027c84d9bc2a8ce409521de32fd7cd0fd891ed8161e94419a39eb10430",
+      "bytes": 1343,
+      "same_as_baseline": true
+    },
+    "engineering/parametric-enclosure/examples/compact/candidate_parts_mm.zip": {
+      "sha256": "be025322d1664d54ceeeb3e0e90a935e6fa9bee00b0ccd873d353e7f9fc5d14f",
+      "bytes": 210054,
+      "same_as_baseline": true
+    },
+    "engineering/parametric-enclosure/examples/compact/config.json": {
+      "sha256": "6c1b84426011775725bf3ddf1f67bed0ae7631b445d167a475e90e630290cf8d",
+      "bytes": 1026,
+      "same_as_baseline": true
+    },
+    "engineering/parametric-enclosure/examples/compact/verification.json": {
+      "sha256": "5b312f9c6b88bd0d0ba7776b94ca78de6f2a6db36814b1306064fa82647285c2",
+      "bytes": 22284,
+      "same_as_baseline": true
+    },
+    "engineering/parametric-enclosure/examples/compact.json": {
+      "sha256": "2e75acbac7d1fc9db7d9ef7bbbbed8cb9723344868582a845fa27a33706a23ff",
+      "bytes": 764,
+      "same_as_baseline": true
+    },
+    "engineering/parametric-enclosure/examples/service/assembly.glb": {
+      "sha256": "bc97b0befd1a7d1bd7785e63610f61190e20b2a167c845ac98f9b45ffb7e9ffc",
+      "bytes": 1171928,
+      "same_as_baseline": true
+    },
+    "engineering/parametric-enclosure/examples/service/assembly.step": {
+      "sha256": "978c67d683b0d5515cdef41b8b91e0a1df869dbaa67064c68b2b15cb36dfc578",
+      "bytes": 1377394,
+      "same_as_baseline": true
+    },
+    "engineering/parametric-enclosure/examples/service/bom.csv": {
+      "sha256": "f30fe9da84154ac090bf6f4f03ba95688431e36948bfd95646f43d2b90560505",
+      "bytes": 1343,
+      "same_as_baseline": true
+    },
+    "engineering/parametric-enclosure/examples/service/candidate_parts_mm.zip": {
+      "sha256": "8e959082e7b645847d950ce5cd1806e3218d95d57bbb8c1738fa4a0637034433",
+      "bytes": 186212,
+      "same_as_baseline": true
+    },
+    "engineering/parametric-enclosure/examples/service/config.json": {
+      "sha256": "c180f32c9b066885a67d629fbfa300129997e1ddb1058573f7f7c22f0e66ca52",
+      "bytes": 847,
+      "same_as_baseline": true
+    },
+    "engineering/parametric-enclosure/examples/service/verification.json": {
+      "sha256": "3927d778ea2491e4f4274e8da69575b25096f7ea6f899d7a955b8327459c2c5d",
+      "bytes": 21216,
+      "same_as_baseline": true
+    },
+    "engineering/parametric-enclosure/examples/service.json": {
+      "sha256": "04a2602640ccda82fc049a26e7407e814b793f2d862ac4ab3ce99b1c93204262",
+      "bytes": 645,
+      "same_as_baseline": true
+    },
+    "engineering/parametric-enclosure/examples/wide/assembly.glb": {
+      "sha256": "9646060ea56e15e2f73d6ff6eff53f0f4b4290846e4da2ea2417267ecf442bb2",
+      "bytes": 1436508,
+      "same_as_baseline": true
+    },
+    "engineering/parametric-enclosure/examples/wide/assembly.step": {
+      "sha256": "83c2b5104372889f0aaaf2013a3926b90a5c6857f1a962d393a3da8f1ef6ec6c",
+      "bytes": 1808737,
+      "same_as_baseline": true
+    },
+    "engineering/parametric-enclosure/examples/wide/bom.csv": {
+      "sha256": "e3bd8caff41e495681cd9a8399c94195899c52a99172ba7615dcd3a7b28fbdd0",
+      "bytes": 1342,
+      "same_as_baseline": true
+    },
+    "engineering/parametric-enclosure/examples/wide/candidate_parts_mm.zip": {
+      "sha256": "1fe7cba2f70228112370bff5f7e288c6a9532a2a88095920e755f95f308b30ee",
+      "bytes": 252734,
+      "same_as_baseline": true
+    },
+    "engineering/parametric-enclosure/examples/wide/config.json": {
+      "sha256": "b62d5075fd9fb02f8fc256751454aa94a46c1e3bcceb1dc864be01d5a727a38d",
+      "bytes": 1240,
+      "same_as_baseline": true
+    },
+    "engineering/parametric-enclosure/examples/wide/verification.json": {
+      "sha256": "06b68f16705b30efcad56ccd3add83bff899a973f2d62d19486ff0e048f145f4",
+      "bytes": 24108,
+      "same_as_baseline": true
+    },
+    "engineering/parametric-enclosure/examples/wide.json": {
+      "sha256": "44b25e0b7ca26ce829bbb820420d5b6056976bc85766aaf96f9548e2302bd7ac",
+      "bytes": 906,
+      "same_as_baseline": true
+    }
+  },
+  "current_generator_sha256": "adc938f92a941f163fcbf9258913e19c2a656abfba20da52998c38ec208ea8e7",
+  "independent_STEP_import": {
+    "compact": {
+      "filename": "examples/compact/assembly.step",
+      "sha256": "34a509c1d11c2303942e4405ad62506ebbba097807deba54faee277cfdf06d5e",
+      "expected_solids": 29,
+      "solids": 29,
+      "valid": true,
+      "pair_count": 406,
+      "boolean_candidates": 43,
+      "max_overlap_mm3": 0.0,
+      "clashes": [],
+      "bbox_mm": [
+        -80.0,
+        -61.5,
+        -3.8,
+        80.00000000000166,
+        61.5,
+        59.5
+      ],
+      "max_body_volume_delta_mm3": 5.587935447692871e-09,
+      "max_body_bbox_delta_mm": 1.6342482922482304e-12,
+      "unmatched": [],
+      "remaining": 0,
+      "pass": true
+    },
+    "service": {
+      "filename": "examples/service/assembly.step",
+      "sha256": "978c67d683b0d5515cdef41b8b91e0a1df869dbaa67064c68b2b15cb36dfc578",
+      "expected_solids": 29,
+      "solids": 29,
+      "valid": true,
+      "pair_count": 406,
+      "boolean_candidates": 43,
+      "max_overlap_mm3": 0.0,
+      "clashes": [],
+      "bbox_mm": [
+        -90.0,
+        -76.5,
+        -3.8,
+        90.0,
+        76.5,
+        97.5
+      ],
+      "max_body_volume_delta_mm3": 8.381903171539307e-09,
+      "max_body_bbox_delta_mm": 9.876544027065393e-13,
+      "unmatched": [],
+      "remaining": 0,
+      "pass": true
+    },
+    "wide": {
+      "filename": "examples/wide/assembly.step",
+      "sha256": "83c2b5104372889f0aaaf2013a3926b90a5c6857f1a962d393a3da8f1ef6ec6c",
+      "expected_solids": 29,
+      "solids": 29,
+      "valid": true,
+      "pair_count": 406,
+      "boolean_candidates": 43,
+      "max_overlap_mm3": 0.0,
+      "clashes": [],
+      "bbox_mm": [
+        -120.0,
+        -91.5,
+        -3.8,
+        120.0,
+        91.5,
+        79.5
+      ],
+      "max_body_volume_delta_mm3": 1.0011717677116394e-08,
+      "max_body_bbox_delta_mm": 2.1302071218087804e-11,
+      "unmatched": [],
+      "remaining": 0,
+      "pass": true
+    }
+  },
+  "boundary_after": {
+    "bc_min": {
+      "success": true,
+      "result": {
+        "pass": true,
+        "solids": 29,
+        "clashes": [],
+        "invalid": [],
+        "failed_measurements": [],
+        "failed_probes": [],
+        "all_pairs": 406
+      }
+    },
+    "bc_max": {
+      "success": true,
+      "result": {
+        "pass": true,
+        "solids": 29,
+        "clashes": [],
+        "invalid": [],
+        "failed_measurements": [],
+        "failed_probes": [],
+        "all_pairs": 406
+      }
+    },
+    "bc_boundary_big_int": {
+      "success": false,
+      "exception": "ConfigError",
+      "message": "config.width: expected number in [130, 350]"
+    }
+  },
+  "deterministic_geometry_variation": {
+    "seed": 8261227,
+    "cases": [
+      {
+        "input": {
+          "name": "sample-0",
+          "width": 340.741,
+          "depth": 108.368,
+          "height": 91.78,
+          "base": 5.489,
+          "lid": 3.377,
+          "wall": 5.378,
+          "panel": 2.973,
+          "clearance": 0.393,
+          "tray": {
+            "pitch_x": 226.141,
+            "pitch_y": 40.268,
+            "thickness": 3.854,
+            "standoff": 9.998
+          },
+          "vent": {
+            "banks": 0,
+            "slots": 0,
+            "length": 18,
+            "width": 3,
+            "pitch": 6,
+            "bank_gap": 7
+          },
+          "front": [
+            {
+              "kind": "circle",
+              "x": 0,
+              "z": 45.89,
+              "diameter": 11
+            }
+          ],
+          "rear": []
+        },
+        "precheck_accepted": true,
+        "computed": {
+          "passed": true,
+          "solids": 29,
+          "pairs_checked": 406,
+          "invalid": [],
+          "clashes": [],
+          "failed_probes": []
+        },
+        "seconds": 1.024
+      },
+      {
+        "input": {
+          "name": "sample-1",
+          "width": 323.272,
+          "depth": 230.547,
+          "height": 111.862,
+          "base": 4.486,
+          "lid": 2.736,
+          "wall": 4.087,
+          "panel": 4.18,
+          "clearance": 0.588,
+          "tray": {
+            "pitch_x": 260.169,
+            "pitch_y": 99.385,
+            "thickness": 2.759,
+            "standoff": 11.841
+          },
+          "vent": {
+            "banks": 1,
+            "slots": 5,
+            "length": 18,
+            "width": 3,
+            "pitch": 6,
+            "bank_gap": 7
+          },
+          "front": [],
+          "rear": [
+            {
+              "kind": "rounded_rect",
+              "x": 0,
+              "z": 55.931,
+              "width": 24,
+              "height": 10,
+              "radius": 2
+            }
+          ]
+        },
+        "precheck_accepted": true,
+        "computed": {
+          "passed": true,
+          "solids": 29,
+          "pairs_checked": 406,
+          "invalid": [],
+          "clashes": [],
+          "failed_probes": []
+        },
+        "seconds": 1.207
+      },
+      {
+        "input": {
+          "name": "sample-2",
+          "width": 293.214,
+          "depth": 193.986,
+          "height": 89.141,
+          "base": 4.769,
+          "lid": 3.887,
+          "wall": 3.48,
+          "panel": 2.551,
+          "clearance": 0.48,
+          "tray": {
+            "pitch_x": 102.57,
+            "pitch_y": 97.361,
+            "thickness": 3.536,
+            "standoff": 5.608
+          },
+          "vent": {
+            "banks": 0,
+            "slots": 0,
+            "length": 18,
+            "width": 3,
+            "pitch": 6,
+            "bank_gap": 7
+          },
+          "front": [],
+          "rear": []
+        },
+        "precheck_accepted": true,
+        "computed": {
+          "passed": true,
+          "solids": 29,
+          "pairs_checked": 406,
+          "invalid": [],
+          "clashes": [],
+          "failed_probes": []
+        },
+        "seconds": 0.853
+      },
+      {
+        "input": {
+          "name": "sample-3",
+          "width": 336.111,
+          "depth": 265.009,
+          "height": 92.091,
+          "base": 3.303,
+          "lid": 3.707,
+          "wall": 4.892,
+          "panel": 4.755,
+          "clearance": 0.203,
+          "tray": {
+            "pitch_x": 236.65,
+            "pitch_y": 46.824,
+            "thickness": 2.218,
+            "standoff": 11.777
+          },
+          "vent": {
+            "banks": 1,
+            "slots": 5,
+            "length": 18,
+            "width": 3,
+            "pitch": 6,
+            "bank_gap": 7
+          },
+          "front": [
+            {
+              "kind": "circle",
+              "x": 0,
+              "z": 46.045,
+              "diameter": 11
+            }
+          ],
+          "rear": []
+        },
+        "precheck_accepted": true,
+        "computed": {
+          "passed": true,
+          "solids": 29,
+          "pairs_checked": 406,
+          "invalid": [],
+          "clashes": [],
+          "failed_probes": []
+        },
+        "seconds": 1.062
+      },
+      {
+        "input": {
+          "name": "sample-4",
+          "width": 283.319,
+          "depth": 265.004,
+          "height": 98.837,
+          "base": 3.293,
+          "lid": 3.288,
+          "wall": 5.34,
+          "panel": 4.47,
+          "clearance": 0.545,
+          "tray": {
+            "pitch_x": 83.857,
+            "pitch_y": 180.791,
+            "thickness": 3.095,
+            "standoff": 10.63
+          },
+          "vent": {
+            "banks": 0,
+            "slots": 0,
+            "length": 18,
+            "width": 3,
+            "pitch": 6,
+            "bank_gap": 7
+          },
+          "front": [],
+          "rear": [
+            {
+              "kind": "rounded_rect",
+              "x": 0,
+              "z": 49.419,
+              "width": 24,
+              "height": 10,
+              "radius": 2
+            }
+          ]
+        },
+        "precheck_accepted": true,
+        "computed": {
+          "passed": true,
+          "solids": 29,
+          "pairs_checked": 406,
+          "invalid": [],
+          "clashes": [],
+          "failed_probes": []
+        },
+        "seconds": 1.021
+      },
+      {
+        "input": {
+          "name": "sample-5",
+          "width": 244.229,
+          "depth": 243.267,
+          "height": 128.833,
+          "base": 4.427,
+          "lid": 2.495,
+          "wall": 5.279,
+          "panel": 3.843,
+          "clearance": 0.379,
+          "tray": {
+            "pitch_x": 160.168,
+            "pitch_y": 143.689,
+            "thickness": 3.571,
+            "standoff": 7.324
+          },
+          "vent": {
+            "banks": 1,
+            "slots": 5,
+            "length": 18,
+            "width": 3,
+            "pitch": 6,
+            "bank_gap": 7
+          },
+          "front": [],
+          "rear": []
+        },
+        "precheck_accepted": true,
+        "computed": {
+          "passed": true,
+          "solids": 29,
+          "pairs_checked": 406,
+          "invalid": [],
+          "clashes": [],
+          "failed_probes": []
+        },
+        "seconds": 1.265
+      },
+      {
+        "input": {
+          "name": "sample-6",
+          "width": 133.748,
+          "depth": 291.461,
+          "height": 98.679,
+          "base": 4.388,
+          "lid": 3.344,
+          "wall": 5.657,
+          "panel": 4.612,
+          "clearance": 0.253,
+          "tray": {
+            "pitch_x": 52.053,
+            "pitch_y": 47.088,
+            "thickness": 2.753,
+            "standoff": 6.64
+          },
+          "vent": {
+            "banks": 0,
+            "slots": 0,
+            "length": 18,
+            "width": 3,
+            "pitch": 6,
+            "bank_gap": 7
+          },
+          "front": [
+            {
+              "kind": "circle",
+              "x": 0,
+              "z": 49.34,
+              "diameter": 11
+            }
+          ],
+          "rear": []
+        },
+        "precheck_accepted": true,
+        "computed": {
+          "passed": true,
+          "solids": 29,
+          "pairs_checked": 406,
+          "invalid": [],
+          "clashes": [],
+          "failed_probes": []
+        },
+        "seconds": 0.78
+      },
+      {
+        "input": {
+          "name": "sample-7",
+          "width": 217.925,
+          "depth": 220.875,
+          "height": 60.448,
+          "base": 3.7,
+          "lid": 4.31,
+          "wall": 5.527,
+          "panel": 3.188,
+          "clearance": 0.163,
+          "tray": {
+            "pitch_x": 115.814,
+            "pitch_y": 72.029,
+            "thickness": 2.423,
+            "standoff": 6.059
+          },
+          "vent": {
+            "banks": 1,
+            "slots": 5,
+            "length": 18,
+            "width": 3,
+            "pitch": 6,
+            "bank_gap": 7
+          },
+          "front": [],
+          "rear": [
+            {
+              "kind": "rounded_rect",
+              "x": 0,
+              "z": 30.224,
+              "width": 24,
+              "height": 10,
+              "radius": 2
+            }
+          ]
+        },
+        "precheck_accepted": true,
+        "computed": {
+          "passed": true,
+          "solids": 29,
+          "pairs_checked": 406,
+          "invalid": [],
+          "clashes": [],
+          "failed_probes": []
+        },
+        "seconds": 1.41
+      },
+      {
+        "input": {
+          "name": "sample-8",
+          "width": 277.135,
+          "depth": 228.892,
+          "height": 84.137,
+          "base": 3.938,
+          "lid": 3.499,
+          "wall": 4.23,
+          "panel": 3.293,
+          "clearance": 0.322,
+          "tray": {
+            "pitch_x": 83.938,
+            "pitch_y": 82.055,
+            "thickness": 3.668,
+            "standoff": 8.347
+          },
+          "vent": {
+            "banks": 0,
+            "slots": 0,
+            "length": 18,
+            "width": 3,
+            "pitch": 6,
+            "bank_gap": 7
+          },
+          "front": [],
+          "rear": []
+        },
+        "precheck_accepted": true,
+        "computed": {
+          "passed": true,
+          "solids": 29,
+          "pairs_checked": 406,
+          "invalid": [],
+          "clashes": [],
+          "failed_probes": []
+        },
+        "seconds": 1.357
+      },
+      {
+        "input": {
+          "name": "sample-9",
+          "width": 179.186,
+          "depth": 119.431,
+          "height": 131.784,
+          "base": 4.257,
+          "lid": 3.285,
+          "wall": 5.359,
+          "panel": 4.623,
+          "clearance": 0.32,
+          "tray": {
+            "pitch_x": 52.87,
+            "pitch_y": 35.718,
+            "thickness": 3.496,
+            "standoff": 7.633
+          },
+          "vent": {
+            "banks": 1,
+            "slots": 5,
+            "length": 18,
+            "width": 3,
+            "pitch": 6,
+            "bank_gap": 7
+          },
+          "front": [
+            {
+              "kind": "circle",
+              "x": 0,
+              "z": 65.892,
+              "diameter": 11
+            }
+          ],
+          "rear": []
+        },
+        "precheck_accepted": true,
+        "computed": {
+          "passed": true,
+          "solids": 29,
+          "pairs_checked": 406,
+          "invalid": [],
+          "clashes": [],
+          "failed_probes": []
+        },
+        "seconds": 1.253
+      }
+    ],
+    "accepted_and_passed": 10
+  },
+  "source_package_retest": {
+    "source_zip_sha256": "edf3e9555078141efc7766f0ab54aac2c4831e9b0348e544d804d49a50d3c687",
+    "members": [
+      "generate.py",
+      "requirements.txt",
+      "QUICKSTART.md",
+      "tests/test_generate.py",
+      "examples/compact.json",
+      "examples/service.json",
+      "examples/wide.json"
+    ],
+    "members_match_checkout": true,
+    "configuration": {
+      "name": "Fresh archive audit 187",
+      "width": 187,
+      "depth": 147,
+      "height": 72,
+      "base": 4.1,
+      "wall": 3.6,
+      "lid": 3.0,
+      "panel": 3.0,
+      "clearance": 0.31,
+      "tray": {
+        "pitch_x": 115,
+        "pitch_y": 80,
+        "thickness": 2.2,
+        "standoff": 8
+      },
+      "vent": {
+        "banks": 2,
+        "slots": 12,
+        "length": 28,
+        "width": 4.0,
+        "pitch": 8.0,
+        "bank_gap": 12
+      },
+      "front": [
+        {
+          "kind": "rounded_rect",
+          "x": -26,
+          "z": 32,
+          "width": 46,
+          "height": 21,
+          "radius": 2.4
+        },
+        {
+          "kind": "circle",
+          "x": 20,
+          "z": 32,
+          "diameter": 18
+        },
+        {
+          "kind": "circle",
+          "x": 43,
+          "z": 32,
+          "diameter": 7.5
+        }
+      ],
+      "rear": [
+        {
+          "kind": "rounded_rect",
+          "x": -30,
+          "z": 30,
+          "width": 28,
+          "height": 18,
+          "radius": 2
+        },
+        {
+          "kind": "circle",
+          "x": 7,
+          "z": 30,
+          "diameter": 13
+        },
+        {
+          "kind": "circle",
+          "x": 30,
+          "z": 30,
+          "diameter": 8
+        }
+      ]
+    },
+    "exit_code": 0,
+    "step_sha256": "83db8a1af60ea4720567985cbac5bb07d147148477213380386c16e4049c7ebc",
+    "solid_count": 29,
+    "output_files": {
+      "assembly.glb": 1309008,
+      "assembly.step": 1586490,
+      "bom.csv": 1344,
+      "candidate_parts_mm.zip": 221045,
+      "config.json": 1036,
+      "verification.json": 22709
+    },
+    "step_reimport": {
+      "solids": 29,
+      "expected": 29,
+      "all_valid": true,
+      "max_volume_delta_mm3": 7.945345714688301e-09,
+      "max_bbox_delta_mm": 1.3216094885137863e-12,
+      "passed": true
+    },
+    "passed": true,
+    "independent_FreeCAD": {
+      "expected": 29,
+      "solids": 29,
+      "all_valid": true,
+      "candidate_pairs": 43,
+      "max_overlap_mm3": 0.0,
+      "clashes": [],
+      "full_bbox_mm": [
+        -93.5,
+        -75.0,
+        -3.8,
+        93.50000000000134,
+        75.0,
+        73.5
+      ],
+      "step_sha256": "83db8a1af60ea4720567985cbac5bb07d147148477213380386c16e4049c7ebc",
+      "pass": true,
+      "FreeCAD": [
+        "1",
+        "0",
+        "0",
+        "",
+        "https://code.launchpad.net/~vcs-imports/freecad/trunk",
+        "2026/08/25 11:49:11"
+      ]
+    }
+  },
+  "viewer_before": {
+    "320": {
+      "size": [
+        320,
+        320
+      ],
+      "initial_glb": 0,
+      "init_axe": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "nodes": [
+            {
+              "target": [
+                "li:nth-child(1) > span"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.32 (foreground color: #bc542d, background color: #f6f5f0, font size: 8.3pt (11px), font weight: bold). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                "li:nth-child(2) > span"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.32 (foreground color: #bc542d, background color: #f6f5f0, font size: 8.3pt (11px), font weight: bold). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                "li:nth-child(3) > span"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.32 (foreground color: #bc542d, background color: #f6f5f0, font size: 8.3pt (11px), font weight: bold). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                "li:nth-child(4) > span"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.32 (foreground color: #bc542d, background color: #f6f5f0, font size: 8.3pt (11px), font weight: bold). Expected contrast ratio of 4.5:1"
+            }
+          ]
+        }
+      ],
+      "compact_step_match": true,
+      "service_step_match": true,
+      "wide_step_match": true,
+      "3d_size": [
+        320,
+        320
+      ],
+      "3d_axe": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "nodes": [
+            {
+              "target": [
+                "li:nth-child(1) > span"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.32 (foreground color: #bc542d, background color: #f6f5f0, font size: 8.3pt (11px), font weight: bold). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                "li:nth-child(2) > span"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.32 (foreground color: #bc542d, background color: #f6f5f0, font size: 8.3pt (11px), font weight: bold). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                "li:nth-child(3) > span"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.32 (foreground color: #bc542d, background color: #f6f5f0, font size: 8.3pt (11px), font weight: bold). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                "li:nth-child(4) > span"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.32 (foreground color: #bc542d, background color: #f6f5f0, font size: 8.3pt (11px), font weight: bold). Expected contrast ratio of 4.5:1"
+            }
+          ]
+        }
+      ],
+      "exploded_slider": "100",
+      "closed_canvas_count": 1,
+      "errors": [],
+      "http_errors": []
+    },
+    "390": {
+      "size": [
+        390,
+        390
+      ],
+      "initial_glb": 0,
+      "init_axe": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "nodes": [
+            {
+              "target": [
+                "li:nth-child(1) > span"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.32 (foreground color: #bc542d, background color: #f6f5f0, font size: 8.3pt (11px), font weight: bold). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                "li:nth-child(2) > span"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.32 (foreground color: #bc542d, background color: #f6f5f0, font size: 8.3pt (11px), font weight: bold). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                "li:nth-child(3) > span"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.32 (foreground color: #bc542d, background color: #f6f5f0, font size: 8.3pt (11px), font weight: bold). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                "li:nth-child(4) > span"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.32 (foreground color: #bc542d, background color: #f6f5f0, font size: 8.3pt (11px), font weight: bold). Expected contrast ratio of 4.5:1"
+            }
+          ]
+        }
+      ],
+      "compact_step_match": true,
+      "service_step_match": true,
+      "wide_step_match": true,
+      "3d_size": [
+        390,
+        390
+      ],
+      "3d_axe": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "nodes": [
+            {
+              "target": [
+                "li:nth-child(1) > span"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.32 (foreground color: #bc542d, background color: #f6f5f0, font size: 8.3pt (11px), font weight: bold). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                "li:nth-child(2) > span"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.32 (foreground color: #bc542d, background color: #f6f5f0, font size: 8.3pt (11px), font weight: bold). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                "li:nth-child(3) > span"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.32 (foreground color: #bc542d, background color: #f6f5f0, font size: 8.3pt (11px), font weight: bold). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                "li:nth-child(4) > span"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.32 (foreground color: #bc542d, background color: #f6f5f0, font size: 8.3pt (11px), font weight: bold). Expected contrast ratio of 4.5:1"
+            }
+          ]
+        }
+      ],
+      "exploded_slider": "100",
+      "closed_canvas_count": 1,
+      "errors": [],
+      "http_errors": []
+    },
+    "1440": {
+      "size": [
+        1440,
+        1440
+      ],
+      "initial_glb": 0,
+      "init_axe": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "nodes": [
+            {
+              "target": [
+                "li:nth-child(1) > span"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.32 (foreground color: #bc542d, background color: #f6f5f0, font size: 8.3pt (11px), font weight: bold). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                "li:nth-child(2) > span"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.32 (foreground color: #bc542d, background color: #f6f5f0, font size: 8.3pt (11px), font weight: bold). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                "li:nth-child(3) > span"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.32 (foreground color: #bc542d, background color: #f6f5f0, font size: 8.3pt (11px), font weight: bold). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                "li:nth-child(4) > span"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.32 (foreground color: #bc542d, background color: #f6f5f0, font size: 8.3pt (11px), font weight: bold). Expected contrast ratio of 4.5:1"
+            }
+          ]
+        }
+      ],
+      "compact_step_match": true,
+      "service_step_match": true,
+      "wide_step_match": true,
+      "3d_size": [
+        1440,
+        1440
+      ],
+      "3d_axe": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "nodes": [
+            {
+              "target": [
+                "li:nth-child(1) > span"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.32 (foreground color: #bc542d, background color: #f6f5f0, font size: 8.3pt (11px), font weight: bold). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                "li:nth-child(2) > span"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.32 (foreground color: #bc542d, background color: #f6f5f0, font size: 8.3pt (11px), font weight: bold). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                "li:nth-child(3) > span"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.32 (foreground color: #bc542d, background color: #f6f5f0, font size: 8.3pt (11px), font weight: bold). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                "li:nth-child(4) > span"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.32 (foreground color: #bc542d, background color: #f6f5f0, font size: 8.3pt (11px), font weight: bold). Expected contrast ratio of 4.5:1"
+            }
+          ]
+        }
+      ],
+      "exploded_slider": "100",
+      "after_context_loss_canvas_count": 1,
+      "reopen_context_is_lost": true,
+      "reopen_state": "ready",
+      "errors": [],
+      "http_errors": []
+    }
+  },
+  "viewer_after": {
+    "320": {
+      "size": [
+        320,
+        320
+      ],
+      "initial_glb": 0,
+      "init_axe": [],
+      "compact_step_match": true,
+      "service_step_match": true,
+      "wide_step_match": true,
+      "3d_size": [
+        320,
+        320
+      ],
+      "3d_axe": [],
+      "exploded_slider": "100",
+      "closed_canvas_count": 0,
+      "errors": [],
+      "http_errors": []
+    },
+    "390": {
+      "size": [
+        390,
+        390
+      ],
+      "initial_glb": 0,
+      "init_axe": [],
+      "compact_step_match": true,
+      "service_step_match": true,
+      "wide_step_match": true,
+      "3d_size": [
+        390,
+        390
+      ],
+      "3d_axe": [],
+      "exploded_slider": "100",
+      "closed_canvas_count": 0,
+      "errors": [],
+      "http_errors": []
+    },
+    "1440": {
+      "size": [
+        1440,
+        1440
+      ],
+      "initial_glb": 0,
+      "init_axe": [],
+      "compact_step_match": true,
+      "service_step_match": true,
+      "wide_step_match": true,
+      "3d_size": [
+        1440,
+        1440
+      ],
+      "3d_axe": [],
+      "exploded_slider": "100",
+      "after_context_loss_canvas_count": 0,
+      "reopen_context_is_lost": false,
+      "reopen_state": "ready",
+      "errors": [],
+      "http_errors": []
+    }
+  },
+  "viewer_regression": {
+    "assertions": 78,
+    "passed": 78,
+    "checks": [
+      {
+        "name": "320px no initial GLB request",
+        "pass": true,
+        "detail": null
+      },
+      {
+        "name": "320px photo width",
+        "pass": true,
+        "detail": null
+      },
+      {
+        "name": "320px photo axe WCAG A/AA automatic scan",
+        "pass": true,
+        "detail": []
+      },
+      {
+        "name": "320px select compact",
+        "pass": true,
+        "detail": null
+      },
+      {
+        "name": "320px compact STEP exact bytes",
+        "pass": true,
+        "detail": null
+      },
+      {
+        "name": "320px select service",
+        "pass": true,
+        "detail": null
+      },
+      {
+        "name": "320px service STEP exact bytes",
+        "pass": true,
+        "detail": null
+      },
+      {
+        "name": "320px select wide",
+        "pass": true,
+        "detail": null
+      },
+      {
+        "name": "320px wide STEP exact bytes",
+        "pass": true,
+        "detail": null
+      },
+      {
+        "name": "320px deep link reload",
+        "pass": true,
+        "detail": null
+      },
+      {
+        "name": "320px actual 3D canvas and live WebGL",
+        "pass": true,
+        "detail": null
+      },
+      {
+        "name": "320px 3D width",
+        "pass": true,
+        "detail": null
+      },
+      {
+        "name": "320px 3D axe WCAG A/AA automatic scan",
+        "pass": true,
+        "detail": []
+      },
+      {
+        "name": "320px keyboard orbit changes canvas pixels",
+        "pass": true,
+        "detail": null
+      },
+      {
+        "name": "320px explode reached 100%",
+        "pass": true,
+        "detail": null
+      },
+      {
+        "name": "320px ordinary close releases canvas",
+        "pass": true,
+        "detail": null
+      },
+      {
+        "name": "320px no unexpected JS/HTTP errors",
+        "pass": true,
+        "detail": [
+          [],
+          []
+        ]
+      },
+      {
+        "name": "390px no initial GLB request",
+        "pass": true,
+        "detail": null
+      },
+      {
+        "name": "390px photo width",
+        "pass": true,
+        "detail": null
+      },
+      {
+        "name": "390px photo axe WCAG A/AA automatic scan",
+        "pass": true,
+        "detail": []
+      },
+      {
+        "name": "390px select compact",
+        "pass": true,
+        "detail": null
+      },
+      {
+        "name": "390px compact STEP exact bytes",
+        "pass": true,
+        "detail": null
+      },
+      {
+        "name": "390px select service",
+        "pass": true,
+        "detail": null
+      },
+      {
+        "name": "390px service STEP exact bytes",
+        "pass": true,
+        "detail": null
+      },
+      {
+        "name": "390px select wide",
+        "pass": true,
+        "detail": null
+      },
+      {
+        "name": "390px wide STEP exact bytes",
+        "pass": true,
+        "detail": null
+      },
+      {
+        "name": "390px deep link reload",
+        "pass": true,
+        "detail": null
+      },
+      {
+        "name": "390px actual 3D canvas and live WebGL",
+        "pass": true,
+        "detail": null
+      },
+      {
+        "name": "390px 3D width",
+        "pass": true,
+        "detail": null
+      },
+      {
+        "name": "390px 3D axe WCAG A/AA automatic scan",
+        "pass": true,
+        "detail": []
+      },
+      {
+        "name": "390px keyboard orbit changes canvas pixels",
+        "pass": true,
+        "detail": null
+      },
+      {
+        "name": "390px explode reached 100%",
+        "pass": true,
+        "detail": null
+      },
+      {
+        "name": "390px ordinary close releases canvas",
+        "pass": true,
+        "detail": null
+      },
+      {
+        "name": "390px no unexpected JS/HTTP errors",
+        "pass": true,
+        "detail": [
+          [],
+          []
+        ]
+      },
+      {
+        "name": "720px no initial GLB request",
+        "pass": true,
+        "detail": null
+      },
+      {
+        "name": "720px photo width",
+        "pass": true,
+        "detail": null
+      },
+      {
+        "name": "720px photo axe WCAG A/AA automatic scan",
+        "pass": true,
+        "detail": []
+      },
+      {
+        "name": "720px select compact",
+        "pass": true,
+        "detail": null
+      },
+      {
+        "name": "720px compact STEP exact bytes",
+        "pass": true,
+        "detail": null
+      },
+      {
+        "name": "720px select service",
+        "pass": true,
+        "detail": null
+      },
+      {
+        "name": "720px service STEP exact bytes",
+        "pass": true,
+        "detail": null
+      },
+      {
+        "name": "720px select wide",
+        "pass": true,
+        "detail": null
+      },
+      {
+        "name": "720px wide STEP exact bytes",
+        "pass": true,
+        "detail": null
+      },
+      {
+        "name": "720px deep link reload",
+        "pass": true,
+        "detail": null
+      },
+      {
+        "name": "720px actual 3D canvas and live WebGL",
+        "pass": true,
+        "detail": null
+      },
+      {
+        "name": "720px 3D width",
+        "pass": true,
+        "detail": null
+      },
+      {
+        "name": "720px 3D axe WCAG A/AA automatic scan",
+        "pass": true,
+        "detail": []
+      },
+      {
+        "name": "720px keyboard orbit changes canvas pixels",
+        "pass": true,
+        "detail": null
+      },
+      {
+        "name": "720px explode reached 100%",
+        "pass": true,
+        "detail": null
+      },
+      {
+        "name": "720px ordinary close releases canvas",
+        "pass": true,
+        "detail": null
+      },
+      {
+        "name": "720px no unexpected JS/HTTP errors",
+        "pass": true,
+        "detail": [
+          [],
+          []
+        ]
+      },
+      {
+        "name": "1440px no initial GLB request",
+        "pass": true,
+        "detail": null
+      },
+      {
+        "name": "1440px photo width",
+        "pass": true,
+        "detail": null
+      },
+      {
+        "name": "1440px photo axe WCAG A/AA automatic scan",
+        "pass": true,
+        "detail": []
+      },
+      {
+        "name": "1440px select compact",
+        "pass": true,
+        "detail": null
+      },
+      {
+        "name": "1440px compact STEP exact bytes",
+        "pass": true,
+        "detail": null
+      },
+      {
+        "name": "1440px select service",
+        "pass": true,
+        "detail": null
+      },
+      {
+        "name": "1440px service STEP exact bytes",
+        "pass": true,
+        "detail": null
+      },
+      {
+        "name": "1440px select wide",
+        "pass": true,
+        "detail": null
+      },
+      {
+        "name": "1440px wide STEP exact bytes",
+        "pass": true,
+        "detail": null
+      },
+      {
+        "name": "1440px deep link reload",
+        "pass": true,
+        "detail": null
+      },
+      {
+        "name": "1440px actual 3D canvas and live WebGL",
+        "pass": true,
+        "detail": null
+      },
+      {
+        "name": "1440px 3D width",
+        "pass": true,
+        "detail": null
+      },
+      {
+        "name": "1440px 3D axe WCAG A/AA automatic scan",
+        "pass": true,
+        "detail": []
+      },
+      {
+        "name": "1440px keyboard orbit changes canvas pixels",
+        "pass": true,
+        "detail": null
+      },
+      {
+        "name": "1440px explode reached 100%",
+        "pass": true,
+        "detail": null
+      },
+      {
+        "name": "source ZIP is byte-identical download",
+        "pass": true,
+        "detail": null
+      },
+      {
+        "name": "context lost releases canvas and restores poster",
+        "pass": true,
+        "detail": null
+      },
+      {
+        "name": "context retry new working context",
+        "pass": true,
+        "detail": null
+      },
+      {
+        "name": "persisted pagehide fixtures restore usable static view",
+        "pass": true,
+        "detail": null
+      },
+      {
+        "name": "1440px no unexpected JS/HTTP errors",
+        "pass": true,
+        "detail": [
+          [],
+          []
+        ]
+      },
+      {
+        "name": "delayed GLB request actually observed",
+        "pass": true,
+        "detail": null
+      },
+      {
+        "name": "cancel during real pending load restores poster",
+        "pass": true,
+        "detail": null
+      },
+      {
+        "name": "first variant request held for race test",
+        "pass": true,
+        "detail": null
+      },
+      {
+        "name": "new variant visible while old request hangs",
+        "pass": true,
+        "detail": null
+      },
+      {
+        "name": "old request failure did not replace ready variant",
+        "pass": true,
+        "detail": null
+      },
+      {
+        "name": "12-second live request deadline restores poster",
+        "pass": true,
+        "detail": 12.422
+      },
+      {
+        "name": "WebGL disabled graceful fallback",
+        "pass": true,
+        "detail": null
+      }
+    ],
+    "environment": "Chromium software WebGL, local HTTP project prefix; 320/390/720/1440 CSS widths, axe-core automatic WCAG A/AA scan; synthetic pagehide, not a physical phone."
+  },
+  "mesh_audit": {
+    "published": {
+      "compact": {
+        "step_named_products": 30,
+        "nodes": 29,
+        "triangles": 34116,
+        "max_glb_bounds_delta_mm": 0.007551796734333038,
+        "max_normal_length_delta": 3.8534781809929086e-08,
+        "stl_members": 9,
+        "stl_records": [
+          {
+            "name": "chassis.stl",
+            "triangles": 7396,
+            "nonmanifold_edges_after_weld": 0,
+            "signed_volume_mm3": 136965.08070717144,
+            "relative_volume_error": 0.00020440305325328611
+          },
+          {
+            "name": "lid.stl",
+            "triangles": 6996,
+            "nonmanifold_edges_after_weld": 0,
+            "signed_volume_mm3": 51333.796963061606,
+            "relative_volume_error": 2.272556981559876e-05
+          },
+          {
+            "name": "front.stl",
+            "triangles": 2032,
+            "nonmanifold_edges_after_weld": 0,
+            "signed_volume_mm3": 19364.018383818166,
+            "relative_volume_error": 7.370641166672828e-05
+          },
+          {
+            "name": "rear.stl",
+            "triangles": 2032,
+            "nonmanifold_edges_after_weld": 0,
+            "signed_volume_mm3": 21091.948852286234,
+            "relative_volume_error": 4.4586189304635176e-05
+          },
+          {
+            "name": "tray.stl",
+            "triangles": 2604,
+            "nonmanifold_edges_after_weld": 0,
+            "signed_volume_mm3": 17821.03071809473,
+            "relative_volume_error": 8.48964861412061e-06
+          },
+          {
+            "name": "spacer_01.stl",
+            "triangles": 560,
+            "nonmanifold_edges_after_weld": 0,
+            "signed_volume_mm3": 324.7184113806545,
+            "relative_volume_error": 0.0013422167308457225
+          },
+          {
+            "name": "spacer_02.stl",
+            "triangles": 560,
+            "nonmanifold_edges_after_weld": 0,
+            "signed_volume_mm3": 324.71841138065474,
+            "relative_volume_error": 0.0013422167308450232
+          },
+          {
+            "name": "spacer_03.stl",
+            "triangles": 560,
+            "nonmanifold_edges_after_weld": 0,
+            "signed_volume_mm3": 324.71841138065446,
+            "relative_volume_error": 0.0013422167308458973
+          },
+          {
+            "name": "spacer_04.stl",
+            "triangles": 560,
+            "nonmanifold_edges_after_weld": 0,
+            "signed_volume_mm3": 324.71841138065474,
+            "relative_volume_error": 0.0013422167308450232
+          }
+        ],
+        "stl_edge_weld_grid_mm": 0.0001,
+        "step_sha256": "34a509c1d11c2303942e4405ad62506ebbba097807deba54faee277cfdf06d5e",
+        "glb_sha256": "026e9da0e0dd2792d448d4360461da63d39e2fdaa796f4d0bdd1c3657cdf73d6"
+      },
+      "wide": {
+        "step_named_products": 30,
+        "nodes": 29,
+        "triangles": 38796,
+        "max_glb_bounds_delta_mm": 0.007551796734333038,
+        "max_normal_length_delta": 3.8534781809929086e-08,
+        "stl_members": 9,
+        "stl_records": [
+          {
+            "name": "chassis.stl",
+            "triangles": 7396,
+            "nonmanifold_edges_after_weld": 0,
+            "signed_volume_mm3": 319605.41773756826,
+            "relative_volume_error": 8.749015425897731e-05
+          },
+          {
+            "name": "lid.stl",
+            "triangles": 11084,
+            "nonmanifold_edges_after_weld": 0,
+            "signed_volume_mm3": 129514.97687881894,
+            "relative_volume_error": 2.5604129084219707e-05
+          },
+          {
+            "name": "front.stl",
+            "triangles": 2316,
+            "nonmanifold_edges_after_weld": 0,
+            "signed_volume_mm3": 44819.67816350885,
+            "relative_volume_error": 8.251389291356664e-05
+          },
+          {
+            "name": "rear.stl",
+            "triangles": 2340,
+            "nonmanifold_edges_after_weld": 0,
+            "signed_volume_mm3": 48991.02093893945,
+            "relative_volume_error": 4.426090253226704e-05
+          },
+          {
+            "name": "tray.stl",
+            "triangles": 2604,
+            "nonmanifold_edges_after_weld": 0,
+            "signed_volume_mm3": 70501.40719245719,
+            "relative_volume_error": 2.9499700307496716e-06
+          },
+          {
+            "name": "spacer_01.stl",
+            "triangles": 560,
+            "nonmanifold_edges_after_weld": 0,
+            "signed_volume_mm3": 446.48749582032906,
+            "relative_volume_error": 0.0013429320892077515
+          },
+          {
+            "name": "spacer_02.stl",
+            "triangles": 560,
+            "nonmanifold_edges_after_weld": 0,
+            "signed_volume_mm3": 446.48749582032906,
+            "relative_volume_error": 0.0013429320892077515
+          },
+          {
+            "name": "spacer_03.stl",
+            "triangles": 560,
+            "nonmanifold_edges_after_weld": 0,
+            "signed_volume_mm3": 446.48749582032906,
+            "relative_volume_error": 0.0013429320892077515
+          },
+          {
+            "name": "spacer_04.stl",
+            "triangles": 560,
+            "nonmanifold_edges_after_weld": 0,
+            "signed_volume_mm3": 446.48749582032906,
+            "relative_volume_error": 0.0013429320892077515
+          }
+        ],
+        "stl_edge_weld_grid_mm": 0.0001,
+        "step_sha256": "83c2b5104372889f0aaaf2013a3926b90a5c6857f1a962d393a3da8f1ef6ec6c",
+        "glb_sha256": "9646060ea56e15e2f73d6ff6eff53f0f4b4290846e4da2ea2417267ecf442bb2"
+      },
+      "service": {
+        "step_named_products": 30,
+        "nodes": 29,
+        "triangles": 31504,
+        "max_glb_bounds_delta_mm": 0.007551796734333038,
+        "max_normal_length_delta": 3.8534781809929086e-08,
+        "stl_members": 9,
+        "stl_records": [
+          {
+            "name": "chassis.stl",
+            "triangles": 7396,
+            "nonmanifold_edges_after_weld": 0,
+            "signed_volume_mm3": 238955.74112977347,
+            "relative_volume_error": 0.00011670833456363901
+          },
+          {
+            "name": "lid.stl",
+            "triangles": 4952,
+            "nonmanifold_edges_after_weld": 0,
+            "signed_volume_mm3": 77333.95009573684,
+            "relative_volume_error": 1.2656618778415993e-05
+          },
+          {
+            "name": "front.stl",
+            "triangles": 1156,
+            "nonmanifold_edges_after_weld": 0,
+            "signed_volume_mm3": 60178.57276092446,
+            "relative_volume_error": 3.3878997961147745e-06
+          },
+          {
+            "name": "rear.stl",
+            "triangles": 2340,
+            "nonmanifold_edges_after_weld": 0,
+            "signed_volume_mm3": 51415.18945259248,
+            "relative_volume_error": 5.15880453911946e-05
+          },
+          {
+            "name": "tray.stl",
+            "triangles": 2604,
+            "nonmanifold_edges_after_weld": 0,
+            "signed_volume_mm3": 35550.103811874105,
+            "relative_volume_error": 5.191111006806808e-06
+          },
+          {
+            "name": "spacer_01.stl",
+            "triangles": 560,
+            "nonmanifold_edges_after_weld": 0,
+            "signed_volume_mm3": 487.0775855208721,
+            "relative_volume_error": 0.001342281418200308
+          },
+          {
+            "name": "spacer_02.stl",
+            "triangles": 560,
+            "nonmanifold_edges_after_weld": 0,
+            "signed_volume_mm3": 487.0775855208721,
+            "relative_volume_error": 0.001342281418200308
+          },
+          {
+            "name": "spacer_03.stl",
+            "triangles": 560,
+            "nonmanifold_edges_after_weld": 0,
+            "signed_volume_mm3": 487.07758552087193,
+            "relative_volume_error": 0.0013422814182006578
+          },
+          {
+            "name": "spacer_04.stl",
+            "triangles": 560,
+            "nonmanifold_edges_after_weld": 0,
+            "signed_volume_mm3": 487.077585520872,
+            "relative_volume_error": 0.0013422814182005411
+          }
+        ],
+        "stl_edge_weld_grid_mm": 0.0001,
+        "step_sha256": "978c67d683b0d5515cdef41b8b91e0a1df869dbaa67064c68b2b15cb36dfc578",
+        "glb_sha256": "bc97b0befd1a7d1bd7785e63610f61190e20b2a167c845ac98f9b45ffb7e9ffc"
+      }
+    },
+    "new_source_zip": {
+      "step_named_products": 30,
+      "nodes": 29,
+      "triangles": 35284,
+      "max_glb_bounds_delta_mm": 0.007551796734333038,
+      "max_normal_length_delta": 3.8534781809929086e-08,
+      "stl_members": 9,
+      "stl_records": [
+        {
+          "name": "chassis.stl",
+          "triangles": 7396,
+          "nonmanifold_edges_after_weld": 0,
+          "signed_volume_mm3": 205956.64282361706,
+          "relative_volume_error": 0.0001359066784391892
+        },
+        {
+          "name": "lid.stl",
+          "triangles": 8164,
+          "nonmanifold_edges_after_weld": 0,
+          "signed_volume_mm3": 74395.38771401839,
+          "relative_volume_error": 1.8398812485378058e-05
+        },
+        {
+          "name": "front.stl",
+          "triangles": 2032,
+          "nonmanifold_edges_after_weld": 0,
+          "signed_volume_mm3": 30624.852124380315,
+          "relative_volume_error": 4.6584980547988704e-05
+        },
+        {
+          "name": "rear.stl",
+          "triangles": 2032,
+          "nonmanifold_edges_after_weld": 0,
+          "signed_volume_mm3": 32352.78259284834,
+          "relative_volume_error": 2.9049728801210383e-05
+        },
+        {
+          "name": "tray.stl",
+          "triangles": 2604,
+          "nonmanifold_edges_after_weld": 0,
+          "signed_volume_mm3": 27435.029669212625,
+          "relative_volume_error": 5.476390833439842e-06
+        },
+        {
+          "name": "spacer_01.stl",
+          "triangles": 560,
+          "nonmanifold_edges_after_weld": 0,
+          "signed_volume_mm3": 324.71838389567006,
+          "relative_volume_error": 0.0013423012597564112
+        },
+        {
+          "name": "spacer_02.stl",
+          "triangles": 560,
+          "nonmanifold_edges_after_weld": 0,
+          "signed_volume_mm3": 324.7183838956709,
+          "relative_volume_error": 0.001342301259753789
+        },
+        {
+          "name": "spacer_03.stl",
+          "triangles": 560,
+          "nonmanifold_edges_after_weld": 0,
+          "signed_volume_mm3": 324.71838389567023,
+          "relative_volume_error": 0.0013423012597558867
+        },
+        {
+          "name": "spacer_04.stl",
+          "triangles": 560,
+          "nonmanifold_edges_after_weld": 0,
+          "signed_volume_mm3": 324.71838389567034,
+          "relative_volume_error": 0.0013423012597555371
+        }
+      ],
+      "stl_edge_weld_grid_mm": 0.0001,
+      "step_sha256": "83db8a1af60ea4720567985cbac5bb07d147148477213380386c16e4049c7ebc",
+      "glb_sha256": "38e9442692be3685eb65ada5ac151b9cc69f2c243beedf7dba0d2075aa9ce022"
+    }
+  }
+}

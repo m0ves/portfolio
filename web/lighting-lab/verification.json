@@ -70,8 +70,8 @@
       "size": "s",
       "diameter_mm": 300,
       "height_mm": 470,
-      "triangles": 24770,
-      "mesh_triangles": 13056,
+      "triangles": 21314,
+      "mesh_triangles": 11136,
       "draw_calls": 18,
       "parts": 9
     },
@@ -80,8 +80,8 @@
       "size": "m",
       "diameter_mm": 360,
       "height_mm": 540,
-      "triangles": 24770,
-      "mesh_triangles": 13056,
+      "triangles": 21314,
+      "mesh_triangles": 11136,
       "draw_calls": 18,
       "parts": 9
     },
@@ -90,8 +90,8 @@
       "size": "s",
       "diameter_mm": 420,
       "height_mm": 650,
-      "triangles": 17538,
-      "mesh_triangles": 9216,
+      "triangles": 14850,
+      "mesh_triangles": 7680,
       "draw_calls": 13,
       "parts": 6
     },
@@ -100,8 +100,8 @@
       "size": "m",
       "diameter_mm": 520,
       "height_mm": 800,
-      "triangles": 17538,
-      "mesh_triangles": 9216,
+      "triangles": 14850,
+      "mesh_triangles": 7680,
       "draw_calls": 13,
       "parts": 6
     },
@@ -110,8 +110,8 @@
       "size": "s",
       "diameter_mm": 370,
       "height_mm": 1470,
-      "triangles": 19970,
-      "mesh_triangles": 10560,
+      "triangles": 16514,
+      "mesh_triangles": 8640,
       "draw_calls": 16,
       "parts": 8
     },
@@ -120,119 +120,182 @@
       "size": "m",
       "diameter_mm": 440,
       "height_mm": 1660,
-      "triangles": 19970,
-      "mesh_triangles": 10560,
+      "triangles": 16514,
+      "mesh_triangles": 8640,
       "draw_calls": 16,
       "parts": 8
     }
   ],
   "initial_resources": [
     [
-      "http://127.0.0.1:8837/shared/fonts/onest.woff2",
+      "http://127.0.0.1:18837/shared/fonts/onest.woff2",
       84036
     ],
     [
-      "http://127.0.0.1:8837/web/lighting-lab/style.css",
-      25790
+      "http://127.0.0.1:18837/web/lighting-lab/style.css",
+      26854
     ],
     [
-      "http://127.0.0.1:8837/web/lighting-lab/assets/mira.webp",
-      8872
+      "http://127.0.0.1:18837/web/lighting-lab/app.mjs",
+      18327
     ],
     [
-      "http://127.0.0.1:8837/web/lighting-lab/assets/collection.webp",
-      16154
+      "http://127.0.0.1:18837/web/lighting-lab/assets/collection.webp",
+      16056
     ],
     [
-      "http://127.0.0.1:8837/web/lighting-lab/app.mjs",
-      14074
+      "http://127.0.0.1:18837/web/lighting-lab/assets/mira.webp",
+      8928
     ],
     [
-      "http://127.0.0.1:8837/web/lighting-lab/diagram.mjs",
+      "http://127.0.0.1:18837/web/lighting-lab/domain.mjs",
+      6140
+    ],
+    [
+      "http://127.0.0.1:18837/web/lighting-lab/diagram.mjs",
       4238
     ],
     [
-      "http://127.0.0.1:8837/web/lighting-lab/domain.mjs",
-      5241
-    ],
-    [
-      "http://127.0.0.1:8837/web/lighting-lab/assets/vesper.webp",
+      "http://127.0.0.1:18837/web/lighting-lab/assets/vesper.webp",
       7676
     ],
     [
-      "http://127.0.0.1:8837/web/lighting-lab/assets/terra.webp",
+      "http://127.0.0.1:18837/web/lighting-lab/assets/terra.webp",
       5960
     ],
     [
-      "http://127.0.0.1:8837/web/lighting-lab/assets/catalog.json",
+      "http://127.0.0.1:18837/web/lighting-lab/assets/catalog.json",
       7525
     ]
   ],
   "live_resources": [
     [
-      "http://127.0.0.1:8837/shared/fonts/onest.woff2",
+      "http://127.0.0.1:18837/shared/fonts/onest.woff2",
       84036
     ],
     [
-      "http://127.0.0.1:8837/web/lighting-lab/style.css",
+      "http://127.0.0.1:18837/web/lighting-lab/style.css",
+      26854
+    ],
+    [
+      "http://127.0.0.1:18837/web/lighting-lab/app.mjs",
+      18327
+    ],
+    [
+      "http://127.0.0.1:18837/web/lighting-lab/assets/collection.webp",
       0
     ],
     [
-      "http://127.0.0.1:8837/web/lighting-lab/app.mjs",
-      14074
-    ],
-    [
-      "http://127.0.0.1:8837/web/lighting-lab/assets/collection.webp",
-      16154
-    ],
-    [
-      "http://127.0.0.1:8837/web/lighting-lab/assets/mira.webp",
-      8872
-    ],
-    [
-      "http://127.0.0.1:8837/web/lighting-lab/assets/vesper.webp",
-      7676
-    ],
-    [
-      "http://127.0.0.1:8837/web/lighting-lab/assets/terra.webp",
+      "http://127.0.0.1:18837/web/lighting-lab/assets/mira.webp",
       0
     ],
     [
-      "http://127.0.0.1:8837/web/lighting-lab/domain.mjs",
-      5241
+      "http://127.0.0.1:18837/web/lighting-lab/domain.mjs",
+      6140
     ],
     [
-      "http://127.0.0.1:8837/web/lighting-lab/diagram.mjs",
+      "http://127.0.0.1:18837/web/lighting-lab/diagram.mjs",
       4238
     ],
     [
-      "http://127.0.0.1:8837/web/lighting-lab/assets/catalog.json",
+      "http://127.0.0.1:18837/web/lighting-lab/assets/vesper.webp",
+      7676
+    ],
+    [
+      "http://127.0.0.1:18837/web/lighting-lab/assets/terra.webp",
+      5960
+    ],
+    [
+      "http://127.0.0.1:18837/web/lighting-lab/assets/catalog.json",
       7525
     ],
     [
-      "http://127.0.0.1:8837/web/lighting-lab/scene.mjs",
-      10206
+      "http://127.0.0.1:18837/web/lighting-lab/scene.mjs",
+      12516
     ],
     [
-      "http://127.0.0.1:8837/assets/vendor/three/build/three.module.js",
+      "http://127.0.0.1:18837/assets/vendor/three/build/three.module.js",
       658900
     ],
     [
-      "http://127.0.0.1:8837/assets/vendor/three/build/three.core.js",
+      "http://127.0.0.1:18837/assets/vendor/three/build/three.core.js",
       1474799
     ]
   ],
   "navigation": {
-    "dcl": 93.19999999995343,
-    "load": 93.5999999998603,
-    "decoded": 15764,
-    "transfer": 16064
+    "dcl": 159.60000000009313,
+    "load": 163.10000000009313,
+    "decoded": 16368,
+    "transfer": 16668
   },
-  "activation_ms": 211.5,
+  "activation_ms": 306.30000000004657,
   "logs": [],
   "limitations": [
     "Local Chromium software SwiftShader; no device/physical photometry benchmark.",
     "Forced WebGL context failure exercised.",
     "Latency is a local observation, not production network speed."
-  ]
+  ],
+  "node_tests": {
+    "passed": 16,
+    "configurations": 29088,
+    "actual_geometry_sizes_checked": 6,
+    "nondegenerate_triangles_by_product": {
+      "mira": 11136,
+      "vesper": 7680,
+      "terra": 8640
+    }
+  },
+  "cross_case_audit": "../../docs/audits/lumen-forma.md",
+  "image_assets": {
+    "terra.webp": {
+      "bytes": 5960,
+      "dimensions": [
+        900,
+        760
+      ]
+    },
+    "home-preview.webp": {
+      "bytes": 27386,
+      "dimensions": [
+        1000,
+        694
+      ]
+    },
+    "mira.webp": {
+      "bytes": 8928,
+      "dimensions": [
+        900,
+        760
+      ]
+    },
+    "collection.webp": {
+      "bytes": 16056,
+      "dimensions": [
+        1320,
+        980
+      ]
+    },
+    "vesper.webp": {
+      "bytes": 7676,
+      "dimensions": [
+        900,
+        760
+      ]
+    },
+    "preview.webp": {
+      "bytes": 23208,
+      "dimensions": [
+        1000,
+        673
+      ]
+    }
+  },
+  "cross_case_audit_final_1440": {
+    "baseline_initial_transfer_bytes_including_html": 198630,
+    "final_initial_transfer_bytes_including_html": 205677,
+    "baseline_dcl_ms": 202.10000000003492,
+    "final_dcl_ms": 27.4000000001397,
+    "three_before_activation": false,
+    "full_results": "tests/audit-results.json"
+  }
 }

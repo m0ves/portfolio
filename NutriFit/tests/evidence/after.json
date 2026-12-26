@@ -1,0 +1,741 @@
+{
+  "mode": "regression",
+  "browser": "Chromium",
+  "externalOrigins": "blocked",
+  "accessibility": "axe-core local file",
+  "results": [
+    {
+      "kind": "layout",
+      "site": "steel-fox",
+      "width": 1440,
+      "cold": {
+        "width": 1440,
+        "scrollWidth": 1440,
+        "localBytes": 1053764,
+        "imageBytes": 231990,
+        "brokenComplete": [],
+        "placeholderLinks": 0,
+        "invalidAnchors": [],
+        "currentWebPSources": [
+          "steel-fox/assets/photo-1536922246289-88c42f957773.webp",
+          "steel-fox/assets/photo-1549476464-37392f717541.webp",
+          "steel-fox/assets/photo-1601422407692-ec4eeec1d9b3.webp",
+          "steel-fox/assets/photo-1599058917212-d750089bc07e.webp",
+          "steel-fox/assets/photo-1594381898411-846e7d193883.webp"
+        ],
+        "cssWebPUrls": [
+          "steel-fox/assets/photo-1541534741688-6078c6bfb5c5.webp"
+        ]
+      },
+      "axe": [],
+      "keyboardSkip": true,
+      "brokenImages": [],
+      "pass": true,
+      "external": [],
+      "errors": [],
+      "httpErrors": [],
+      "nonGet": []
+    },
+    {
+      "kind": "layout",
+      "site": "graffiti",
+      "width": 1440,
+      "cold": {
+        "width": 1440,
+        "scrollWidth": 1440,
+        "localBytes": 931307,
+        "imageBytes": 514452,
+        "brokenComplete": [],
+        "placeholderLinks": 0,
+        "invalidAnchors": [],
+        "currentWebPSources": [
+          "graffiti/assets/photo-1517776832751-0a7e6993de03.webp",
+          "graffiti/assets/photo-1576096876569-0cffb1b1268d.webp",
+          "graffiti/assets/photo-1506021180614-27b3f7489640.webp",
+          "graffiti/assets/photo-1604716053460-3f66248bf8de.webp"
+        ],
+        "cssWebPUrls": []
+      },
+      "axe": [],
+      "keyboardSkip": true,
+      "brokenImages": [],
+      "pass": true,
+      "external": [],
+      "errors": [],
+      "httpErrors": [],
+      "nonGet": []
+    },
+    {
+      "kind": "layout",
+      "site": "pretzel-bakery",
+      "width": 1440,
+      "cold": {
+        "width": 1440,
+        "scrollWidth": 1440,
+        "localBytes": 1432575,
+        "imageBytes": 655602,
+        "brokenComplete": [],
+        "placeholderLinks": 0,
+        "invalidAnchors": [],
+        "currentWebPSources": [
+          "pretzel-bakery/assets/photo-1608198093002-ad4e005484ec.webp",
+          "pretzel-bakery/assets/photo-1509440159596-0249088772ff.webp",
+          "pretzel-bakery/assets/photo-1602505938589-3a2c8bc49181.webp",
+          "pretzel-bakery/assets/photo-1771556621626-353ce8ecb5e9.webp",
+          "pretzel-bakery/assets/photo-1554475659-9fd915c8f156.webp"
+        ],
+        "cssWebPUrls": []
+      },
+      "axe": [],
+      "keyboardSkip": true,
+      "brokenImages": [],
+      "pass": true,
+      "external": [],
+      "errors": [],
+      "httpErrors": [],
+      "nonGet": []
+    },
+    {
+      "kind": "layout",
+      "site": "chelphoto",
+      "width": 1440,
+      "cold": {
+        "width": 1440,
+        "scrollWidth": 1440,
+        "localBytes": 1057293,
+        "imageBytes": 331617,
+        "brokenComplete": [],
+        "placeholderLinks": 0,
+        "invalidAnchors": [],
+        "currentWebPSources": [
+          "chelphoto/assets/photo-1511285560929-80b456fea0bc.webp",
+          "chelphoto/assets/photo-1511988617509-a57c8a288659.webp",
+          "chelphoto/assets/photo-1669301519289-b932696dfce7.webp",
+          "chelphoto/assets/photo-1519225421980-715cb0215aed.webp",
+          "chelphoto/assets/photo-1654204706762-ca8482f4870d.webp",
+          "chelphoto/assets/photo-1544717305-2782549b5136.webp",
+          "chelphoto/assets/photo-1744371272992-76e46d7a4f3d.webp"
+        ],
+        "cssWebPUrls": []
+      },
+      "axe": [],
+      "keyboardSkip": true,
+      "brokenImages": [],
+      "pass": true,
+      "external": [],
+      "errors": [],
+      "httpErrors": [],
+      "nonGet": []
+    },
+    {
+      "kind": "layout",
+      "site": "NutriFit",
+      "width": 1440,
+      "cold": {
+        "width": 1440,
+        "scrollWidth": 1440,
+        "localBytes": 552517,
+        "imageBytes": 271932,
+        "brokenComplete": [],
+        "placeholderLinks": 0,
+        "invalidAnchors": [],
+        "currentWebPSources": [
+          "NutriFit/images/web/feature-01-1000.webp",
+          "NutriFit/images/web/feature-02-1000.webp",
+          "NutriFit/images/web/feature-03-1000.webp",
+          "NutriFit/images/web/feature-04-1000.webp",
+          "NutriFit/images/web/feature-05-480.webp",
+          "NutriFit/images/web/feature-06-480.webp",
+          "NutriFit/images/web/feature-07-480.webp"
+        ],
+        "cssWebPUrls": [
+          "NutriFit/images/web/hero-1600.webp",
+          "NutriFit/images/web/background-960.webp"
+        ]
+      },
+      "axe": [],
+      "keyboardSkip": true,
+      "brokenImages": [],
+      "pass": true,
+      "external": [],
+      "errors": [],
+      "httpErrors": [],
+      "nonGet": []
+    },
+    {
+      "kind": "layout",
+      "site": "steel-fox",
+      "width": 768,
+      "cold": {
+        "width": 768,
+        "scrollWidth": 768,
+        "localBytes": 1053764,
+        "imageBytes": 231990,
+        "brokenComplete": [],
+        "placeholderLinks": 0,
+        "invalidAnchors": [],
+        "currentWebPSources": [
+          "steel-fox/assets/photo-1536922246289-88c42f957773.webp",
+          "steel-fox/assets/photo-1549476464-37392f717541.webp",
+          "steel-fox/assets/photo-1601422407692-ec4eeec1d9b3.webp",
+          "steel-fox/assets/photo-1599058917212-d750089bc07e.webp",
+          "steel-fox/assets/photo-1594381898411-846e7d193883.webp"
+        ],
+        "cssWebPUrls": [
+          "steel-fox/assets/photo-1541534741688-6078c6bfb5c5.webp"
+        ]
+      },
+      "axe": [],
+      "keyboardSkip": true,
+      "brokenImages": [],
+      "pass": true,
+      "external": [],
+      "errors": [],
+      "httpErrors": [],
+      "nonGet": []
+    },
+    {
+      "kind": "layout",
+      "site": "graffiti",
+      "width": 768,
+      "cold": {
+        "width": 768,
+        "scrollWidth": 768,
+        "localBytes": 418677,
+        "imageBytes": 3022,
+        "brokenComplete": [],
+        "placeholderLinks": 0,
+        "invalidAnchors": [],
+        "currentWebPSources": [],
+        "cssWebPUrls": []
+      },
+      "axe": [],
+      "keyboardSkip": true,
+      "brokenImages": [],
+      "pass": true,
+      "external": [],
+      "errors": [],
+      "httpErrors": [],
+      "nonGet": []
+    },
+    {
+      "kind": "layout",
+      "site": "pretzel-bakery",
+      "width": 768,
+      "cold": {
+        "width": 768,
+        "scrollWidth": 768,
+        "localBytes": 1432575,
+        "imageBytes": 655602,
+        "brokenComplete": [],
+        "placeholderLinks": 0,
+        "invalidAnchors": [],
+        "currentWebPSources": [
+          "pretzel-bakery/assets/photo-1608198093002-ad4e005484ec.webp",
+          "pretzel-bakery/assets/photo-1509440159596-0249088772ff.webp",
+          "pretzel-bakery/assets/photo-1602505938589-3a2c8bc49181.webp",
+          "pretzel-bakery/assets/photo-1771556621626-353ce8ecb5e9.webp",
+          "pretzel-bakery/assets/photo-1554475659-9fd915c8f156.webp"
+        ],
+        "cssWebPUrls": []
+      },
+      "axe": [],
+      "keyboardSkip": true,
+      "brokenImages": [],
+      "pass": true,
+      "external": [],
+      "errors": [],
+      "httpErrors": [],
+      "nonGet": []
+    },
+    {
+      "kind": "layout",
+      "site": "chelphoto",
+      "width": 768,
+      "cold": {
+        "width": 768,
+        "scrollWidth": 768,
+        "localBytes": 1057293,
+        "imageBytes": 331617,
+        "brokenComplete": [],
+        "placeholderLinks": 0,
+        "invalidAnchors": [],
+        "currentWebPSources": [
+          "chelphoto/assets/photo-1511285560929-80b456fea0bc.webp",
+          "chelphoto/assets/photo-1511988617509-a57c8a288659.webp",
+          "chelphoto/assets/photo-1669301519289-b932696dfce7.webp",
+          "chelphoto/assets/photo-1519225421980-715cb0215aed.webp",
+          "chelphoto/assets/photo-1654204706762-ca8482f4870d.webp",
+          "chelphoto/assets/photo-1544717305-2782549b5136.webp",
+          "chelphoto/assets/photo-1744371272992-76e46d7a4f3d.webp"
+        ],
+        "cssWebPUrls": []
+      },
+      "axe": [],
+      "keyboardSkip": true,
+      "brokenImages": [],
+      "pass": true,
+      "external": [],
+      "errors": [],
+      "httpErrors": [],
+      "nonGet": []
+    },
+    {
+      "kind": "layout",
+      "site": "NutriFit",
+      "width": 768,
+      "cold": {
+        "width": 768,
+        "scrollWidth": 768,
+        "localBytes": 397229,
+        "imageBytes": 116644,
+        "brokenComplete": [],
+        "placeholderLinks": 0,
+        "invalidAnchors": [],
+        "currentWebPSources": [
+          "NutriFit/images/web/feature-01-480.webp",
+          "NutriFit/images/web/feature-02-480.webp",
+          "NutriFit/images/web/feature-03-480.webp",
+          "NutriFit/images/web/feature-04-480.webp",
+          "NutriFit/images/web/feature-05-480.webp",
+          "NutriFit/images/web/feature-06-480.webp",
+          "NutriFit/images/web/feature-07-480.webp"
+        ],
+        "cssWebPUrls": [
+          "NutriFit/images/web/hero-1600.webp",
+          "NutriFit/images/web/background-960.webp"
+        ]
+      },
+      "axe": [],
+      "keyboardSkip": true,
+      "brokenImages": [],
+      "pass": true,
+      "external": [],
+      "errors": [],
+      "httpErrors": [],
+      "nonGet": []
+    },
+    {
+      "kind": "layout",
+      "site": "steel-fox",
+      "width": 390,
+      "cold": {
+        "width": 390,
+        "scrollWidth": 390,
+        "localBytes": 1053764,
+        "imageBytes": 231990,
+        "brokenComplete": [],
+        "placeholderLinks": 0,
+        "invalidAnchors": [],
+        "currentWebPSources": [
+          "steel-fox/assets/photo-1536922246289-88c42f957773.webp",
+          "steel-fox/assets/photo-1549476464-37392f717541.webp",
+          "steel-fox/assets/photo-1601422407692-ec4eeec1d9b3.webp",
+          "steel-fox/assets/photo-1599058917212-d750089bc07e.webp",
+          "steel-fox/assets/photo-1594381898411-846e7d193883.webp"
+        ],
+        "cssWebPUrls": [
+          "steel-fox/assets/photo-1541534741688-6078c6bfb5c5.webp"
+        ]
+      },
+      "axe": [],
+      "keyboardSkip": true,
+      "brokenImages": [],
+      "pass": true,
+      "external": [],
+      "errors": [],
+      "httpErrors": [],
+      "nonGet": []
+    },
+    {
+      "kind": "layout",
+      "site": "graffiti",
+      "width": 390,
+      "cold": {
+        "width": 390,
+        "scrollWidth": 390,
+        "localBytes": 418677,
+        "imageBytes": 3022,
+        "brokenComplete": [],
+        "placeholderLinks": 0,
+        "invalidAnchors": [],
+        "currentWebPSources": [],
+        "cssWebPUrls": []
+      },
+      "axe": [],
+      "keyboardSkip": true,
+      "brokenImages": [],
+      "pass": true,
+      "external": [],
+      "errors": [],
+      "httpErrors": [],
+      "nonGet": []
+    },
+    {
+      "kind": "layout",
+      "site": "pretzel-bakery",
+      "width": 390,
+      "cold": {
+        "width": 390,
+        "scrollWidth": 390,
+        "localBytes": 1432575,
+        "imageBytes": 655602,
+        "brokenComplete": [],
+        "placeholderLinks": 0,
+        "invalidAnchors": [],
+        "currentWebPSources": [
+          "pretzel-bakery/assets/photo-1608198093002-ad4e005484ec.webp",
+          "pretzel-bakery/assets/photo-1509440159596-0249088772ff.webp",
+          "pretzel-bakery/assets/photo-1602505938589-3a2c8bc49181.webp",
+          "pretzel-bakery/assets/photo-1771556621626-353ce8ecb5e9.webp",
+          "pretzel-bakery/assets/photo-1554475659-9fd915c8f156.webp"
+        ],
+        "cssWebPUrls": []
+      },
+      "axe": [],
+      "keyboardSkip": true,
+      "brokenImages": [],
+      "pass": true,
+      "external": [],
+      "errors": [],
+      "httpErrors": [],
+      "nonGet": []
+    },
+    {
+      "kind": "layout",
+      "site": "chelphoto",
+      "width": 390,
+      "cold": {
+        "width": 390,
+        "scrollWidth": 390,
+        "localBytes": 956561,
+        "imageBytes": 231185,
+        "brokenComplete": [],
+        "placeholderLinks": 0,
+        "invalidAnchors": [],
+        "currentWebPSources": [
+          "chelphoto/assets/photo-1511285560929-80b456fea0bc.webp",
+          "chelphoto/assets/photo-1511988617509-a57c8a288659.webp",
+          "chelphoto/assets/photo-1669301519289-b932696dfce7.webp",
+          "chelphoto/assets/photo-1519225421980-715cb0215aed.webp",
+          "chelphoto/assets/photo-1654204706762-ca8482f4870d.webp",
+          "chelphoto/assets/photo-1544717305-2782549b5136.webp"
+        ],
+        "cssWebPUrls": []
+      },
+      "axe": [],
+      "keyboardSkip": true,
+      "brokenImages": [],
+      "pass": true,
+      "external": [],
+      "errors": [],
+      "httpErrors": [],
+      "nonGet": []
+    },
+    {
+      "kind": "layout",
+      "site": "NutriFit",
+      "width": 390,
+      "cold": {
+        "width": 390,
+        "scrollWidth": 390,
+        "localBytes": 254157,
+        "imageBytes": 116644,
+        "brokenComplete": [],
+        "placeholderLinks": 0,
+        "invalidAnchors": [],
+        "currentWebPSources": [
+          "NutriFit/images/web/feature-01-480.webp",
+          "NutriFit/images/web/feature-02-480.webp",
+          "NutriFit/images/web/feature-03-480.webp",
+          "NutriFit/images/web/feature-04-480.webp",
+          "NutriFit/images/web/feature-05-480.webp",
+          "NutriFit/images/web/feature-06-480.webp",
+          "NutriFit/images/web/feature-07-480.webp"
+        ],
+        "cssWebPUrls": [
+          "NutriFit/images/web/hero-640.webp",
+          "NutriFit/images/web/background-960.webp"
+        ]
+      },
+      "axe": [],
+      "keyboardSkip": true,
+      "brokenImages": [],
+      "pass": true,
+      "external": [],
+      "errors": [],
+      "httpErrors": [],
+      "nonGet": []
+    },
+    {
+      "kind": "layout",
+      "site": "steel-fox",
+      "width": 320,
+      "cold": {
+        "width": 320,
+        "scrollWidth": 320,
+        "localBytes": 1053764,
+        "imageBytes": 231990,
+        "brokenComplete": [],
+        "placeholderLinks": 0,
+        "invalidAnchors": [],
+        "currentWebPSources": [
+          "steel-fox/assets/photo-1536922246289-88c42f957773.webp",
+          "steel-fox/assets/photo-1549476464-37392f717541.webp",
+          "steel-fox/assets/photo-1601422407692-ec4eeec1d9b3.webp",
+          "steel-fox/assets/photo-1599058917212-d750089bc07e.webp",
+          "steel-fox/assets/photo-1594381898411-846e7d193883.webp"
+        ],
+        "cssWebPUrls": [
+          "steel-fox/assets/photo-1541534741688-6078c6bfb5c5.webp"
+        ]
+      },
+      "axe": [],
+      "keyboardSkip": true,
+      "brokenImages": [],
+      "pass": true,
+      "external": [],
+      "errors": [],
+      "httpErrors": [],
+      "nonGet": []
+    },
+    {
+      "kind": "layout",
+      "site": "graffiti",
+      "width": 320,
+      "cold": {
+        "width": 320,
+        "scrollWidth": 320,
+        "localBytes": 418677,
+        "imageBytes": 3022,
+        "brokenComplete": [],
+        "placeholderLinks": 0,
+        "invalidAnchors": [],
+        "currentWebPSources": [],
+        "cssWebPUrls": []
+      },
+      "axe": [],
+      "keyboardSkip": true,
+      "brokenImages": [],
+      "pass": true,
+      "external": [],
+      "errors": [],
+      "httpErrors": [],
+      "nonGet": []
+    },
+    {
+      "kind": "layout",
+      "site": "pretzel-bakery",
+      "width": 320,
+      "cold": {
+        "width": 320,
+        "scrollWidth": 320,
+        "localBytes": 1432575,
+        "imageBytes": 655602,
+        "brokenComplete": [],
+        "placeholderLinks": 0,
+        "invalidAnchors": [],
+        "currentWebPSources": [
+          "pretzel-bakery/assets/photo-1608198093002-ad4e005484ec.webp",
+          "pretzel-bakery/assets/photo-1509440159596-0249088772ff.webp",
+          "pretzel-bakery/assets/photo-1602505938589-3a2c8bc49181.webp",
+          "pretzel-bakery/assets/photo-1771556621626-353ce8ecb5e9.webp",
+          "pretzel-bakery/assets/photo-1554475659-9fd915c8f156.webp"
+        ],
+        "cssWebPUrls": []
+      },
+      "axe": [],
+      "keyboardSkip": true,
+      "brokenImages": [],
+      "pass": true,
+      "external": [],
+      "errors": [],
+      "httpErrors": [],
+      "nonGet": []
+    },
+    {
+      "kind": "layout",
+      "site": "chelphoto",
+      "width": 320,
+      "cold": {
+        "width": 320,
+        "scrollWidth": 320,
+        "localBytes": 1057293,
+        "imageBytes": 331617,
+        "brokenComplete": [],
+        "placeholderLinks": 0,
+        "invalidAnchors": [],
+        "currentWebPSources": [
+          "chelphoto/assets/photo-1511285560929-80b456fea0bc.webp",
+          "chelphoto/assets/photo-1511988617509-a57c8a288659.webp",
+          "chelphoto/assets/photo-1669301519289-b932696dfce7.webp",
+          "chelphoto/assets/photo-1519225421980-715cb0215aed.webp",
+          "chelphoto/assets/photo-1654204706762-ca8482f4870d.webp",
+          "chelphoto/assets/photo-1544717305-2782549b5136.webp",
+          "chelphoto/assets/photo-1744371272992-76e46d7a4f3d.webp"
+        ],
+        "cssWebPUrls": []
+      },
+      "axe": [],
+      "keyboardSkip": true,
+      "brokenImages": [],
+      "pass": true,
+      "external": [],
+      "errors": [],
+      "httpErrors": [],
+      "nonGet": []
+    },
+    {
+      "kind": "layout",
+      "site": "NutriFit",
+      "width": 320,
+      "cold": {
+        "width": 320,
+        "scrollWidth": 320,
+        "localBytes": 254157,
+        "imageBytes": 116644,
+        "brokenComplete": [],
+        "placeholderLinks": 0,
+        "invalidAnchors": [],
+        "currentWebPSources": [
+          "NutriFit/images/web/feature-01-480.webp",
+          "NutriFit/images/web/feature-02-480.webp",
+          "NutriFit/images/web/feature-03-480.webp",
+          "NutriFit/images/web/feature-04-480.webp",
+          "NutriFit/images/web/feature-05-480.webp",
+          "NutriFit/images/web/feature-06-480.webp",
+          "NutriFit/images/web/feature-07-480.webp"
+        ],
+        "cssWebPUrls": [
+          "NutriFit/images/web/hero-640.webp",
+          "NutriFit/images/web/background-960.webp"
+        ]
+      },
+      "axe": [],
+      "keyboardSkip": true,
+      "brokenImages": [],
+      "pass": true,
+      "external": [],
+      "errors": [],
+      "httpErrors": [],
+      "nonGet": []
+    },
+    {
+      "kind": "interaction",
+      "site": "steel-fox",
+      "width": 390,
+      "scenarios": [
+        "mobile collapse",
+        "carousel keyboard endpoints",
+        "reject short phone",
+        "honest local form"
+      ],
+      "pass": true,
+      "external": [],
+      "errors": [],
+      "httpErrors": [],
+      "nonGet": []
+    },
+    {
+      "kind": "interaction",
+      "site": "graffiti",
+      "width": 390,
+      "scenarios": [
+        "mobile menu keyboard",
+        "real schedule anchor",
+        "group minimum / total / local form",
+        "gallery dialog / Escape / focus"
+      ],
+      "axe": {
+        "gallery": []
+      },
+      "pass": true,
+      "external": [],
+      "errors": [],
+      "httpErrors": [],
+      "nonGet": []
+    },
+    {
+      "kind": "interaction",
+      "site": "pretzel-bakery",
+      "width": 390,
+      "scenarios": [
+        "category filtering",
+        "single cart totals / quantity / honest preview",
+        "reload persistence",
+        "corrupted storage recovery / canonical price",
+        "full menu -> cart / keyboard focus",
+        "local form"
+      ],
+      "axe": {
+        "cart": []
+      },
+      "pass": true,
+      "external": [],
+      "errors": [],
+      "httpErrors": [],
+      "nonGet": []
+    },
+    {
+      "kind": "interaction",
+      "site": "chelphoto",
+      "width": 390,
+      "scenarios": [
+        "manual carousel",
+        "matching gallery modal / Escape / focus",
+        "package preselected",
+        "validation and inert XSS payload / no submission"
+      ],
+      "axe": {
+        "contact": []
+      },
+      "pass": true,
+      "external": [],
+      "errors": [],
+      "httpErrors": [],
+      "nonGet": []
+    },
+    {
+      "kind": "interaction",
+      "site": "NutriFit",
+      "width": 390,
+      "scenarios": [
+        "CTA to actual screenshots",
+        "responsive content"
+      ],
+      "pass": true,
+      "external": [],
+      "errors": [],
+      "httpErrors": [],
+      "nonGet": []
+    },
+    {
+      "kind": "no-javascript",
+      "site": "steel-fox",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "kind": "no-javascript",
+      "site": "graffiti",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "kind": "no-javascript",
+      "site": "pretzel-bakery",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "kind": "no-javascript",
+      "site": "chelphoto",
+      "width": 390,
+      "pass": true
+    }
+  ],
+  "passed": 29,
+  "total": 29,
+  "axeVersion": "4.10.3",
+  "screenshotEvidence": "Prior identical product revision: final2; subsequent changes limited to test selector covering form-associated submit outside form and measurement flags. Final unified test skips screenshot capture, all 29 checks pass."
+}

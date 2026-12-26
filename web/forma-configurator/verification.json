@@ -44,15 +44,15 @@
   "browser": "158.0.8127.0",
   "environment": "Headless Chromium, SwiftShader software WebGL; mobile viewport/touch emulation, no device benchmark.",
   "initial_navigation_ms": {
-    "domContentLoaded": 115.19999999995343,
-    "load": 121,
+    "domContentLoaded": 134,
+    "load": 150.5,
     "decoded": 12320,
     "transfer": 12620
   },
-  "initial_resource_decoded_bytes": 206088,
+  "initial_resource_decoded_bytes": 208031,
   "initial_resource_count": 7,
   "initial_three_requests": 0,
-  "live_activation_ms": 370.1,
+  "live_activation_ms": 604.9,
   "default_render": {
     "drawCount": "2",
     "widthMm": "1400",
@@ -62,7 +62,14 @@
     "modules": "riser,tray",
     "triangles": "40234",
     "drawCalls": "211",
-    "firstDrawMs": "169"
+    "firstDrawMs": "252",
+    "geometryBuilds": "1",
+    "finishUpdates": "0",
+    "azimuth": "0.68000",
+    "elevation": "0.37000",
+    "zoom": "1.00000",
+    "geometries": "21",
+    "textures": "7"
   },
   "changed_render": {
     "drawCount": "9",
@@ -73,9 +80,16 @@
     "modules": "tray,drawer",
     "triangles": "40234",
     "drawCalls": "201",
-    "firstDrawMs": "169"
+    "firstDrawMs": "252",
+    "geometryBuilds": "6",
+    "finishUpdates": "2",
+    "azimuth": "0.68000",
+    "elevation": "0.37000",
+    "zoom": "1.00000",
+    "geometries": "23",
+    "textures": "7"
   },
-  "resources_after_live_decoded_bytes": 2421640,
+  "resources_after_live_decoded_bytes": 2426344,
   "console_errors_desktop": [],
   "console_errors_mobile": [],
   "webgl_off_fault_expected_errors": [
@@ -96,14 +110,17 @@
     "mobile-dialog.png"
   ],
   "node_tests": {
-    "passed": 6,
+    "passed": 8,
     "supported_configs_exhaustively_checked": 1440,
     "actual_mesh_assemblies_measured": 56,
+    "all_distinct_geometry_options_nominal_joints_checked": 160,
     "geometry_triangles_range": [
       7816,
       22216
     ],
-    "dimensions_tolerance_m": 1e-05
+    "dimensions_tolerance_m": 1e-05,
+    "min_runner_front_gap_mm": 3,
+    "min_runner_support_hardware_beam_separating_aabb_gap_mm": 7
   },
   "studio_render": {
     "renderer": "Blender 4.3.2 Cycles CPU",
@@ -111,7 +128,7 @@
     "height": 900,
     "samples": 64,
     "threads": 2,
-    "raw_render_seconds": 76.75,
+    "raw_render_seconds": 96.9,
     "mesh_objects": 95,
     "geometry_triangles": 20116,
     "bounds_m": [
@@ -126,25 +143,26 @@
         0.8510000109672546
       ]
     ],
-    "denoiser": false
+    "denoiser": false,
+    "postprocessing": "ffmpeg non-local means, WebP quality 86; no generative edits"
   },
   "image_assets": {
     "hero.webp": {
-      "bytes": 20152,
+      "bytes": 14518,
       "dimensions": [
         1200,
         1000
       ]
     },
     "preview.webp": {
-      "bytes": 38756,
+      "bytes": 37004,
       "dimensions": [
         1000,
         799
       ]
     },
     "studio.webp": {
-      "bytes": 23152,
+      "bytes": 14818,
       "dimensions": [
         1200,
         900
@@ -164,26 +182,37 @@
     "Initial resource bytes exclude the HTML navigation body (reported separately).",
     "Locally observed activation time and navigation timings are illustrative, not claims about public network or real mobile hardware.",
     "Screenshot and actual model visual check: desktop default, 2000×650 ash with central support and drawer, mobile oak, 320px layout, modal, non-WebGL orthographic sketch.",
-    "Not verified: build strength, production tolerances, physical phone performance, public GitHub Pages deployment."
+    "Not verified: build strength, production tolerances, physical phone performance, public GitHub Pages deployment.",
+    "Browser regression was rerun during the final visual-asset refresh; the cross-case audit measures final assets. Geometry/behavior checks do not depend on poster encoding size.",
+    "Measured nominal connections only; the clearance check uses axis-aligned bounding boxes, not engineering validation."
   ],
+  "cross_case_audit": "../../docs/audits/lumen-forma.md",
   "artifact_sha256": {
-    "README.md": "642c39b0c14ee698c5fbafc5f8ab55da881a8b1c505a87fa22399d096799ba61",
-    "app.mjs": "856ad26eabdf9887b18f92fd0bb614dbd840dacd18ea455901391736a7ff4531",
+    "README.md": "9e80b236c3895975f3fdf244e2771babaa5d1d1d8cfe05beca7d68b12e0aa7de",
+    "app.mjs": "5da3ac6b3183fa9ac10cb1b0bc148d7a40cb5a0d05a42bf5b69418dbfa02da77",
     "browser-test.py": "be120dd44caff8ff866c9e84cc76db21d860f81caa30a3d900afb66941160685",
     "config.mjs": "959bb81a5acb4a223f2586ac1ed58010470b2e5ad625e62531efd30f90bece58",
-    "desk-model.mjs": "9d78db2e2e48aa91f99fb20c424b9657a5de15b412945a7dce203acda503c8cb",
+    "desk-model.mjs": "07cd21568fed90a0716e6be73bfd95f8905bfd989394380e7c14386ce08bfb74",
     "export-poster.mjs": "640c1c7ce108cc0f60e8a50f0339605346d76b966881a2c33d7fd09dd1c2b12a",
     "generate_grain.py": "248782b4bf59dc6fdadfcf185685544f03ad7fca87790d5d4b4e40a568e77658",
     "grain.webp": "071c82227e6b0bdd2cffc54bbe7030ed7aee7c97eb33777baead2555b0e50193",
-    "hero.webp": "846d2e445b11312aafc479e043abb7b7a959606aec71c263c8b7f6550d85f38b",
+    "hero.webp": "2005d0e359f42d06b77807097e43b8fc6f8da58495a00fdeb66e05b40920aee0",
     "index.html": "55b57b9c608f65822855aa67b45d6c7de1c3a049eb1099885c0d5d7fbfe78fcc",
     "mark.svg": "6e1f398ef712d414d58d72120a362c09b91e974879f037992f1a943a2a9b6f33",
-    "preview.mjs": "764645465767896cff79ca5d4b0e85ca86bda89b520a82a6675c4f1a4395c853",
-    "preview.webp": "dec5e806e7adad1e31ee304ac9d7cb90dfd541dcbd5a5da7e4e7648e736e93b4",
+    "preview.mjs": "f4b25caf2d640fb7aa3b477897eb2cb8060366077df5d837dac9db718f7d8c69",
+    "preview.webp": "81eb9e46114e3baaccfd6f5c185f73169b470abf301b11fac58f259922ffc1df",
     "render-poster.py": "871b9e1e0181f29f9138130929fd449365fc3aa95ec5aca5bafe88c6f4509ec8",
-    "scene.mjs": "17527f90610cafa2a74e7b7dc07ebaca57ac615206856162ca0b4eeaa08ee353",
-    "studio.webp": "3244cfe1be89b3508dea4e9e6a5f3f4a329764dde93478b97e85b2b4760165b0",
-    "style.css": "a2ac1570ba0e177928f47107a71b6ad48946222febdeabb4bdcaa204b24ca830",
-    "test.mjs": "79e103f11636ea13d6be1647ec13f06053f0d2da99295737d154dc4c7b60226f"
+    "scene.mjs": "483a9625654fd56f3bff3ee5f8736f2232ea83dbf8b85e4b5eceabd728df0a40",
+    "studio.webp": "a0cee318c9a370e955dc4bd3dd48750375e2526f1ee59abb85e6dd0646c97d1e",
+    "style.css": "56a3a3144f96b593ec5c71949e01bf33e71779898ae6dc58d8a62fa7f1498737",
+    "test.mjs": "d72909ddb25dc8d91be86e79c49c808ed3d5df693d03237d5fe6d55358869878"
+  },
+  "cross_case_audit_final_1440": {
+    "baseline_initial_transfer_bytes_including_html": 220808,
+    "final_initial_transfer_bytes_including_html": 217827,
+    "baseline_dcl_ms": 159.79999999998836,
+    "final_dcl_ms": 122.60000000009313,
+    "three_before_activation": false,
+    "full_results": "../lighting-lab/tests/audit-results.json"
   }
 }

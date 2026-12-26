@@ -1,0 +1,14 @@
+CAD dependency cache unavailable; cache files not saved.
+See also issue https://github.com/mozman/ezdxf/issues/923.
+test_custom_complete_scene_and_manifest (__main__.Audit.test_custom_complete_scene_and_manifest) ... audit_new {"solid_count": 82, "unique_skus": 15, "measured_envelope_mm": [695.2, 492.4, 1010.5], "pair_candidates": 3321, "exact_boolean_pairs": 88, "max_overlap_mm3": 0.0, "joint_count": 28, "step_reimport": {"solid_count": 82, "all_valid": true, "max_relative_volume_difference": 6.2992971652992095e-12, "pass": true}, "seconds": 3.575, "pass_": true}
+ok
+test_domain_parity (__main__.Audit.test_domain_parity) ... ok
+test_failed_step_keeps_existing_empty_directory (__main__.Audit.test_failed_step_keeps_existing_empty_directory) ... ok
+test_integral_values_and_large_numbers (__main__.Audit.test_integral_values_and_large_numbers) ... ok
+test_no_mixed_output_with_skip_mesh (__main__.Audit.test_no_mixed_output_with_skip_mesh) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 23.516s
+
+OK
+TESSERA domain: 1219 cases, 179 accepted / 1040 rejected, parity

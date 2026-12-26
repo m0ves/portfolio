@@ -193,10 +193,10 @@
     "desktop_initial": {
       "w": 1440,
       "sw": 1440,
-      "bytes": 111758,
-      "dcl": 223.79999999993015,
+      "bytes": 114006,
+      "dcl": 71.80000000004657,
       "model": false
     },
-    "software_3d_activate_ms": 889.5
+    "software_3d_activate_ms": 363.0
   }
 }

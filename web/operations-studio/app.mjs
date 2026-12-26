@@ -1,4 +1,4 @@
-import {STATUSES, PRIORITIES, OWNERS, DEPARTMENTS, emptyFilters, visibleOrders, normalize, formatDate, parseImport, exportJSON, exportCSV, updateOrder, addOrder, transition, deleteOrder, analytics, blockers, copyState} from './domain.mjs';
+import {STATUSES, PRIORITIES, OWNERS, DEPARTMENTS, emptyFilters, visibleOrders, normalize, formatDate, parseImport, exportJSON, exportCSV, updateOrder, addOrder, transition, deleteOrder, analytics, blockers, MAX_IMPORT_BYTES} from './domain.mjs';
 import {demoState} from './fixture.mjs';
 import {icon} from './icons.mjs';
 import {esc,option,renderMetrics,renderBoard,renderRegistry,renderOrderDialog,renderAnalytics} from './view.mjs';
@@ -7,26 +7,47 @@ const $$=s=>[...document.querySelectorAll(s)];
 const KEY='orbital-ops-v1';
 const ui={view:'board',filters:emptyFilters(),editing:null,dirty:false,importCandidate:null,importSequence:0,confirm:null,toastTimer:null,dragId:null,opener:null};
 let state;
-let storageNote='';
+let storageNote='',storedSnapshot=null,storageConflict=false;
+const conflictMessage='Другая вкладка изменила сохранённую копию. Изменения здесь остаются в памяти и не перезаписывают её. Выгрузите текущий JSON или загрузите сохранённую копию.';
 try {
-  const saved=localStorage.getItem(KEY);state=saved?parseImport(saved):demoState();
+  storedSnapshot=localStorage.getItem(KEY);state=storedSnapshot?parseImport(storedSnapshot):demoState();
 }catch(e){state=demoState();storageNote='Предыдущая копия не прочитана. Загружен исходный пример. '+e.message;}
 function updateStorageStatus(){
   $('#storage-warning').hidden=!storageNote;
-  $('#storage-warning').textContent=storageNote;
+  $$('[data-storage-block]').forEach(x=>x.hidden=!storageNote);
+  $$('[data-storage-message]').forEach(x=>{x.hidden=!storageNote;x.textContent=storageNote;});
+  $$('[data-load-saved]').forEach(x=>x.hidden=!storageConflict);
   $('#side-storage').innerHTML=storageNote?'<i></i>Копия в памяти':'<i></i>Локальное сохранение';
 }
+function markConflict(){
+  storageConflict=true;storageNote=conflictMessage;updateStorageStatus();
+}
 function save(){
-  try {localStorage.setItem(KEY,exportJSON(state));storageNote='';}
-  catch {storageNote='Локальное хранилище недоступно. Работайте в этой вкладке или экспортируйте JSON до её закрытия.';}
-  updateStorageStatus();
+  try {
+    // Guard both the storage event and the actual write, including a change
+    // made while a dialog was open. No automatic overwrite of a newer copy.
+    if(storageConflict||localStorage.getItem(KEY)!==storedSnapshot){markConflict();return false;}
+    const serialized=exportJSON(state);
+    localStorage.setItem(KEY,serialized);storedSnapshot=serialized;storageNote='';
+  } catch {
+    storageNote='Локальное хранилище недоступно. Работайте в этой вкладке или экспортируйте JSON до её закрытия.';
+    updateStorageStatus();return false;
+  }
+  updateStorageStatus();return true;
+}
+function loadSavedCopy(){
+  try{
+    const raw=localStorage.getItem(KEY),next=raw?parseImport(raw):demoState();
+    state=next;storedSnapshot=raw;storageConflict=false;storageNote='';
+    updateStorageStatus();resetAfterReplacement();notify('Сохранённая копия загружена.');
+  }catch(e){storageNote='Сохранённую копию не удалось прочитать. Текущие данные оставлены в памяти. '+e.message;updateStorageStatus();notify(storageNote,true);}
 }
 function notify(text,bad=false){
   const toast=$('#toast');toast.innerHTML=icon(bad?'warning':'check')+'<span>'+esc(text)+'</span>';
   toast.classList.toggle('error',bad);toast.classList.add('show');
   clearTimeout(ui.toastTimer);ui.toastTimer=setTimeout(()=>toast.classList.remove('show'),4000);
 }
-function setState(next){state=next;save();render();}
+function setState(next){state=next;const persisted=save();render();return persisted;}
 const filterFields={query:'#search',owner:'#owner-filter',priority:'#priority-filter',urgency:'#urgency-filter',sort:'#sort-filter',status:'#stage-filter'};
 function syncFilters(){for(const [k,s] of Object.entries(filterFields))$(s).value=ui.filters[k];}
 function filterCount(){return Object.entries(ui.filters).filter(([k,v])=>v!==emptyFilters()[k]).length;}
@@ -39,6 +60,10 @@ const viewInfo={
 };
 function render(){
   const view=viewInfo[ui.view];
+  const newOrderButton=$('#new-order'),orderLimit=state.orders.length>=200,idLimit=state.lastOrderNumber>=99999999;
+  newOrderButton.disabled=orderLimit||idLimit;
+  newOrderButton.title=orderLimit?'Достигнут лимит в 200 заказов.':idLimit?'Исчерпан диапазон номеров заказов.':'';
+  $('#new-order-label').textContent=orderLimit?'Лимит 200':idLimit?'Лимит ID':'Новый заказ';
   $('#page-title').textContent=view.title;
   $('#page-subtitle').textContent=view.subtitle;
   $('#breadcrumb').textContent=view.title;
@@ -58,10 +83,10 @@ function render(){
   $('#mobile-filter-label').textContent='Фильтры'+(filterCount()?' · '+filterCount():'');
   $('#order-content').innerHTML=ui.view==='board'?renderBoard(state,rows,ui.filters):renderRegistry(state,rows);
 }
-function chooseView(view,{hash=true}={}){
-  if(!(view in viewInfo))return;
+function chooseView(view,{hash=true,replace=false}={}){
+  if(!Object.hasOwn(viewInfo,view))return;
   ui.view=view;
-  if(hash&&location.hash!=='#'+view)history.replaceState(null,'','#'+view);
+  if(hash&&location.hash!=='#'+view)history[replace?'replaceState':'pushState'](null,'','#'+view);
   render();
 }
 function resetFilters(){ui.filters=emptyFilters();syncFilters();render();}
@@ -96,7 +121,7 @@ function closeOrder({force=false}={}){
   const id=ui.editing;
   $('#order-dialog').close();ui.editing=null;ui.dirty=false;
   const focus=id?document.querySelector('[data-open="'+id+'"]'):$('#new-order');
-  (focus||ui.opener?.isConnected&&ui.opener||$('#new-order')).focus({preventScroll:true});
+  const preferred=focus||ui.opener?.isConnected&&ui.opener||$('#new-order');(preferred.disabled?$('#search'):preferred).focus({preventScroll:true});
 }
 function focusDialog(isNew){
   if(!$('#order-dialog').open)$('#order-dialog').showModal();
@@ -108,7 +133,7 @@ function openOrder(id=null,{notice='',keep=false}={}){
   if(id&&!order){notify('Заказ не найден.',true);return;}
   ui.editing=id;ui.dirty=false;
   $('#order-dialog-content').innerHTML=renderOrderDialog(state,order,notice);
-  focusDialog(!id);
+  updateStorageStatus();focusDialog(!id);
 }
 function showFormError(text){
   const target=$('#form-error');if(!target)return;
@@ -123,15 +148,15 @@ function changeStage(id,next,fromDrawer=false){
   if(fromDrawer&&ui.dirty){showFormError('Сохраните изменения формы перед изменением этапа.');return;}
   try{
     const nextState=transition(state,id,next);
-    setState(nextState);
-    const msg=id+': '+STATUSES.find(s=>s.id===next).label;
+    const persisted=setState(nextState);
+    const msg=id+': '+STATUSES.find(s=>s.id===next).label+(persisted?'':' · в памяти');
     if(fromDrawer)openOrder(id,{notice:msg,keep:true});else{notify(msg);document.querySelector('[data-open="'+id+'"]')?.focus({preventScroll:true});}
   }catch(error){if(fromDrawer)showFormError(error.message);else notify(error.message,true);}
 }
 function openData(){
   ui.importCandidate=null;ui.importSequence++;
   $('#import-file').value='';$('#import-preview').textContent='';$('#export-status').textContent='';$('#import-confirm').hidden=true;
-  $('#data-dialog').showModal();$('#export-json').focus();
+  updateStorageStatus();$('#data-dialog').showModal();$('#export-json').focus();
 }
 function cancelData(){ui.importSequence++;ui.importCandidate=null;$('#data-dialog').close();}
 function resetAfterReplacement(){
@@ -145,13 +170,13 @@ async function handleImport(event){
   const file=event.target.files?.[0],seq=++ui.importSequence;
   ui.importCandidate=null;$('#import-preview').textContent='';$('#import-confirm').hidden=true;
   if(!file)return;
-  if(file.size>1024*1024){renderImportStatus('Файл должен быть меньше 1 МБ.',true);return;}
+  if(file.size>MAX_IMPORT_BYTES){renderImportStatus('Файл должен быть не больше 2 МБ.',true);return;}
   try{
     const data=parseImport(await file.text());
     if(seq!==ui.importSequence)return;
     const a=analytics(data);
     ui.importCandidate=data;
-    renderImportStatus('Файл проверен: '+a.total+' заказов, '+a.open+' открыто, '+a.blocked+' заблокировано. Срез '+formatDate(data.referenceDate)+'.');
+    renderImportStatus('Файл проверен: '+a.total+' заказов, '+a.open+' открыто, '+a.blocked+' заблокировано. Срез '+formatDate(data.referenceDate,true)+'.');
     $('#import-confirm').hidden=false;
   }catch(err){if(seq===ui.importSequence)renderImportStatus(err.message,true);}
 }
@@ -163,6 +188,9 @@ function clearDrop(){
 function onClick(event){
   const t=event.target.closest('button');
   if(!t)return;
+  if(t.matches('[data-load-saved]')){
+    showConfirm({title:'Загрузить сохранённую копию?',body:'Текущая рабочая копия в этой вкладке будет заменена. При необходимости сначала экспортируйте её через «Данные и экспорт».',label:'Загрузить сохранённую',action:loadSavedCopy});return;
+  }
   if(t.matches('[data-view]')){chooseView(t.dataset.view);return;}
   if(t.matches('[data-metric]')){applyMetric(t.dataset.metric);return;}
   if(t.matches('[data-open]')){openOrder(t.dataset.open);return;}
@@ -187,14 +215,14 @@ function onClick(event){
     case 'export-json':download('orbital-ops-'+state.referenceDate+'.json',exportJSON(state),'application/json;charset=utf-8');$('#export-status').textContent='JSON подготовлен к скачиванию.';break;
     case 'export-csv':download('orbital-ops-'+state.referenceDate+'.csv',exportCSV(state),'text/csv;charset=utf-8');$('#export-status').textContent='CSV подготовлен к скачиванию.';break;
     case 'import-confirm':
-      if(ui.importCandidate)showConfirm({title:'Заменить текущие заказы?',body:'Текущая рабочая копия будет заменена данными из проверенного JSON. При необходимости сначала экспортируйте её.',label:'Заменить',action:()=>{const candidate=ui.importCandidate;if(!candidate)return;setState(candidate);resetAfterReplacement();notify('Рабочая копия восстановлена.');}});
+      if(ui.importCandidate)showConfirm({title:'Заменить текущие заказы?',body:'Текущая рабочая копия будет заменена данными из проверенного JSON. При необходимости сначала экспортируйте её.',label:'Заменить',action:()=>{const candidate=ui.importCandidate;if(!candidate)return;const persisted=setState(candidate);resetAfterReplacement();notify(persisted?'Рабочая копия восстановлена.':'Рабочая копия восстановлена в памяти.');}});
       break;
     case 'reset-demo':
-      showConfirm({title:'Вернуть исходный пример?',body:'Все изменения этой рабочей копии будут удалены. Можно предварительно экспортировать JSON.',label:'Вернуть пример',action:()=>{setState(demoState());resetAfterReplacement();notify('Исходные демо-данные восстановлены.');}});
+      showConfirm({title:'Вернуть исходный пример?',body:'Все изменения этой рабочей копии будут удалены. Можно предварительно экспортировать JSON.',label:'Вернуть пример',action:()=>{const persisted=setState(demoState());resetAfterReplacement();notify(persisted?'Исходные демо-данные восстановлены.':'Исходные демо-данные загружены в память.');}});
       break;
     case 'delete-order':
       if(ui.editing){const id=ui.editing;if(state.orders.some(o=>o.dependencies.includes(id))){showFormError('Нельзя удалить заказ, от которого зависят другие работы.');break;}
-        showConfirm({title:'Удалить '+id+'?',body:'Заказ будет удалён из рабочей копии. Это действие нельзя отменить без резервного JSON.',label:'Удалить заказ',action:()=>{try{setState(deleteOrder(state,id));closeOrder({force:true});notify(id+' удалён.');}catch(e){showFormError(e.message);}}});}
+        showConfirm({title:'Удалить '+id+'?',body:'Заказ будет удалён из рабочей копии. Это действие нельзя отменить без резервного JSON.',label:'Удалить заказ',action:()=>{try{const persisted=setState(deleteOrder(state,id));closeOrder({force:true});notify(id+' удалён'+(persisted?'.':' из копии в памяти.'));}catch(e){showFormError(e.message);}}});}
       break;
     case 'confirm-accept':{const action=ui.confirm;closeConfirm();if(action)action();break;}
   }
@@ -205,8 +233,8 @@ function handleFormSubmit(event){
   const data=new FormData(event.target);
   const patch={title:data.get('title'),client:data.get('client'),description:data.get('description'),department:data.get('department'),owner:data.get('owner'),due:data.get('due'),estimate:Number(data.get('estimate')),priority:data.get('priority'),dependencies:data.getAll('dependency')};
   try{
-    if(ui.editing){const id=ui.editing;setState(updateOrder(state,id,patch));openOrder(id,{notice:'Заказ сохранён.',keep:true});}
-    else {const ns=addOrder(state,patch),id=ns.orders.at(-1).id;setState(ns);ui.editing=id;closeOrder({force:true});notify(id+' создан в плане.');}
+    if(ui.editing){const id=ui.editing;const persisted=setState(updateOrder(state,id,patch));openOrder(id,{notice:persisted?'Заказ сохранён.':'Заказ изменён в памяти.',keep:true});}
+    else {const ns=addOrder(state,patch),id=ns.orders.at(-1).id;const persisted=setState(ns);ui.editing=id;closeOrder({force:true});notify(id+' создан в плане'+(persisted?'.':' в памяти.'));}
   }catch(e){showFormError(e.message);}
 }
 function allIcons(){$$('[data-icon]').forEach(el=>{el.innerHTML=icon(el.dataset.icon,18);});}
@@ -214,11 +242,27 @@ function initialize(){
   allIcons();$('#owner-filter').innerHTML+=OWNERS.map(o=>option(o.id,o.name)).join('');
   $('#stage-filter').innerHTML+=STATUSES.map(s=>option(s.id,s.label)).join('');
   syncFilters();updateStorageStatus();
-  const initial=location.hash.slice(1);chooseView(initial in viewInfo?initial:'board',{hash:false});
+  const initial=location.hash.slice(1);chooseView(Object.hasOwn(viewInfo,initial)?initial:'board',{hash:!!initial&&!Object.hasOwn(viewInfo,initial),replace:true});
   document.addEventListener('click',onClick);
   document.addEventListener('submit',handleFormSubmit);
-  document.addEventListener('input',e=>{if(e.target.closest('#order-form'))setDirty();});
-  document.addEventListener('change',e=>{if(e.target.closest('#order-form'))setDirty();});
+  document.addEventListener('input',e=>{
+    if(e.target.id==='dep-search'){
+      const query=e.target.value.trim().toLocaleLowerCase('ru-RU'),labels=$$('.dep-option');
+      labels.forEach(label=>{label.hidden=!label.textContent.toLocaleLowerCase('ru-RU').includes(query);});
+      const empty=$('#dep-empty');if(empty)empty.hidden=labels.some(x=>!x.hidden);
+      return;
+    }
+    if(e.target.closest('#order-form')){const error=$('#form-error');if(error)error.hidden=true;setDirty();}
+  });
+  document.addEventListener('change',e=>{
+    if(e.target.id==='dep-search')return;
+    if(e.target.matches('[name=dependency]')){
+      const checked=$$('#order-form [name=dependency]:checked');
+      if(checked.length>40){e.target.checked=false;showFormError('Допустимо не более 40 зависимостей.');}
+      const count=$('#dep-count');if(count)count.textContent=$$('#order-form [name=dependency]:checked').length+' / 40 выбрано';
+    }
+    if(e.target.closest('#order-form'))setDirty();
+  });
   $('#order-dialog').addEventListener('cancel',e=>{e.preventDefault();closeOrder();});
   $('#data-dialog').addEventListener('cancel',e=>{e.preventDefault();cancelData();});
   $('#confirm-dialog').addEventListener('cancel',e=>{e.preventDefault();closeConfirm();});
@@ -227,14 +271,16 @@ function initialize(){
     const el=$(selector);
     el.addEventListener(key==='query'?'input':'change',()=>{ui.filters[key]=el.value;render();});
   }
-  window.addEventListener('hashchange',()=>{const v=location.hash.slice(1);if(v in viewInfo)chooseView(v,{hash:false});});
+  const syncRoute=()=>{const v=location.hash.slice(1),valid=Object.hasOwn(viewInfo,v),next=valid?v:'board';if(ui.view!==next||(!valid&&v))chooseView(next,{hash:!!v&&!valid,replace:true});};
+  window.addEventListener('hashchange',syncRoute);window.addEventListener('popstate',syncRoute);
+  window.addEventListener('storage',e=>{if(e.key!==KEY&&e.key!==null)return;try{if(e.storageArea===localStorage&&localStorage.getItem(KEY)!==storedSnapshot)markConflict();}catch{/* storage unavailable: save path reports it */}});
   document.addEventListener('keydown',e=>{if(e.key==='/'&&!e.ctrlKey&&!e.metaKey&&!e.altKey&&!document.querySelector('dialog[open]')&&!['INPUT','TEXTAREA','SELECT'].includes(document.activeElement.tagName)&&!$('#work-view').hidden){e.preventDefault();$('#search').focus();}});
   const content=$('#order-content');
   content.addEventListener('dragstart',e=>{const card=e.target.closest('.order-card');if(!card)return;ui.dragId=card.dataset.order;card.classList.add('dragging');e.dataTransfer.effectAllowed='move';e.dataTransfer.setData('text/plain',ui.dragId);});
   content.addEventListener('dragover',e=>{
     const col=e.target.closest('[data-lane]');if(!col||!ui.dragId)return;e.preventDefault();
     $$('.column').forEach(c=>{if(c!==col)c.classList.remove('drop-ok','drop-no');});
-    const o=state.orders.find(o=>o.id===ui.dragId);const delta=STATUSES.findIndex(s=>s.id===col.dataset.lane)-STATUSES.findIndex(s=>s.id===o.status);
+    const o=state.orders.find(o=>o.id===ui.dragId);if(!o){clearDrop();return;}const delta=STATUSES.findIndex(s=>s.id===col.dataset.lane)-STATUSES.findIndex(s=>s.id===o.status);
     const blocked=(delta>0&&blockers(state,o).length)||(o.status==='done'&&state.orders.some(x=>x.dependencies.includes(o.id)&&x.status!=='queued'));
     const okay=Math.abs(delta)===1&&!blocked;
     col.classList.toggle('drop-ok',okay);col.classList.toggle('drop-no',!okay);e.dataTransfer.dropEffect=okay?'move':'none';

@@ -20,11 +20,11 @@
   const services = {
     web: {
       brief:'Веб-дизайн',label:'сайт',overline:'Дизайн + разработка',title:'Сайт, который удобно\nпоказать клиенту.',
-      description:'Лендинг, портфолио или сайт с несколькими разделами. Начнём со структуры и визуального решения, затем соберём адаптивные страницы.',
-      result:'Дизайн, работающие страницы и исходный код.',input:'Расскажите о задаче, покажите материалы и пару сайтов, которые вам нравятся.',
+      description:'Лендинг, интерактивный каталог, 3D-конфигуратор или прототип внутреннего веб-инструмента. Начнём со сценария и структуры, затем соберём адаптивный интерфейс.',
+      result:'Адаптивный интерфейс, согласованные сценарии и исходный код.',input:'Расскажите о задаче, покажите материалы и пару сайтов, которые вам нравятся.',
       image:'web/forma-configurator/preview.webp',alt:'Демонстрационный 3D-конфигуратор FORMA',width:1000,height:799,
       work:'FORMA / System 01',status:'Демонстрационный 3D-конфигуратор',workURL:'web/?project=forma',section:'web/',sectionLabel:'Смотреть веб-портфолио',contact:'Обсудить сайт',
-      proof:'В галерее — девять веб-демо и три авторские версии портфолио.'
+      proof:'В галерее — девять веб-демо: сайты, конфигураторы и веб-инструменты; ещё три авторских эксперимента.'
     },
     visual: {
       brief:'3D-графика',label:'3D-модель / рендер',overline:'Предметная 3D-графика',title:'Показать предмет.\nПередать характер.',
@@ -65,12 +65,24 @@
     if(selected === 'web') url.searchParams.delete('service');else url.searchParams.set('service',selected);
     history.replaceState(null,'',url);
   }
+  function setServiceImage(image, path, alt, width, height) {
+    if (['assets/camera-studio.webp','assets/tall-light.webp','assets/wide-light.webp'].includes(path)) {
+      const stem = path.slice(0,-5);
+      image.sizes = '(max-width:760px) 95vw, (max-width:1400px) 48vw, 800px';
+      image.srcset = [480,960,1440].map(w=>stem+'-'+w+'.webp '+w+'w').join(', ');
+      image.src = stem+'-960.webp';
+    } else {
+      image.removeAttribute('srcset'); image.removeAttribute('sizes');
+      image.src = path;
+    }
+    image.alt=alt;image.width=width;image.height=height;
+  }
   function setVariant(next) {
     variant = next === 'wide' ? 'wide' : 'tall';
     document.querySelectorAll('[data-cad-variant]').forEach(button => button.setAttribute('aria-pressed',String(button.dataset.cadVariant === variant)));
     if(selected !== 'engineering') return;
-    $('#service-image').src = `assets/${variant}-light.webp`;
-    $('#service-image').alt = variant === 'wide' ? 'Широкий бак 880 × 500 × 245 мм, стенка 4,5 мм' : 'Высокий бак 740 × 345 × 470 мм, стенка 3,2 мм';
+    setServiceImage($('#service-image'),'assets/'+variant+'-light.webp', variant === 'wide' ? 'Широкий бак 880 × 500 × 245 мм, стенка 4,5 мм' : 'Высокий бак 740 × 345 × 470 мм, стенка 3,2 мм',1600,1000);
+
     $('#service-work-link').href = variant === 'wide' ? 'engineering/?variant=wide' : 'engineering/';
   }
   function selectService(key,{sync=true,announce=true} = {}) {
@@ -86,7 +98,7 @@
     $('#automation-example').hidden = !automated;
     $('#cad-variants').hidden = key !== 'engineering';
     if(!automated) {
-      const image = $('#service-image');image.src = data.image;image.alt = data.alt;image.width = data.width;image.height = data.height;
+      setServiceImage($('#service-image'),data.image,data.alt,data.width,data.height);
     }
     for(const [id,value] of Object.entries({
       'service-overline':data.overline,'service-title':data.title,'service-description':data.description,

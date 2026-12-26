@@ -1,5 +1,5 @@
 import * as THREE from "../../../assets/vendor/three/build/three.module.js";
-import {LEVELS,TYPE_COLORS,wallSegments} from "./data.mjs";
+import {LEVELS,TYPE_COLORS,wallSegments,terraceOf} from "./data.mjs";
 
 const H=3.30, BASE=.48, clamp=(n,lo,hi)=>Math.max(lo,Math.min(hi,n));
 const boxGeo=new THREE.BoxGeometry(1,1,1),sphereGeo=new THREE.SphereGeometry(1,10,7),cylGeo=new THREE.CylinderGeometry(1,1,1,12),coneGeo=new THREE.ConeGeometry(1,1,10);
@@ -111,8 +111,8 @@ function railing(b,m,z,x0,x1,y=.0){
  for(let i=0;i<n;i++)b.box(m.glass,x0+(x1-x0)*(i+.5)/n,y+.51,z,(x1-x0)/n-.055,.88,.018)
 }
 function terrace(b,m,l){
- const d=l.terrace/10,z=l.depth/2+d/2,edge=l.depth/2+d;
- b.box(m.stoneLight,0,-.10,z,10,.2,d);
+ const t=terraceOf(l),d=t.depth,z=(t.z0+t.z1)/2,edge=t.z1;
+ b.box(m.stoneLight,0,-.10,z,t.width,.2,d);
  // visible joints in large-format exterior paving.
  for(let x=-4.5;x<4.8;x+=.9)b.box(m.slab,x,.012,z,.012,.012,d-.08);
  if(l.level>1){
@@ -215,7 +215,7 @@ export function createScene({host,stage,onRoom,onLevel,onFrame}){
  const renderer=new THREE.WebGLRenderer({antialias:true,alpha:false,powerPreference:"high-performance"});
  renderer.outputColorSpace=THREE.SRGBColorSpace;
  renderer.toneMapping=THREE.ACESFilmicToneMapping;renderer.toneMappingExposure=1.30;
- renderer.shadowMap.enabled=true;renderer.shadowMap.type=THREE.PCFSoftShadowMap;
+ renderer.shadowMap.enabled=true;renderer.shadowMap.type=THREE.PCFShadowMap;
  renderer.setClearColor(0xd6d9cd,1);renderer.setPixelRatio(Math.min(window.devicePixelRatio||1,1.55));
  host.appendChild(renderer.domElement);
  const scene=new THREE.Scene();scene.background=new THREE.Color(0xd6d9cd);
@@ -280,7 +280,7 @@ export function createScene({host,stage,onRoom,onLevel,onFrame}){
   if(layout())request()
  }
  function pointerDown(e){
-  if(e.target.closest("button")||e.button!==0)return;pointer={id:e.pointerId,x:e.clientX,y:e.clientY,a:angle,b:elevation,moved:false};stage.setPointerCapture?.(e.pointerId)
+  if(e.target.closest("button")||e.button!==0||!e.isPrimary||pointer)return;pointer={id:e.pointerId,x:e.clientX,y:e.clientY,a:angle,b:elevation,moved:false};stage.setPointerCapture?.(e.pointerId)
  }
  function pointerMove(e){
   if(!pointer||e.pointerId!==pointer.id)return;const dx=e.clientX-pointer.x,dy=e.clientY-pointer.y;
@@ -291,16 +291,16 @@ export function createScene({host,stage,onRoom,onLevel,onFrame}){
   if(moved)return;const r=renderer.domElement.getBoundingClientRect();ndc.set((e.clientX-r.left)/r.width*2-1,-((e.clientY-r.top)/r.height)*2+1);ray.setFromCamera(ndc,camera);
   if(mode==="floor"){const group=floorGroups.find(x=>x.l.id===level);const hit=ray.intersectObjects(group.picks,false)[0];if(hit)onRoom?.(hit.object.userData.room)}
  }
- function pointerCancel(){pointer=null;stage.classList.remove("dragging")}
+ function pointerCancel(e){if(pointer&&e.pointerId!==pointer.id)return;pointer=null;stage.classList.remove("dragging")}
  function key(e){if(e.target!==stage)return;const map={ArrowLeft:"left",ArrowRight:"right",ArrowUp:"up",ArrowDown:"down","+":"in","=":"in","-":"out",Home:"reset"};if(map[e.key]){e.preventDefault();adjust(map[e.key])}}
  function visible(){if(!document.hidden){if(layout())request()}}
- const eventMap=[["pointerdown",pointerDown],["pointermove",pointerMove],["pointerup",pointerUp],["pointercancel",pointerCancel],["keydown",key]];
+ const eventMap=[["pointerdown",pointerDown],["pointermove",pointerMove],["pointerup",pointerUp],["pointercancel",pointerCancel],["lostpointercapture",pointerCancel],["keydown",key]];
  for(const [ev,fn] of eventMap)stage.addEventListener(ev,fn);
  document.addEventListener("visibilitychange",visible);
- observer=new ResizeObserver(()=>{if(layout())request()});observer.observe(stage);setView({mode,level,room});
+ const resize=()=>{if(layout())request()};if("ResizeObserver" in window){observer=new ResizeObserver(resize);observer.observe(stage)}else window.addEventListener("resize",resize);setView({mode,level,room});
  // Explicitly report context loss and restore fallback rather than pretending 3D works.
  renderer.domElement.addEventListener("webglcontextlost",e=>{e.preventDefault();if(disposed)return;disposed=true;stage.dispatchEvent(new CustomEvent("strata-context-lost"))});
- return {setView,adjust,dispose(){disposed=true;if(pending)cancelAnimationFrame(pending);observer?.disconnect();document.removeEventListener("visibilitychange",visible);for(const [ev,fn] of eventMap)stage.removeEventListener(ev,fn);scene.traverse(o=>{if(o.isInstancedMesh)o.dispose?.()});
+ return {setView,adjust,dispose(){disposed=true;if(pending)cancelAnimationFrame(pending);observer?.disconnect();window.removeEventListener("resize",resize);document.removeEventListener("visibilitychange",visible);for(const [ev,fn] of eventMap)stage.removeEventListener(ev,fn);scene.traverse(o=>{if(o.isInstancedMesh)o.dispose?.()});
  for(const material of [...Object.values(m).filter(x=>x.isMaterial),...Object.values(m.room)]){material.map?.dispose();material.dispose()}
  ground.geometry.dispose();ground.material.dispose();
  renderer.dispose();renderer.forceContextLoss();renderer.domElement.remove()}};
