@@ -1,0 +1,657 @@
+{
+  "valid_native_solids": 11,
+  "solid_count": 11,
+  "measurements": [
+    {
+      "check": "base envelope",
+      "pass": true,
+      "target_mm": [
+        194.0,
+        150.0,
+        12.2
+      ],
+      "actual_mm": [
+        194.0,
+        150.0,
+        12.200000000000014
+      ]
+    },
+    {
+      "check": "socket 0,0",
+      "pass": true,
+      "width_depth_mm": [
+        23.040000000000006,
+        23.040000000000006
+      ],
+      "bottom_z_mm": 2.5,
+      "bottom_material_verified": true
+    },
+    {
+      "check": "socket 1,0",
+      "pass": true,
+      "width_depth_mm": [
+        23.040000000000013,
+        23.040000000000006
+      ],
+      "bottom_z_mm": 2.5,
+      "bottom_material_verified": true
+    },
+    {
+      "check": "socket 2,0",
+      "pass": true,
+      "width_depth_mm": [
+        23.04000000000002,
+        23.040000000000006
+      ],
+      "bottom_z_mm": 2.5,
+      "bottom_material_verified": true
+    },
+    {
+      "check": "socket 3,0",
+      "pass": true,
+      "width_depth_mm": [
+        23.04000000000002,
+        23.040000000000006
+      ],
+      "bottom_z_mm": 2.5,
+      "bottom_material_verified": true
+    },
+    {
+      "check": "socket 0,1",
+      "pass": true,
+      "width_depth_mm": [
+        23.040000000000006,
+        23.040000000000013
+      ],
+      "bottom_z_mm": 2.5,
+      "bottom_material_verified": true
+    },
+    {
+      "check": "socket 1,1",
+      "pass": true,
+      "width_depth_mm": [
+        23.040000000000013,
+        23.040000000000013
+      ],
+      "bottom_z_mm": 2.5,
+      "bottom_material_verified": true
+    },
+    {
+      "check": "socket 2,1",
+      "pass": true,
+      "width_depth_mm": [
+        23.04000000000002,
+        23.040000000000013
+      ],
+      "bottom_z_mm": 2.5,
+      "bottom_material_verified": true
+    },
+    {
+      "check": "socket 3,1",
+      "pass": true,
+      "width_depth_mm": [
+        23.04000000000002,
+        23.040000000000013
+      ],
+      "bottom_z_mm": 2.5,
+      "bottom_material_verified": true
+    },
+    {
+      "check": "socket 0,2",
+      "pass": true,
+      "width_depth_mm": [
+        23.040000000000006,
+        23.04000000000002
+      ],
+      "bottom_z_mm": 2.5,
+      "bottom_material_verified": true
+    },
+    {
+      "check": "socket 1,2",
+      "pass": true,
+      "width_depth_mm": [
+        23.040000000000013,
+        23.04000000000002
+      ],
+      "bottom_z_mm": 2.5,
+      "bottom_material_verified": true
+    },
+    {
+      "check": "socket 2,2",
+      "pass": true,
+      "width_depth_mm": [
+        23.04000000000002,
+        23.04000000000002
+      ],
+      "bottom_z_mm": 2.5,
+      "bottom_material_verified": true
+    },
+    {
+      "check": "socket 3,2",
+      "pass": true,
+      "width_depth_mm": [
+        23.04000000000002,
+        23.04000000000002
+      ],
+      "bottom_z_mm": 2.5,
+      "bottom_material_verified": true
+    },
+    {
+      "check": "mount hole -4.5,-4.5",
+      "pass": true
+    },
+    {
+      "check": "mount hole -4.5,136.5",
+      "pass": true
+    },
+    {
+      "check": "mount hole 180.5,-4.5",
+      "pass": true
+    },
+    {
+      "check": "mount hole 180.5,136.5",
+      "pass": true
+    },
+    {
+      "check": "long_tools envelope",
+      "pass": true,
+      "actual_mm": [
+        86.80000000000001,
+        42.8,
+        31.200000000000003
+      ],
+      "expected_mm": [
+        86.8,
+        42.8,
+        31.2
+      ]
+    },
+    {
+      "check": "long_tools foot 0,0",
+      "pass": true,
+      "actual_fit_mm": [
+        0.3000000000000025,
+        0.3000000000000025,
+        0.49999999999999956
+      ]
+    },
+    {
+      "check": "long_tools foot 1,0",
+      "pass": true,
+      "actual_fit_mm": [
+        0.3000000000000078,
+        0.3000000000000025,
+        0.5
+      ]
+    },
+    {
+      "check": "hex_bits envelope",
+      "pass": true,
+      "actual_mm": [
+        42.80000000000001,
+        42.800000000000004,
+        30.200000000000014
+      ],
+      "expected_mm": [
+        42.8,
+        42.8,
+        30.2
+      ]
+    },
+    {
+      "check": "hex_bits foot 2,0",
+      "pass": true,
+      "actual_fit_mm": [
+        0.30000000000001137,
+        0.3000000000000025,
+        0.4999999999999951
+      ]
+    },
+    {
+      "check": "fasteners envelope",
+      "pass": true,
+      "actual_mm": [
+        42.80000000000001,
+        42.8,
+        39.20000000000002
+      ],
+      "expected_mm": [
+        42.8,
+        42.8,
+        39.2
+      ]
+    },
+    {
+      "check": "fasteners foot 3,0",
+      "pass": true,
+      "actual_fit_mm": [
+        0.30000000000001137,
+        0.3000000000000025,
+        0.49999999999999156
+      ]
+    },
+    {
+      "check": "grease_parts envelope",
+      "pass": true,
+      "actual_mm": [
+        42.800000000000004,
+        86.80000000000001,
+        44.20000000000002
+      ],
+      "expected_mm": [
+        42.8,
+        86.8,
+        44.2
+      ]
+    },
+    {
+      "check": "grease_parts foot 0,1",
+      "pass": true,
+      "actual_fit_mm": [
+        0.3000000000000025,
+        0.3000000000000078,
+        0.49999999999999956
+      ]
+    },
+    {
+      "check": "grease_parts foot 0,2",
+      "pass": true,
+      "actual_fit_mm": [
+        0.3000000000000025,
+        0.30000000000001137,
+        0.4999999999999951
+      ]
+    },
+    {
+      "check": "measuring envelope",
+      "pass": true,
+      "actual_mm": [
+        130.8,
+        42.800000000000004,
+        32.20000000000001
+      ],
+      "expected_mm": [
+        130.8,
+        42.8,
+        32.2
+      ]
+    },
+    {
+      "check": "measuring foot 1,1",
+      "pass": true,
+      "actual_fit_mm": [
+        0.3000000000000078,
+        0.3000000000000078,
+        0.5
+      ]
+    },
+    {
+      "check": "measuring foot 2,1",
+      "pass": true,
+      "actual_fit_mm": [
+        0.30000000000001137,
+        0.3000000000000078,
+        0.4999999999999951
+      ]
+    },
+    {
+      "check": "measuring foot 3,1",
+      "pass": true,
+      "actual_fit_mm": [
+        0.30000000000001137,
+        0.3000000000000078,
+        0.49999999999999156
+      ]
+    },
+    {
+      "check": "cable_hardware envelope",
+      "pass": true,
+      "actual_mm": [
+        86.80000000000001,
+        42.800000000000026,
+        53.20000000000002
+      ],
+      "expected_mm": [
+        86.8,
+        42.8,
+        53.2
+      ]
+    },
+    {
+      "check": "cable_hardware foot 1,2",
+      "pass": true,
+      "actual_fit_mm": [
+        0.3000000000000078,
+        0.30000000000001137,
+        0.4999999999999951
+      ]
+    },
+    {
+      "check": "cable_hardware foot 2,2",
+      "pass": true,
+      "actual_fit_mm": [
+        0.30000000000001137,
+        0.30000000000001137,
+        0.4999999999999951
+      ]
+    },
+    {
+      "check": "long_tools divider 1 front slot",
+      "pass": true,
+      "slot_actual_mm": 2.299999999999997,
+      "plate_actual_mm": 1.7999999999999972,
+      "actual_fit_per_side_mm": 0.25,
+      "measurement_source": "repeat STEP import"
+    },
+    {
+      "check": "long_tools divider 1 rear slot",
+      "pass": true,
+      "slot_actual_mm": 2.299999999999997,
+      "plate_actual_mm": 1.7999999999999972,
+      "actual_fit_per_side_mm": 0.25,
+      "measurement_source": "repeat STEP import"
+    },
+    {
+      "check": "measuring divider 1 front slot",
+      "pass": true,
+      "slot_actual_mm": 2.299999999999997,
+      "plate_actual_mm": 1.7999999999999972,
+      "actual_fit_per_side_mm": 0.25,
+      "measurement_source": "repeat STEP import"
+    },
+    {
+      "check": "measuring divider 1 rear slot",
+      "pass": true,
+      "slot_actual_mm": 2.299999999999997,
+      "plate_actual_mm": 1.7999999999999972,
+      "actual_fit_per_side_mm": 0.25,
+      "measurement_source": "repeat STEP import"
+    },
+    {
+      "check": "measuring divider 2 front slot",
+      "pass": true,
+      "slot_actual_mm": 2.3000000000000114,
+      "plate_actual_mm": 1.8000000000000114,
+      "actual_fit_per_side_mm": 0.25,
+      "measurement_source": "repeat STEP import"
+    },
+    {
+      "check": "measuring divider 2 rear slot",
+      "pass": true,
+      "slot_actual_mm": 2.3000000000000114,
+      "plate_actual_mm": 1.8000000000000114,
+      "actual_fit_per_side_mm": 0.25,
+      "measurement_source": "repeat STEP import"
+    },
+    {
+      "check": "cable_hardware divider 1 front slot",
+      "pass": true,
+      "slot_actual_mm": 2.3000000000000114,
+      "plate_actual_mm": 1.8000000000000114,
+      "actual_fit_per_side_mm": 0.25,
+      "measurement_source": "repeat STEP import"
+    },
+    {
+      "check": "cable_hardware divider 1 rear slot",
+      "pass": true,
+      "slot_actual_mm": 2.3000000000000114,
+      "plate_actual_mm": 1.8000000000000114,
+      "actual_fit_per_side_mm": 0.25,
+      "measurement_source": "repeat STEP import"
+    }
+  ],
+  "assembled_overlap": {
+    "pairs": 55,
+    "aabb_zero": 41,
+    "exact_boolean_pairs": 14,
+    "max_overlap_mm3": 0.0,
+    "failures": [],
+    "pass": true
+  },
+  "sampled_vertical_extraction": {
+    "pair_checks": 480,
+    "exact_boolean_pairs": 42,
+    "max_overlap_mm3": 0.0,
+    "failures": [],
+    "pass": true
+  },
+  "pass": true,
+  "layout": "bench44",
+  "units": "mm",
+  "cadquery": "2.7.0",
+  "reimported_step": {
+    "body_count": 11,
+    "valid": true,
+    "max_volume_delta_mm3": 1.6952981241047382e-09,
+    "max_relative_body_volume_delta": 1.0289110085611628e-13,
+    "bounding_box_max_deviation_mm": 1.7763568394002505e-15,
+    "overlap": {
+      "pairs": 55,
+      "aabb_zero": 41,
+      "exact_boolean_pairs": 14,
+      "max_overlap_mm3": 0.0,
+      "failures": [],
+      "pass": true
+    },
+    "pass": true,
+    "all_expected_step_product_names_present": true
+  },
+  "files": {
+    "step": "assembly.step",
+    "step_sha256": "7334a791fda14f6df38d6c63052ad764ed2fb1e5dd7985d93039d8bc7bd540ce",
+    "config_sha256": "229bc1707e82899066f5e8c5346faced356e38f3c6f218893decfbe9bc9551d7"
+  },
+  "all_pass": true,
+  "part_manifest": [
+    {
+      "name": "base",
+      "owner": "base",
+      "type": "base",
+      "bbox_mm": [
+        -9.000000000000002,
+        -9.0,
+        0.0,
+        185.0,
+        141.0,
+        12.200000000000014
+      ],
+      "volume_mm3": 166713.19360512332,
+      "color_srgb": [
+        0.13,
+        0.17,
+        0.19
+      ]
+    },
+    {
+      "name": "long_tools",
+      "owner": "long_tools",
+      "type": "bin",
+      "bbox_mm": [
+        0.6000000000000014,
+        0.5999999999999981,
+        2.9999999999999996,
+        87.4,
+        43.4,
+        34.2
+      ],
+      "volume_mm3": 28571.781272043772,
+      "color_srgb": [
+        0.88,
+        0.43,
+        0.13
+      ]
+    },
+    {
+      "name": "long_tools_divider_01",
+      "owner": "long_tools",
+      "type": "divider",
+      "bbox_mm": [
+        43.1,
+        3.249999999999998,
+        8.2,
+        44.9,
+        40.75000000000001,
+        32.20000000000001
+      ],
+      "volume_mm3": 1616.4989999999982,
+      "color_srgb": [
+        0.52,
+        0.57,
+        0.57
+      ]
+    },
+    {
+      "name": "hex_bits",
+      "owner": "hex_bits",
+      "type": "bin",
+      "bbox_mm": [
+        88.6,
+        0.5999999999999951,
+        2.999999999999995,
+        131.4,
+        43.4,
+        33.20000000000001
+      ],
+      "volume_mm3": 15663.401383909162,
+      "color_srgb": [
+        0.29,
+        0.48,
+        0.42
+      ]
+    },
+    {
+      "name": "fasteners",
+      "owner": "fasteners",
+      "type": "bin",
+      "bbox_mm": [
+        132.6,
+        0.6000000000000014,
+        2.9999999999999916,
+        175.4,
+        43.4,
+        42.20000000000001
+      ],
+      "volume_mm3": 18860.76082593816,
+      "color_srgb": [
+        0.79,
+        0.76,
+        0.67
+      ]
+    },
+    {
+      "name": "grease_parts",
+      "owner": "grease_parts",
+      "type": "bin",
+      "bbox_mm": [
+        0.5999999999999972,
+        44.6,
+        2.999999999999995,
+        43.4,
+        131.4,
+        47.20000000000001
+      ],
+      "volume_mm3": 36157.854044866486,
+      "color_srgb": [
+        0.2,
+        0.36,
+        0.52
+      ]
+    },
+    {
+      "name": "measuring",
+      "owner": "measuring",
+      "type": "bin",
+      "bbox_mm": [
+        44.599999999999994,
+        44.6,
+        2.9999999999999916,
+        175.4,
+        87.4,
+        35.2
+      ],
+      "volume_mm3": 41932.2625740732,
+      "color_srgb": [
+        0.13,
+        0.17,
+        0.19
+      ]
+    },
+    {
+      "name": "measuring_divider_01",
+      "owner": "measuring",
+      "type": "divider",
+      "bbox_mm": [
+        87.67999999999999,
+        47.25,
+        8.2,
+        89.47999999999999,
+        84.75,
+        33.20000000000001
+      ],
+      "volume_mm3": 1683.9989999999968,
+      "color_srgb": [
+        0.52,
+        0.57,
+        0.57
+      ]
+    },
+    {
+      "name": "measuring_divider_02",
+      "owner": "measuring",
+      "type": "divider",
+      "bbox_mm": [
+        129.25999999999996,
+        47.24999999999999,
+        8.2,
+        131.06000000000003,
+        84.75000000000001,
+        33.20000000000001
+      ],
+      "volume_mm3": 1683.9990000000114,
+      "color_srgb": [
+        0.52,
+        0.57,
+        0.57
+      ]
+    },
+    {
+      "name": "cable_hardware",
+      "owner": "cable_hardware",
+      "type": "bin",
+      "bbox_mm": [
+        44.6,
+        88.59999999999998,
+        2.999999999999995,
+        131.4,
+        131.4,
+        56.20000000000001
+      ],
+      "volume_mm3": 41660.90864554103,
+      "color_srgb": [
+        0.88,
+        0.43,
+        0.13
+      ]
+    },
+    {
+      "name": "cable_hardware_divider_01",
+      "owner": "cable_hardware",
+      "type": "divider",
+      "bbox_mm": [
+        87.1,
+        91.25,
+        8.2,
+        88.9,
+        128.75,
+        54.20000000000001
+      ],
+      "volume_mm3": 3101.498999999995,
+      "color_srgb": [
+        0.52,
+        0.57,
+        0.57
+      ]
+    }
+  ],
+  "runtime_seconds": 4.915
+}

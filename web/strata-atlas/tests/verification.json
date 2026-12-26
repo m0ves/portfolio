@@ -1,0 +1,166 @@
+{
+  "checks": [
+    {
+      "label": "desktop local 3D module rendered at /portfolio/ prefix",
+      "pass": true
+    },
+    {
+      "label": "desktop no horizontal overflow and 3 residence cards",
+      "pass": true
+    },
+    {
+      "label": "idle rendering is event-driven",
+      "pass": true
+    },
+    {
+      "label": "floor 2 cutaway and equal lower-level area",
+      "pass": true
+    },
+    {
+      "label": "room button updates actual scene and inspector",
+      "pass": true
+    },
+    {
+      "label": "pointer raycast selects bedroom 2 on physical cutaway",
+      "pass": true
+    },
+    {
+      "label": "keyboard orbit changes actual frame; zoom and reset work",
+      "pass": true
+    },
+    {
+      "label": "switch floor 3, actual scene, smaller canonical area",
+      "pass": true
+    },
+    {
+      "label": "keyboard focus remains on native room control",
+      "pass": true
+    },
+    {
+      "label": "selection, filter, add another, persistent brief download",
+      "pass": true
+    },
+    {
+      "label": "plan card enters synchronized cutaway",
+      "pass": true
+    },
+    {
+      "label": "manual 2D keeps interactive plan and can restore 3D",
+      "pass": true
+    },
+    {
+      "label": "mobile 390px actual 3D and no horizontal overflow",
+      "pass": true
+    },
+    {
+      "label": "mobile room and filter taps update presentation",
+      "pass": true
+    },
+    {
+      "label": "real WebGL context creation failure degrades to usable 2D",
+      "pass": true
+    },
+    {
+      "label": "no uncaught JS errors, failed local HTTP responses, or external requests",
+      "pass": true
+    }
+  ],
+  "metrics": {
+    "desktopExterior": {
+      "ready": "true",
+      "frames": "2",
+      "triangles": "32474",
+      "drawCalls": "183",
+      "submitMs": "4.60",
+      "mode": "building",
+      "level": "garden",
+      "room": "living",
+      "loadMs": "413.20",
+      "cls": "stage ready"
+    },
+    "desktopCutaway": {
+      "ready": "true",
+      "frames": "3",
+      "triangles": "4344",
+      "drawCalls": "42",
+      "submitMs": "1.80",
+      "mode": "floor",
+      "level": "canopy",
+      "room": "living",
+      "loadMs": "413.20",
+      "cls": "stage ready plan"
+    },
+    "resources": [
+      {
+        "name": "/portfolio/web/strata-atlas/styles.css",
+        "bytes": 17203,
+        "transfer": 17503,
+        "durationMs": 4
+      },
+      {
+        "name": "/portfolio/web/strata-atlas/src/data.mjs",
+        "bytes": 9072,
+        "transfer": 9372,
+        "durationMs": 6
+      },
+      {
+        "name": "/portfolio/web/strata-atlas/src/state.mjs",
+        "bytes": 1785,
+        "transfer": 2085,
+        "durationMs": 6
+      },
+      {
+        "name": "/portfolio/web/strata-atlas/src/main.mjs",
+        "bytes": 10935,
+        "transfer": 11235,
+        "durationMs": 6
+      },
+      {
+        "name": "/portfolio/web/strata-atlas/assets/poster.webp",
+        "bytes": 21378,
+        "transfer": 21678,
+        "durationMs": 6
+      },
+      {
+        "name": "/portfolio/shared/fonts/onest.woff2",
+        "bytes": 84036,
+        "transfer": 84336,
+        "durationMs": 18
+      },
+      {
+        "name": "/portfolio/web/strata-atlas/src/scene.mjs",
+        "bytes": 20270,
+        "transfer": 20570,
+        "durationMs": 6
+      },
+      {
+        "name": "/portfolio/assets/vendor/three/build/three.module.js",
+        "bytes": 658900,
+        "transfer": 659200,
+        "durationMs": 5
+      },
+      {
+        "name": "/portfolio/assets/vendor/three/build/three.core.js",
+        "bytes": 1474799,
+        "transfer": 1475099,
+        "durationMs": 4
+      }
+    ],
+    "mobileExterior": {
+      "ready": "true",
+      "frames": "2",
+      "triangles": "32474",
+      "drawCalls": "183",
+      "submitMs": "3.60",
+      "mode": "building",
+      "level": "garden",
+      "room": "living",
+      "loadMs": "270.80",
+      "cls": "stage ready"
+    }
+  },
+  "errors": [],
+  "externalRequests": [],
+  "browser": "158.0.8127.0",
+  "success": true
+}

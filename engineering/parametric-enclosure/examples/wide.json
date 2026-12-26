@@ -1,0 +1,20 @@
+{
+  "name": "BC-240 Wide",
+  "width": 240, "depth": 180, "height": 78,
+  "base": 4.5, "wall": 4.0, "lid": 3.5,
+  "panel": 3.5, "clearance": 0.3,
+  "tray": {"pitch_x": 170, "pitch_y": 110, "thickness": 3.0, "standoff": 11},
+  "vent": {"banks": 2, "slots": 17, "length": 37, "width": 5, "pitch": 9, "bank_gap": 16},
+  "front": [
+    {"kind": "rounded_rect", "x": -45, "z": 43, "width": 78, "height": 32, "radius": 3.3},
+    {"kind": "circle", "x": 27, "z": 45, "diameter": 24},
+    {"kind": "circle", "x": 63, "z": 45, "diameter": 16},
+    {"kind": "circle", "x": 85, "z": 35, "diameter": 9}
+  ],
+  "rear": [
+    {"kind": "rounded_rect", "x": -53, "z": 40, "width": 42, "height": 24, "radius": 3},
+    {"kind": "rounded_rect", "x": 7, "z": 40, "width": 29, "height": 22, "radius": 2.5},
+    {"kind": "circle", "x": 49, "z": 42, "diameter": 19},
+    {"kind": "circle", "x": 81, "z": 42, "diameter": 11}
+  ]
+}

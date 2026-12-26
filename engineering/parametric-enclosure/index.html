@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="description" content="BenchCase: параметрический генератор модульных лабораторных корпусов. Три геометрии, сборки STEP, исходный скрипт и интерактивный разбор.">
+  <title>BenchCase / Параметрический CAD — m0ves</title>
+  <link rel="stylesheet" href="style.css">
+  <script type="importmap">{"imports":{"three":"../../assets/vendor/three/build/three.module.js","three/addons/":"../../assets/vendor/three/addons/"}}</script>
+  <script type="module" src="app.js"></script>
+</head>
+<body>
+  <header class="topbar wrap">
+    <a class="brand" href="../../" aria-label="На главную портфолио">m0ves<span>.</span></a>
+    <a class="back" href="../">← Инженерные проекты</a>
+    <div class="top-spacer"></div>
+    <a class="micro navlink" href="#downloads">Исходники ↓</a>
+  </header>
+  <main class="wrap">
+    <section class="hero" aria-labelledby="title">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="marker"></span> CAD CASE / 02</p>
+        <h1 id="title">Bench<span>Case.</span></h1>
+        <h2>Одна система.<br>Разные размеры.</h2>
+        <p class="lead">Модульный корпус настольного прибора, который перестраивается по параметрам. Сменные торцевые панели, монтажная пластина, вентиляционные прорези и отдельные элементы крепления.</p>
+        <div class="ctas">
+          <a class="button primary" id="hero-download-step" href="examples/wide/assembly.step" download>Скачать STEP <span aria-hidden="true">↓</span></a>
+          <a class="text-link" href="#method">Как устроен <span aria-hidden="true">↘</span></a>
+        </div>
+        <p class="scope">Авторский демонстрационный проект. Не готовое серийное изделие.</p>
+      </div>
+      <div class="visual-card" id="visual">
+        <div class="visual-toolbar">
+          <div class="visual-label"><span class="marker"></span><span id="model-label">BC-240 WIDE</span></div>
+          <span class="micro" id="view-label">01 / РЕНДЕР CAD</span>
+        </div>
+        <div class="viewport-wrap">
+          <img id="model-image" width="1280" height="920" src="assets/wide.webp" alt="Изометрический рендер модели широкого корпуса BenchCase" decoding="async" fetchpriority="high">
+          <div id="viewport" hidden role="region" aria-label="Интерактивная 3D-модель выбранного корпуса" tabindex="0"></div>
+          <div id="loading" class="loading" hidden>Загрузка сетки CAD…</div>
+          <div class="visual-foot">
+            <span class="model-badge" id="model-size">240 × 180 × 78 мм</span>
+            <button type="button" class="button viewer-button" id="toggle-3d" aria-expanded="false">Открыть 3D <span aria-hidden="true">↗</span></button>
+          </div>
+        </div>
+        <div id="viewer-controls" class="viewer-controls" hidden>
+          <div class="views" aria-label="Ракурс">
+            <button type="button" data-view="iso">Изометрия</button>
+            <button type="button" data-view="front">Спереди</button>
+            <button type="button" data-view="rear">Сзади</button>
+          </div>
+          <label class="explode"><span>Разборка</span><input id="explode" type="range" min="0" max="100" step="1" value="0" aria-label="Степень разнесения деталей"><output id="explode-value" for="explode">0%</output></label>
+        </div>
+        <p id="viewer-status" class="status" role="status" aria-live="polite">Рендер получен из экспортированной CAD-геометрии. 3D загружается по запросу.</p>
+        <div class="variants" aria-label="Три параметрические конфигурации">
+          <button type="button" data-case="compact" aria-pressed="false"><span>01</span><b>Compact</b><small>160 × 120 × 58</small></button>
+          <button type="button" data-case="wide" aria-pressed="true"><span>02</span><b>Wide</b><small>240 × 180 × 78</small></button>
+          <button type="button" data-case="service" aria-pressed="false"><span>03</span><b>Service</b><small>180 × 150 × 96</small></button>
+        </div>
+      </div>
+    </section>
+    <section class="band" aria-label="Результаты проверки">
+      <div><span class="micro">ОТДЕЛЬНЫЕ ТЕЛА</span><strong id="metric-solids">29</strong><small>сборка, а не единая сетка</small></div>
+      <div><span class="micro">ПАРЫ ТЕЛ</span><strong id="metric-pairs">406</strong><small>проверено на пересечения</small></div>
+      <div><span class="micro">НАЛОЖЕНИЯ</span><strong id="metric-overlap">0</strong><small>объём выше допуска проверки</small></div>
+      <div><span class="micro">ЭКСПОРТ STEP</span><strong class="pass" id="metric-step">PASS</strong><small>повторное открытие в FreeCAD</small></div>
+    </section>
+    <section class="section" id="method" aria-labelledby="method-title">
+      <div class="section-heading">
+        <p class="eyebrow">01 / УСТРОЙСТВО</p>
+        <h2 id="method-title">Разбирается по деталям.</h2>
+        <p>Основание и две боковины объединены в одно тело. Крышка, панели, пластина, монтажные втулки, крепёж и опоры остаются отдельными объектами.</p>
+      </div>
+      <div class="detail-grid">
+        <figure class="detail-figure">
+          <img src="assets/wide_exploded.webp" width="1280" height="920" loading="lazy" decoding="async" alt="Разнесённый вид BC-240: крышка, торцевые панели, монтажная пластина и крепёж">
+          <figcaption>BC-240 / разнесённый вид действительной модели, не технологическая инструкция.</figcaption>
+        </figure>
+        <ol class="parts">
+          <li><span>01</span><div><h3>Основание + боковины</h3><p>Общий CAD-датум, посадочные места, глухие отверстия, боковой рельеф.</p></div></li>
+          <li><span>02</span><div><h3>Сменные торцы</h3><p>Круглые и скруглённые прямоугольные вырезы из JSON. Проверка краёв и крепёжных зон.</p></div></li>
+          <li><span>03</span><div><h3>Вентиляция крышки</h3><p>Число рядов, длина, ширина и шаг прорезей задаются параметрами.</p></div></li>
+          <li><span>04</span><div><h3>Монтажная пластина</h3><p>Управляемый шаг крепления и высота четырёх втулок; условные винты без резьбы.</p></div></li>
+        </ol>
+      </div>
+    </section>
+    <section class="section data-section" id="downloads" aria-labelledby="data-title">
+      <div class="section-heading">
+        <p class="eyebrow">02 / ИСХОДНЫЕ ДАННЫЕ</p>
+        <h2 id="data-title">Параметры и файлы.</h2>
+        <p id="variant-intro">BC-240 Wide — широкая панель с вырезами, увеличенная монтажная пластина и два банка вентиляции.</p>
+      </div>
+      <div class="data-grid">
+        <div class="spec-card">
+          <h3 id="variant-name">BC-240 Wide</h3>
+          <dl id="specs">
+            <div><dt>Габариты корпуса</dt><dd>240 × 180 × 78 мм</dd></div>
+            <div><dt>Толщина стенок</dt><dd>4 мм</dd></div>
+            <div><dt>Толщина панели</dt><dd>3,5 мм</dd></div>
+            <div><dt>Монтажный шаг</dt><dd>170 × 110 мм</dd></div>
+            <div><dt>Прорези крышки</dt><dd>34</dd></div>
+            <div><dt>Размеры посадки</dt><dd>зазор 0,3 мм</dd></div>
+          </dl>
+          <p>Размеры корпуса без наружных головок винтов и нижних опор. Фактический полный габарит есть в отчёте FreeCAD.</p>
+        </div>
+        <div class="file-card">
+          <h3>Выбранная конфигурация</h3>
+          <a id="download-step" href="examples/wide/assembly.step" download class="file-row"><div><strong>Сборка STEP</strong><small>29 раздельных твёрдых тел</small></div><b>↓</b></a>
+          <a id="download-glb" href="examples/wide/assembly.glb" download class="file-row"><div><strong>GLB</strong><small>Полигональная визуализация сборки</small></div><b>↓</b></a>
+          <a id="download-config" href="examples/wide/config.json" download class="file-row"><div><strong>Параметры JSON</strong><small>Входные данные генератора</small></div><b>↓</b></a>
+          <a id="download-parts" href="examples/wide/candidate_parts_mm.zip" download class="file-row"><div><strong>STL / детали</strong><small>9 геометрических заготовок, мм</small></div><b>↓</b></a>
+          <a id="download-bom" href="examples/wide/bom.csv" download class="file-row"><div><strong>Перечень деталей CSV</strong><small>Количество и объём CAD-тел</small></div><b>↓</b></a>
+          <a id="download-qa" href="examples/wide/verification.json" download class="file-row"><div><strong>Проверка геометрии JSON</strong><small>Результаты измерений и пересечений</small></div><b>↓</b></a>
+        </div>
+      </div>
+      <div class="source-grid">
+        <div>
+          <p class="eyebrow">03 / ВОСПРОИЗВОДИМОСТЬ</p>
+          <h3>Свои размеры — свой STEP.</h3>
+          <p>JSON задаёт геометрию, Python/CadQuery строит новую сборку. Браузер показывает три уже рассчитанных варианта. Новые параметры преобразуются в CAD локально, без ключей API.</p>
+          <pre><code>pip install -r requirements.txt
+python generate.py examples/wide.json --out result --stl</code></pre>
+        </div>
+        <div class="source-links">
+          <a class="button primary" href="benchcase-source.zip" download>Скачать пакет генератора ZIP <span>↓</span></a>
+          <a class="button outline" href="generate.py" download>Python / исходник <span>↓</span></a>
+          <a class="button outline" href="requirements.txt" download>Зависимости <span>↓</span></a>
+          <a class="button outline" href="README.md">Документация <span>↗</span></a>
+          <a class="text-link" href="verification/freecad.json">Измерения после FreeCAD ↘</a>
+          <a class="text-link" href="verification/mesh_exports.json">Проверка GLB/STL ↘</a>
+          <a class="text-link" href="verification/removal.json">Проверка траекторий снятия деталей ↘</a>
+        </div>
+      </div>
+    </section>
+    <aside class="notice"><b>Границы результата.</b> Подтверждена геометрия трёх примеров: размеры CAD-тел, отсутствие объёмных пересечений и открытие STEP. Резьба, тепловой режим, электрическая безопасность, нагрузка, герметичность и готовность к изготовлению не проверялись. Номинальные зазоры не являются технологическими допусками.</aside>
+  </main>
+  <footer class="wrap footer"><a class="brand" href="../../">m0ves<span>.</span></a><span>BenchCase / оригинальный CAD-кейс</span><a href="../">Другие инженерные проекты ↗</a></footer>
+</body>
+</html>

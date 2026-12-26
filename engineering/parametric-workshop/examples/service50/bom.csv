@@ -1,0 +1,10 @@
+﻿part,type,owner,qty,width_mm,depth_mm,height_mm,solid_volume_mm3,part_stl
+base,base,base,1,274.0,124.0,14.5,259575.63287,stl/base.stl
+clamps,bin,clamps,1,98.5,98.5,60.7,99621.57832,stl/clamps.stl
+clamps_divider_01,divider,clamps,1,2.2,92.3,52.4,10631.875,stl/clamps_divider_01.stl
+spanners,bin,spanners,1,148.5,48.5,36.7,63574.08742,stl/spanners.stl
+spanners_divider_01,divider,spanners,1,2.2,42.3,28.4,2638.935,stl/spanners_divider_01.stl
+spanners_divider_02,divider,spanners,1,2.2,42.3,28.4,2638.935,stl/spanners_divider_02.stl
+bits,bin,bits,1,48.5,48.5,31.7,22477.63205,stl/bits.stl
+service_items,bin,service_items,1,98.5,48.5,48.7,53672.12289,stl/service_items.stl
+service_items_divider_01,divider,service_items,1,2.2,42.3,40.4,3755.655,stl/service_items_divider_01.stl

@@ -1,0 +1,276 @@
+{
+  "scope": "Actual STEP reader; finite samples of simple removal translations after explicitly listed fasteners/parts are removed, not continuous motion certification or assembly instructions.",
+  "cases": {
+    "compact": {
+      "actions": [
+        {
+          "moving_part": "lid",
+          "translation_mm": [
+            0,
+            0,
+            68
+          ],
+          "samples": 25,
+          "assumed_removed": [
+            "lid_screw_01",
+            "lid_screw_02",
+            "lid_screw_03",
+            "lid_screw_04"
+          ],
+          "potential_pairs": 600,
+          "boolean_candidate_pairs": 0,
+          "max_overlap_mm3": 0,
+          "clashes": [],
+          "passed": true
+        },
+        {
+          "moving_part": "front",
+          "translation_mm": [
+            0,
+            -130,
+            0
+          ],
+          "samples": 25,
+          "assumed_removed": [
+            "front_screw_01",
+            "front_screw_02",
+            "front_screw_03",
+            "front_screw_04"
+          ],
+          "potential_pairs": 600,
+          "boolean_candidate_pairs": 1,
+          "max_overlap_mm3": 0,
+          "clashes": [],
+          "passed": true
+        },
+        {
+          "moving_part": "rear",
+          "translation_mm": [
+            0,
+            130,
+            0
+          ],
+          "samples": 25,
+          "assumed_removed": [
+            "rear_screw_01",
+            "rear_screw_02",
+            "rear_screw_03",
+            "rear_screw_04"
+          ],
+          "potential_pairs": 600,
+          "boolean_candidate_pairs": 1,
+          "max_overlap_mm3": 0,
+          "clashes": [],
+          "passed": true
+        },
+        {
+          "moving_part": "tray",
+          "translation_mm": [
+            0,
+            0,
+            68
+          ],
+          "samples": 25,
+          "assumed_removed": [
+            "lid",
+            "lid_screw_01",
+            "lid_screw_02",
+            "lid_screw_03",
+            "lid_screw_04",
+            "tray_screw_01",
+            "tray_screw_02",
+            "tray_screw_03",
+            "tray_screw_04"
+          ],
+          "potential_pairs": 475,
+          "boolean_candidate_pairs": 16,
+          "max_overlap_mm3": 0,
+          "clashes": [],
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    "wide": {
+      "actions": [
+        {
+          "moving_part": "lid",
+          "translation_mm": [
+            0,
+            0,
+            88
+          ],
+          "samples": 25,
+          "assumed_removed": [
+            "lid_screw_01",
+            "lid_screw_02",
+            "lid_screw_03",
+            "lid_screw_04"
+          ],
+          "potential_pairs": 600,
+          "boolean_candidate_pairs": 0,
+          "max_overlap_mm3": 0,
+          "clashes": [],
+          "passed": true
+        },
+        {
+          "moving_part": "front",
+          "translation_mm": [
+            0,
+            -190,
+            0
+          ],
+          "samples": 25,
+          "assumed_removed": [
+            "front_screw_01",
+            "front_screw_02",
+            "front_screw_03",
+            "front_screw_04"
+          ],
+          "potential_pairs": 600,
+          "boolean_candidate_pairs": 1,
+          "max_overlap_mm3": 0,
+          "clashes": [],
+          "passed": true
+        },
+        {
+          "moving_part": "rear",
+          "translation_mm": [
+            0,
+            190,
+            0
+          ],
+          "samples": 25,
+          "assumed_removed": [
+            "rear_screw_01",
+            "rear_screw_02",
+            "rear_screw_03",
+            "rear_screw_04"
+          ],
+          "potential_pairs": 600,
+          "boolean_candidate_pairs": 1,
+          "max_overlap_mm3": 0,
+          "clashes": [],
+          "passed": true
+        },
+        {
+          "moving_part": "tray",
+          "translation_mm": [
+            0,
+            0,
+            88
+          ],
+          "samples": 25,
+          "assumed_removed": [
+            "lid",
+            "lid_screw_01",
+            "lid_screw_02",
+            "lid_screw_03",
+            "lid_screw_04",
+            "tray_screw_01",
+            "tray_screw_02",
+            "tray_screw_03",
+            "tray_screw_04"
+          ],
+          "potential_pairs": 475,
+          "boolean_candidate_pairs": 17,
+          "max_overlap_mm3": 0,
+          "clashes": [],
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    "service": {
+      "actions": [
+        {
+          "moving_part": "lid",
+          "translation_mm": [
+            0,
+            0,
+            106
+          ],
+          "samples": 25,
+          "assumed_removed": [
+            "lid_screw_01",
+            "lid_screw_02",
+            "lid_screw_03",
+            "lid_screw_04"
+          ],
+          "potential_pairs": 600,
+          "boolean_candidate_pairs": 0,
+          "max_overlap_mm3": 0,
+          "clashes": [],
+          "passed": true
+        },
+        {
+          "moving_part": "front",
+          "translation_mm": [
+            0,
+            -160,
+            0
+          ],
+          "samples": 25,
+          "assumed_removed": [
+            "front_screw_01",
+            "front_screw_02",
+            "front_screw_03",
+            "front_screw_04"
+          ],
+          "potential_pairs": 600,
+          "boolean_candidate_pairs": 1,
+          "max_overlap_mm3": 0,
+          "clashes": [],
+          "passed": true
+        },
+        {
+          "moving_part": "rear",
+          "translation_mm": [
+            0,
+            160,
+            0
+          ],
+          "samples": 25,
+          "assumed_removed": [
+            "rear_screw_01",
+            "rear_screw_02",
+            "rear_screw_03",
+            "rear_screw_04"
+          ],
+          "potential_pairs": 600,
+          "boolean_candidate_pairs": 1,
+          "max_overlap_mm3": 0,
+          "clashes": [],
+          "passed": true
+        },
+        {
+          "moving_part": "tray",
+          "translation_mm": [
+            0,
+            0,
+            106
+          ],
+          "samples": 25,
+          "assumed_removed": [
+            "lid",
+            "lid_screw_01",
+            "lid_screw_02",
+            "lid_screw_03",
+            "lid_screw_04",
+            "tray_screw_01",
+            "tray_screw_02",
+            "tray_screw_03",
+            "tray_screw_04"
+          ],
+          "potential_pairs": 475,
+          "boolean_candidate_pairs": 18,
+          "max_overlap_mm3": 0,
+          "clashes": [],
+          "passed": true
+        }
+      ],
+      "passed": true
+    }
+  },
+  "passed": true
+}

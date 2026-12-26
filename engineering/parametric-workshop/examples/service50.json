@@ -1,0 +1,22 @@
+{
+  "name": "service50",
+  "grid": [5, 2],
+  "pitch_mm": 50,
+  "border_mm": 12,
+  "base_floor_mm": 6.5,
+  "rim_height_mm": 8,
+  "wall_mm": 2.8,
+  "bin_floor_mm": 3.6,
+  "module_gap_mm": 1.5,
+  "socket_fit_per_side_mm": 0.38,
+  "foot_height_mm": 2.7,
+  "socket_depth_mm": 3.2,
+  "divider_thickness_mm": 2.2,
+  "divider_fit_per_side_mm": 0.30,
+  "modules": [
+    {"name":"clamps", "cell":[0,0], "span":[2,2], "height_mm":58, "color":"sage", "dividers":[0.42]},
+    {"name":"spanners", "cell":[2,0], "span":[3,1], "height_mm":34, "color":"ivory", "dividers":[0.24,0.65]},
+    {"name":"bits", "cell":[2,1], "span":[1,1], "height_mm":29, "color":"ochre"},
+    {"name":"service_items", "cell":[3,1], "span":[2,1], "height_mm":46, "color":"blue", "dividers":[0.5]}
+  ]
+}

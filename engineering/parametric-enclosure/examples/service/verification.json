@@ -1,0 +1,1087 @@
+{
+  "parts": [
+    {
+      "name": "chassis",
+      "group": "chassis",
+      "solids": 1,
+      "valid": true,
+      "volume_mm3": 238983.63251151185,
+      "bbox_mm": [
+        -90.0,
+        -75.0,
+        0.0,
+        90.0,
+        75.0,
+        92.8
+      ]
+    },
+    {
+      "name": "lid",
+      "group": "lid",
+      "solids": 1,
+      "valid": true,
+      "volume_mm3": 77332.97132179982,
+      "bbox_mm": [
+        -90.0,
+        -75.0,
+        92.8,
+        90.00000000000001,
+        75.0,
+        96.00000000000001
+      ]
+    },
+    {
+      "name": "front",
+      "group": "front",
+      "solids": 1,
+      "valid": true,
+      "volume_mm3": 60178.36888264079,
+      "bbox_mm": [
+        -85.85000000000001,
+        -75.00000000000003,
+        4.549999999999994,
+        85.85000000000002,
+        -71.0,
+        92.45000000000002
+      ]
+    },
+    {
+      "name": "rear",
+      "group": "rear",
+      "solids": 1,
+      "valid": true,
+      "volume_mm3": 51412.53718029075,
+      "bbox_mm": [
+        -85.85000000000001,
+        71.0,
+        4.549999999999994,
+        85.85000000000002,
+        75.00000000000003,
+        92.45000000000002
+      ]
+    },
+    {
+      "name": "tray",
+      "group": "tray",
+      "solids": 1,
+      "valid": true,
+      "volume_mm3": 35549.9192682969,
+      "bbox_mm": [
+        -65.0,
+        -51.0,
+        16.2,
+        65.0,
+        51.0,
+        19.0
+      ]
+    },
+    {
+      "name": "spacer_01",
+      "group": "tray",
+      "solids": 1,
+      "valid": true,
+      "volume_mm3": 487.7322594698153,
+      "bbox_mm": [
+        -60.0,
+        -46.0,
+        4.2,
+        -52.0,
+        -38.0,
+        16.2
+      ]
+    },
+    {
+      "name": "tray_screw_01",
+      "group": "tray",
+      "solids": 1,
+      "valid": true,
+      "volume_mm3": 134.4591039049156,
+      "bbox_mm": [
+        -58.85,
+        -44.85,
+        2.599999999999998,
+        -53.15,
+        -39.15,
+        20.5
+      ]
+    },
+    {
+      "name": "spacer_02",
+      "group": "tray",
+      "solids": 1,
+      "valid": true,
+      "volume_mm3": 487.7322594698153,
+      "bbox_mm": [
+        -60.0,
+        38.0,
+        4.2,
+        -52.0,
+        46.0,
+        16.2
+      ]
+    },
+    {
+      "name": "tray_screw_02",
+      "group": "tray",
+      "solids": 1,
+      "valid": true,
+      "volume_mm3": 134.4591039049156,
+      "bbox_mm": [
+        -58.85,
+        39.15,
+        2.599999999999998,
+        -53.15,
+        44.85,
+        20.5
+      ]
+    },
+    {
+      "name": "spacer_03",
+      "group": "tray",
+      "solids": 1,
+      "valid": true,
+      "volume_mm3": 487.7322594698153,
+      "bbox_mm": [
+        52.0,
+        -46.0,
+        4.2,
+        60.0,
+        -38.0,
+        16.2
+      ]
+    },
+    {
+      "name": "tray_screw_03",
+      "group": "tray",
+      "solids": 1,
+      "valid": true,
+      "volume_mm3": 134.4591039049156,
+      "bbox_mm": [
+        53.15,
+        -44.85,
+        2.599999999999998,
+        58.85,
+        -39.15,
+        20.5
+      ]
+    },
+    {
+      "name": "spacer_04",
+      "group": "tray",
+      "solids": 1,
+      "valid": true,
+      "volume_mm3": 487.7322594698153,
+      "bbox_mm": [
+        52.0,
+        38.0,
+        4.2,
+        60.0,
+        46.0,
+        16.2
+      ]
+    },
+    {
+      "name": "tray_screw_04",
+      "group": "tray",
+      "solids": 1,
+      "valid": true,
+      "volume_mm3": 134.4591039049156,
+      "bbox_mm": [
+        53.15,
+        39.15,
+        2.599999999999998,
+        58.85,
+        44.85,
+        20.5
+      ]
+    },
+    {
+      "name": "lid_screw_01",
+      "group": "lid",
+      "solids": 1,
+      "valid": true,
+      "volume_mm3": 91.3825907485415,
+      "bbox_mm": [
+        -82.05,
+        -53.85,
+        86.8,
+        -76.35000000000001,
+        -48.15,
+        97.5
+      ]
+    },
+    {
+      "name": "lid_screw_02",
+      "group": "lid",
+      "solids": 1,
+      "valid": true,
+      "volume_mm3": 91.3825907485415,
+      "bbox_mm": [
+        -82.05,
+        48.15,
+        86.8,
+        -76.35000000000001,
+        53.85,
+        97.5
+      ]
+    },
+    {
+      "name": "lid_screw_03",
+      "group": "lid",
+      "solids": 1,
+      "valid": true,
+      "volume_mm3": 91.3825907485415,
+      "bbox_mm": [
+        76.35000000000001,
+        -53.85,
+        86.8,
+        82.05,
+        -48.15,
+        97.5
+      ]
+    },
+    {
+      "name": "lid_screw_04",
+      "group": "lid",
+      "solids": 1,
+      "valid": true,
+      "volume_mm3": 91.3825907485415,
+      "bbox_mm": [
+        76.35000000000001,
+        48.15,
+        86.8,
+        82.05,
+        53.85,
+        97.5
+      ]
+    },
+    {
+      "name": "front_screw_01",
+      "group": "front",
+      "solids": 1,
+      "valid": true,
+      "volume_mm3": 96.1688699881386,
+      "bbox_mm": [
+        -82.05,
+        -76.5,
+        12.35,
+        -76.35000000000001,
+        -65.0,
+        18.05
+      ]
+    },
+    {
+      "name": "front_screw_02",
+      "group": "front",
+      "solids": 1,
+      "valid": true,
+      "volume_mm3": 96.16886998813851,
+      "bbox_mm": [
+        -82.05,
+        -76.5,
+        78.95,
+        -76.35000000000001,
+        -65.0,
+        84.64999999999999
+      ]
+    },
+    {
+      "name": "front_screw_03",
+      "group": "front",
+      "solids": 1,
+      "valid": true,
+      "volume_mm3": 96.1688699881386,
+      "bbox_mm": [
+        76.35000000000001,
+        -76.5,
+        12.35,
+        82.05,
+        -65.0,
+        18.05
+      ]
+    },
+    {
+      "name": "front_screw_04",
+      "group": "front",
+      "solids": 1,
+      "valid": true,
+      "volume_mm3": 96.16886998813851,
+      "bbox_mm": [
+        76.35000000000001,
+        -76.5,
+        78.95,
+        82.05,
+        -65.0,
+        84.64999999999999
+      ]
+    },
+    {
+      "name": "rear_screw_01",
+      "group": "rear",
+      "solids": 1,
+      "valid": true,
+      "volume_mm3": 96.1688699881386,
+      "bbox_mm": [
+        -82.05,
+        65.0,
+        12.35,
+        -76.35000000000001,
+        76.5,
+        18.050000000000004
+      ]
+    },
+    {
+      "name": "rear_screw_02",
+      "group": "rear",
+      "solids": 1,
+      "valid": true,
+      "volume_mm3": 96.16886998813851,
+      "bbox_mm": [
+        -82.05,
+        65.0,
+        78.95,
+        -76.35000000000001,
+        76.5,
+        84.64999999999999
+      ]
+    },
+    {
+      "name": "rear_screw_03",
+      "group": "rear",
+      "solids": 1,
+      "valid": true,
+      "volume_mm3": 96.1688699881386,
+      "bbox_mm": [
+        76.35000000000001,
+        65.0,
+        12.35,
+        82.05,
+        76.5,
+        18.05
+      ]
+    },
+    {
+      "name": "rear_screw_04",
+      "group": "rear",
+      "solids": 1,
+      "valid": true,
+      "volume_mm3": 96.16886998813851,
+      "bbox_mm": [
+        76.35000000000001,
+        65.0,
+        78.95,
+        82.05,
+        76.5,
+        84.64999999999999
+      ]
+    },
+    {
+      "name": "foot_01",
+      "group": "feet",
+      "solids": 1,
+      "valid": true,
+      "volume_mm3": 661.8480946112526,
+      "bbox_mm": [
+        -84.5,
+        -69.5,
+        -3.8,
+        -69.5,
+        -54.5,
+        0.0
+      ]
+    },
+    {
+      "name": "foot_02",
+      "group": "feet",
+      "solids": 1,
+      "valid": true,
+      "volume_mm3": 661.8480946112527,
+      "bbox_mm": [
+        -84.5,
+        54.5,
+        -3.8,
+        -69.5,
+        69.5,
+        0.0
+      ]
+    },
+    {
+      "name": "foot_03",
+      "group": "feet",
+      "solids": 1,
+      "valid": true,
+      "volume_mm3": 661.8480946112526,
+      "bbox_mm": [
+        69.5,
+        -69.5,
+        -3.8,
+        84.5,
+        -54.5,
+        0.0
+      ]
+    },
+    {
+      "name": "foot_04",
+      "group": "feet",
+      "solids": 1,
+      "valid": true,
+      "volume_mm3": 661.8480946112527,
+      "bbox_mm": [
+        69.5,
+        54.5,
+        -3.8,
+        84.5,
+        69.5,
+        0.0
+      ]
+    }
+  ],
+  "invalid": [],
+  "all_pairs": 406,
+  "bbox_candidate_pairs": 43,
+  "clashes": [],
+  "max_overlap_mm3": 0,
+  "dimensions": [
+    {
+      "name": "body width",
+      "actual_mm": 180.0,
+      "target_mm": 180.0,
+      "error_mm": 0.0
+    },
+    {
+      "name": "body depth",
+      "actual_mm": 150.0,
+      "target_mm": 150.0,
+      "error_mm": 0.0
+    },
+    {
+      "name": "body height with lid",
+      "actual_mm": 96.00000000000001,
+      "target_mm": 96.0,
+      "error_mm": 1.4210854715202004e-14
+    },
+    {
+      "name": "front width",
+      "actual_mm": 171.70000000000005,
+      "target_mm": 171.70000000000002,
+      "error_mm": 2.842170943040401e-14
+    },
+    {
+      "name": "front thickness",
+      "actual_mm": 4.000000000000028,
+      "target_mm": 4.0,
+      "error_mm": 2.842170943040401e-14
+    },
+    {
+      "name": "front height",
+      "actual_mm": 87.90000000000002,
+      "target_mm": 87.9,
+      "error_mm": 1.4210854715202004e-14
+    },
+    {
+      "name": "front seat clearance x",
+      "actual_mm": 0.3499999999999801,
+      "target_mm": 0.35,
+      "error_mm": 1.9872992140790302e-14
+    },
+    {
+      "name": "front seat clearance z",
+      "actual_mm": 0.3499999999999934,
+      "target_mm": 0.35,
+      "error_mm": 6.5503158452884236e-15
+    },
+    {
+      "name": "rear width",
+      "actual_mm": 171.70000000000005,
+      "target_mm": 171.70000000000002,
+      "error_mm": 2.842170943040401e-14
+    },
+    {
+      "name": "rear thickness",
+      "actual_mm": 4.000000000000028,
+      "target_mm": 4.0,
+      "error_mm": 2.842170943040401e-14
+    },
+    {
+      "name": "rear height",
+      "actual_mm": 87.90000000000002,
+      "target_mm": 87.9,
+      "error_mm": 1.4210854715202004e-14
+    },
+    {
+      "name": "rear seat clearance x",
+      "actual_mm": 0.3499999999999801,
+      "target_mm": 0.35,
+      "error_mm": 1.9872992140790302e-14
+    },
+    {
+      "name": "rear seat clearance z",
+      "actual_mm": 0.3499999999999934,
+      "target_mm": 0.35,
+      "error_mm": 6.5503158452884236e-15
+    },
+    {
+      "name": "tray width",
+      "actual_mm": 130.0,
+      "target_mm": 130.0,
+      "error_mm": 0.0
+    },
+    {
+      "name": "tray depth",
+      "actual_mm": 102.0,
+      "target_mm": 102.0,
+      "error_mm": 0.0
+    },
+    {
+      "name": "tray elevation",
+      "actual_mm": 12.0,
+      "target_mm": 12.0,
+      "error_mm": 0.0
+    },
+    {
+      "name": "tray thickness",
+      "actual_mm": 2.8000000000000007,
+      "target_mm": 2.8,
+      "error_mm": 8.881784197001252e-16
+    }
+  ],
+  "probes": [
+    {
+      "name": "lid_vent_01",
+      "obstruction_mm3": 0,
+      "pass_": true
+    },
+    {
+      "name": "lid_vent_02",
+      "obstruction_mm3": 0,
+      "pass_": true
+    },
+    {
+      "name": "lid_vent_03",
+      "obstruction_mm3": 0,
+      "pass_": true
+    },
+    {
+      "name": "lid_vent_04",
+      "obstruction_mm3": 0,
+      "pass_": true
+    },
+    {
+      "name": "lid_vent_05",
+      "obstruction_mm3": 0,
+      "pass_": true
+    },
+    {
+      "name": "lid_vent_06",
+      "obstruction_mm3": 0,
+      "pass_": true
+    },
+    {
+      "name": "lid_vent_07",
+      "obstruction_mm3": 0,
+      "pass_": true
+    },
+    {
+      "name": "lid_vent_08",
+      "obstruction_mm3": 0,
+      "pass_": true
+    },
+    {
+      "name": "lid_vent_09",
+      "obstruction_mm3": 0,
+      "pass_": true
+    },
+    {
+      "name": "lid_vent_10",
+      "obstruction_mm3": 0,
+      "pass_": true
+    },
+    {
+      "name": "lid_vent_11",
+      "obstruction_mm3": 0,
+      "pass_": true
+    },
+    {
+      "name": "lid_vent_12",
+      "obstruction_mm3": 0,
+      "pass_": true
+    },
+    {
+      "name": "lid_vent_13",
+      "obstruction_mm3": 0,
+      "pass_": true
+    },
+    {
+      "name": "lid_fastener_01",
+      "obstruction_mm3": 0,
+      "pass_": true
+    },
+    {
+      "name": "lid_boss_01",
+      "obstruction_mm3": 0,
+      "pass_": true
+    },
+    {
+      "name": "lid_fastener_02",
+      "obstruction_mm3": 0,
+      "pass_": true
+    },
+    {
+      "name": "lid_boss_02",
+      "obstruction_mm3": 0,
+      "pass_": true
+    },
+    {
+      "name": "lid_fastener_03",
+      "obstruction_mm3": 0,
+      "pass_": true
+    },
+    {
+      "name": "lid_boss_03",
+      "obstruction_mm3": 0,
+      "pass_": true
+    },
+    {
+      "name": "lid_fastener_04",
+      "obstruction_mm3": 0,
+      "pass_": true
+    },
+    {
+      "name": "lid_boss_04",
+      "obstruction_mm3": 0,
+      "pass_": true
+    },
+    {
+      "name": "front_fastener_01",
+      "obstruction_mm3": 0,
+      "pass_": true
+    },
+    {
+      "name": "front_boss_01",
+      "obstruction_mm3": 0,
+      "pass_": true
+    },
+    {
+      "name": "front_fastener_02",
+      "obstruction_mm3": 0,
+      "pass_": true
+    },
+    {
+      "name": "front_boss_02",
+      "obstruction_mm3": 0,
+      "pass_": true
+    },
+    {
+      "name": "front_fastener_03",
+      "obstruction_mm3": 0,
+      "pass_": true
+    },
+    {
+      "name": "front_boss_03",
+      "obstruction_mm3": 0,
+      "pass_": true
+    },
+    {
+      "name": "front_fastener_04",
+      "obstruction_mm3": 0,
+      "pass_": true
+    },
+    {
+      "name": "front_boss_04",
+      "obstruction_mm3": 0,
+      "pass_": true
+    },
+    {
+      "name": "rear_port_01",
+      "obstruction_mm3": 0,
+      "pass_": true
+    },
+    {
+      "name": "rear_port_entry_01",
+      "obstruction_mm3": 0,
+      "pass_": true
+    },
+    {
+      "name": "rear_port_02",
+      "obstruction_mm3": 0,
+      "pass_": true
+    },
+    {
+      "name": "rear_port_entry_02",
+      "obstruction_mm3": 0,
+      "pass_": true
+    },
+    {
+      "name": "rear_port_03",
+      "obstruction_mm3": 0,
+      "pass_": true
+    },
+    {
+      "name": "rear_port_entry_03",
+      "obstruction_mm3": 0,
+      "pass_": true
+    },
+    {
+      "name": "rear_port_04",
+      "obstruction_mm3": 0,
+      "pass_": true
+    },
+    {
+      "name": "rear_port_entry_04",
+      "obstruction_mm3": 0,
+      "pass_": true
+    },
+    {
+      "name": "rear_fastener_01",
+      "obstruction_mm3": 0,
+      "pass_": true
+    },
+    {
+      "name": "rear_boss_01",
+      "obstruction_mm3": 0,
+      "pass_": true
+    },
+    {
+      "name": "rear_fastener_02",
+      "obstruction_mm3": 0,
+      "pass_": true
+    },
+    {
+      "name": "rear_boss_02",
+      "obstruction_mm3": 0,
+      "pass_": true
+    },
+    {
+      "name": "rear_fastener_03",
+      "obstruction_mm3": 0,
+      "pass_": true
+    },
+    {
+      "name": "rear_boss_03",
+      "obstruction_mm3": 0,
+      "pass_": true
+    },
+    {
+      "name": "rear_fastener_04",
+      "obstruction_mm3": 0,
+      "pass_": true
+    },
+    {
+      "name": "rear_boss_04",
+      "obstruction_mm3": 0,
+      "pass_": true
+    },
+    {
+      "name": "tray_fastener_01",
+      "obstruction_mm3": 0,
+      "pass_": true
+    },
+    {
+      "name": "spacer_bore_01",
+      "obstruction_mm3": 0,
+      "pass_": true
+    },
+    {
+      "name": "floor_blind_01",
+      "obstruction_mm3": 0,
+      "pass_": true
+    },
+    {
+      "name": "tray_fastener_02",
+      "obstruction_mm3": 0,
+      "pass_": true
+    },
+    {
+      "name": "spacer_bore_02",
+      "obstruction_mm3": 0,
+      "pass_": true
+    },
+    {
+      "name": "floor_blind_02",
+      "obstruction_mm3": 0,
+      "pass_": true
+    },
+    {
+      "name": "tray_fastener_03",
+      "obstruction_mm3": 0,
+      "pass_": true
+    },
+    {
+      "name": "spacer_bore_03",
+      "obstruction_mm3": 0,
+      "pass_": true
+    },
+    {
+      "name": "floor_blind_03",
+      "obstruction_mm3": 0,
+      "pass_": true
+    },
+    {
+      "name": "tray_fastener_04",
+      "obstruction_mm3": 0,
+      "pass_": true
+    },
+    {
+      "name": "spacer_bore_04",
+      "obstruction_mm3": 0,
+      "pass_": true
+    },
+    {
+      "name": "floor_blind_04",
+      "obstruction_mm3": 0,
+      "pass_": true
+    }
+  ],
+  "passed": true,
+  "step_reimport": {
+    "solids": 29,
+    "expected": 29,
+    "all_valid": true,
+    "max_volume_delta_mm3": 8.381903171539307e-09,
+    "max_bbox_delta_mm": 9.876544027065393e-13,
+    "passed": true
+  },
+  "glb": {
+    "parts": 29,
+    "triangles": 31504,
+    "vertices": 32100,
+    "counts": [
+      {
+        "name": "chassis",
+        "vertices": 7552,
+        "triangles": 7396,
+        "discarded_degenerate": 0
+      },
+      {
+        "name": "lid",
+        "vertices": 5016,
+        "triangles": 4952,
+        "discarded_degenerate": 0
+      },
+      {
+        "name": "front",
+        "vertices": 1168,
+        "triangles": 1156,
+        "discarded_degenerate": 0
+      },
+      {
+        "name": "rear",
+        "vertices": 2372,
+        "triangles": 2340,
+        "discarded_degenerate": 0
+      },
+      {
+        "name": "tray",
+        "vertices": 2632,
+        "triangles": 2604,
+        "discarded_degenerate": 0
+      },
+      {
+        "name": "spacer_01",
+        "vertices": 564,
+        "triangles": 560,
+        "discarded_degenerate": 0
+      },
+      {
+        "name": "tray_screw_01",
+        "vertices": 588,
+        "triangles": 572,
+        "discarded_degenerate": 0
+      },
+      {
+        "name": "spacer_02",
+        "vertices": 564,
+        "triangles": 560,
+        "discarded_degenerate": 0
+      },
+      {
+        "name": "tray_screw_02",
+        "vertices": 588,
+        "triangles": 572,
+        "discarded_degenerate": 0
+      },
+      {
+        "name": "spacer_03",
+        "vertices": 564,
+        "triangles": 560,
+        "discarded_degenerate": 0
+      },
+      {
+        "name": "tray_screw_03",
+        "vertices": 588,
+        "triangles": 572,
+        "discarded_degenerate": 0
+      },
+      {
+        "name": "spacer_04",
+        "vertices": 564,
+        "triangles": 560,
+        "discarded_degenerate": 0
+      },
+      {
+        "name": "tray_screw_04",
+        "vertices": 588,
+        "triangles": 572,
+        "discarded_degenerate": 0
+      },
+      {
+        "name": "lid_screw_01",
+        "vertices": 588,
+        "triangles": 572,
+        "discarded_degenerate": 0
+      },
+      {
+        "name": "lid_screw_02",
+        "vertices": 588,
+        "triangles": 572,
+        "discarded_degenerate": 0
+      },
+      {
+        "name": "lid_screw_03",
+        "vertices": 588,
+        "triangles": 572,
+        "discarded_degenerate": 0
+      },
+      {
+        "name": "lid_screw_04",
+        "vertices": 588,
+        "triangles": 572,
+        "discarded_degenerate": 0
+      },
+      {
+        "name": "front_screw_01",
+        "vertices": 588,
+        "triangles": 572,
+        "discarded_degenerate": 0
+      },
+      {
+        "name": "front_screw_02",
+        "vertices": 588,
+        "triangles": 572,
+        "discarded_degenerate": 0
+      },
+      {
+        "name": "front_screw_03",
+        "vertices": 588,
+        "triangles": 572,
+        "discarded_degenerate": 0
+      },
+      {
+        "name": "front_screw_04",
+        "vertices": 588,
+        "triangles": 572,
+        "discarded_degenerate": 0
+      },
+      {
+        "name": "rear_screw_01",
+        "vertices": 588,
+        "triangles": 572,
+        "discarded_degenerate": 0
+      },
+      {
+        "name": "rear_screw_02",
+        "vertices": 588,
+        "triangles": 572,
+        "discarded_degenerate": 0
+      },
+      {
+        "name": "rear_screw_03",
+        "vertices": 588,
+        "triangles": 572,
+        "discarded_degenerate": 0
+      },
+      {
+        "name": "rear_screw_04",
+        "vertices": 588,
+        "triangles": 572,
+        "discarded_degenerate": 0
+      },
+      {
+        "name": "foot_01",
+        "vertices": 424,
+        "triangles": 416,
+        "discarded_degenerate": 0
+      },
+      {
+        "name": "foot_02",
+        "vertices": 424,
+        "triangles": 416,
+        "discarded_degenerate": 0
+      },
+      {
+        "name": "foot_03",
+        "vertices": 424,
+        "triangles": 416,
+        "discarded_degenerate": 0
+      },
+      {
+        "name": "foot_04",
+        "vertices": 424,
+        "triangles": 416,
+        "discarded_degenerate": 0
+      }
+    ],
+    "bytes": 1171928
+  },
+  "configuration": {
+    "name": "BC-180 Service",
+    "width": 180,
+    "depth": 150,
+    "height": 96,
+    "base": 4.2,
+    "wall": 3.8,
+    "lid": 3.2,
+    "panel": 4.0,
+    "clearance": 0.35,
+    "tray": {
+      "pitch_x": 112,
+      "pitch_y": 84,
+      "thickness": 2.8,
+      "standoff": 12
+    },
+    "vent": {
+      "banks": 1,
+      "slots": 13,
+      "length": 48,
+      "width": 4.5,
+      "pitch": 8,
+      "bank_gap": 10
+    },
+    "front": [],
+    "rear": [
+      {
+        "kind": "rounded_rect",
+        "x": -31,
+        "z": 63,
+        "width": 46,
+        "height": 30,
+        "radius": 4
+      },
+      {
+        "kind": "circle",
+        "x": 17,
+        "z": 64,
+        "diameter": 19
+      },
+      {
+        "kind": "circle",
+        "x": 42,
+        "z": 50,
+        "diameter": 12
+      },
+      {
+        "kind": "rounded_rect",
+        "x": -10,
+        "z": 29,
+        "width": 36,
+        "height": 12,
+        "radius": 2
+      }
+    ]
+  },
+  "units": "mm",
+  "cadquery_version": "2.7.0",
+  "validation_seconds": 3.225,
+  "precision_notes": "0.001 mm numerical dimension threshold, 0.0001 mm3 overlap; not manufacturing tolerances",
+  "scope": "Geometric demonstration only. No mass, load, thread/insert, thermal, electrical, ingress or production certification."
+}

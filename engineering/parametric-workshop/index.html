@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="GRIDFORM: генератор модульных органайзеров. Три проверенные CAD-сборки из одного Python-скрипта, STEP, STL и интерактивный просмотр.">
+  <meta name="theme-color" content="#eae6dc">
+  <title>GRIDFORM | Параметрический CAD · m0ves</title>
+  <link rel="icon" href="../../assets/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script type="importmap">{"imports":{"three":"../../assets/vendor/three/build/three.module.js","three/addons/":"../../assets/vendor/three/addons/"}}</script>
+  <script type="module" src="app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#workbench">К модели</a>
+  <header class="top">
+    <a class="brand" href="../../">m0ves<span>.</span></a>
+    <a href="../" class="back">← Инженерные проекты</a>
+    <span class="top-tag">CAD / CASE 02</span>
+  </header>
+  <main>
+    <section class="intro">
+      <div class="eyebrow"><span class="signal"></span> Оригинальная инженерная демонстрация <span class="index">GF–26</span></div>
+      <div class="intro-grid">
+        <h1>GRID<span>FORM</span></h1>
+        <p>Порядок<br>по вашим размерам.</p>
+      </div>
+      <div class="hairline"></div>
+      <p class="lead">Один генератор, разные рабочие места. Задайте в JSON шаг сетки, размеры лотков и положения перегородок. Скрипт построит сборку из твёрдых тел, спецификацию и отдельные детали.</p>
+    </section>
+    <section class="case" id="workbench" aria-label="Интерактивная модель GRIDFORM">
+      <div class="stage-column">
+        <div class="stage" id="stage">
+          <img id="poster" class="poster" src="assets/bench44.webp" alt="Рендер настольного органайзера GRIDFORM из реальной CAD-геометрии" width="1200" height="900" fetchpriority="high">
+          <div class="canvas-host" id="canvas-host" hidden></div>
+          <div class="stage-top">
+            <span class="chip"><i></i><span id="stage-status">Студийный рендер</span></span>
+            <span class="serial" id="serial">01 / BENCH</span>
+          </div>
+          <button type="button" class="load3d" id="toggle-3d"><span>⤢</span> Открыть 3D</button>
+        </div>
+        <div class="view-tools" id="view-tools" hidden>
+          <div class="angle-buttons" aria-label="Ракурс">
+            <button type="button" id="angle-iso" aria-pressed="true">3/4</button>
+            <button type="button" id="angle-top" aria-pressed="false">Сверху</button>
+          </div>
+          <label class="explode-label" for="explode">Разнести детали <input type="range" min="0" max="100" step="5" value="0" id="explode"><output id="explode-value">0%</output></label>
+        </div>
+        <p class="caption"><span>CAD → STEP / GLB · одна геометрия</span><span id="view-help" aria-live="polite">3D загружается по запросу.</span></p>
+      </div>
+      <aside class="selector" aria-label="Готовые конфигурации">
+        <div class="selector-head"><span class="mono">01 — Выберите основу</span><span class="count">03</span></div>
+        <div class="variants" role="group" aria-label="Конфигурация">
+          <button type="button" class="variant active" data-case="bench44" aria-pressed="true"><span class="vcode">01 / 44</span><strong>Верстак</strong><small>4 × 3 ячейки</small><span class="vmark">↗</span></button>
+          <button type="button" class="variant" data-case="drawer38" aria-pressed="false"><span class="vcode">02 / 38</span><strong>Ящик</strong><small>3 × 5 ячеек</small><span class="vmark">↗</span></button>
+          <button type="button" class="variant" data-case="service50" aria-pressed="false"><span class="vcode">03 / 50</span><strong>Сервис</strong><small>5 × 2 ячейки</small><span class="vmark">↗</span></button>
+        </div>
+        <div class="summary">
+          <div><span>Габарит основания</span><strong id="base-dims">194 × 150 мм</strong></div>
+          <div><span>Твёрдые тела / модули</span><strong id="body-count">11 / 6</strong></div>
+          <div><span>Зазор гнезда на сторону</span><strong id="side-fit">0,30 мм</strong></div>
+          <div><span>Пересечения в сборке</span><strong class="ok" id="overlap">0 мм³</strong></div>
+        </div>
+        <div class="downloads">
+          <a class="primary" id="step-link" href="examples/bench44/assembly.step" download>Скачать STEP <span>↓</span></a>
+          <div class="secondary-links">
+            <a id="stl-link" href="examples/bench44/parts-stl.zip" download>Детали STL ↓</a>
+            <a id="cfg-link" href="examples/bench44.json" download>JSON ↓</a>
+            <a id="bom-link" href="examples/bench44/bom.csv" download>BOM ↓</a>
+          </div>
+          <a class="qa-link" id="qa-link" href="examples/bench44/verification.json">Результаты проверки ↗</a>
+        </div>
+      </aside>
+    </section>
+    <section class="detail-block">
+      <div class="section-label"><span>02 / Конструкция</span><span>Детали, а не декали</span></div>
+      <div class="detail-grid">
+        <figure>
+          <img src="assets/bench44_exploded.webp" alt="Разнесённый вид шести модулей и перегородок над основанием с гнёздами" width="1200" height="900" loading="lazy">
+          <figcaption><span>01</span> Отдельные лотки и съёмные перегородки. Разнесённый вид — иллюстрация состава.</figcaption>
+        </figure>
+        <figure>
+          <img src="assets/bench44_seat.webp" alt="Двухъячеечный лоток над гнёздами и перегородка над направляющими" width="1200" height="900" loading="lazy">
+          <figcaption><span>02</span> Лотки опираются на основание, ножки входят в гнёзда с заданным зазором; перегородки устанавливаются сверху между рейками.</figcaption>
+        </figure>
+      </div>
+      <div class="section-fit">
+        <div><span class="mono">Размерное сечение / BENCH44</span><h3>Посадка в цифрах.</h3><p>Сечение построено из повторно импортированного STEP при Y = 22 мм. Боковой зазор 0,30 мм; зазор под ножкой 0,50 мм. Это номинальная геометрическая проверка, а не измерение напечатанного образца.</p></div>
+        <img src="assets/bench44_section.svg" alt="Фактическое STEP-сечение ножки в гнезде: боковой зазор 0,30 мм, зазор под ножкой 0,50 мм" width="1000" height="450" loading="lazy">
+      </div>
+    </section>
+    <section class="evidence">
+      <div class="section-label"><span>03 / Проверка</span><span>CAD / OCCT</span></div>
+      <div class="evidence-grid">
+        <h2>Параметры.<br>И доказательства.</h2>
+        <div class="proof">
+          <div><strong>30</strong><span>валидных твёрдых тел, повторный импорт в CadQuery и FreeCAD</span></div>
+          <div><strong>1 165</strong><span>парных проверок на дискретных позах вертикального извлечения</span></div>
+          <div><strong>24</strong><span>теста, включая четвёртую конфигурацию вне демонстрационных</span></div>
+        </div>
+      </div>
+      <div class="code-and-copy">
+        <div class="codecopy">
+          <span class="mono">Python 3 / CadQuery 2.7.0</span>
+          <p>Измените JSON, выполните команду, получите новую сборку. Размеры не масштабируются из одного меша: скрипт заново строит скругления, пазы, стенки, посадочные элементы и перегородки.</p>
+          <div class="source-links"><a href="generate.py" download>Генератор Python ↓</a><a href="README.md">Инструкция ↗</a><a href="verification/freecad-results.json">Отчёт FreeCAD ↗</a></div>
+        </div>
+        <pre aria-label="Сокращённая конфигурация с одним лотком"><span class="code-label">JSON / пример одного модуля</span><code id="code-sample">{
+  "name": "bench44",
+  "grid": [4, 3],
+  "pitch_mm": 44,
+  "modules": [
+    {
+      "name": "long_tools",
+      "cell": [0, 0],
+      "span": [2, 1],
+      "height_mm": 29,
+      "dividers": [0.5]
+    }
+  ]
+}</code></pre>
+      </div>
+      <p class="limits">Инженерный демонстрационный проект: геометрия, размеры и выбранные позы проверены вычислением. Прочность, реальные допуски конкретного принтера, технология и износ не проверены. Перед изготовлением требуется пробный образец посадки.</p>
+    </section>
+    <section class="contact">
+      <div><span class="mono">Работаем с вашей задачей</span><h2>Нужен свой генератор?</h2><p>Размеры, варианты изделия, экспорт и спецификации вместо повторяющегося ручного построения.</p></div>
+      <a href="https://t.me/EugenePB" class="contact-button">Обсудить проект ↗</a>
+    </section>
+  </main>
+  <footer><span>GRIDFORM · авторский CAD-кейс</span><a href="../../">Все проекты ↗</a></footer>
+</body>
+</html>

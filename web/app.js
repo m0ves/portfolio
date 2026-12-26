@@ -1,6 +1,8 @@
 'use strict';
 (() => {
   const projects = {
+    forma: {name:'FORMA',path:'web/forma-configurator',description:'Интерактивная витрина мебели: параметры, отделки, 3D и расчёт конфигурации.',note:'Вымышленная марка, демонстрационный расчёт; без реального заказа.'},
+    strata: {name:'STRATA ATLAS',path:'web/strata-atlas',description:'Архитектурная витрина: пространственная модель, планы и интерактивный подбор.',note:'Авторский архитектурный концепт, не реальные объявления.'},
     steelfox: {name:'Стальной Лис',path:'steel-fox',description:'Клуб единоборств: крупная типографика, контраст и характер.'},
     graffiti: {name:'Стенография',path:'graffiti',description:'Фестиваль уличного искусства: события, участники и город.'},
     pretzel: {name:'Крендель',path:'pretzel-bakery',description:'Пекарня: ассортимент, атмосфера и демонстрационная корзина.'},
@@ -16,9 +18,9 @@
   const frame = $('#project-frame');
   const windowElement = $('#browser-window');
   const params = new URLSearchParams(location.search);
-  let project = Object.hasOwn(projects,params.get('project')) ? params.get('project') : 'steelfox';
+  let project = Object.hasOwn(projects,params.get('project')) ? params.get('project') : 'forma';
   let device = params.get('device') === 'mobile' ? 'mobile' : 'desktop';
-  let currentPath = 'steel-fox';
+  let currentPath = 'web/forma-configurator';
   let loadingTimer;
 
   function syncURL() {
@@ -93,7 +95,7 @@
   new ResizeObserver(viewportLabel).observe($('#iframe-surround'));
   window.addEventListener('popstate',() => {
     const next = new URLSearchParams(location.search);
-    setProject(Object.hasOwn(projects,next.get('project')) ? next.get('project') : 'steelfox',false);
+    setProject(Object.hasOwn(projects,next.get('project')) ? next.get('project') : 'forma',false);
     setDevice(next.get('device'),false);
   });
   setProject(project,false);

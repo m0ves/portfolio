@@ -1,0 +1,617 @@
+{
+  "cases": {
+    "bench44": {
+      "stl": {
+        "base": {
+          "triangles": 8060,
+          "vertices_welded_0.0001mm": 4024,
+          "degenerate": 0,
+          "nonmanifold_edges": 0,
+          "inconsistent_orientations": 0,
+          "max_extent_delta_mm": 1.9073487678156198e-07,
+          "mesh_min_z_mm": 0.0,
+          "relative_volume_delta": 5.2860439299944526e-06,
+          "sha256": "53830dac007dcc3dc5f3ade79d47b78c65ddb6418b863763f08c0e5aeb0a4b0e",
+          "pass": true
+        },
+        "long_tools": {
+          "triangles": 2422,
+          "vertices_welded_0.0001mm": 1213,
+          "degenerate": 0,
+          "nonmanifold_edges": 0,
+          "inconsistent_orientations": 0,
+          "max_extent_delta_mm": 3.0517578011313162e-06,
+          "mesh_min_z_mm": 0.0,
+          "relative_volume_delta": 3.688738867162438e-05,
+          "sha256": "2a83c9f41f033c5dfa0c5f68b1c7ec9bc9552c3abbc767d23fe549e97b50065f",
+          "pass": true
+        },
+        "long_tools_divider_01": {
+          "triangles": 20,
+          "vertices_welded_0.0001mm": 12,
+          "degenerate": 0,
+          "nonmanifold_edges": 0,
+          "inconsistent_orientations": 0,
+          "max_extent_delta_mm": 4.768371297814156e-08,
+          "mesh_min_z_mm": 0.0,
+          "relative_volume_delta": 2.0511237789225172e-08,
+          "sha256": "327ac87f561f42b041bec10939c97d07d5c787139be4fda861c716229edf922e",
+          "pass": true
+        },
+        "hex_bits": {
+          "triangles": 1750,
+          "vertices_welded_0.0001mm": 877,
+          "degenerate": 0,
+          "nonmanifold_edges": 0,
+          "inconsistent_orientations": 0,
+          "max_extent_delta_mm": 7.629394644936838e-07,
+          "mesh_min_z_mm": 0.0,
+          "relative_volume_delta": 6.337514834839559e-05,
+          "sha256": "5bc5f08fbbb475166acaafb06b5ee285bf31389bf70b0c99f0e79660cf4d290b",
+          "pass": true
+        },
+        "fasteners": {
+          "triangles": 1750,
+          "vertices_welded_0.0001mm": 877,
+          "degenerate": 0,
+          "nonmanifold_edges": 0,
+          "inconsistent_orientations": 0,
+          "max_extent_delta_mm": 7.629394644936838e-07,
+          "mesh_min_z_mm": 0.0,
+          "relative_volume_delta": 6.448299240300047e-05,
+          "sha256": "c2269c0c265c6956158d7909ebd57c16406e8a72e6ac16a6af52ddda04ffbbec",
+          "pass": true
+        },
+        "grease_parts": {
+          "triangles": 2172,
+          "vertices_welded_0.0001mm": 1088,
+          "degenerate": 0,
+          "nonmanifold_edges": 0,
+          "inconsistent_orientations": 0,
+          "max_extent_delta_mm": 3.0517578011313162e-06,
+          "mesh_min_z_mm": 0.0,
+          "relative_volume_delta": 4.8944049064403315e-05,
+          "sha256": "8e46c15a9bbca54198983e0f34013e840ed398fddae384a4c0d4b2ee37ac019b",
+          "pass": true
+        },
+        "measuring": {
+          "triangles": 3094,
+          "vertices_welded_0.0001mm": 1549,
+          "degenerate": 0,
+          "nonmanifold_edges": 0,
+          "inconsistent_orientations": 0,
+          "max_extent_delta_mm": 3.0517578011313162e-06,
+          "mesh_min_z_mm": 0.0,
+          "relative_volume_delta": 2.6651961853865957e-05,
+          "sha256": "0287ac17e2bca8b9d6228c7b650ec768b0953dd0688b587f7d4c12ad03c1ecca",
+          "pass": true
+        },
+        "measuring_divider_01": {
+          "triangles": 20,
+          "vertices_welded_0.0001mm": 12,
+          "degenerate": 0,
+          "nonmanifold_edges": 0,
+          "inconsistent_orientations": 0,
+          "max_extent_delta_mm": 4.768371297814156e-08,
+          "mesh_min_z_mm": 0.0,
+          "relative_volume_delta": 2.075092273017426e-08,
+          "sha256": "897013d8a51d782c64d5ef04111bba834e5020440eacdaab4f071a24d0fbb658",
+          "pass": true
+        },
+        "measuring_divider_02": {
+          "triangles": 20,
+          "vertices_welded_0.0001mm": 12,
+          "degenerate": 0,
+          "nonmanifold_edges": 0,
+          "inconsistent_orientations": 0,
+          "max_extent_delta_mm": 4.768378403241513e-08,
+          "mesh_min_z_mm": 0.0,
+          "relative_volume_delta": 2.075093137145904e-08,
+          "sha256": "798cd08ef22693861f7793b9589efa07154646201c7dad1951edfe957465d3be",
+          "pass": true
+        },
+        "cable_hardware": {
+          "triangles": 2422,
+          "vertices_welded_0.0001mm": 1213,
+          "degenerate": 0,
+          "nonmanifold_edges": 0,
+          "inconsistent_orientations": 0,
+          "max_extent_delta_mm": 3.0517578011313162e-06,
+          "mesh_min_z_mm": 0.0,
+          "relative_volume_delta": 4.320705231554074e-05,
+          "sha256": "b4a5d3a714ae4f49abbc8df71ad092745a4bf74c1a16ee8af67e56c990fec01d",
+          "pass": true
+        },
+        "cable_hardware_divider_01": {
+          "triangles": 20,
+          "vertices_welded_0.0001mm": 12,
+          "degenerate": 0,
+          "nonmanifold_edges": 0,
+          "inconsistent_orientations": 0,
+          "max_extent_delta_mm": 4.768372718899627e-08,
+          "mesh_min_z_mm": 0.0,
+          "relative_volume_delta": 2.3374328837828892e-08,
+          "sha256": "b8f806e66bd081d04a7786a65d8cff70ba80bcc17d1d785df8047ab3899675be",
+          "pass": true
+        }
+      },
+      "glb": {
+        "nodes": 11,
+        "triangles": 21750,
+        "parts": {
+          "base": {
+            "triangles": 8060,
+            "degenerate": 0,
+            "max_world_bbox_delta_mm": 1.9073487581011683e-07,
+            "all_finite": true,
+            "pass": true
+          },
+          "long_tools": {
+            "triangles": 2422,
+            "degenerate": 0,
+            "max_world_bbox_delta_mm": 1.52587890933642e-06,
+            "all_finite": true,
+            "pass": true
+          },
+          "long_tools_divider_01": {
+            "triangles": 20,
+            "degenerate": 0,
+            "max_world_bbox_delta_mm": 1.525878902397526e-06,
+            "all_finite": true,
+            "pass": true
+          },
+          "hex_bits": {
+            "triangles": 1750,
+            "degenerate": 0,
+            "max_world_bbox_delta_mm": 6.10351563734568e-06,
+            "all_finite": true,
+            "pass": true
+          },
+          "fasteners": {
+            "triangles": 1750,
+            "degenerate": 0,
+            "max_world_bbox_delta_mm": 6.10351563734568e-06,
+            "all_finite": true,
+            "pass": true
+          },
+          "grease_parts": {
+            "triangles": 2172,
+            "degenerate": 0,
+            "max_world_bbox_delta_mm": 6.10351563734568e-06,
+            "all_finite": true,
+            "pass": true
+          },
+          "measuring": {
+            "triangles": 3094,
+            "degenerate": 0,
+            "max_world_bbox_delta_mm": 6.103515609590104e-06,
+            "all_finite": true,
+            "pass": true
+          },
+          "measuring_divider_01": {
+            "triangles": 20,
+            "degenerate": 0,
+            "max_world_bbox_delta_mm": 3.356933606091239e-06,
+            "all_finite": true,
+            "pass": true
+          },
+          "measuring_divider_02": {
+            "triangles": 20,
+            "degenerate": 0,
+            "max_world_bbox_delta_mm": 5.4931640069977306e-06,
+            "all_finite": true,
+            "pass": true
+          },
+          "cable_hardware": {
+            "triangles": 2422,
+            "degenerate": 0,
+            "max_world_bbox_delta_mm": 6.10351563734568e-06,
+            "all_finite": true,
+            "pass": true
+          },
+          "cable_hardware_divider_01": {
+            "triangles": 20,
+            "degenerate": 0,
+            "max_world_bbox_delta_mm": 1.5258788954586322e-06,
+            "all_finite": true,
+            "pass": true
+          }
+        },
+        "sha256": "9dfe329cdd8bc434b1cb14c93d64d7f926fd1c23868cdfdcfd1fd4831c0860c5",
+        "matte_polymer_materials": true,
+        "pass": true
+      },
+      "pass": true
+    },
+    "drawer38": {
+      "stl": {
+        "base": {
+          "triangles": 6076,
+          "vertices_welded_0.0001mm": 3040,
+          "degenerate": 0,
+          "nonmanifold_edges": 0,
+          "inconsistent_orientations": 0,
+          "max_extent_delta_mm": 1.9073486257070726e-07,
+          "mesh_min_z_mm": 0.0,
+          "relative_volume_delta": 1.9823973744668734e-06,
+          "sha256": "cd8259ab2811b689f3b40fb5e2e0e1c953cf0fee7633bea5f9858ff842cf5c7c",
+          "pass": true
+        },
+        "precision": {
+          "triangles": 2964,
+          "vertices_welded_0.0001mm": 1484,
+          "degenerate": 0,
+          "nonmanifold_edges": 0,
+          "inconsistent_orientations": 0,
+          "max_extent_delta_mm": 3.8146973935226924e-07,
+          "mesh_min_z_mm": 0.0,
+          "relative_volume_delta": 3.2929106729062304e-05,
+          "sha256": "ecf665a6c6d54c8395fe398573c6fbc4cbe6b94efe93c06ab071152ebdac55d0",
+          "pass": true
+        },
+        "small_parts_a": {
+          "triangles": 1748,
+          "vertices_welded_0.0001mm": 876,
+          "degenerate": 0,
+          "nonmanifold_edges": 0,
+          "inconsistent_orientations": 0,
+          "max_extent_delta_mm": 3.8146973935226924e-07,
+          "mesh_min_z_mm": 0.0,
+          "relative_volume_delta": 7.770487443319993e-05,
+          "sha256": "3cb4b9d03aa07fb26293eea06d76260551446f2f41031ebd634cedbac660ed51",
+          "pass": true
+        },
+        "small_parts_b": {
+          "triangles": 1750,
+          "vertices_welded_0.0001mm": 877,
+          "degenerate": 0,
+          "nonmanifold_edges": 0,
+          "inconsistent_orientations": 0,
+          "max_extent_delta_mm": 3.8146973935226924e-07,
+          "mesh_min_z_mm": 0.0,
+          "relative_volume_delta": 8.118534983120023e-05,
+          "sha256": "9874437344e72051612d612ed80b63a5401abc1445b7004fead002469f5e73a9",
+          "pass": true
+        },
+        "drivers": {
+          "triangles": 3636,
+          "vertices_welded_0.0001mm": 1820,
+          "degenerate": 0,
+          "nonmanifold_edges": 0,
+          "inconsistent_orientations": 0,
+          "max_extent_delta_mm": 3.8146973935226924e-07,
+          "mesh_min_z_mm": 0.0,
+          "relative_volume_delta": 2.9194304916567444e-05,
+          "sha256": "65c18fc346bdde047edf8045742ca7b99d48f260cdb97a0f223b85a6cb24ecce",
+          "pass": true
+        },
+        "drivers_divider_01": {
+          "triangles": 20,
+          "vertices_welded_0.0001mm": 12,
+          "degenerate": 0,
+          "nonmanifold_edges": 0,
+          "inconsistent_orientations": 0,
+          "max_extent_delta_mm": 7.629394431774017e-07,
+          "mesh_min_z_mm": 0.0,
+          "relative_volume_delta": 5.067052406623609e-08,
+          "sha256": "ddcbbe991f5416c0eac73179545cdee8ee11ae999f6ff2c1302827a0d5c11b0f",
+          "pass": true
+        },
+        "tape": {
+          "triangles": 3094,
+          "vertices_welded_0.0001mm": 1549,
+          "degenerate": 0,
+          "nonmanifold_edges": 0,
+          "inconsistent_orientations": 0,
+          "max_extent_delta_mm": 1.5258789005656581e-06,
+          "mesh_min_z_mm": 0.0,
+          "relative_volume_delta": 3.435445118175599e-05,
+          "sha256": "37bca4043d6ba27affbcf73f840b77daf67e2f05c7cda54afe59e0cec549c964",
+          "pass": true
+        },
+        "tape_divider_01": {
+          "triangles": 20,
+          "vertices_welded_0.0001mm": 12,
+          "degenerate": 0,
+          "nonmanifold_edges": 0,
+          "inconsistent_orientations": 0,
+          "max_extent_delta_mm": 7.629394502828291e-07,
+          "mesh_min_z_mm": 0.0,
+          "relative_volume_delta": 5.4332649922892164e-08,
+          "sha256": "7a735ce3e0bc6156956c8af9488bb67a18e0cfd68add8192b53f682815c15061",
+          "pass": true
+        },
+        "tape_divider_02": {
+          "triangles": 20,
+          "vertices_welded_0.0001mm": 12,
+          "degenerate": 0,
+          "nonmanifold_edges": 0,
+          "inconsistent_orientations": 0,
+          "max_extent_delta_mm": 7.629394573882564e-07,
+          "mesh_min_z_mm": 0.0,
+          "relative_volume_delta": 5.433265513052281e-08,
+          "sha256": "196198f80477303fd403a524b6b269341788f69ae66c6df3993258becd8ef240",
+          "pass": true
+        },
+        "magnets": {
+          "triangles": 1750,
+          "vertices_welded_0.0001mm": 877,
+          "degenerate": 0,
+          "nonmanifold_edges": 0,
+          "inconsistent_orientations": 0,
+          "max_extent_delta_mm": 1.5258788863548034e-06,
+          "mesh_min_z_mm": -4.440892098500626e-16,
+          "relative_volume_delta": 8.24160793744542e-05,
+          "sha256": "c11ce37c71b28840e8bcf50742a9a4675e939618810c46a732747c3753053e4f",
+          "pass": true
+        }
+      },
+      "glb": {
+        "nodes": 10,
+        "triangles": 21078,
+        "parts": {
+          "base": {
+            "triangles": 6076,
+            "degenerate": 0,
+            "max_world_bbox_delta_mm": 1.9073486193232903e-07,
+            "all_finite": true,
+            "pass": true
+          },
+          "precision": {
+            "triangles": 2964,
+            "degenerate": 0,
+            "max_world_bbox_delta_mm": 7.62939458137657e-07,
+            "all_finite": true,
+            "pass": true
+          },
+          "small_parts_a": {
+            "triangles": 1748,
+            "degenerate": 0,
+            "max_world_bbox_delta_mm": 7.62939458137657e-07,
+            "all_finite": true,
+            "pass": true
+          },
+          "small_parts_b": {
+            "triangles": 1750,
+            "degenerate": 0,
+            "max_world_bbox_delta_mm": 7.62939458137657e-07,
+            "all_finite": true,
+            "pass": true
+          },
+          "drivers": {
+            "triangles": 3636,
+            "degenerate": 0,
+            "max_world_bbox_delta_mm": 7.6293945466821e-07,
+            "all_finite": true,
+            "pass": true
+          },
+          "drivers_divider_01": {
+            "triangles": 20,
+            "degenerate": 0,
+            "max_world_bbox_delta_mm": 3.05175781867284e-06,
+            "all_finite": true,
+            "pass": true
+          },
+          "tape": {
+            "triangles": 3094,
+            "degenerate": 0,
+            "max_world_bbox_delta_mm": 7.629394477293161e-07,
+            "all_finite": true,
+            "pass": true
+          },
+          "tape_divider_01": {
+            "triangles": 20,
+            "degenerate": 0,
+            "max_world_bbox_delta_mm": 7.324218759263701e-06,
+            "all_finite": true,
+            "pass": true
+          },
+          "tape_divider_02": {
+            "triangles": 20,
+            "degenerate": 0,
+            "max_world_bbox_delta_mm": 7.324218759263701e-06,
+            "all_finite": true,
+            "pass": true
+          },
+          "magnets": {
+            "triangles": 1750,
+            "degenerate": 0,
+            "max_world_bbox_delta_mm": 7.629394616071039e-07,
+            "all_finite": true,
+            "pass": true
+          }
+        },
+        "sha256": "c460e7ace9fb2a19c0870975d9da840b9c7d98ab4b8a6c9235b896374848de6f",
+        "matte_polymer_materials": true,
+        "pass": true
+      },
+      "pass": true
+    },
+    "service50": {
+      "stl": {
+        "base": {
+          "triangles": 7356,
+          "vertices_welded_0.0001mm": 3672,
+          "degenerate": 0,
+          "nonmanifold_edges": 0,
+          "inconsistent_orientations": 0,
+          "max_extent_delta_mm": 1.0658141036401503e-14,
+          "mesh_min_z_mm": 0.0,
+          "relative_volume_delta": 3.4650888685442686e-06,
+          "sha256": "cb93ddd03712900561461be884de5bbe97caf172f41ae0970c5c125eecb2b1a1",
+          "pass": true
+        },
+        "clamps": {
+          "triangles": 3638,
+          "vertices_welded_0.0001mm": 1821,
+          "degenerate": 0,
+          "nonmanifold_edges": 0,
+          "inconsistent_orientations": 0,
+          "max_extent_delta_mm": 7.629394502828291e-07,
+          "mesh_min_z_mm": 0.0,
+          "relative_volume_delta": 2.337231580992514e-05,
+          "sha256": "64a8e9fd9aaadab1a6ce029d071f5275f0aefb67f1cadd9d0847d7e863945179",
+          "pass": true
+        },
+        "clamps_divider_01": {
+          "triangles": 20,
+          "vertices_welded_0.0001mm": 12,
+          "degenerate": 0,
+          "nonmanifold_edges": 0,
+          "inconsistent_orientations": 0,
+          "max_extent_delta_mm": 3.0517578011313162e-06,
+          "mesh_min_z_mm": 0.0,
+          "relative_volume_delta": 7.560925688811377e-08,
+          "sha256": "a0d1d704a8088fb2658bf695e43e66a5bca59b8e1cbfa3add764a3d4bc9ed9fc",
+          "pass": true
+        },
+        "spanners": {
+          "triangles": 3094,
+          "vertices_welded_0.0001mm": 1549,
+          "degenerate": 0,
+          "nonmanifold_edges": 0,
+          "inconsistent_orientations": 0,
+          "max_extent_delta_mm": 7.629394360719743e-07,
+          "mesh_min_z_mm": 0.0,
+          "relative_volume_delta": 2.0375007584762832e-05,
+          "sha256": "ed94f9610e312be8347184e56d335fc22db5bc3a188dcef3bacfa17083e34f2f",
+          "pass": true
+        },
+        "spanners_divider_01": {
+          "triangles": 20,
+          "vertices_welded_0.0001mm": 12,
+          "degenerate": 0,
+          "nonmanifold_edges": 0,
+          "inconsistent_orientations": 0,
+          "max_extent_delta_mm": 7.629394573882564e-07,
+          "mesh_min_z_mm": 0.0,
+          "relative_volume_delta": 5.860096071672006e-09,
+          "sha256": "ca1fa6cb643549896129aeda7d99c4f768582a8ace7427c069c631944a21ccc0",
+          "pass": true
+        },
+        "spanners_divider_02": {
+          "triangles": 20,
+          "vertices_welded_0.0001mm": 12,
+          "degenerate": 0,
+          "nonmanifold_edges": 0,
+          "inconsistent_orientations": 0,
+          "max_extent_delta_mm": 7.629394573882564e-07,
+          "mesh_min_z_mm": 0.0,
+          "relative_volume_delta": 5.8600955547051074e-09,
+          "sha256": "cba729642ff1d7dbbb287a2bc132dbb7d983fd4c2cbb07d81ad9e3f6062b7218",
+          "pass": true
+        },
+        "bits": {
+          "triangles": 1750,
+          "vertices_welded_0.0001mm": 877,
+          "degenerate": 0,
+          "nonmanifold_edges": 0,
+          "inconsistent_orientations": 0,
+          "max_extent_delta_mm": 7.629394325192607e-07,
+          "mesh_min_z_mm": 0.0,
+          "relative_volume_delta": 4.8101002266193925e-05,
+          "sha256": "4b3e4a1660f2793e782a75d095e9a09d792b0667311213c80f2a0367731fe575",
+          "pass": true
+        },
+        "service_items": {
+          "triangles": 2422,
+          "vertices_welded_0.0001mm": 1213,
+          "degenerate": 0,
+          "nonmanifold_edges": 0,
+          "inconsistent_orientations": 0,
+          "max_extent_delta_mm": 7.629394431774017e-07,
+          "mesh_min_z_mm": 0.0,
+          "relative_volume_delta": 3.207837173892695e-05,
+          "sha256": "f667586aeb131dbbff6dc435a8ae04295182455d192bb5a9d14066b2e22c83c3",
+          "pass": true
+        },
+        "service_items_divider_01": {
+          "triangles": 20,
+          "vertices_welded_0.0001mm": 12,
+          "degenerate": 0,
+          "nonmanifold_edges": 0,
+          "inconsistent_orientations": 0,
+          "max_extent_delta_mm": 1.5258788934602308e-06,
+          "mesh_min_z_mm": 0.0,
+          "relative_volume_delta": 3.0787615509389736e-08,
+          "sha256": "5e7f23f3c4d274a0000d0b87208aa652173a734b498cba8eae1f8a3f0065cb95",
+          "pass": true
+        }
+      },
+      "glb": {
+        "nodes": 9,
+        "triangles": 18340,
+        "parts": {
+          "base": {
+            "triangles": 7356,
+            "degenerate": 0,
+            "max_world_bbox_delta_mm": 1.0408340855860843e-14,
+            "all_finite": true,
+            "pass": true
+          },
+          "clamps": {
+            "triangles": 3638,
+            "degenerate": 0,
+            "max_world_bbox_delta_mm": 4.7683711579954435e-08,
+            "all_finite": true,
+            "pass": true
+          },
+          "clamps_divider_01": {
+            "triangles": 20,
+            "degenerate": 0,
+            "max_world_bbox_delta_mm": 1.5258788954586322e-06,
+            "all_finite": true,
+            "pass": true
+          },
+          "spanners": {
+            "triangles": 3094,
+            "degenerate": 0,
+            "max_world_bbox_delta_mm": 4.768370117161358e-08,
+            "all_finite": true,
+            "pass": true
+          },
+          "spanners_divider_01": {
+            "triangles": 20,
+            "degenerate": 0,
+            "max_world_bbox_delta_mm": 2.1972656194524376e-06,
+            "all_finite": true,
+            "pass": true
+          },
+          "spanners_divider_02": {
+            "triangles": 20,
+            "degenerate": 0,
+            "max_world_bbox_delta_mm": 6.713867184426903e-06,
+            "all_finite": true,
+            "pass": true
+          },
+          "bits": {
+            "triangles": 1750,
+            "degenerate": 0,
+            "max_world_bbox_delta_mm": 4.768370117161358e-08,
+            "all_finite": true,
+            "pass": true
+          },
+          "service_items": {
+            "triangles": 2422,
+            "degenerate": 0,
+            "max_world_bbox_delta_mm": 4.7683707676826614e-08,
+            "all_finite": true,
+            "pass": true
+          },
+          "service_items_divider_01": {
+            "triangles": 20,
+            "degenerate": 0,
+            "max_world_bbox_delta_mm": 6.103515609590104e-06,
+            "all_finite": true,
+            "pass": true
+          }
+        },
+        "sha256": "9105df41a06b51be1bc0bf194905549f0ae505c6c6ec2a9fd8b7159bb00ca9ab",
+        "matte_polymer_materials": true,
+        "pass": true
+      },
+      "pass": true
+    }
+  },
+  "all_pass": true
+}

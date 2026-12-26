@@ -1,0 +1,57 @@
+{
+  "renderer": "Blender 4.3.2 / Cycles CPU / 72 spp / AgX Medium High Contrast / -1.25 exposure",
+  "geometry_source": "real assembly.glb imported; color and light choices deliberately studio-specific",
+  "denoiser": "disabled: available Blender build lacks OIDN",
+  "views": {
+    "bench44": {
+      "source_glb_sha256": "9dfe329cdd8bc434b1cb14c93d64d7f926fd1c23868cdfdcfd1fd4831c0860c5",
+      "image_sha256": "352515d7fc56a56a74579de14e72d32c47ab7204cda0c603ed7a815cb5b1309a",
+      "size_px": [
+        1200,
+        900
+      ],
+      "visible_meshes": 11,
+      "description": "assembled"
+    },
+    "drawer38": {
+      "source_glb_sha256": "c460e7ace9fb2a19c0870975d9da840b9c7d98ab4b8a6c9235b896374848de6f",
+      "image_sha256": "1c32aafd065ea34d681641a9c965d299d6b2bb37e6565f7348cbf2c4f9626a03",
+      "size_px": [
+        1200,
+        900
+      ],
+      "visible_meshes": 10,
+      "description": "assembled"
+    },
+    "service50": {
+      "source_glb_sha256": "9105df41a06b51be1bc0bf194905549f0ae505c6c6ec2a9fd8b7159bb00ca9ab",
+      "image_sha256": "69f9917dd4d323f93d0737fc6fc7f6fda201f0c5d11060ff2c427d12c7adb1fd",
+      "size_px": [
+        1200,
+        900
+      ],
+      "visible_meshes": 9,
+      "description": "assembled"
+    },
+    "bench44_exploded": {
+      "source_glb_sha256": "9dfe329cdd8bc434b1cb14c93d64d7f926fd1c23868cdfdcfd1fd4831c0860c5",
+      "image_sha256": "261ad2c0c0ce84bf3d62ed41588eb95dd5904eddd729c813c113292e15133330",
+      "size_px": [
+        1200,
+        900
+      ],
+      "visible_meshes": 11,
+      "description": "illustrative exploded layout"
+    },
+    "bench44_seat": {
+      "source_glb_sha256": "9dfe329cdd8bc434b1cb14c93d64d7f926fd1c23868cdfdcfd1fd4831c0860c5",
+      "image_sha256": "f66a4763bbabd0b795f53e4d1518573d8f136ac8fa5ebc2f925e78d19908c7a3",
+      "size_px": [
+        1200,
+        900
+      ],
+      "visible_meshes": 3,
+      "description": "base, long_tools bin and its divider displayed"
+    }
+  }
+}

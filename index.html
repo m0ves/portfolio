@@ -14,7 +14,7 @@
   <link rel="stylesheet" href="shared/common.css?v=428f5ecd6a59136db5df260f">
   <link rel="stylesheet" href="site.css?v=2168c4e4f686e822b4469daa">
   <script src="shared/common.js?v=ffa6f21a10eabad339f71528" defer></script>
-  <script src="site.js?v=94163c7dae814f92a47f5c4b" defer></script>
+  <script src="site.js?v=084f7804126dd57a9a57fb27" defer></script>
 </head>
 <body class="home-page" data-category="home">
   <a class="home-skip" href="#services">Перейти к выбору задачи</a>
@@ -32,7 +32,7 @@
       <div class="cover-bottomline"><p>Я Евгений Молдованов. Делаю сайты, создаю модели и собираю инструменты, которые помогают в работе.</p><div class="cover-actions"><a class="primary-link" href="#contact">Обсудить проект <span aria-hidden="true">↗</span></a><a class="quiet-link" href="#services">Выбрать направление <span aria-hidden="true">↓</span></a></div></div>
       <div class="proof-navigation"><span>Из моей практики</span><div><button id="proof-previous" type="button" aria-label="Предыдущая работа">←</button><button id="proof-next" type="button" aria-label="Следующая работа">→</button></div></div>
       <div class="proof-strip" id="proof-strip" tabindex="0" role="region" aria-label="Примеры работ; ленту можно прокрутить">
-        <a class="proof-piece proof-web" href="web/?project=steelfox"><div class="proof-image"><img src="steel-fox/desktop-1.png" alt="Скриншот демонстрационного сайта «Стальной Лис»" width="1872" height="4093" fetchpriority="high"><span class="proof-open" aria-hidden="true">↗</span></div><div class="proof-caption"><strong>Стальной Лис</strong><span>Веб-демо</span></div></a>
+        <a class="proof-piece proof-web" href="web/?project=forma"><div class="proof-image"><img src="web/forma-configurator/preview.webp" alt="Реальный скриншот 3D-конфигуратора FORMA" width="1000" height="799" fetchpriority="high"><span class="proof-open" aria-hidden="true">↗</span></div><div class="proof-caption"><strong>FORMA / System 01</strong><span>Интерактивный 3D-конфигуратор</span></div></a>
         <a class="proof-piece proof-cad" href="engineering/"><div class="proof-image"><img src="assets/tall-light.webp" alt="Светлый рендер бака из параметрического генератора" width="1600" height="1000"><span class="proof-open" aria-hidden="true">↗</span></div><div class="proof-caption"><strong>Генератор баков</strong><span>Python → STEP</span></div></a>
         <a class="proof-piece proof-visual" href="visual/"><div class="proof-image"><img src="assets/camera-studio.webp" alt="FORM 01, авторский предметный 3D-этюд кинокамеры" width="2400" height="1700"><span class="proof-open" aria-hidden="true">↗</span></div><div class="proof-caption"><strong>FORM 01</strong><span>Авторский 3D-этюд</span></div></a>
       </div>
@@ -49,8 +49,8 @@
       <div class="service-panel" id="service-panel" role="tabpanel" aria-labelledby="tab-web" tabindex="0">
         <div class="service-demonstration">
           <div class="service-media" id="service-media" data-kind="web">
-            <div class="work-browser" id="work-browser"><span>ВЕБ-ДЕМО</span><span>steel-fox/</span><span aria-hidden="true">↗</span></div>
-            <div class="service-image-window"><img id="service-image" src="steel-fox/desktop-1.png" alt="Демонстрационный сайт клуба «Стальной Лис»" width="1872" height="4093" loading="lazy"></div>
+            <div class="work-browser" id="work-browser"><span>ВЕБ-ДЕМО</span><span>forma-configurator/</span><span aria-hidden="true">↗</span></div>
+            <div class="service-image-window"><img id="service-image" src="web/forma-configurator/preview.webp" alt="Демонстрационный 3D-конфигуратор FORMA" width="1000" height="799" loading="lazy"></div>
             <div class="cad-variants" id="cad-variants" role="group" aria-label="Вариант бака" hidden><button type="button" data-cad-variant="tall" aria-pressed="true">Высокий</button><button type="button" data-cad-variant="wide" aria-pressed="false">Широкий</button></div>
             <div class="automation-example" id="automation-example" hidden>
               <div class="flow-heading"><p>От запроса<br>к понятной задаче.</p><span>Пример маршрута</span></div>
@@ -60,8 +60,8 @@
               <button type="button" id="flow-download">Скачать пример JSON <span aria-hidden="true">↓</span></button>
             </div>
           </div>
-          <div class="service-work-caption"><div><strong id="service-work-title">Стальной Лис</strong><span id="service-work-status">Демонстрационный сайт</span></div><a id="service-work-link" href="web/?project=steelfox">Открыть работу <span aria-hidden="true">↗</span></a></div>
-          <p class="service-proof" id="service-proof">В галерее — пять веб-демо и три авторские версии портфолио.</p>
+          <div class="service-work-caption"><div><strong id="service-work-title">FORMA / System 01</strong><span id="service-work-status">Демонстрационный 3D-конфигуратор</span></div><a id="service-work-link" href="web/?project=forma">Открыть работу <span aria-hidden="true">↗</span></a></div>
+          <p class="service-proof" id="service-proof">В галерее — семь веб-демо и три авторские версии портфолио.</p>
         </div>
         <div class="service-description">
           <p class="service-overline" id="service-overline">Дизайн + разработка</p>
@@ -79,7 +79,9 @@
     <section class="selected-work section-width" id="works" aria-labelledby="works-title">
       <header class="section-heading"><div><p class="eyebrow">Работы и веб-эксперименты</p><h2 id="works-title">Можно открыть.<br>И попробовать.</h2></div><a class="quiet-link" href="web/">Вся веб-галерея <span aria-hidden="true">↗</span></a></header>
       <div class="work-editorial">
-        <div class="web-index"><div class="index-label"><span>ВЕБ</span><span>5 демо / 3 эксперимента</span></div><div class="web-index-links">
+        <div class="web-index"><div class="index-label"><span>ВЕБ</span><span>7 демо / 3 эксперимента</span></div><div class="web-index-links">
+          <a href="web/?project=forma"><strong>FORMA</strong><span>Мебель / 3D-конфигуратор</span><i aria-hidden="true">↗</i></a>
+          <a href="web/?project=strata"><strong>STRATA ATLAS</strong><span>Архитектура / 3D-подбор</span><i aria-hidden="true">↗</i></a>
           <a href="web/?project=steelfox"><strong>Стальной Лис</strong><span>Спорт / клуб</span><i aria-hidden="true">↗</i></a>
           <a href="web/?project=graffiti"><strong>Стенография</strong><span>Культура / фестиваль</span><i aria-hidden="true">↗</i></a>
           <a href="web/?project=pretzel"><strong>Крендель</strong><span>Еда / пекарня</span><i aria-hidden="true">↗</i></a>
@@ -90,7 +92,7 @@
           <a href="web/experiments/orbital/" class="archive-work"><strong>Orbital</strong><span>Авторский эксперимент</span><i aria-hidden="true">↗</i></a>
         </div></div>
         <div class="case-notes">
-          <article class="case-note case-note-cad"><a class="case-note-image" href="engineering/"><img src="assets/wide-light.webp" alt="Широкий бак: второй вариант, построенный тем же Python-скриптом" width="1600" height="1000" loading="lazy"></a><div class="case-note-copy"><p class="case-kind">CAD / ПРОВЕРЯЕМЫЙ КЕЙС</p><h3><a href="engineering/">Один скрипт.<br>Два разных бака. <span aria-hidden="true">↗</span></a></h3><p>Два JSON → два STEP. Изменяются габариты, стенка и положение фланца.</p><p class="case-evidence">Геометрия проверена во FreeCAD. Импорт STEP в КОМПАС‑3D проверен автором.</p></div></article>
+          <article class="case-note case-note-cad"><a class="case-note-image" href="engineering/"><img src="assets/wide-light.webp" alt="Широкий бак: второй вариант, построенный тем же Python-скриптом" width="1600" height="1000" loading="lazy"></a><div class="case-note-copy"><p class="case-kind">CAD / ПРОВЕРЯЕМЫЙ КЕЙС</p><h3><a href="engineering/">Один скрипт.<br>Два разных бака. <span aria-hidden="true">↗</span></a></h3><p>Два JSON → два STEP. Изменяются габариты, стенка и положение фланца.</p><p class="case-evidence">Геометрия проверена во FreeCAD. Импорт STEP в КОМПАС‑3D проверен автором.</p><p class="case-evidence">Новые генераторы: <a href="engineering/parametric-enclosure/">корпус электроники ↗</a> · <a href="engineering/parametric-workshop/">органайзер мастерской ↗</a></p></div></article>
           <article class="case-note case-note-visual"><a class="case-note-image" href="visual/"><img src="assets/camera-studio.webp" alt="Кинокамера FORM 01 в авторской студийной 3D-сцене" width="2400" height="1700" loading="lazy"></a><div class="case-note-copy"><p class="case-kind">3D / АВТОРСКИЙ ЭТЮД</p><h3><a href="visual/">FORM 01 <span aria-hidden="true">↗</span></a></h3><p>Предметная модель, материалы и студийный свет. Можно рассмотреть рендер и повращать модель.</p></div></article>
         </div>
       </div>

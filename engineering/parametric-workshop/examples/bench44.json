@@ -1,0 +1,13 @@
+{
+  "name": "bench44",
+  "grid": [4, 3],
+  "pitch_mm": 44,
+  "modules": [
+    {"name":"long_tools", "cell":[0,0], "span":[2,1], "height_mm":29, "color":"ochre", "dividers":[0.5]},
+    {"name":"hex_bits", "cell":[2,0], "span":[1,1], "height_mm":28, "color":"sage"},
+    {"name":"fasteners", "cell":[3,0], "span":[1,1], "height_mm":37, "color":"ivory"},
+    {"name":"grease_parts", "cell":[0,1], "span":[1,2], "height_mm":42, "color":"blue", "front_scoop":false},
+    {"name":"measuring", "cell":[1,1], "span":[3,1], "height_mm":30, "color":"graphite", "dividers":[0.33,0.66]},
+    {"name":"cable_hardware", "cell":[1,2], "span":[2,1], "height_mm":51, "color":"ochre", "dividers":[0.5]}
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "source_zip_sha256": "ab87e74f793bf7e24b68dad0837332fddcaec5936938bcc7c38463c4fa3dc9dc",
+  "fresh_extracted_configuration": {
+    "name": "Fresh package proof",
+    "width": 174,
+    "depth": 139,
+    "height": 67,
+    "base": 3.8,
+    "wall": 3.2,
+    "lid": 3.0,
+    "panel": 3.0,
+    "clearance": 0.28,
+    "tray": {
+      "pitch_x": 108,
+      "pitch_y": 72,
+      "thickness": 2.2,
+      "standoff": 8
+    },
+    "vent": {
+      "banks": 2,
+      "slots": 11,
+      "length": 29,
+      "width": 4.0,
+      "pitch": 8.0,
+      "bank_gap": 12
+    },
+    "front": [
+      {
+        "kind": "rounded_rect",
+        "x": -26,
+        "z": 32,
+        "width": 46,
+        "height": 21,
+        "radius": 2.4
+      },
+      {
+        "kind": "circle",
+        "x": 20,
+        "z": 32,
+        "diameter": 18
+      },
+      {
+        "kind": "circle",
+        "x": 43,
+        "z": 32,
+        "diameter": 7.5
+      }
+    ],
+    "rear": [
+      {
+        "kind": "rounded_rect",
+        "x": -30,
+        "z": 30,
+        "width": 28,
+        "height": 18,
+        "radius": 2
+      },
+      {
+        "kind": "circle",
+        "x": 7,
+        "z": 30,
+        "diameter": 13
+      },
+      {
+        "kind": "circle",
+        "x": 30,
+        "z": 30,
+        "diameter": 8
+      }
+    ]
+  },
+  "solids": 29,
+  "pairs": 406,
+  "probe_count": 70,
+  "step_reimport": {
+    "solids": 29,
+    "expected": 29,
+    "all_valid": true,
+    "max_volume_delta_mm3": 7.130438461899757e-09,
+    "max_bbox_delta_mm": 2.3163693185779266e-12,
+    "passed": true
+  },
+  "passed": true,
+  "output_step_sha256": "6e0811786378b71fb9549aea748d34ac4aa53f7f6d6db569b740df1671827468",
+  "scope": "Actual new generated result from fresh source ZIP; proof metadata retained, experimental fifth STEP not included in portfolio."
+}

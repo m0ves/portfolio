@@ -1,0 +1,189 @@
+{
+  "checks": [
+    "default state 42,400 RUB",
+    "image loaded and no heavy 3D network by default",
+    "desktop no horizontal overflow",
+    "keyboard radio navigation updates dimensions",
+    "compact price and main price stay equal",
+    "live measured width/depth/height and floor",
+    "real nonzero render",
+    "static WebGL does not continuously render",
+    "live geometric parameter update and selected modules",
+    "recomputed changed estimate 42,000",
+    "configuration visibly changes actual rendered pixels",
+    "front view selected",
+    "top view real screenshot differs",
+    "keyboard orbit switches active view",
+    "zoom requests a new actual frame",
+    "specification native dialog and focused close control",
+    "JSON download matches chosen configuration and estimate",
+    "export baseline height and overall height explicit",
+    "CSV includes total and distinct line items",
+    "Escape closes modal and restores focus",
+    "reset restores baseline price",
+    "JSON import recomputes tampered estimate, retains config",
+    "bad file fails without modifying current config",
+    "clipboard unavailable fallback supplies actual share URL",
+    "share URL loads variant, real SVG fallback before 3D",
+    "no desktop runtime errors/warnings",
+    "default state 42,400 RUB",
+    "390px mobile no overflow",
+    "mobile return-to-model link available",
+    "mobile variant diagram changes",
+    "mobile WebGL actual selected material state and no overflow",
+    "mobile checkbox updates actual rendered group",
+    "mobile dialog opens within viewport",
+    "no mobile runtime errors/warnings",
+    "320px mobile no overflow",
+    "default state 42,400 RUB",
+    "actual WebGL failure switches to current SVG without JS exception",
+    "fallback changes dimensions without WebGL",
+    "fallback preserves estimate"
+  ],
+  "passed": 39,
+  "browser": "158.0.8127.0",
+  "environment": "Headless Chromium, SwiftShader software WebGL; mobile viewport/touch emulation, no device benchmark.",
+  "initial_navigation_ms": {
+    "domContentLoaded": 115.19999999995343,
+    "load": 121,
+    "decoded": 12320,
+    "transfer": 12620
+  },
+  "initial_resource_decoded_bytes": 206088,
+  "initial_resource_count": 7,
+  "initial_three_requests": 0,
+  "live_activation_ms": 370.1,
+  "default_render": {
+    "drawCount": "2",
+    "widthMm": "1400",
+    "depthMm": "750",
+    "heightMm": "740",
+    "floorMm": "0",
+    "modules": "riser,tray",
+    "triangles": "40234",
+    "drawCalls": "211",
+    "firstDrawMs": "169"
+  },
+  "changed_render": {
+    "drawCount": "9",
+    "widthMm": "2000",
+    "depthMm": "650",
+    "heightMm": "740",
+    "floorMm": "0",
+    "modules": "tray,drawer",
+    "triangles": "40234",
+    "drawCalls": "201",
+    "firstDrawMs": "169"
+  },
+  "resources_after_live_decoded_bytes": 2421640,
+  "console_errors_desktop": [],
+  "console_errors_mobile": [],
+  "webgl_off_fault_expected_errors": [
+    [
+      "error",
+      "THREE.WebGLRenderer: THREE.WebGLRenderer: Error creating WebGL context."
+    ]
+  ],
+  "screenshot_names_from_test_output": [
+    "mobile-webgl-off.png",
+    "desktop-poster.png",
+    "desktop-live.png",
+    "desktop-variant.png",
+    "mobile-poster.png",
+    "mobile-live.png",
+    "mobile-320.png",
+    "dialog.png",
+    "mobile-dialog.png"
+  ],
+  "node_tests": {
+    "passed": 6,
+    "supported_configs_exhaustively_checked": 1440,
+    "actual_mesh_assemblies_measured": 56,
+    "geometry_triangles_range": [
+      7816,
+      22216
+    ],
+    "dimensions_tolerance_m": 1e-05
+  },
+  "studio_render": {
+    "renderer": "Blender 4.3.2 Cycles CPU",
+    "width": 1200,
+    "height": 900,
+    "samples": 64,
+    "threads": 2,
+    "raw_render_seconds": 76.75,
+    "mesh_objects": 95,
+    "geometry_triangles": 20116,
+    "bounds_m": [
+      [
+        -0.7000000476837158,
+        -0.3750000596046448,
+        0
+      ],
+      [
+        0.7000000476837158,
+        0.3750000596046448,
+        0.8510000109672546
+      ]
+    ],
+    "denoiser": false
+  },
+  "image_assets": {
+    "hero.webp": {
+      "bytes": 20152,
+      "dimensions": [
+        1200,
+        1000
+      ]
+    },
+    "preview.webp": {
+      "bytes": 38756,
+      "dimensions": [
+        1000,
+        799
+      ]
+    },
+    "studio.webp": {
+      "bytes": 23152,
+      "dimensions": [
+        1200,
+        900
+      ]
+    },
+    "grain.webp": {
+      "bytes": 57930,
+      "dimensions": [
+        1024,
+        512
+      ]
+    }
+  },
+  "verification_notes": [
+    "Desktop/mobile no runtime errors; the deliberate WebGL fault produces the expected Three.js context error only.",
+    "Actual renderer counters include shadow passes; separate geometry source counts are recorded above.",
+    "Initial resource bytes exclude the HTML navigation body (reported separately).",
+    "Locally observed activation time and navigation timings are illustrative, not claims about public network or real mobile hardware.",
+    "Screenshot and actual model visual check: desktop default, 2000×650 ash with central support and drawer, mobile oak, 320px layout, modal, non-WebGL orthographic sketch.",
+    "Not verified: build strength, production tolerances, physical phone performance, public GitHub Pages deployment."
+  ],
+  "artifact_sha256": {
+    "README.md": "642c39b0c14ee698c5fbafc5f8ab55da881a8b1c505a87fa22399d096799ba61",
+    "app.mjs": "856ad26eabdf9887b18f92fd0bb614dbd840dacd18ea455901391736a7ff4531",
+    "browser-test.py": "be120dd44caff8ff866c9e84cc76db21d860f81caa30a3d900afb66941160685",
+    "config.mjs": "959bb81a5acb4a223f2586ac1ed58010470b2e5ad625e62531efd30f90bece58",
+    "desk-model.mjs": "9d78db2e2e48aa91f99fb20c424b9657a5de15b412945a7dce203acda503c8cb",
+    "export-poster.mjs": "640c1c7ce108cc0f60e8a50f0339605346d76b966881a2c33d7fd09dd1c2b12a",
+    "generate_grain.py": "248782b4bf59dc6fdadfcf185685544f03ad7fca87790d5d4b4e40a568e77658",
+    "grain.webp": "071c82227e6b0bdd2cffc54bbe7030ed7aee7c97eb33777baead2555b0e50193",
+    "hero.webp": "846d2e445b11312aafc479e043abb7b7a959606aec71c263c8b7f6550d85f38b",
+    "index.html": "55b57b9c608f65822855aa67b45d6c7de1c3a049eb1099885c0d5d7fbfe78fcc",
+    "mark.svg": "6e1f398ef712d414d58d72120a362c09b91e974879f037992f1a943a2a9b6f33",
+    "preview.mjs": "764645465767896cff79ca5d4b0e85ca86bda89b520a82a6675c4f1a4395c853",
+    "preview.webp": "dec5e806e7adad1e31ee304ac9d7cb90dfd541dcbd5a5da7e4e7648e736e93b4",
+    "render-poster.py": "871b9e1e0181f29f9138130929fd449365fc3aa95ec5aca5bafe88c6f4509ec8",
+    "scene.mjs": "17527f90610cafa2a74e7b7dc07ebaca57ac615206856162ca0b4eeaa08ee353",
+    "studio.webp": "3244cfe1be89b3508dea4e9e6a5f3f4a329764dde93478b97e85b2b4760165b0",
+    "style.css": "a2ac1570ba0e177928f47107a71b6ad48946222febdeabb4bdcaa204b24ca830",
+    "test.mjs": "79e103f11636ea13d6be1647ec13f06053f0d2da99295737d154dc4c7b60226f"
+  }
+}

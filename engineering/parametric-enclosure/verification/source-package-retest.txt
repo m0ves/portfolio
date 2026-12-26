@@ -1,0 +1,2 @@
+Fresh source package extraction and changed parameters 174 × 139 × 67 mm
+Fresh package proof: 29 bodies, 406 pair checks, 70 aperture/bore probes, STEP reimport PASS, 34700 GLB triangles; 3.862 s

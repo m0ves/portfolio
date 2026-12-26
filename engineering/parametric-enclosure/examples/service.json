@@ -1,0 +1,15 @@
+{
+  "name": "BC-180 Service",
+  "width": 180, "depth": 150, "height": 96,
+  "base": 4.2, "wall": 3.8, "lid": 3.2,
+  "panel": 4.0, "clearance": 0.35,
+  "tray": {"pitch_x": 112, "pitch_y": 84, "thickness": 2.8, "standoff": 12},
+  "vent": {"banks": 1, "slots": 13, "length": 48, "width": 4.5, "pitch": 8, "bank_gap": 10},
+  "front": [],
+  "rear": [
+    {"kind": "rounded_rect", "x": -31, "z": 63, "width": 46, "height": 30, "radius": 4},
+    {"kind": "circle", "x": 17, "z": 64, "diameter": 19},
+    {"kind": "circle", "x": 42, "z": 50, "diameter": 12},
+    {"kind": "rounded_rect", "x": -10, "z": 29, "width": 36, "height": 12, "radius": 2}
+  ]
+}

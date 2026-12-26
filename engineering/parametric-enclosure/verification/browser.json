@@ -1,0 +1,105 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "name": "desktop: no 3D JS or GLB request before click",
+      "detail": true
+    },
+    {
+      "name": "desktop: no horizontal overflow",
+      "detail": {
+        "window": 1440,
+        "body": 1440
+      }
+    },
+    {
+      "name": "initial resource transfer bytes before full-page screenshot (local Chromium cold load)",
+      "detail": 280995
+    },
+    {
+      "name": "keyboard variant selection changes dimensions, image, and STEP path",
+      "detail": true
+    },
+    {
+      "name": "compact actual GLB: 29 nodes, 34,116 triangles",
+      "detail": true
+    },
+    {
+      "name": "explosion control changes actual rendered canvas",
+      "detail": true
+    },
+    {
+      "name": "rear camera changes actual rendered canvas",
+      "detail": true
+    },
+    {
+      "name": "switch model rebuilds actual mesh and resets exploded state",
+      "detail": true
+    },
+    {
+      "name": "service model loaded and static render view restored",
+      "detail": true
+    },
+    {
+      "name": "selected file downloads exist and return nonempty data",
+      "detail": true
+    },
+    {
+      "name": "direct source kit download returns a ZIP",
+      "detail": true
+    },
+    {
+      "name": "desktop: no page errors, failed HTTP requests, or external network requests",
+      "detail": true
+    },
+    {
+      "name": "390px mobile: no horizontal overflow",
+      "detail": {
+        "window": 390,
+        "body": 390
+      }
+    },
+    {
+      "name": "mobile: actual GLB, slider input, no request or JS failures",
+      "detail": true
+    },
+    {
+      "name": "additional 320px and 768px layout widths without overflow",
+      "detail": true
+    },
+    {
+      "name": "WebGL disabled: image and file links remain usable",
+      "detail": true
+    }
+  ],
+  "browser": "Chromium/Playwright headless; SwiftShader software WebGL. Not physical phone/GPU.",
+  "screenshots": [
+    "compact-assembled.png",
+    "compact-exploded.png",
+    "compact-rear.png",
+    "desktop-photo.png",
+    "desktop-top.png",
+    "desktop-wide-3d.png",
+    "mobile-3d.png",
+    "mobile-photo.png",
+    "mobile-top.png"
+  ],
+  "published_preview_evidence": [
+    {
+      "name": "browser-desktop-top.webp",
+      "sha256": "c68c6cdc37cfdc1f44f171ed6a77a19fc8fa9bba6a279590c29d23df147714e2",
+      "bytes": 58236
+    },
+    {
+      "name": "browser-mobile-top.webp",
+      "sha256": "f0f11745de941dd087e049e861bc89692b8af0b80b3096ed5f4ff0c3dbacc934",
+      "bytes": 30966
+    },
+    {
+      "name": "browser-compact-exploded.webp",
+      "sha256": "650e298c35d53cc7c2047050cc58d3f71379192c0bbaf4595f0361952f0317bd",
+      "bytes": 9370
+    }
+  ],
+  "source_note": "Exact final rendered page; only RGB/WebP compression for the three published screenshot proofs."
+}

@@ -1,0 +1,11 @@
+﻿part,type,owner,qty,width_mm,depth_mm,height_mm,solid_volume_mm3,part_stl
+base,base,base,1,130.0,206.0,9.8,134647.33615,stl/base.stl
+precision,bin,precision,1,37.0,113.0,24.9,25718.02271,stl/precision.stl
+small_parts_a,bin,small_parts_a,1,37.0,37.0,25.9,10292.25207,stl/small_parts_a.stl
+small_parts_b,bin,small_parts_b,1,37.0,37.0,27.9,10827.79427,stl/small_parts_b.stl
+drivers,bin,drivers,1,75.0,75.0,26.9,31910.80163,stl/drivers.stl
+drivers_divider_01,divider,drivers,1,1.6,70.36,20.2,2267.5948,stl/drivers_divider_01.stl
+tape,bin,tape,1,113.0,37.0,32.9,31139.48728,stl/tape.stl
+tape_divider_01,divider,tape,1,1.6,32.36,26.2,1353.5108,stl/tape_divider_01.stl
+tape_divider_02,divider,tape,1,1.6,32.36,26.2,1353.5108,stl/tape_divider_02.stl
+magnets,bin,magnets,1,37.0,37.0,32.9,12156.2589,stl/magnets.stl

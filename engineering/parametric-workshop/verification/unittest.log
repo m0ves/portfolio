@@ -1,0 +1,31 @@
+test_changed_new_layout_build_roundtrip (test_generate.RealCAD.test_changed_new_layout_build_roundtrip) ... /opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/cadquery/utils.py:82: FutureWarning: save will be removed in the next release.
+  warn(f"{f.__name__} will be removed in the next release.", FutureWarning)
+ok
+test_cli_fresh_output_and_protect_repeat (test_generate.RealCAD.test_cli_fresh_output_and_protect_repeat) ... ok
+test_contact_not_interference (test_generate.RealCAD.test_contact_not_interference) ... ok
+test_overlap_detector_rejects_bad_placement (test_generate.RealCAD.test_overlap_detector_rejects_bad_placement) ... ok
+test_bad_fit (test_generate.Validation.test_bad_fit) ... ok
+test_bad_grid_shape (test_generate.Validation.test_bad_grid_shape) ... ok
+test_bool_pitch (test_generate.Validation.test_bool_pitch) ... ok
+test_color_choice (test_generate.Validation.test_color_choice) ... ok
+test_color_type (test_generate.Validation.test_color_type) ... ok
+test_depth_vs_foot (test_generate.Validation.test_depth_vs_foot) ... ok
+test_duplicate (test_generate.Validation.test_duplicate) ... ok
+test_examples (test_generate.Validation.test_examples) ... ok
+test_extra_field (test_generate.Validation.test_extra_field) ... ok
+test_fraction_corners (test_generate.Validation.test_fraction_corners) ... ok
+test_fraction_duplicate (test_generate.Validation.test_fraction_duplicate) ... ok
+test_generated_id_collision (test_generate.Validation.test_generated_id_collision) ... ok
+test_nan_pitch (test_generate.Validation.test_nan_pitch) ... ok
+test_oob (test_generate.Validation.test_oob) ... ok
+test_path_traversal (test_generate.Validation.test_path_traversal) ... ok
+test_pocket_floor (test_generate.Validation.test_pocket_floor) ... ok
+test_reserved (test_generate.Validation.test_reserved) ... ok
+test_scoop_boolean (test_generate.Validation.test_scoop_boolean) ... ok
+test_shared_cells (test_generate.Validation.test_shared_cells) ... ok
+test_too_short (test_generate.Validation.test_too_short) ... ok
+
+----------------------------------------------------------------------
+Ran 24 tests in 11.567s
+
+OK

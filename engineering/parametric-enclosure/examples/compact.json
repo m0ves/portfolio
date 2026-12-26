@@ -1,0 +1,18 @@
+{
+  "name": "BC-160 Compact",
+  "width": 160, "depth": 120, "height": 58,
+  "base": 3.8, "wall": 3.2, "lid": 3.0,
+  "panel": 3.0, "clearance": 0.25,
+  "tray": {"pitch_x": 96, "pitch_y": 58, "thickness": 2.2, "standoff": 8},
+  "vent": {"banks": 2, "slots": 10, "length": 26, "width": 4.0, "pitch": 8.0, "bank_gap": 12},
+  "front": [
+    {"kind": "rounded_rect", "x": -26, "z": 32, "width": 46, "height": 21, "radius": 2.4},
+    {"kind": "circle", "x": 20, "z": 32, "diameter": 18},
+    {"kind": "circle", "x": 43, "z": 32, "diameter": 7.5}
+  ],
+  "rear": [
+    {"kind": "rounded_rect", "x": -30, "z": 30, "width": 28, "height": 18, "radius": 2},
+    {"kind": "circle", "x": 7, "z": 30, "diameter": 13},
+    {"kind": "circle", "x": 30, "z": 30, "diameter": 8}
+  ]
+}

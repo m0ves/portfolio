@@ -1,0 +1,12 @@
+﻿part,type,owner,qty,width_mm,depth_mm,height_mm,solid_volume_mm3,part_stl
+base,base,base,1,194.0,150.0,12.2,166713.19361,stl/base.stl
+long_tools,bin,long_tools,1,86.8,42.8,31.2,28571.78127,stl/long_tools.stl
+long_tools_divider_01,divider,long_tools,1,1.8,37.5,24.0,1616.499,stl/long_tools_divider_01.stl
+hex_bits,bin,hex_bits,1,42.8,42.8,30.2,15663.40138,stl/hex_bits.stl
+fasteners,bin,fasteners,1,42.8,42.8,39.2,18860.76083,stl/fasteners.stl
+grease_parts,bin,grease_parts,1,42.8,86.8,44.2,36157.85404,stl/grease_parts.stl
+measuring,bin,measuring,1,130.8,42.8,32.2,41932.26257,stl/measuring.stl
+measuring_divider_01,divider,measuring,1,1.8,37.5,25.0,1683.999,stl/measuring_divider_01.stl
+measuring_divider_02,divider,measuring,1,1.8,37.5,25.0,1683.999,stl/measuring_divider_02.stl
+cable_hardware,bin,cable_hardware,1,86.8,42.8,53.2,41660.90865,stl/cable_hardware.stl
+cable_hardware_divider_01,divider,cable_hardware,1,1.8,37.5,46.0,3101.499,stl/cable_hardware_divider_01.stl

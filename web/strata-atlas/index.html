@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f2e9">
+  <meta name="description" content="STRATA ATLAS — авторский интерактивный концепт архитектурной витрины. Исследуйте фасад и планировки, сравните три пространства.">
+  <title>STRATA / Atlas — архитектура в пространстве</title>
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="modulepreload" href="src/data.mjs">
+  <link rel="modulepreload" href="src/state.mjs">
+  <script type="module" src="src/main.mjs"></script>
+</head>
+<body>
+  <a class="skip" href="#explorer">К планировкам</a>
+  <header class="masthead">
+    <a class="brand" href="#top" aria-label="STRATA Atlas — начало">
+      <svg viewBox="0 0 42 38" aria-hidden="true"><path d="M2 14 21 3l19 11-19 11Z M2 23l19 11 19-11 M21 25v9" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linejoin="round"/></svg>
+      <span>STRATA<small>ATLAS / STUDIO</small></span>
+    </a>
+    <nav aria-label="Разделы">
+      <a href="#explorer">Архитектура</a><a href="#residences">Резиденции</a><a href="#method">О проекте</a>
+    </nav>
+    <a class="top-link" href="../../">Портфолио <span aria-hidden="true">↗</span></a>
+  </header>
+  <main id="top">
+    <section class="intro page-grid" aria-labelledby="headline">
+      <div class="intro-copy">
+        <p class="eyebrow"><span class="dot"></span> Архитектурный концепт <span class="line"></span> 01 / 03</p>
+        <h1 id="headline">Три этажа.<br><em>Три способа</em><br>жить в свете.</h1>
+        <div class="intro-bottom">
+          <p>Пространство, в котором свет, пропорции и материал становятся частью повседневности. Изучите дом в объёме и найдите свой этаж.</p>
+          <a class="text-action" href="#explorer">Открыть атлас <span aria-hidden="true">↓</span></a>
+        </div>
+      </div>
+      <div class="intro-aside">
+        <div class="index-stamp"><span>TYPE / 03</span><strong>12—26</strong><span>SCHEMATIC EDITION</span></div>
+        <p class="aside-text">Три сценария жилья в одном архитектурном объёме. Интерактивная 3D-модель и схематические планировки связаны с одним набором данных.</p>
+        <span class="disclaimer-chip">Демонстрационный проект · не объект продажи</span>
+      </div>
+    </section>
+    <section id="explorer" class="explorer" aria-labelledby="explorer-title">
+      <div class="explorer-head">
+        <div><p class="eyebrow inverse"><span class="dot"></span> 01 — атлас пространства</p><h2 id="explorer-title">Дом изнутри.</h2></div>
+        <p>Переключайте уровни, изучайте объём, выбирайте помещения.</p>
+      </div>
+      <div class="explorer-grid">
+        <div class="model-column">
+          <div class="toolbar" aria-label="Режим модели">
+            <div class="segmented" id="view-modes">
+              <button type="button" class="mode active" data-mode="building" aria-pressed="true">Объём</button>
+              <button type="button" class="mode" data-mode="floor" aria-pressed="false">Разрез</button>
+            </div>
+            <div class="model-tag"><span class="status-pip"></span><span id="model-status" role="status">Подготовка модели</span><button type="button" class="view-toggle" id="toggle-3d" aria-pressed="false">2D</button></div>
+          </div>
+          <div class="stage" id="stage" tabindex="0" role="group" aria-label="Интерактивная модель здания. Стрелки вращают, плюс и минус приближают.">
+            <div class="poster" aria-hidden="true" id="poster">
+              <picture><source srcset="assets/poster.webp" type="image/webp"><img src="assets/building.svg" alt="" width="900" height="600"></picture>
+            </div>
+            <div class="plan-fallback" id="plan-fallback" hidden></div>
+            <div id="canvas-host" class="canvas-host" aria-hidden="true"></div>
+            <div class="figure-label" aria-hidden="true"><span id="figure-mode">AXO / 01</span><span>STRATA — 03</span></div>
+            <div class="view-actions" aria-label="Управление видом">
+              <button type="button" id="zoom-in" aria-label="Приблизить" title="Приблизить">+</button>
+              <button type="button" id="zoom-out" aria-label="Отдалить" title="Отдалить">−</button>
+              <button type="button" id="reset-view" aria-label="Сбросить ракурс" title="Сбросить ракурс"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10a8 8 0 1 1 2.5 8M4 10V4m0 6h6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+            </div>
+            <div class="compass" aria-hidden="true"><span>N</span><svg viewBox="0 0 30 30"><path d="M15 3 21 23 15 19 9 23Z" fill="currentColor"/></svg></div>
+          </div>
+          <div class="model-foot"><span id="model-hint">Перетаскивайте горизонтально, чтобы повернуть модель.</span><span>Концептуальная геометрия · метры</span></div>
+        </div>
+        <aside class="inspector" aria-label="Выбор этажа и помещения">
+          <div class="inspector-head"><span class="eyebrow inverse">Уровень / Residence</span><span id="floor-counter" class="serial">01</span></div>
+          <div id="floors" class="floor-options" aria-label="Этажи"></div>
+          <div class="unit-summary"><div><p id="unit-title" class="unit-title">01 / Garden</p><p id="unit-description" class="subtle"></p></div><div class="unit-area"><span id="unit-area">—</span><span>м²</span></div></div>
+          <div class="room-header"><span>Помещения</span><span>м²</span></div>
+          <div class="room-list" id="rooms" aria-label="Помещения"></div>
+          <div class="room-detail" id="room-detail" aria-live="polite"></div>
+          <button type="button" class="solid-action" id="add-current"><span>В подборку</span><span aria-hidden="true">＋</span></button>
+        </aside>
+      </div>
+      <noscript><p class="noscript-note">Включите JavaScript для переключения этажей, выбора помещений и формирования подборки. Статический вид дома доступен выше.</p></noscript>
+    </section>
+    <section class="residences page-grid" id="residences" aria-labelledby="res-title">
+      <div class="section-top">
+        <div><p class="eyebrow"><span class="dot"></span> 02 — резиденции</p><h2 id="res-title">Свой масштаб.</h2></div>
+        <p>Три самостоятельные планировки. Сравните площадь, число спален и расположение, а затем сохраните краткую подборку.</p>
+      </div>
+      <div class="res-controls">
+        <div id="filters" class="filters" aria-label="Фильтр по спальням">
+          <button type="button" data-filter="all" aria-pressed="true">Все</button>
+          <button type="button" data-filter="1" aria-pressed="false">1 спальня</button>
+          <button type="button" data-filter="2" aria-pressed="false">2 спальни</button>
+        </div>
+        <span id="result-count" class="result-count" role="status">3 резиденции</span>
+      </div>
+      <div class="res-grid" id="res-grid"></div>
+      <div class="selection-tray" id="selection" aria-labelledby="selection-title">
+        <div><p class="eyebrow">Локальная подборка</p><h3 id="selection-title">Ваш атлас <span id="selection-count">0</span></h3><p id="selection-help">Сохраните интересующие вас варианты. Ничего не отправляется за пределы браузера.</p></div>
+        <div id="selection-items" class="selection-items"></div>
+        <button type="button" id="download" class="download" disabled>Скачать бриф <span aria-hidden="true">↗</span></button>
+      </div>
+    </section>
+    <section class="method page-grid" id="method" aria-labelledby="method-title">
+      <p class="eyebrow"><span class="dot"></span> 03 — метод</p>
+      <div><h2 id="method-title">Витрина, которая <em>объясняет.</em></h2><p>Этот проект демонстрирует подход к сайтам для архитектуры и девелопмента: объём здания, параметры планировок и подборка работают согласованно. Геометрия формируется процедурно, а сценарий выбора доступен и без WebGL.</p></div>
+      <div class="method-notes"><div><span>01</span><strong>Планировки</strong><p>Один источник данных для карточек, планов и комнат модели.</p></div><div><span>02</span><strong>Производительность</strong><p>3D загружается по мере просмотра, без внешнего CDN.</p></div><div><span>03</span><strong>Честный статус</strong><p>Вымышленный дом. Площади условные, без учёта толщины перегородок; не проектная документация.</p></div></div>
+    </section>
+  </main>
+  <footer class="footer"><div><strong>STRATA ATLAS</strong><p>Авторская демонстрационная работа · 2026</p></div><a href="../../web/">Все веб-кейсы ↗</a><a href="#top">Наверх ↑</a></footer>
+  <div class="sr-only" id="announcement" aria-live="polite"></div>
+</body>
+</html>

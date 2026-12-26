@@ -1,0 +1,51 @@
+{
+  "renderer": "Blender 4.3.2 Cycles CPU, 76 samples, two threads",
+  "lighting": "Three area lights and studio world; exposure -0.25, AgX",
+  "processing": "Only RGB conversion and lossy WebP compression, quality 90. No denoising, geometric edits or compositing.",
+  "views": {
+    "compact": {
+      "input_glb_sha256": "026e9da0e0dd2792d448d4360461da63d39e2fdaa796f4d0bdd1c3657cdf73d6",
+      "raw_render_sha256": "4738d5da0ad6914f9c71d2ee02f2973ebee6f3d196e38caaed4952e5164f8799",
+      "webp_sha256": "6d4c01b1b545a8d7cc9379a4a07eb7814d63b383d8884e2dc792616fe04571ba",
+      "resolution_px": [
+        1280,
+        920
+      ],
+      "bytes": 70314,
+      "pose": "front assembled"
+    },
+    "wide": {
+      "input_glb_sha256": "9646060ea56e15e2f73d6ff6eff53f0f4b4290846e4da2ea2417267ecf442bb2",
+      "raw_render_sha256": "9dd5089ea7c945ea70a32f85cde09c6780ac2e318e29ec4782638394c37e97bf",
+      "webp_sha256": "a016f3371a496e97b682cd2a261cf20e06bbb9d62ea50e195f97a2dff3a8d18d",
+      "resolution_px": [
+        1280,
+        920
+      ],
+      "bytes": 70674,
+      "pose": "front assembled"
+    },
+    "wide_exploded": {
+      "input_glb_sha256": "9646060ea56e15e2f73d6ff6eff53f0f4b4290846e4da2ea2417267ecf442bb2",
+      "raw_render_sha256": "54f24391762bc626c50a122a1bd3ba892c3fe07cdb23483ee8448edd8ba1c52b",
+      "webp_sha256": "dd4f5a805ff1ab37e2cb706330819111cc54f2cef7654d7c257d7e304c5bf565",
+      "resolution_px": [
+        1280,
+        920
+      ],
+      "bytes": 103068,
+      "pose": "exploded inspection"
+    },
+    "service": {
+      "input_glb_sha256": "bc97b0befd1a7d1bd7785e63610f61190e20b2a167c845ac98f9b45ffb7e9ffc",
+      "raw_render_sha256": "697cf71abc401c843d5d925981f700f13f1b9e832d533f3109ce18ff3e3c7319",
+      "webp_sha256": "2e8a7dbe71d9f37f9c33b3f074c6bf4cc348ca3e684b267b4892117a7545731e",
+      "resolution_px": [
+        1280,
+        920
+      ],
+      "bytes": 54370,
+      "pose": "rear assembled"
+    }
+  }
+}

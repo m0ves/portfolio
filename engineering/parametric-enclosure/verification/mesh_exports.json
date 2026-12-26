@@ -1,0 +1,233 @@
+{
+  "passed": true,
+  "cases": {
+    "compact": {
+      "step_named_products": 30,
+      "nodes": 29,
+      "triangles": 34116,
+      "max_glb_bounds_delta_mm": 0.007551796734333038,
+      "max_normal_length_delta": 3.8534781809929086e-08,
+      "stl_members": 9,
+      "stl_records": [
+        {
+          "name": "chassis.stl",
+          "triangles": 7396,
+          "nonmanifold_edges_after_weld": 0,
+          "signed_volume_mm3": 136965.08070717144,
+          "relative_volume_error": 0.00020440305325328611
+        },
+        {
+          "name": "lid.stl",
+          "triangles": 6996,
+          "nonmanifold_edges_after_weld": 0,
+          "signed_volume_mm3": 51333.796963061606,
+          "relative_volume_error": 2.272556981559876e-05
+        },
+        {
+          "name": "front.stl",
+          "triangles": 2032,
+          "nonmanifold_edges_after_weld": 0,
+          "signed_volume_mm3": 19364.018383818166,
+          "relative_volume_error": 7.370641166672828e-05
+        },
+        {
+          "name": "rear.stl",
+          "triangles": 2032,
+          "nonmanifold_edges_after_weld": 0,
+          "signed_volume_mm3": 21091.948852286234,
+          "relative_volume_error": 4.4586189304635176e-05
+        },
+        {
+          "name": "tray.stl",
+          "triangles": 2604,
+          "nonmanifold_edges_after_weld": 0,
+          "signed_volume_mm3": 17821.03071809473,
+          "relative_volume_error": 8.48964861412061e-06
+        },
+        {
+          "name": "spacer_01.stl",
+          "triangles": 560,
+          "nonmanifold_edges_after_weld": 0,
+          "signed_volume_mm3": 324.7184113806545,
+          "relative_volume_error": 0.0013422167308457225
+        },
+        {
+          "name": "spacer_02.stl",
+          "triangles": 560,
+          "nonmanifold_edges_after_weld": 0,
+          "signed_volume_mm3": 324.71841138065474,
+          "relative_volume_error": 0.0013422167308450232
+        },
+        {
+          "name": "spacer_03.stl",
+          "triangles": 560,
+          "nonmanifold_edges_after_weld": 0,
+          "signed_volume_mm3": 324.71841138065446,
+          "relative_volume_error": 0.0013422167308458973
+        },
+        {
+          "name": "spacer_04.stl",
+          "triangles": 560,
+          "nonmanifold_edges_after_weld": 0,
+          "signed_volume_mm3": 324.71841138065474,
+          "relative_volume_error": 0.0013422167308450232
+        }
+      ],
+      "stl_edge_weld_grid_mm": 0.0001,
+      "step_sha256": "34a509c1d11c2303942e4405ad62506ebbba097807deba54faee277cfdf06d5e",
+      "glb_sha256": "026e9da0e0dd2792d448d4360461da63d39e2fdaa796f4d0bdd1c3657cdf73d6"
+    },
+    "wide": {
+      "step_named_products": 30,
+      "nodes": 29,
+      "triangles": 38796,
+      "max_glb_bounds_delta_mm": 0.007551796734333038,
+      "max_normal_length_delta": 3.8534781809929086e-08,
+      "stl_members": 9,
+      "stl_records": [
+        {
+          "name": "chassis.stl",
+          "triangles": 7396,
+          "nonmanifold_edges_after_weld": 0,
+          "signed_volume_mm3": 319605.41773756826,
+          "relative_volume_error": 8.749015425897731e-05
+        },
+        {
+          "name": "lid.stl",
+          "triangles": 11084,
+          "nonmanifold_edges_after_weld": 0,
+          "signed_volume_mm3": 129514.97687881894,
+          "relative_volume_error": 2.5604129084219707e-05
+        },
+        {
+          "name": "front.stl",
+          "triangles": 2316,
+          "nonmanifold_edges_after_weld": 0,
+          "signed_volume_mm3": 44819.67816350885,
+          "relative_volume_error": 8.251389291356664e-05
+        },
+        {
+          "name": "rear.stl",
+          "triangles": 2340,
+          "nonmanifold_edges_after_weld": 0,
+          "signed_volume_mm3": 48991.02093893945,
+          "relative_volume_error": 4.426090253226704e-05
+        },
+        {
+          "name": "tray.stl",
+          "triangles": 2604,
+          "nonmanifold_edges_after_weld": 0,
+          "signed_volume_mm3": 70501.40719245719,
+          "relative_volume_error": 2.9499700307496716e-06
+        },
+        {
+          "name": "spacer_01.stl",
+          "triangles": 560,
+          "nonmanifold_edges_after_weld": 0,
+          "signed_volume_mm3": 446.48749582032906,
+          "relative_volume_error": 0.0013429320892077515
+        },
+        {
+          "name": "spacer_02.stl",
+          "triangles": 560,
+          "nonmanifold_edges_after_weld": 0,
+          "signed_volume_mm3": 446.48749582032906,
+          "relative_volume_error": 0.0013429320892077515
+        },
+        {
+          "name": "spacer_03.stl",
+          "triangles": 560,
+          "nonmanifold_edges_after_weld": 0,
+          "signed_volume_mm3": 446.48749582032906,
+          "relative_volume_error": 0.0013429320892077515
+        },
+        {
+          "name": "spacer_04.stl",
+          "triangles": 560,
+          "nonmanifold_edges_after_weld": 0,
+          "signed_volume_mm3": 446.48749582032906,
+          "relative_volume_error": 0.0013429320892077515
+        }
+      ],
+      "stl_edge_weld_grid_mm": 0.0001,
+      "step_sha256": "83c2b5104372889f0aaaf2013a3926b90a5c6857f1a962d393a3da8f1ef6ec6c",
+      "glb_sha256": "9646060ea56e15e2f73d6ff6eff53f0f4b4290846e4da2ea2417267ecf442bb2"
+    },
+    "service": {
+      "step_named_products": 30,
+      "nodes": 29,
+      "triangles": 31504,
+      "max_glb_bounds_delta_mm": 0.007551796734333038,
+      "max_normal_length_delta": 3.8534781809929086e-08,
+      "stl_members": 9,
+      "stl_records": [
+        {
+          "name": "chassis.stl",
+          "triangles": 7396,
+          "nonmanifold_edges_after_weld": 0,
+          "signed_volume_mm3": 238955.74112977347,
+          "relative_volume_error": 0.00011670833456363901
+        },
+        {
+          "name": "lid.stl",
+          "triangles": 4952,
+          "nonmanifold_edges_after_weld": 0,
+          "signed_volume_mm3": 77333.95009573684,
+          "relative_volume_error": 1.2656618778415993e-05
+        },
+        {
+          "name": "front.stl",
+          "triangles": 1156,
+          "nonmanifold_edges_after_weld": 0,
+          "signed_volume_mm3": 60178.57276092446,
+          "relative_volume_error": 3.3878997961147745e-06
+        },
+        {
+          "name": "rear.stl",
+          "triangles": 2340,
+          "nonmanifold_edges_after_weld": 0,
+          "signed_volume_mm3": 51415.18945259248,
+          "relative_volume_error": 5.15880453911946e-05
+        },
+        {
+          "name": "tray.stl",
+          "triangles": 2604,
+          "nonmanifold_edges_after_weld": 0,
+          "signed_volume_mm3": 35550.103811874105,
+          "relative_volume_error": 5.191111006806808e-06
+        },
+        {
+          "name": "spacer_01.stl",
+          "triangles": 560,
+          "nonmanifold_edges_after_weld": 0,
+          "signed_volume_mm3": 487.0775855208721,
+          "relative_volume_error": 0.001342281418200308
+        },
+        {
+          "name": "spacer_02.stl",
+          "triangles": 560,
+          "nonmanifold_edges_after_weld": 0,
+          "signed_volume_mm3": 487.0775855208721,
+          "relative_volume_error": 0.001342281418200308
+        },
+        {
+          "name": "spacer_03.stl",
+          "triangles": 560,
+          "nonmanifold_edges_after_weld": 0,
+          "signed_volume_mm3": 487.07758552087193,
+          "relative_volume_error": 0.0013422814182006578
+        },
+        {
+          "name": "spacer_04.stl",
+          "triangles": 560,
+          "nonmanifold_edges_after_weld": 0,
+          "signed_volume_mm3": 487.077585520872,
+          "relative_volume_error": 0.0013422814182005411
+        }
+      ],
+      "stl_edge_weld_grid_mm": 0.0001,
+      "step_sha256": "978c67d683b0d5515cdef41b8b91e0a1df869dbaa67064c68b2b15cb36dfc578",
+      "glb_sha256": "bc97b0befd1a7d1bd7785e63610f61190e20b2a167c845ac98f9b45ffb7e9ffc"
+    }
+  }
+}

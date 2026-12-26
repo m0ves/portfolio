@@ -1,0 +1,25 @@
+{
+  "name": "drawer38",
+  "grid": [3, 5],
+  "pitch_mm": 38,
+  "border_mm": 8,
+  "base_floor_mm": 4.8,
+  "rim_height_mm": 5,
+  "wall_mm": 2.1,
+  "bin_floor_mm": 2.8,
+  "module_gap_mm": 1.0,
+  "socket_fit_per_side_mm": 0.25,
+  "foot_height_mm": 1.9,
+  "socket_depth_mm": 2.4,
+  "divider_thickness_mm": 1.6,
+  "divider_fit_per_side_mm": 0.22,
+  "mount_holes": false,
+  "modules": [
+    {"name":"precision", "cell":[0,0], "span":[1,3], "height_mm":23, "color":"graphite"},
+    {"name":"small_parts_a", "cell":[1,0], "span":[1,1], "height_mm":24, "color":"ochre"},
+    {"name":"small_parts_b", "cell":[2,0], "span":[1,1], "height_mm":26, "color":"sage"},
+    {"name":"drivers", "cell":[1,1], "span":[2,2], "height_mm":25, "color":"ivory", "dividers":[0.5]},
+    {"name":"tape", "cell":[0,3], "span":[3,1], "height_mm":31, "color":"blue", "dividers":[0.27,0.65]},
+    {"name":"magnets", "cell":[0,4], "span":[1,1], "height_mm":31, "color":"sage"}
+  ]
+}

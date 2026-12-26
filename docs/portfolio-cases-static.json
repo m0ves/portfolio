@@ -1,0 +1,24 @@
+{
+  "ok": true,
+  "cases": [
+    {
+      "path": "web/forma-configurator",
+      "pages": 1
+    },
+    {
+      "path": "web/strata-atlas",
+      "pages": 1
+    },
+    {
+      "path": "engineering/parametric-enclosure",
+      "pages": 1
+    },
+    {
+      "path": "engineering/parametric-workshop",
+      "pages": 1
+    }
+  ],
+  "html_local_references": 116,
+  "js_syntax_files": 19,
+  "failures": []
+}

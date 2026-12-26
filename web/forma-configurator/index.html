@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f2ec">
+  <meta name="description" content="FORMA / System 01 — демонстрационный конфигуратор модульного рабочего стола. Подберите размеры, материалы и комплектацию, изучите модель и сохраните спецификацию.">
+  <title>FORMA — System 01 / Конфигуратор</title>
+  <link rel="icon" href="mark.svg" type="image/svg+xml">
+  <link rel="preload" href="../../shared/fonts/onest.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <script type="importmap">{"imports":{"three":"../../assets/vendor/three/build/three.module.js"}}</script>
+  <script type="module" src="app.mjs"></script>
+</head>
+<body>
+  <a class="skip" href="#configurator">К настройкам стола</a>
+  <header class="mast">
+    <a class="wordmark" href="#top" aria-label="Forma System 01, начало"><svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true"><path fill="currentColor" d="M1 1h24v4H5v8h14v4H5v8H1z"/><path fill="currentColor" d="M21 13h4v12h-4z"/></svg> FORMA <span>01</span></a>
+    <div class="mast-center">DESIGN FOR THE EVERYDAY<span class="hairline"></span> SYSTEM / 01</div>
+    <a class="return-link" href="../" aria-label="Вернуться в веб-портфолио"><span>Портфолио</span> <span aria-hidden="true">↗</span></a>
+  </header>
+  <main id="top" class="shell">
+    <div class="edition">
+      <span class="edition-code"><span class="dot"></span> МОДУЛЬНАЯ СИСТЕМА <span class="muted">/ 01</span></span>
+      <span class="muted edition-note">ДЕМОНСТРАЦИОННЫЙ ПРОЕКТ</span>
+    </div>
+    <section class="intro" aria-labelledby="main-title">
+      <h1 id="main-title">Пространство <em>вашей</em><br class="desktop-break"> работы.</h1>
+      <p>Одна система, множество сочетаний.<br>Выберите пропорции, отделку и детали. Всё остальное складывается в единый предмет.</p>
+    </section>
+    <div class="workspace" id="configurator">
+      <section class="visual" aria-label="Предпросмотр модели рабочего стола">
+        <div class="stage" id="stage">
+          <div class="stage-backdrop"></div>
+          <div class="surface" id="surface">
+            <img id="poster" class="poster" src="hero.webp" alt="Стол FORMA System 01: ореховая столешница, графитовые опоры, полка для монитора и кабельный лоток" width="1200" height="1000" fetchpriority="high">
+            <div class="fallback" id="fallback" hidden aria-label="Размерная схема выбранной конфигурации"></div>
+            <div id="canvas-host" class="canvas-host" hidden></div>
+          </div>
+          <div class="stage-heading"><span class="stage-number">01<span>/</span> 03</span><span id="finish-caption">ОРЕХ / ГРАФИТ</span></div>
+          <div class="stage-live" id="stage-status" role="status">Изображение</div>
+          <div class="camera-controls" aria-label="Управление видом" role="group">
+            <button type="button" class="camera-button" id="enable-3d" aria-pressed="false" title="Включить интерактивную модель"><span class="camera-symbol" aria-hidden="true">◇</span><span>3D</span></button>
+            <button type="button" class="camera-button" data-view="front" title="Вид спереди" aria-label="Вид спереди" aria-pressed="false" disabled>▣</button>
+            <button type="button" class="camera-button" data-view="top" title="Вид сверху" aria-label="Вид сверху" aria-pressed="false" disabled>▱</button>
+            <button type="button" class="camera-button" data-view="orbit" title="Перспектива" aria-label="Перспектива" aria-pressed="true" disabled>◩</button>
+            <button type="button" class="camera-button" data-zoom="out" aria-label="Отдалить" title="Отдалить" disabled>−</button>
+            <button type="button" class="camera-button" data-zoom="in" aria-label="Приблизить" title="Приблизить" disabled>+</button>
+          </div>
+          <div class="stage-caption"><span><span class="status-dot"></span> <span id="stage-help">Включите 3D, чтобы вращать модель</span></span><span class="stage-dim" id="stage-dim">Стол 1400 × 750 × 740 мм</span></div>
+        </div>
+        <div class="visual-bottom">
+          <div><p class="tiny">КОНФИГУРАЦИЯ</p><p id="build-code" class="build-code">F01–1407–W/G</p></div>
+          <div><p class="tiny">ПЛОЩАДЬ СТОЛЕШНИЦЫ</p><p id="area" class="measure">1,05 <small>м²</small></p></div>
+          <button type="button" class="text-button" id="reset-view">↺ <span>Сбросить вид</span></button>
+        </div>
+        <div class="visual-footnote"><span><span class="tiny-tag">01</span> Высота стола указана без дополнений.</span><span>3D-модель — визуальная, не производственный чертёж. <a class="studio-link" href="studio.webp" target="_blank" rel="noopener">Студийный рендер ↗</a></span></div>
+      </section>
+
+      <section class="config-panel" aria-labelledby="config-title">
+        <div class="config-head">
+          <div><p class="tiny">SYSTEM 01 / CUSTOM</p><h2 id="config-title">Соберите свой.</h2></div>
+          <div class="config-head-side"><span id="compact-estimate" class="compact-estimate" aria-hidden="true">42 400 ₽</span><button type="button" class="text-button reset" id="reset-config">По умолчанию ↺</button></div>
+        </div>
+        <a class="mobile-model-link" href="#stage">К модели ↑</a>
+        <form id="config-form" novalidate>
+          <fieldset>
+            <legend><span class="step-index">01.</span> Размеры <output id="dimensions-summary">140 × 75 см</output></legend>
+            <div class="row-title"><span>Ширина</span><span class="field-unit">мм</span></div>
+            <div class="segment" id="width-choices"></div>
+            <div class="row-title"><span>Глубина</span><span class="field-unit">мм</span></div>
+            <div class="segment depth-segment" id="depth-choices"></div>
+          </fieldset>
+          <fieldset>
+            <legend><span class="step-index">02.</span> Столешница <output id="wood-summary">Орех</output></legend>
+            <div class="swatches" id="wood-choices"></div>
+          </fieldset>
+          <fieldset>
+            <legend><span class="step-index">03.</span> Опоры <output id="frame-summary">Графит</output></legend>
+            <div class="frame-controls">
+              <div class="swatches metal-swatches" id="frame-choices"></div>
+              <div class="segment base-segment" id="base-choices"></div>
+            </div>
+          </fieldset>
+          <fieldset class="modules">
+            <legend><span class="step-index">04.</span> Дополнения <output id="module-summary">2 выбрано</output></legend>
+            <div class="module-list" id="module-choices"></div>
+          </fieldset>
+        </form>
+        <noscript><p class="notice">Для настройки размеров и спецификации нужен JavaScript. На изображении показана базовая конфигурация.</p></noscript>
+        <div class="price-section">
+          <div class="price-copy"><span class="tiny">РАСЧЁТНАЯ СТОИМОСТЬ</span><strong id="total" class="total" aria-live="polite">—</strong><span>Демо-цены, без оформления заказа.</span></div>
+          <button id="review-kit" class="primary-button" type="button">Спецификация <span aria-hidden="true">↗</span></button>
+        </div>
+        <div class="secondary-actions"><button type="button" id="import-button">Загрузить JSON</button><span aria-hidden="true">/</span><button type="button" id="share-button">Ссылка на комплект</button><input type="file" id="import-file" accept=".json,application/json" hidden></div>
+        <div class="share-feedback" id="share-feedback" hidden><label for="share-url">Ссылка для копирования</label><input id="share-url" readonly></div>
+        <p id="feedback" class="feedback" role="status" aria-live="polite"></p>
+      </section>
+    </div>
+
+    <section class="details-band" aria-labelledby="principle-title">
+      <div class="principle">
+        <p class="tiny">ПРИНЦИП СИСТЕМЫ / 01</p>
+        <h2 id="principle-title">Один предмет.<br>Своя логика.</h2>
+      </div>
+      <article><span class="detail-number">01 / РАЗМЕР</span><svg class="detail-icon" viewBox="0 0 64 64" aria-hidden="true"><path d="M10 15h44v30H10zM10 50v7M54 50v7M10 54h44M7 51l6 6M51 51l6 6M22 18v6M32 18v10M42 18v6" fill="none" stroke="currentColor" stroke-width="1.5"/></svg><h3>Точный масштаб</h3><p>Пять ширин и две глубины; основные размеры отображаются в модели и спецификации.</p></article>
+      <article><span class="detail-number">02 / МАТЕРИАЛ</span><svg class="detail-icon" viewBox="0 0 64 64" aria-hidden="true"><path d="M13 21l31-8 9 10-31 8zM13 21v10l9 10 31-8V23M13 33v10l9 10 31-8V35M22 31v10M22 43v10" fill="none" stroke="currentColor" stroke-width="1.5"/></svg><h3>Выбор поверхности</h3><p>Три отделки дерева и три цвета металла с материальными, а не только цветовыми различиями в 3D.</p></article>
+      <article><span class="detail-number">03 / ВЫХОДНЫЕ ДАННЫЕ</span><svg class="detail-icon" viewBox="0 0 64 64" aria-hidden="true"><path d="M18 10h22l10 10v34H18zM40 10v12h10M25 29h18M25 36h18M25 43h10" fill="none" stroke="currentColor" stroke-width="1.5"/></svg><h3>Готовый комплект</h3><p>Список компонентов, демо-калькуляция и JSON, который можно открыть снова без повторного ввода.</p></article>
+    </section>
+  </main>
+  <footer class="footer"><span class="foot-brand">FORMA / SYSTEM 01</span><span>Самостоятельный веб-концепт. Не действующий магазин.</span><a href="../">Веб-портфолио ↗</a></footer>
+
+  <dialog id="kit-dialog" aria-labelledby="kit-title">
+    <div class="dialog-body">
+      <div class="dialog-head"><div><p class="tiny">FORMA / BUILD SHEET</p><h2 id="kit-title">Ваш комплект</h2></div><button id="close-dialog" type="button" class="close-button" aria-label="Закрыть спецификацию">×</button></div>
+      <p id="kit-dimensions" class="kit-dimensions"></p>
+      <table class="kit-table"><caption class="sr-only">Демонстрационная стоимость комплекта</caption><thead><tr><th scope="col">Компонент</th><th scope="col">Кол.</th><th scope="col">Сумма</th></tr></thead><tbody id="kit-items"></tbody><tfoot><tr><th scope="row" colspan="2">Итого</th><td id="kit-total"></td></tr></tfoot></table>
+      <p class="notice">Файл содержит параметры и список деталей. Цены условные, изготовление и прочность не проверялись. Никакие данные не отправляются.</p>
+      <div class="dialog-actions"><button class="primary-button" id="download-json" type="button">Скачать JSON <span aria-hidden="true">↓</span></button><button class="outline-button" id="download-csv" type="button">Таблица CSV ↓</button></div>
+    </div>
+  </dialog>
+</body>
+</html>

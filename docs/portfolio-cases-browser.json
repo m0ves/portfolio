@@ -1,0 +1,231 @@
+{
+  "engine": "Headless Chromium / ANGLE SwiftShader; local HTTP project-prefix; warm-cache resource timings; no physical GPU or device test",
+  "results": [
+    {
+      "path": "",
+      "viewport": 1440,
+      "ok": true,
+      "errors": [],
+      "failed": [],
+      "metrics": {
+        "width": 1440,
+        "scrollWidth": 1440,
+        "heading": "Сайты, 3D и инструменты\nпод вашу задачу.",
+        "title": "Евгений Молдованов — сайты, 3D и инструменты",
+        "resources": 1152337,
+        "dcl": 69,
+        "visible": 2873
+      }
+    },
+    {
+      "path": "web/",
+      "viewport": 1440,
+      "ok": true,
+      "errors": [],
+      "failed": [],
+      "metrics": {
+        "width": 1440,
+        "scrollWidth": 1440,
+        "heading": "WEB.",
+        "title": "FORMA · Веб-дизайн — Молдованов",
+        "resources": 33484,
+        "dcl": 73.29999999981374,
+        "visible": 919
+      }
+    },
+    {
+      "path": "engineering/",
+      "viewport": 1440,
+      "ok": true,
+      "errors": [],
+      "failed": [],
+      "metrics": {
+        "width": 1440,
+        "scrollWidth": 1440,
+        "heading": "ГЕОМЕТРИЯ",
+        "title": "Инженерия — Евгений Молдованов",
+        "resources": 2621357,
+        "dcl": 42.5,
+        "visible": 1588
+      }
+    },
+    {
+      "path": "web/forma-configurator/",
+      "viewport": 1440,
+      "ok": true,
+      "errors": [],
+      "failed": [],
+      "metrics": {
+        "width": 1440,
+        "scrollWidth": 1440,
+        "heading": "Пространство вашей\nработы.",
+        "title": "FORMA — System 01 / Конфигуратор",
+        "resources": 0,
+        "dcl": 37.699999999953434,
+        "visible": 1602
+      }
+    },
+    {
+      "path": "web/strata-atlas/",
+      "viewport": 1440,
+      "ok": true,
+      "errors": [],
+      "failed": [],
+      "metrics": {
+        "width": 1440,
+        "scrollWidth": 1440,
+        "heading": "Три этажа.\nТри способа\nжить в свете.",
+        "title": "STRATA / Atlas — архитектура в пространстве",
+        "resources": 2154869,
+        "dcl": 27.700000000186265,
+        "visible": 2389
+      }
+    },
+    {
+      "path": "engineering/parametric-enclosure/",
+      "viewport": 1440,
+      "ok": true,
+      "errors": [],
+      "failed": [],
+      "metrics": {
+        "width": 1440,
+        "scrollWidth": 1440,
+        "heading": "BenchCase.",
+        "title": "BenchCase / Параметрический CAD — m0ves",
+        "resources": 196659,
+        "dcl": 93.5,
+        "visible": 2993
+      }
+    },
+    {
+      "path": "engineering/parametric-workshop/",
+      "viewport": 1440,
+      "ok": true,
+      "errors": [],
+      "failed": [],
+      "metrics": {
+        "width": 1440,
+        "scrollWidth": 1440,
+        "heading": "GRID\nFORM",
+        "title": "GRIDFORM | Параметрический CAD · m0ves",
+        "resources": 323813,
+        "dcl": 98.30000000004657,
+        "visible": 2397
+      }
+    },
+    {
+      "path": "",
+      "viewport": 390,
+      "ok": true,
+      "errors": [],
+      "failed": [],
+      "metrics": {
+        "width": 390,
+        "scrollWidth": 390,
+        "heading": "Сайты, 3D и инструменты\nпод вашу задачу.",
+        "title": "Евгений Молдованов — сайты, 3D и инструменты",
+        "resources": 1152337,
+        "dcl": 58.60000000009313,
+        "visible": 2790
+      }
+    },
+    {
+      "path": "web/",
+      "viewport": 390,
+      "ok": true,
+      "errors": [],
+      "failed": [],
+      "metrics": {
+        "width": 390,
+        "scrollWidth": 390,
+        "heading": "WEB.",
+        "title": "FORMA · Веб-дизайн — Молдованов",
+        "resources": 33484,
+        "dcl": 41.800000000046566,
+        "visible": 801
+      }
+    },
+    {
+      "path": "engineering/",
+      "viewport": 390,
+      "ok": true,
+      "errors": [],
+      "failed": [],
+      "metrics": {
+        "width": 390,
+        "scrollWidth": 390,
+        "heading": "ГЕОМЕТРИЯ",
+        "title": "Инженерия — Евгений Молдованов",
+        "resources": 2621357,
+        "dcl": 53.799999999813735,
+        "visible": 1490
+      }
+    },
+    {
+      "path": "web/forma-configurator/",
+      "viewport": 390,
+      "ok": true,
+      "errors": [],
+      "failed": [],
+      "metrics": {
+        "width": 390,
+        "scrollWidth": 390,
+        "heading": "Пространство вашей работы.",
+        "title": "FORMA — System 01 / Конфигуратор",
+        "resources": 0,
+        "dcl": 38.60000000009313,
+        "visible": 1577
+      }
+    },
+    {
+      "path": "web/strata-atlas/",
+      "viewport": 390,
+      "ok": true,
+      "errors": [],
+      "failed": [],
+      "metrics": {
+        "width": 390,
+        "scrollWidth": 390,
+        "heading": "Три этажа.\nТри способа\nжить в свете.",
+        "title": "STRATA / Atlas — архитектура в пространстве",
+        "resources": 0,
+        "dcl": 25,
+        "visible": 2389
+      }
+    },
+    {
+      "path": "engineering/parametric-enclosure/",
+      "viewport": 390,
+      "ok": true,
+      "errors": [],
+      "failed": [],
+      "metrics": {
+        "width": 390,
+        "scrollWidth": 390,
+        "heading": "BenchCase.",
+        "title": "BenchCase / Параметрический CAD — m0ves",
+        "resources": 196659,
+        "dcl": 69.0999999998603,
+        "visible": 2981
+      }
+    },
+    {
+      "path": "engineering/parametric-workshop/",
+      "viewport": 390,
+      "ok": true,
+      "errors": [],
+      "failed": [],
+      "metrics": {
+        "width": 390,
+        "scrollWidth": 390,
+        "heading": "GRID\nFORM",
+        "title": "GRIDFORM | Параметрический CAD · m0ves",
+        "resources": 323813,
+        "dcl": 92,
+        "visible": 2376
+      }
+    }
+  ],
+  "passed": 14,
+  "total": 14
+}

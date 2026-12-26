@@ -1,0 +1,46 @@
+{
+  "freecad_version": [
+    "1",
+    "0",
+    "0",
+    "",
+    "https://code.launchpad.net/~vcs-imports/freecad/trunk",
+    "2026/08/25 11:49:11"
+  ],
+  "cases": {
+    "bench44": {
+      "step_bodies": 11,
+      "expected": 11,
+      "all_solids_valid": true,
+      "max_relative_volume_difference": 1.0289110085611628e-13,
+      "exact_boolean_pairs": 14,
+      "aabb_zero": 41,
+      "max_overlap_mm3": 0.0,
+      "bad": [],
+      "pass": true
+    },
+    "drawer38": {
+      "step_bodies": 10,
+      "expected": 10,
+      "all_solids_valid": true,
+      "max_relative_volume_difference": 7.694061469707332e-14,
+      "exact_boolean_pairs": 12,
+      "aabb_zero": 33,
+      "max_overlap_mm3": 0.0,
+      "bad": [],
+      "pass": true
+    },
+    "service50": {
+      "step_bodies": 9,
+      "expected": 9,
+      "all_solids_valid": true,
+      "max_relative_volume_difference": 2.7925428894240063e-14,
+      "exact_boolean_pairs": 12,
+      "aabb_zero": 24,
+      "max_overlap_mm3": 0.0,
+      "bad": [],
+      "pass": true
+    }
+  },
+  "all_pass": true
+}
