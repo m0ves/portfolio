@@ -1,0 +1,33 @@
+name: Render Lab build check
+on:
+  push:
+    branches: [feature/photorealistic-render-lab]
+    paths: ['render-lab/**', '.github/workflows/render-lab-check.yml']
+  pull_request:
+    paths: ['render-lab/**', '.github/workflows/render-lab-check.yml']
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    defaults:
+      run:
+        working-directory: render-lab
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm ci --no-audit --no-fund
+      - run: python3 scripts/import-stock.py --verify
+      - run: npm run check
+      - run: npm run build
+      - run: cmp public/materials/provenance.json dist/materials/provenance.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: render-lab-preview
+          path: |
+            render-lab/dist/
+            render-lab/package-lock.json
+          retention-days: 7

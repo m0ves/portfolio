@@ -1,0 +1,103 @@
+{
+  "license": "CC0-1.0",
+  "resolution": "1k",
+  "materials": [
+    {
+      "id": "brushed-steel",
+      "provider": "ambientCG",
+      "source": "Metal010",
+      "label": "Шлифованная сталь",
+      "metallic": true,
+      "maps": [
+        "color",
+        "normal",
+        "roughness",
+        "metalness"
+      ],
+      "url": "https://ambientcg.com/view?id=Metal010"
+    },
+    {
+      "id": "machined-aluminum",
+      "provider": "ambientCG",
+      "source": "Metal051A",
+      "label": "Алюминий с круговой обработкой",
+      "metallic": true,
+      "maps": [
+        "color",
+        "normal",
+        "roughness",
+        "metalness"
+      ],
+      "url": "https://ambientcg.com/view?id=Metal051A"
+    },
+    {
+      "id": "scratched-plastic",
+      "provider": "ambientCG",
+      "source": "Plastic001",
+      "label": "Пластик с микроцарапинами",
+      "metallic": false,
+      "maps": [
+        "color",
+        "normal",
+        "roughness"
+      ],
+      "url": "https://ambientcg.com/view?id=Plastic001"
+    },
+    {
+      "id": "brushed-concrete",
+      "provider": "Poly Haven",
+      "source": "brushed_concrete",
+      "label": "Шлифованный бетон",
+      "metallic": false,
+      "maps": [
+        "color",
+        "normal",
+        "roughness"
+      ],
+      "url": "https://polyhaven.com/a/brushed_concrete"
+    },
+    {
+      "id": "rubber-tiles",
+      "provider": "Poly Haven",
+      "source": "rubber_tiles",
+      "label": "Резиновое покрытие",
+      "metallic": false,
+      "maps": [
+        "color",
+        "normal",
+        "roughness"
+      ],
+      "url": "https://polyhaven.com/a/rubber_tiles"
+    },
+    {
+      "id": "diamond-plate",
+      "provider": "Poly Haven",
+      "source": "metal_plate",
+      "label": "Рифлёный металл",
+      "metallic": true,
+      "maps": [
+        "color",
+        "normal",
+        "roughness",
+        "metalness"
+      ],
+      "url": "https://polyhaven.com/a/metal_plate"
+    }
+  ],
+  "environments": [
+    {
+      "id": "soft-studio",
+      "provider": "Poly Haven",
+      "source": "studio_small_08",
+      "label": "Мягкий студийный свет",
+      "url": "https://polyhaven.com/a/studio_small_08"
+    },
+    {
+      "id": "contrast-studio",
+      "provider": "Poly Haven",
+      "source": "studio_small_03",
+      "label": "Контрастный студийный свет",
+      "url": "https://polyhaven.com/a/studio_small_03"
+    }
+  ]
+}

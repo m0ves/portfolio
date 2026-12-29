@@ -1,0 +1,246 @@
+{
+  "license": "CC0-1.0",
+  "files": [
+    {
+      "path": "brushed-steel/color.jpg",
+      "asset": "Metal010",
+      "provider": "ambientCG",
+      "source_page": "https://ambientcg.com/view?id=Metal010",
+      "source_url": "https://ambientcg.com/get?file=Metal010_1K-JPG.zip",
+      "license": "CC0-1.0",
+      "bytes": 884918,
+      "sha256": "f1137f5b80564670faad3611658819325c001eceb65c52b2a3392c6e80f72998",
+      "original_name": "Metal010_1K-JPG_Color.jpg"
+    },
+    {
+      "path": "brushed-steel/normal.jpg",
+      "asset": "Metal010",
+      "provider": "ambientCG",
+      "source_page": "https://ambientcg.com/view?id=Metal010",
+      "source_url": "https://ambientcg.com/get?file=Metal010_1K-JPG.zip",
+      "license": "CC0-1.0",
+      "bytes": 820647,
+      "sha256": "634d074fe971056ce800e8c982cb29a9bec3f377d08b2c30f7e5efd837f751e6",
+      "original_name": "Metal010_1K-JPG_NormalGL.jpg"
+    },
+    {
+      "path": "brushed-steel/roughness.jpg",
+      "asset": "Metal010",
+      "provider": "ambientCG",
+      "source_page": "https://ambientcg.com/view?id=Metal010",
+      "source_url": "https://ambientcg.com/get?file=Metal010_1K-JPG.zip",
+      "license": "CC0-1.0",
+      "bytes": 544196,
+      "sha256": "d37fb03651cc792aaaa0bde4ae2d4820cd7eddac468f418fff62119e487b5063",
+      "original_name": "Metal010_1K-JPG_Roughness.jpg"
+    },
+    {
+      "path": "brushed-steel/metalness.jpg",
+      "asset": "Metal010",
+      "provider": "ambientCG",
+      "source_page": "https://ambientcg.com/view?id=Metal010",
+      "source_url": "https://ambientcg.com/get?file=Metal010_1K-JPG.zip",
+      "license": "CC0-1.0",
+      "bytes": 4257,
+      "sha256": "843102638fa0a5bf897888868877efab8ccdc4cb84a48e57bdb52bfb30f5e714",
+      "original_name": "Metal010_1K-JPG_Metalness.jpg"
+    },
+    {
+      "path": "machined-aluminum/color.jpg",
+      "asset": "Metal051A",
+      "provider": "ambientCG",
+      "source_page": "https://ambientcg.com/view?id=Metal051A",
+      "source_url": "https://ambientcg.com/get?file=Metal051A_1K-JPG.zip",
+      "license": "CC0-1.0",
+      "bytes": 374635,
+      "sha256": "2434e887ae2bc9522d649450be6977491a9c9650e9f04b63af3d1c71d2422a01",
+      "original_name": "Metal051A_1K-JPG_Color.jpg"
+    },
+    {
+      "path": "machined-aluminum/normal.jpg",
+      "asset": "Metal051A",
+      "provider": "ambientCG",
+      "source_page": "https://ambientcg.com/view?id=Metal051A",
+      "source_url": "https://ambientcg.com/get?file=Metal051A_1K-JPG.zip",
+      "license": "CC0-1.0",
+      "bytes": 406357,
+      "sha256": "01bb7382c7f382f24981622deb842273e0d0c0f7625835eb6ff481863f8a1572",
+      "original_name": "Metal051A_1K-JPG_NormalGL.jpg"
+    },
+    {
+      "path": "machined-aluminum/roughness.jpg",
+      "asset": "Metal051A",
+      "provider": "ambientCG",
+      "source_page": "https://ambientcg.com/view?id=Metal051A",
+      "source_url": "https://ambientcg.com/get?file=Metal051A_1K-JPG.zip",
+      "license": "CC0-1.0",
+      "bytes": 405606,
+      "sha256": "8b8b49e4394953239427bfe6051c75d549c4818e3fd455c099bc093236fead84",
+      "original_name": "Metal051A_1K-JPG_Roughness.jpg"
+    },
+    {
+      "path": "machined-aluminum/metalness.jpg",
+      "asset": "Metal051A",
+      "provider": "ambientCG",
+      "source_page": "https://ambientcg.com/view?id=Metal051A",
+      "source_url": "https://ambientcg.com/get?file=Metal051A_1K-JPG.zip",
+      "license": "CC0-1.0",
+      "bytes": 7798,
+      "sha256": "58449b1694597d6a80abc0e59e76d15666ff6b73a33d94f212a9a2990be91f35",
+      "original_name": "Metal051A_1K-JPG_Metalness.jpg"
+    },
+    {
+      "path": "scratched-plastic/color.jpg",
+      "asset": "Plastic001",
+      "provider": "ambientCG",
+      "source_page": "https://ambientcg.com/view?id=Plastic001",
+      "source_url": "https://ambientcg.com/get?file=Plastic001_1K-JPG.zip",
+      "license": "CC0-1.0",
+      "bytes": 740201,
+      "sha256": "313010300e23c8a18edfcbe7fdc0351dded3a2c23feaa352dbde0af99d681339",
+      "original_name": "Plastic001_1K-JPG_Color.jpg"
+    },
+    {
+      "path": "scratched-plastic/normal.jpg",
+      "asset": "Plastic001",
+      "provider": "ambientCG",
+      "source_page": "https://ambientcg.com/view?id=Plastic001",
+      "source_url": "https://ambientcg.com/get?file=Plastic001_1K-JPG.zip",
+      "license": "CC0-1.0",
+      "bytes": 1688379,
+      "sha256": "444a36dbccaefc1786aa066fc3e1848e9328558a6789ba0c3b1f84a78dba2649",
+      "original_name": "Plastic001_1K-JPG_NormalGL.jpg"
+    },
+    {
+      "path": "scratched-plastic/roughness.jpg",
+      "asset": "Plastic001",
+      "provider": "ambientCG",
+      "source_page": "https://ambientcg.com/view?id=Plastic001",
+      "source_url": "https://ambientcg.com/get?file=Plastic001_1K-JPG.zip",
+      "license": "CC0-1.0",
+      "bytes": 664489,
+      "sha256": "c7861daf83f7de44b58bd19d91d0e737f760709f84df0898ccd91209376063c1",
+      "original_name": "Plastic001_1K-JPG_Roughness.jpg"
+    },
+    {
+      "path": "brushed-concrete/color.jpg",
+      "asset": "brushed_concrete",
+      "provider": "Poly Haven",
+      "source_page": "https://polyhaven.com/a/brushed_concrete",
+      "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/brushed_concrete/brushed_concrete_diff_1k.jpg",
+      "license": "CC0-1.0",
+      "bytes": 847278,
+      "sha256": "4054ed6eb65cd063356ffb4a88706b7d7b78c5435051c48bf0ee64290f04bc8c"
+    },
+    {
+      "path": "brushed-concrete/normal.jpg",
+      "asset": "brushed_concrete",
+      "provider": "Poly Haven",
+      "source_page": "https://polyhaven.com/a/brushed_concrete",
+      "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/brushed_concrete/brushed_concrete_nor_gl_1k.jpg",
+      "license": "CC0-1.0",
+      "bytes": 849228,
+      "sha256": "f4953a881f34627cefcc22f780d392314635e31bb41f75cf3888a5af55c21820"
+    },
+    {
+      "path": "brushed-concrete/roughness.jpg",
+      "asset": "brushed_concrete",
+      "provider": "Poly Haven",
+      "source_page": "https://polyhaven.com/a/brushed_concrete",
+      "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/brushed_concrete/brushed_concrete_rough_1k.jpg",
+      "license": "CC0-1.0",
+      "bytes": 701983,
+      "sha256": "24da5e4c3d17b7db1b4764b3cd1fd5c5680c27ef2c86e0d6a312f74d2d0599bd"
+    },
+    {
+      "path": "rubber-tiles/color.jpg",
+      "asset": "rubber_tiles",
+      "provider": "Poly Haven",
+      "source_page": "https://polyhaven.com/a/rubber_tiles",
+      "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/rubber_tiles/rubber_tiles_diff_1k.jpg",
+      "license": "CC0-1.0",
+      "bytes": 351085,
+      "sha256": "07c66caf17f14b1eae8a60bfd11a3b00a88af0101d51aab370609a2f13bb8c04"
+    },
+    {
+      "path": "rubber-tiles/normal.jpg",
+      "asset": "rubber_tiles",
+      "provider": "Poly Haven",
+      "source_page": "https://polyhaven.com/a/rubber_tiles",
+      "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/rubber_tiles/rubber_tiles_nor_gl_1k.jpg",
+      "license": "CC0-1.0",
+      "bytes": 477716,
+      "sha256": "9d030b6b52c039af437e5bd58590bf0b8abfbead85c02567211a341d292e5aa5"
+    },
+    {
+      "path": "rubber-tiles/roughness.jpg",
+      "asset": "rubber_tiles",
+      "provider": "Poly Haven",
+      "source_page": "https://polyhaven.com/a/rubber_tiles",
+      "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/rubber_tiles/rubber_tiles_rough_1k.jpg",
+      "license": "CC0-1.0",
+      "bytes": 590975,
+      "sha256": "a5b1f7f48bcb1d7d4d6ac87e19a0566a58b097e29292704649c46da60dc207a4"
+    },
+    {
+      "path": "diamond-plate/color.jpg",
+      "asset": "metal_plate",
+      "provider": "Poly Haven",
+      "source_page": "https://polyhaven.com/a/metal_plate",
+      "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/metal_plate/metal_plate_diff_1k.jpg",
+      "license": "CC0-1.0",
+      "bytes": 692234,
+      "sha256": "c6b6739eac2c75ccc898e753d7833df24eafbdb9aa92fb6eabfb92abd1a680a5"
+    },
+    {
+      "path": "diamond-plate/normal.jpg",
+      "asset": "metal_plate",
+      "provider": "Poly Haven",
+      "source_page": "https://polyhaven.com/a/metal_plate",
+      "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/metal_plate/metal_plate_nor_gl_1k.jpg",
+      "license": "CC0-1.0",
+      "bytes": 770307,
+      "sha256": "994f851a84d52b51e97906021a1b7070ee6eac9a789fef041132268de47d8e6b"
+    },
+    {
+      "path": "diamond-plate/roughness.jpg",
+      "asset": "metal_plate",
+      "provider": "Poly Haven",
+      "source_page": "https://polyhaven.com/a/metal_plate",
+      "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/metal_plate/metal_plate_rough_1k.jpg",
+      "license": "CC0-1.0",
+      "bytes": 775206,
+      "sha256": "756308485ce742a52831453c296452f48cf0adead7d85adfffd34c08dce23ec1"
+    },
+    {
+      "path": "diamond-plate/metalness.jpg",
+      "asset": "metal_plate",
+      "provider": "Poly Haven",
+      "source_page": "https://polyhaven.com/a/metal_plate",
+      "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/metal_plate/metal_plate_metal_1k.jpg",
+      "license": "CC0-1.0",
+      "bytes": 884738,
+      "sha256": "ad13cd09b12dd7b14efd3796f17d9be969644497620d9351cb7cafb450979b19"
+    },
+    {
+      "path": "hdri/soft-studio.hdr",
+      "asset": "studio_small_08",
+      "provider": "Poly Haven",
+      "source_page": "https://polyhaven.com/a/studio_small_08",
+      "source_url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/1k/studio_small_08_1k.hdr",
+      "license": "CC0-1.0",
+      "bytes": 1508872,
+      "sha256": "f6a989f89432eb4eee3191364a9c1ceed195c4ec3544173a3c04fd96cb91d0ba"
+    },
+    {
+      "path": "hdri/contrast-studio.hdr",
+      "asset": "studio_small_03",
+      "provider": "Poly Haven",
+      "source_page": "https://polyhaven.com/a/studio_small_03",
+      "source_url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/1k/studio_small_03_1k.hdr",
+      "license": "CC0-1.0",
+      "bytes": 1686299,
+      "sha256": "30933d55e45f0795daf49f3cbefbe0e5ebcb821ee04fb0a2818c02ffc3938817"
+    }
+  ]
+}
